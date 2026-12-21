@@ -9,7 +9,7 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | Field | Meaning |
 | --- | --- |
 | `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Present for 2023; omitted when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
-| `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, falling back to `people[person_id].name`. Never match identities by name alone. |
+| `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, then the person's `ballot_name`, falling back to `name`. For display use the person's `name`. Never match identities by name alone. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
 | `ballot_number` | Optional public candidate number as a string, only when unique within an election. Never match people across elections on this value. |
 | `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
