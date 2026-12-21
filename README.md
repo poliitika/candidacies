@@ -21,6 +21,11 @@ A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country
 
 Each `rkYEAR-pending.json` holds one election's `pending` rows keyed by ballot number, not a `candidacies` snapshot. Neither person nor candidacy UUIDs are saved here. An identical rerun leaves the original retrieval date and bytes intact. Review any mismatch or incomplete file privately; never replace the original automatically.
 
+Two archive counts require explicit review against [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf):
+
+- 1992 (`excluded: 1`): all 25 independents on p. 38 matched the results. The extra district 12 entry is absent there. The importer pins that district page and stops on a change; zero votes alone never justify exclusion.
+- 1999 (`shortfall: 1`): 1,884 results, not the 1,885 on p. 50. Eesti Maarahva Erakond has 166 results versus 167 in the table. Do not invent a missing row or a zero vote. Both elections reconcile to every district and list vote total.
+
 ## Checks
 
 With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.

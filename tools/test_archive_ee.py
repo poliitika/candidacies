@@ -10,6 +10,10 @@ PARTY = 'ee:reg:00000001'
 
 
 def table(year, label, number, votes):
+    if year <= 2007:
+        return (f'<tr><td>{label}</td><td>I</td><td>II</td></tr>'
+                f'<tr><td>1) nr.</td><td>{number}</td><td>Tõst Example</td>'
+                f'<td>:</td><td>{votes}</td><td>=</td><td>0</td></tr>').encode('utf8' if year == 2007 else 'latin1')
     if year == 2019:
         prefix = f'<p>{label}</p><table class="table details table-striped">'
         header = ['Reg nr', 'Kandidaadi nimi', 'Hääli kokku']
@@ -46,7 +50,37 @@ class ArchiveTest(unittest.TestCase):
                 self.assertTrue(b['independent'])
                 self.assertNotIn('person_id', a)
                 self.assertEqual((a['votes'], b['votes']), (1234, 0))
-                self.assertIn('5376' if year == 2011 else '-1', a['source'])
+                route = '1010000' if year <= 2007 else ('5376' if year == 2011 else '-1')
+                self.assertIn(route, a['source'])
+                if year <= 2007:
+                    self.assertEqual(a['ballot_name'], 'Tõst Example')
+
+    def test_archive_codes_and_historical_list(self):
+        self.assertIn('10000000.html', archive_ee.district_url(2007, '12'))
+        self.assertIn('htl_1050000.stm', archive_ee.district_url(1999, '3'))
+        data = election(1995)
+        results = data['elections']['ee:election:parliament:1995']['results']
+        results['other_lists'] = [dict(results['parties'].pop(PARTY), name='VL Neljas Jõud')]
+        raw = table(1995, 'KunRoh', 101, 1234) + table(1995, 'Üksikkandidaadid', 102, 0)
+        row = collect(1995, data, lambda url: raw)['pending']['101']
+        self.assertEqual(row['other_list_name'], 'VL Neljas Jõud')
+        self.assertNotIn('party_id', row)
+        with self.assertRaises(ValueError):
+            collect(1995, data, lambda url: raw.replace(b'KunRoh', b'Unknown'))
+
+    def test_disputed_groups_require_review(self):
+        data = election(1992)
+        row = data['elections']['ee:election:parliament:1992']
+        row['districts'] = {'12': {}}
+        self.assertIn('htl_9000000.stm', archive_ee.district_url(1992, '12'))
+        with self.assertRaisesRegex(ValueError, 'Recheck'):
+            collect(1992, data, lambda url: b'changed')
+        data = election(1999)
+        row = data['elections']['ee:election:parliament:1999']
+        row['candidates'] = 1885
+        raw = table(1999, 'TEST LIST', 101, 1234) + table(1999, 'Üksikkandidaadid', 102, 0)
+        with self.assertRaisesRegex(ValueError, '1999 list coverage'):
+            collect(1999, data, lambda url: raw)
 
     def test_refuse_unknown_incomplete_or_conflicting_rows(self):
         a = table(2019, 'TEST LIST', 101, '1 234')
@@ -60,7 +94,7 @@ class ArchiveTest(unittest.TestCase):
     def test_private_stage_never_replaces(self):
         raw = table(2019, 'TEST LIST', 101, 1234) + table(2019, 'Üksikkandidaat', 102, 0)
         data = collect(2019, election(2019), lambda url: raw)
-        with tempfile.TemporaryDirectory() as folder:
+        with tempfile.TemporaryDirectory(dir=Path.home()) as folder:
             path = Path(folder) / 'pending.json'
             report = stage(data, path)
             self.assertNotIn('Example', str(report))
