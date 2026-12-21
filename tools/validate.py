@@ -33,6 +33,7 @@ def validate(data, elections):
     sources = set(data['sources'])
     candidacy_ids = {key.split(':')[-1] for key in data['candidacies']}
     seen = set()
+    ballot_numbers = set()
     counts = Counter()
     group_votes = {}
     for key, row in data['candidacies'].items():
@@ -56,6 +57,11 @@ def validate(data, elections):
         if identity in seen:
             raise ValueError('Duplicate person in election')
         seen.add(identity)
+        if 'ballot_number' in row:
+            number = (eid, row['ballot_number'])
+            if number in ballot_numbers:
+                raise ValueError('Duplicate ballot number in election')
+            ballot_numbers.add(number)
         results = election.get('results', {})
         if 'party_id' in row:
             group = results.get('parties', {}).get(row['party_id'])

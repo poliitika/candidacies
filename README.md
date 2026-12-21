@@ -9,6 +9,7 @@ A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country
 | `person_id` | Random UUIDv4 assigned once to an eligible person. Reuse across elections and countries. No country prefix. |
 | `ballot_name` | Official election-time name, not a matching key or a permanent preferred name. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
+| `ballot_number` | Optional public candidate number as a string, only when unique within an election. Never match people across elections on this value. |
 | `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |

@@ -55,6 +55,17 @@ class CandidacyTest(unittest.TestCase):
         self.data['elections'][other] = self.election
         validate(snapshot(row, {**row, 'election_id': other}), self.data)
 
+    def test_ballot_number_is_election_scoped(self):
+        a, b = [candidate(independent=True, ballot_number='101') for _ in range(2)]
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            validate(snapshot(a, b), self.data)
+        b['election_id'] = 'ee:election:parliament:2019'
+        self.data['elections'][b['election_id']] = self.election
+        validate(snapshot(a, b), self.data)
+        for value in (101, '1234567', '', 'A'):
+            with self.assertRaises(ValueError):
+                validate(snapshot({**a, 'ballot_number': value}), self.data)
+
     def test_partial_counts_cannot_exceed_published_totals(self):
         a, b = candidate(independent=True), candidate(party_id=PARTY)
         for scope in [self.election, self.election['districts']['4'], self.election['results']['independents']]:

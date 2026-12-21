@@ -31,6 +31,7 @@
         "election_id": {"type": "string", "pattern": "^[a-z]{2}:election:[a-z0-9-]+:[a-z0-9-]+$"},
         "district_code": {"type": "string", "pattern": "\\S"},
         "ballot_name": {"type": "string", "pattern": "\\S"},
+        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Public candidate number where unique within the election. Never a person ID."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
         "other_list_name": {"type": "string", "pattern": "\\S"},
@@ -45,7 +46,7 @@
             "additionalProperties": false,
             "required": ["checked_on", "comment", "source"],
             "properties": {
-              "field": {"enum": ["person_id", "election_id", "district_code", "ballot_name", "party_id", "other_list_name", "independent", "votes", "source"]},
+              "field": {"enum": ["person_id", "election_id", "district_code", "ballot_name", "ballot_number", "party_id", "other_list_name", "independent", "votes", "source"]},
               "checked_on": {"type": "string", "format": "date"},
               "comment": {"type": "string", "pattern": "\\S"},
               "source": {"$ref": "#/$defs/source"}
