@@ -9960,10 +9960,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "4",
       "ballot_number": "186",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 5290,
       "source": "https://www.vvk.ee/varasemad/r92/htl_1040000.stm",
-      "other_list_name": "VL Isamaa"
+      "other_list_name": "VL Isamaa",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:c907396f-e5d1-4686-bf1e-d2f6e96af6f0": {
       "election_id": "ee:election:parliament:1992",
@@ -10311,10 +10311,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "5",
       "ballot_number": "131",
-      "ballot_name": "Andres Tarand",
       "votes": 3122,
       "source": "https://www.vvk.ee/varasemad/r92/htl_2000000.stm",
-      "other_list_name": "VL Mõõdukad"
+      "other_list_name": "VL Mõõdukad",
+      "person_id": "a8c04933-60b6-47a8-8f0a-dda48428550d"
     },
     "ee:candidacy:7dc74984-866d-41ac-a662-6ed669974f39": {
       "election_id": "ee:election:parliament:1992",
@@ -10950,10 +10950,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "6",
       "ballot_number": "202",
-      "ballot_name": "Heiki Kranich",
       "votes": 1335,
       "source": "https://www.vvk.ee/varasemad/r92/htl_3000000.stm",
-      "other_list_name": "VL Isamaa"
+      "other_list_name": "VL Isamaa",
+      "person_id": "b1aa78ad-489d-4e87-94a3-77b635aea870"
     },
     "ee:candidacy:0db4b197-71ef-48a2-a928-8e7957f4cfb2": {
       "election_id": "ee:election:parliament:1992",
@@ -11994,10 +11994,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "8",
       "ballot_number": "509",
-      "ballot_name": "Edgar Savisaar",
       "votes": 4678,
       "source": "https://www.vvk.ee/varasemad/r92/htl_5000000.stm",
-      "other_list_name": "VL Rahvarinne"
+      "other_list_name": "VL Rahvarinne",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:5d70d92a-cf2b-4f7e-876d-399a2dfc12cd": {
       "election_id": "ee:election:parliament:1992",
@@ -12273,10 +12273,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "9",
       "ballot_number": "227",
-      "ballot_name": "Mart Nutt",
       "votes": 543,
       "source": "https://www.vvk.ee/varasemad/r92/htl_6000000.stm",
-      "other_list_name": "VL Isamaa"
+      "other_list_name": "VL Isamaa",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:e625b723-ecd0-4b6e-930f-6790d446cd98": {
       "election_id": "ee:election:parliament:1992",
@@ -12444,10 +12444,10 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "9",
       "ballot_number": "435",
-      "ballot_name": "Raoul Üksvärav",
       "votes": 1063,
       "source": "https://www.vvk.ee/varasemad/r92/htl_6000000.stm",
-      "other_list_name": "VL Kindel Kodu"
+      "other_list_name": "VL Kindel Kodu",
+      "person_id": "fa494474-df88-446f-9046-a8a578a55ddc"
     },
     "ee:candidacy:a988271d-c5eb-4789-8da8-4d0739958b91": {
       "election_id": "ee:election:parliament:1992",
@@ -16332,10 +16332,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "2",
       "ballot_number": "1195",
-      "ballot_name": "Heiki Kranich",
       "votes": 736,
       "source": "https://www.vvk.ee/varasemad/r95/htl_1020000.stm",
-      "other_list_name": "Eesti Reformierakond"
+      "other_list_name": "Eesti Reformierakond",
+      "person_id": "b1aa78ad-489d-4e87-94a3-77b635aea870"
     },
     "ee:candidacy:c81c4615-f148-40bb-9d44-cd9252a9f9bf": {
       "election_id": "ee:election:parliament:1995",
@@ -16584,10 +16584,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "3",
       "ballot_number": "219",
-      "ballot_name": "Mart Nutt",
       "votes": 976,
       "source": "https://www.vvk.ee/varasemad/r95/htl_1030000.stm",
-      "other_list_name": "Parempoolsed"
+      "other_list_name": "Parempoolsed",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:3b30b0d5-7c51-48eb-b043-b7867952ba33": {
       "election_id": "ee:election:parliament:1995",
@@ -17619,10 +17619,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "4",
       "ballot_number": "127",
-      "ballot_name": "Andres Tarand",
       "votes": 11422,
       "source": "https://www.vvk.ee/varasemad/r95/htl_2000000.stm",
-      "other_list_name": "VL Mõõdukad"
+      "other_list_name": "VL Mõõdukad",
+      "person_id": "a8c04933-60b6-47a8-8f0a-dda48428550d"
     },
     "ee:candidacy:d1937aa1-d456-4357-8ea4-48c86616136f": {
       "election_id": "ee:election:parliament:1995",
@@ -18699,10 +18699,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "4",
       "ballot_number": "1209",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 4592,
       "source": "https://www.vvk.ee/varasemad/r95/htl_2000000.stm",
-      "other_list_name": "Eesti Reformierakond"
+      "other_list_name": "Eesti Reformierakond",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:133142cf-40d1-4c22-b593-e5e3eded9a8e": {
       "election_id": "ee:election:parliament:1995",
@@ -20067,10 +20067,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "6",
       "ballot_number": "523",
-      "ballot_name": "Edgar Savisaar",
       "votes": 13699,
       "source": "https://www.vvk.ee/varasemad/r95/htl_4000000.stm",
-      "other_list_name": "Keskerakond"
+      "other_list_name": "Keskerakond",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:78cbbd88-8ce1-4335-8ba3-290b7a122d09": {
       "election_id": "ee:election:parliament:1995",
@@ -21066,10 +21066,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "7",
       "ballot_number": "404",
-      "ballot_name": "Raoul Üksvärav",
       "votes": 4582,
       "source": "https://www.vvk.ee/varasemad/r95/htl_5000000.stm",
-      "other_list_name": "VL Koonderakond ja Maarahva Ühendus"
+      "other_list_name": "VL Koonderakond ja Maarahva Ühendus",
+      "person_id": "fa494474-df88-446f-9046-a8a578a55ddc"
     },
     "ee:candidacy:c61fc786-8a8d-48f7-93d5-d2e94ab5e865": {
       "election_id": "ee:election:parliament:1995",
@@ -21705,10 +21705,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "7",
       "ballot_number": "1236",
-      "ballot_name": "Andres Taimla",
       "votes": 473,
       "source": "https://www.vvk.ee/varasemad/r95/htl_5000000.stm",
-      "other_list_name": "Eesti Reformierakond"
+      "other_list_name": "Eesti Reformierakond",
+      "person_id": "c5702cc3-4465-41c9-8d87-e2084d04fa2b"
     },
     "ee:candidacy:32bf4364-7538-4816-9575-813683c0750a": {
       "election_id": "ee:election:parliament:1995",
@@ -23631,10 +23631,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "9",
       "ballot_number": "1255",
-      "ballot_name": "Toomas Savi",
       "votes": 6306,
       "source": "https://www.vvk.ee/varasemad/r95/htl_7000000.stm",
-      "other_list_name": "Eesti Reformierakond"
+      "other_list_name": "Eesti Reformierakond",
+      "person_id": "664e58a8-cdb3-4276-8fa1-03c48d0d0355"
     },
     "ee:candidacy:4b57dd0d-d394-4b53-868d-35f39d729a36": {
       "election_id": "ee:election:parliament:1995",
@@ -24783,10 +24783,10 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "10",
       "ballot_number": "1264",
-      "ballot_name": "Toomas Vilosius",
       "votes": 1923,
       "source": "https://www.vvk.ee/varasemad/r95/htl_8000000.stm",
-      "other_list_name": "Eesti Reformierakond"
+      "other_list_name": "Eesti Reformierakond",
+      "person_id": "271a050c-3d78-4c36-85ef-a12cd67df107"
     },
     "ee:candidacy:2777e616-e5db-4a3b-9baa-169521769bcf": {
       "election_id": "ee:election:parliament:1995",
@@ -25782,10 +25782,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "1",
       "ballot_number": "103",
-      "ballot_name": "Signe Kivi",
       "votes": 912,
       "source": "https://www.vvk.ee/varasemad/r99/htl_1010000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "52bc0a2a-0577-4a6b-896e-3e5a5a991e91"
     },
     "ee:candidacy:ed00a17f-b8d0-415b-b10e-c1abed395543": {
       "election_id": "ee:election:parliament:1999",
@@ -29364,10 +29364,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "3",
       "ballot_number": "143",
-      "ballot_name": "Maret Maripuu",
       "votes": 553,
       "source": "https://www.vvk.ee/varasemad/r99/htl_1050000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "b28f0258-3e66-4b46-a30b-4f599ccc2708"
     },
     "ee:candidacy:879e9e7c-3c65-4e7d-a4a3-cdbd527be2fa": {
       "election_id": "ee:election:parliament:1999",
@@ -31371,10 +31371,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "4",
       "ballot_number": "645",
-      "ballot_name": "Andres Tarand",
       "votes": 11112,
       "source": "https://www.vvk.ee/varasemad/r99/htl_2000000.stm",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "a8c04933-60b6-47a8-8f0a-dda48428550d"
     },
     "ee:candidacy:085fc650-7870-4b7a-85e0-e3d0d881b459": {
       "election_id": "ee:election:parliament:1999",
@@ -33279,10 +33279,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "5",
       "ballot_number": "929",
-      "ballot_name": "Mart Nutt",
       "votes": 1393,
       "source": "https://www.vvk.ee/varasemad/r99/htl_3000000.stm",
-      "party_id": "ee:reg:80039766"
+      "party_id": "ee:reg:80039766",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:caacb0f1-0f86-4693-9338-3e960ca0810e": {
       "election_id": "ee:election:parliament:1999",
@@ -34287,10 +34287,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "6",
       "ballot_number": "435",
-      "ballot_name": "Edgar Savisaar",
       "votes": 14320,
       "source": "https://www.vvk.ee/varasemad/r99/htl_4000000.stm",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:136214e1-3dba-479a-9308-51591352de5a": {
       "election_id": "ee:election:parliament:1999",
@@ -35835,10 +35835,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "7",
       "ballot_number": "227",
-      "ballot_name": "Andres Taimla",
       "votes": 531,
       "source": "https://www.vvk.ee/varasemad/r99/htl_5000000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c5702cc3-4465-41c9-8d87-e2084d04fa2b"
     },
     "ee:candidacy:865f5e2e-abe7-4214-bc1e-9d726e2b0180": {
       "election_id": "ee:election:parliament:1999",
@@ -36033,10 +36033,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "7",
       "ballot_number": "459",
-      "ballot_name": "Jaanus Marrandi",
       "votes": 2373,
       "source": "https://www.vvk.ee/varasemad/r99/htl_5000000.stm",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "b59899be-c4a6-4047-a55a-f088482d7d65"
     },
     "ee:candidacy:a79ce1e8-5b5e-49cd-abc6-1357f2784e68": {
       "election_id": "ee:election:parliament:1999",
@@ -36222,10 +36222,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "7",
       "ballot_number": "727",
-      "ballot_name": "Toomas Hendrik Ilves",
       "votes": 4521,
       "source": "https://www.vvk.ee/varasemad/r99/htl_5000000.stm",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "ec527d73-f531-4aed-b984-51fd5dabf029"
     },
     "ee:candidacy:765022c8-55d0-454c-9001-c70e31869227": {
       "election_id": "ee:election:parliament:1999",
@@ -38598,10 +38598,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "9",
       "ballot_number": "261",
-      "ballot_name": "Toomas Savi",
       "votes": 6535,
       "source": "https://www.vvk.ee/varasemad/r99/htl_7000000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "664e58a8-cdb3-4276-8fa1-03c48d0d0355"
     },
     "ee:candidacy:862f2be3-c6e3-4f92-951a-078d67601bd1": {
       "election_id": "ee:election:parliament:1999",
@@ -39993,10 +39993,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "10",
       "ballot_number": "278",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 1235,
       "source": "https://www.vvk.ee/varasemad/r99/htl_8000000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:240f6e04-988a-4037-b1eb-7cb2945816e4": {
       "election_id": "ee:election:parliament:1999",
@@ -40776,10 +40776,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "10",
       "ballot_number": "1194",
-      "ballot_name": "Janno Reiljan",
       "votes": 1234,
       "source": "https://www.vvk.ee/varasemad/r99/htl_8000000.stm",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "44d98fad-b85e-4132-8461-f2a77d6b4d9e"
     },
     "ee:candidacy:fc214b0c-fff9-4742-a059-4f1b3781198c": {
       "election_id": "ee:election:parliament:1999",
@@ -41460,10 +41460,10 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "11",
       "ballot_number": "298",
-      "ballot_name": "Toomas Vilosius",
       "votes": 1605,
       "source": "https://www.vvk.ee/varasemad/r99/htl_9000000.stm",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "271a050c-3d78-4c36-85ef-a12cd67df107"
     },
     "ee:candidacy:97f9892f-ffe7-46d0-92ef-5bdaf8f6bc25": {
       "election_id": "ee:election:parliament:1999",
@@ -43449,10 +43449,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "113",
-      "ballot_name": "Edgar Savisaar",
       "votes": 12960,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:14260b67-423a-4b24-89d5-ca6f5eedda06": {
       "election_id": "ee:election:parliament:2003",
@@ -43998,10 +43998,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "738",
-      "ballot_name": "Signe Kivi",
       "votes": 5753,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "52bc0a2a-0577-4a6b-896e-3e5a5a991e91"
     },
     "ee:candidacy:afdcefad-11bc-4748-bbee-ec1f0a916bf3": {
       "election_id": "ee:election:parliament:2003",
@@ -44763,10 +44763,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "751",
-      "ballot_name": "Maret Maripuu",
       "votes": 2236,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "b28f0258-3e66-4b46-a30b-4f599ccc2708"
     },
     "ee:candidacy:a180aaf9-3204-4f25-8a2a-7a56671e84f0": {
       "election_id": "ee:election:parliament:2003",
@@ -44853,10 +44853,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "876",
-      "ballot_name": "Urmas Reinsalu",
       "votes": 2754,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
-      "party_id": "ee:reg:80131035"
+      "party_id": "ee:reg:80131035",
+      "person_id": "91734b62-14ac-432a-9dd1-a3b783ae07ad"
     },
     "ee:candidacy:0759e160-f712-41c8-b635-b431d5c13367": {
       "election_id": "ee:election:parliament:2003",
@@ -45150,10 +45150,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "262",
-      "ballot_name": "Andres Tarand",
       "votes": 2356,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "a8c04933-60b6-47a8-8f0a-dda48428550d"
     },
     "ee:candidacy:52bfffb0-13fd-4849-a5f5-406742da8b9a": {
       "election_id": "ee:election:parliament:2003",
@@ -45645,10 +45645,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "761",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 482,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:002de4eb-5300-4a08-958e-14ed291cb89c": {
       "election_id": "ee:election:parliament:2003",
@@ -45744,10 +45744,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "885",
-      "ballot_name": "Taavi Veskimägi",
       "votes": 6020,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
-      "party_id": "ee:reg:80131035"
+      "party_id": "ee:reg:80131035",
+      "person_id": "055ac23c-899f-42df-930b-b29c6f533b72"
     },
     "ee:candidacy:9b5423b4-0d2f-49b9-b497-2c3de07b9f79": {
       "election_id": "ee:election:parliament:2003",
@@ -46221,10 +46221,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "5",
       "ballot_number": "527",
-      "ballot_name": "Mart Nutt",
       "votes": 564,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/3000000.html",
-      "party_id": "ee:reg:80039766"
+      "party_id": "ee:reg:80039766",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:8a85a2bc-b2b7-42e6-ba2f-56594c84d895": {
       "election_id": "ee:election:parliament:2003",
@@ -46428,10 +46428,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "5",
       "ballot_number": "904",
-      "ballot_name": "Imre Sooäär",
       "votes": 982,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/3000000.html",
-      "party_id": "ee:reg:80131035"
+      "party_id": "ee:reg:80131035",
+      "person_id": "51e8416b-f8f1-42e4-adcb-ec465814dfa9"
     },
     "ee:candidacy:a14497fa-9be9-4423-8d39-1ca1e9ac7d3e": {
       "election_id": "ee:election:parliament:2003",
@@ -47841,10 +47841,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "176",
-      "ballot_name": "Jaanus Marrandi",
       "votes": 3502,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "b59899be-c4a6-4047-a55a-f088482d7d65"
     },
     "ee:candidacy:d6daa89f-7fc4-4561-83e5-bc6db877603a": {
       "election_id": "ee:election:parliament:2003",
@@ -47940,10 +47940,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "303",
-      "ballot_name": "Toomas Hendrik Ilves",
       "votes": 1430,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "ec527d73-f531-4aed-b984-51fd5dabf029"
     },
     "ee:candidacy:f00e4bab-8048-4cb5-a2d2-b0d53a2183d5": {
       "election_id": "ee:election:parliament:2003",
@@ -48327,19 +48327,19 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "801",
-      "ballot_name": "Peep Aru",
       "votes": 2064,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c4c9d457-5ada-4388-bdff-22512006d7bb"
     },
     "ee:candidacy:e027bca0-0f32-45f6-890e-714cacf5ee80": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "802",
-      "ballot_name": "Andres Taimla",
       "votes": 886,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c5702cc3-4465-41c9-8d87-e2084d04fa2b"
     },
     "ee:candidacy:f320c2bf-fdf6-4341-8412-868d85be2ebf": {
       "election_id": "ee:election:parliament:2003",
@@ -48426,10 +48426,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "927",
-      "ballot_name": "Jaanus Rahumägi",
       "votes": 3798,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
-      "party_id": "ee:reg:80131035"
+      "party_id": "ee:reg:80131035",
+      "person_id": "815f6501-8313-46f7-b564-0e79ecad3fbe"
     },
     "ee:candidacy:858df33b-e387-4f4a-8cb0-1df66153a9c6": {
       "election_id": "ee:election:parliament:2003",
@@ -49119,10 +49119,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "9",
       "ballot_number": "937",
-      "ballot_name": "Tarmo Leinatamm",
       "votes": 3670,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/7000000.html",
-      "party_id": "ee:reg:80131035"
+      "party_id": "ee:reg:80131035",
+      "person_id": "8c1aa689-c66e-46b6-874c-886b855c64b6"
     },
     "ee:candidacy:da9655a4-3b87-413a-be27-df63bf298c3b": {
       "election_id": "ee:election:parliament:2003",
@@ -50127,10 +50127,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "460",
-      "ballot_name": "Janno Reiljan",
       "votes": 1682,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "44d98fad-b85e-4132-8461-f2a77d6b4d9e"
     },
     "ee:candidacy:da869aa7-9461-4d52-8951-cc0638715d30": {
       "election_id": "ee:election:parliament:2003",
@@ -50415,10 +50415,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "832",
-      "ballot_name": "Toomas Savi",
       "votes": 1987,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "664e58a8-cdb3-4276-8fa1-03c48d0d0355"
     },
     "ee:candidacy:10153936-aaec-41e9-97ef-e04b93f8a6ee": {
       "election_id": "ee:election:parliament:2003",
@@ -51180,10 +51180,10 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "845",
-      "ballot_name": "Toomas Vilosius",
       "votes": 313,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "271a050c-3d78-4c36-85ef-a12cd67df107"
     },
     "ee:candidacy:b3b508fb-c7df-452e-b8c5-34ecc19349ab": {
       "election_id": "ee:election:parliament:2003",
@@ -51504,10 +51504,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "213",
-      "ballot_name": "Viktor Vassiljev",
       "votes": 1588,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "01c9179d-e4d4-4ff0-b4ff-6feb53707fe2"
     },
     "ee:candidacy:af3e73c6-ccf5-4e71-a2aa-30296fe31ef2": {
       "election_id": "ee:election:parliament:2007",
@@ -51585,10 +51585,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "336",
-      "ballot_name": "Taavi Rõivas",
       "votes": 1701,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "7111d35e-2c9f-44d2-b173-8da2cdd0fdec"
     },
     "ee:candidacy:381a0896-60ce-4247-b2ab-9e0cd60bbe51": {
       "election_id": "ee:election:parliament:2007",
@@ -52287,10 +52287,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "219",
-      "ballot_name": "Edgar Savisaar",
       "votes": 18003,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:cad9295b-2097-413b-9ee1-84654cb0962f": {
       "election_id": "ee:election:parliament:2007",
@@ -52584,10 +52584,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "499",
-      "ballot_name": "Liisa-Ly Pakosta",
       "votes": 313,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "b45fb41d-a2ed-4a25-b0fb-75b8241c4c59"
     },
     "ee:candidacy:56026756-e672-43b3-88f6-11146d1564c5": {
       "election_id": "ee:election:parliament:2007",
@@ -53349,10 +53349,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "358",
-      "ballot_name": "Maret Maripuu",
       "votes": 3298,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "b28f0258-3e66-4b46-a30b-4f599ccc2708"
     },
     "ee:candidacy:91f7ab8c-4036-4ca5-ae8e-b78e7ebef887": {
       "election_id": "ee:election:parliament:2007",
@@ -53367,10 +53367,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "359",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 916,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:04e93780-f419-4283-ae3e-829d4a2e7698": {
       "election_id": "ee:election:parliament:2007",
@@ -53466,19 +53466,19 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "509",
-      "ballot_name": "Urmas Reinsalu",
       "votes": 1888,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "91734b62-14ac-432a-9dd1-a3b783ae07ad"
     },
     "ee:candidacy:f16df413-3b1a-4b29-9770-e6771de00f84": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "508",
-      "ballot_name": "Mart Nutt",
       "votes": 887,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:8fee4624-277f-43aa-8338-ea3c72155afd": {
       "election_id": "ee:election:parliament:2007",
@@ -54330,10 +54330,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "4",
       "ballot_number": "516",
-      "ballot_name": "Taavi Veskimägi",
       "votes": 5790,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/2000000.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "055ac23c-899f-42df-930b-b29c6f533b72"
     },
     "ee:candidacy:be6a9313-b9b5-4ba4-ae9e-73006a6ca223": {
       "election_id": "ee:election:parliament:2007",
@@ -55104,10 +55104,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "385",
-      "ballot_name": "Imre Sooäär",
       "votes": 1778,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "51e8416b-f8f1-42e4-adcb-ec465814dfa9"
     },
     "ee:candidacy:31ecf7ff-c4c3-4358-ad66-ad1dad1d9665": {
       "election_id": "ee:election:parliament:2007",
@@ -55383,10 +55383,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "869",
-      "ballot_name": "Andres Tarand",
       "votes": 1132,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "a8c04933-60b6-47a8-8f0a-dda48428550d"
     },
     "ee:candidacy:f8140bbb-a8c7-4ecb-ba25-283ee89952c6": {
       "election_id": "ee:election:parliament:2007",
@@ -55932,10 +55932,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "6",
       "ballot_number": "879",
-      "ballot_name": "Indrek Saar",
       "votes": 1855,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/4000000.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "0f9c9655-12a2-4482-a7be-023cd524018f"
     },
     "ee:candidacy:b19adbb9-e084-4753-8d44-3080bc717bf6": {
       "election_id": "ee:election:parliament:2007",
@@ -56157,10 +56157,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "274",
-      "ballot_name": "Lembit Kaljuvee",
       "votes": 1514,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "39429513-2b12-4e5d-8387-d56630c71bfd"
     },
     "ee:candidacy:e1c699aa-eaa2-49e9-bfd6-c9af4443f5b0": {
       "election_id": "ee:election:parliament:2007",
@@ -56211,10 +56211,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "399",
-      "ballot_name": "Jaanus Rahumägi",
       "votes": 2144,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "815f6501-8313-46f7-b564-0e79ecad3fbe"
     },
     "ee:candidacy:b8368c5e-9599-433b-a919-54eb5c4ba7dd": {
       "election_id": "ee:election:parliament:2007",
@@ -56886,10 +56886,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "285",
-      "ballot_name": "Kersti Sarapuu",
       "votes": 943,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "cf79c5a2-b949-40d7-b5fe-836faf4c37e7"
     },
     "ee:candidacy:42efae7a-abf1-4d15-bd8f-438617d497a3": {
       "election_id": "ee:election:parliament:2007",
@@ -56985,10 +56985,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "410",
-      "ballot_name": "Peep Aru",
       "votes": 1568,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c4c9d457-5ada-4388-bdff-22512006d7bb"
     },
     "ee:candidacy:0c51245c-3125-4053-b0fb-45f3ade4bd49": {
       "election_id": "ee:election:parliament:2007",
@@ -57210,10 +57210,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "771",
-      "ballot_name": "Jaanus Marrandi",
       "votes": 1108,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "b59899be-c4a6-4047-a55a-f088482d7d65"
     },
     "ee:candidacy:cd6f878a-a95f-48f4-8ef9-b168061c3cc7": {
       "election_id": "ee:election:parliament:2007",
@@ -57642,10 +57642,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "9",
       "ballot_number": "422",
-      "ballot_name": "Terje Trei",
       "votes": 681,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/7000000.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "d403fec8-2ce2-4a94-8e4a-426fb3fb1ca9"
     },
     "ee:candidacy:9be92b07-2c2b-4a1e-81b8-51566ed70bea": {
       "election_id": "ee:election:parliament:2007",
@@ -59208,10 +59208,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "801",
-      "ballot_name": "Janno Reiljan",
       "votes": 1143,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "44d98fad-b85e-4132-8461-f2a77d6b4d9e"
     },
     "ee:candidacy:d3126788-46d3-44c9-a251-218b3e87bcba": {
       "election_id": "ee:election:parliament:2007",
@@ -59298,10 +59298,10 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "928",
-      "ballot_name": "Kalvi Kõva",
       "votes": 986,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "d4da8854-b1b9-47d1-921e-fca453aaf7ff"
     },
     "ee:candidacy:e743d6c3-bfed-4dea-9687-248186365698": {
       "election_id": "ee:election:parliament:2007",
@@ -60279,10 +60279,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "226",
-      "ballot_name": "Liisa-Ly Pakosta",
       "votes": 1414,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "b45fb41d-a2ed-4a25-b0fb-75b8241c4c59"
     },
     "ee:candidacy:3e0a9f37-95c9-40ba-854d-030cd11cc400": {
       "election_id": "ee:election:parliament:2011",
@@ -60459,28 +60459,28 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "473",
-      "ballot_name": "Taavi Rõivas",
       "votes": 6710,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "7111d35e-2c9f-44d2-b173-8da2cdd0fdec"
     },
     "ee:candidacy:a163b1de-74ed-49a7-8351-1d43aefaef98": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "477",
-      "ballot_name": "Tarmo Leinatamm",
       "votes": 1562,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "8c1aa689-c66e-46b6-874c-886b855c64b6"
     },
     "ee:candidacy:6fb15ec2-c6d1-4f6b-852a-76100c5090b3": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "474",
-      "ballot_name": "Jaanus Rahumägi",
       "votes": 1423,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "815f6501-8313-46f7-b564-0e79ecad3fbe"
     },
     "ee:candidacy:a69a5eb4-e923-41b7-84c0-bb41d45ea85e": {
       "election_id": "ee:election:parliament:2011",
@@ -60576,10 +60576,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "599",
-      "ballot_name": "Viktor Vassiljev",
       "votes": 1914,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "01c9179d-e4d4-4ff0-b4ff-6feb53707fe2"
     },
     "ee:candidacy:0ec43154-a0ac-4d7b-9b38-d40d1028f157": {
       "election_id": "ee:election:parliament:2011",
@@ -60594,10 +60594,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "602",
-      "ballot_name": "Mihhail Korb",
       "votes": 915,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "764fce4d-cf60-4b28-9111-28f1fb36e0f9"
     },
     "ee:candidacy:7c9b708d-6091-46c5-8c6d-79da175cd5ec": {
       "election_id": "ee:election:parliament:2011",
@@ -61152,10 +61152,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "488",
-      "ballot_name": "Imre Sooäär",
       "votes": 1309,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5377.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "51e8416b-f8f1-42e4-adcb-ec465814dfa9"
     },
     "ee:candidacy:8235ee00-58b0-4165-92de-f3feb53f9990": {
       "election_id": "ee:election:parliament:2011",
@@ -61251,10 +61251,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "609",
-      "ballot_name": "Edgar Savisaar",
       "votes": 23000,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5377.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:d8cc752b-fac7-4bb8-9423-2c734e8d0cb9": {
       "election_id": "ee:election:parliament:2011",
@@ -61611,19 +61611,19 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "247",
-      "ballot_name": "Urmas Reinsalu",
       "votes": 5055,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "91734b62-14ac-432a-9dd1-a3b783ae07ad"
     },
     "ee:candidacy:a6820642-4d55-431f-9bbb-d494b3f616f3": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "249",
-      "ballot_name": "Mart Nutt",
       "votes": 1968,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:e358a5cb-1ee1-4a8e-94d2-990aed87c15c": {
       "election_id": "ee:election:parliament:2011",
@@ -61818,10 +61818,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "499",
-      "ballot_name": "Maret Maripuu",
       "votes": 1458,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "b28f0258-3e66-4b46-a30b-4f599ccc2708"
     },
     "ee:candidacy:87cba1bf-9693-4d42-b7c0-65b5dc2988f6": {
       "election_id": "ee:election:parliament:2011",
@@ -62538,10 +62538,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "508",
-      "ballot_name": "Jüri Jaanson",
       "votes": 1178,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "3392159f-dd97-4b14-b5f7-5522d788fb7a"
     },
     "ee:candidacy:fb22c307-fec0-49a1-a940-186e96b656d8": {
       "election_id": "ee:election:parliament:2011",
@@ -63591,10 +63591,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "6",
       "ballot_number": "406",
-      "ballot_name": "Indrek Saar",
       "votes": 3931,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5381.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "0f9c9655-12a2-4482-a7be-023cd524018f"
     },
     "ee:candidacy:e6bae7d8-a984-4d5c-af29-d835f4ba1ccd": {
       "election_id": "ee:election:parliament:2011",
@@ -63672,10 +63672,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "6",
       "ballot_number": "532",
-      "ballot_name": "Paul-Eerik Rummo",
       "votes": 833,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5381.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:1d54a428-2e25-4f04-bdba-0dbcd55248f7": {
       "election_id": "ee:election:parliament:2011",
@@ -64248,10 +64248,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "663",
-      "ballot_name": "Lembit Kaljuvee",
       "votes": 2440,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "39429513-2b12-4e5d-8387-d56630c71bfd"
     },
     "ee:candidacy:03ec54c3-9163-4cc3-9e02-1f53c56b24c7": {
       "election_id": "ee:election:parliament:2011",
@@ -64662,10 +64662,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "425",
-      "ballot_name": "Jaanus Marrandi",
       "votes": 901,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "b59899be-c4a6-4047-a55a-f088482d7d65"
     },
     "ee:candidacy:f212a2b4-fb21-4112-b010-ea7ec64b7961": {
       "election_id": "ee:election:parliament:2011",
@@ -64761,10 +64761,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "549",
-      "ballot_name": "Peep Aru",
       "votes": 896,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c4c9d457-5ada-4388-bdff-22512006d7bb"
     },
     "ee:candidacy:1fa69ef4-974f-4485-aab8-8fef72c200ca": {
       "election_id": "ee:election:parliament:2011",
@@ -65292,10 +65292,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "9",
       "ballot_number": "561",
-      "ballot_name": "Terje Trei",
       "votes": 848,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5384.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "d403fec8-2ce2-4a94-8e4a-426fb3fb1ca9"
     },
     "ee:candidacy:b4838134-4c7d-4d92-bf1e-fd0cf5b9a765": {
       "election_id": "ee:election:parliament:2011",
@@ -66210,10 +66210,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "328",
-      "ballot_name": "Priit Sibul",
       "votes": 2385,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "dafeb018-6b03-43e2-b7c0-8dca05a2453e"
     },
     "ee:candidacy:b31ef723-2cc2-40cf-a1f7-bb193f58113d": {
       "election_id": "ee:election:parliament:2011",
@@ -66309,10 +66309,10 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "453",
-      "ballot_name": "Kalvi Kõva",
       "votes": 2889,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "d4da8854-b1b9-47d1-921e-fca453aaf7ff"
     },
     "ee:candidacy:4c053369-1e8d-46eb-aa9d-b59caab67d81": {
       "election_id": "ee:election:parliament:2011",
@@ -67506,10 +67506,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "388",
-      "ballot_name": "LIISA-LY PAKOSTA",
       "votes": 1808,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "b45fb41d-a2ed-4a25-b0fb-75b8241c4c59"
     },
     "ee:candidacy:2eb58db4-2083-425b-8645-b2451da5f53d": {
       "election_id": "ee:election:parliament:2015",
@@ -67794,10 +67794,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "703",
-      "ballot_name": "VIKTOR VASSILJEV",
       "votes": 1862,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "01c9179d-e4d4-4ff0-b4ff-6feb53707fe2"
     },
     "ee:candidacy:c13c773a-2436-4c7e-bce0-b4213f6efa07": {
       "election_id": "ee:election:parliament:2015",
@@ -68181,10 +68181,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "278",
-      "ballot_name": "IMRE SOOÄÄR",
       "votes": 2102,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "51e8416b-f8f1-42e4-adcb-ec465814dfa9"
     },
     "ee:candidacy:2a708092-5e8a-448f-abaf-6e2bf206b0bf": {
       "election_id": "ee:election:parliament:2015",
@@ -68613,10 +68613,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "713",
-      "ballot_name": "EDGAR SAVISAAR",
       "votes": 25057,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420"
     },
     "ee:candidacy:dda24c32-15e7-485e-8358-03c4b17d0401": {
       "election_id": "ee:election:parliament:2015",
@@ -68631,10 +68631,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "726",
-      "ballot_name": "MIHHAIL KORB",
       "votes": 1904,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "764fce4d-cf60-4b28-9111-28f1fb36e0f9"
     },
     "ee:candidacy:7b2180c4-b85c-4c6e-9d6e-a1c6ee8f7f65": {
       "election_id": "ee:election:parliament:2015",
@@ -69054,10 +69054,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "291",
-      "ballot_name": "PAUL-EERIK RUMMO",
       "votes": 642,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "861c0699-9062-4b1d-baba-dbec9255aaec"
     },
     "ee:candidacy:1942e64f-f874-4ac7-ad63-217b142f76fe": {
       "election_id": "ee:election:parliament:2015",
@@ -69117,19 +69117,19 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "412",
-      "ballot_name": "URMAS REINSALU",
       "votes": 2949,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "91734b62-14ac-432a-9dd1-a3b783ae07ad"
     },
     "ee:candidacy:6e318d4c-28dc-4ffc-8070-8a478f96cc4a": {
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "414",
-      "ballot_name": "MART NUTT",
       "votes": 1068,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:714bc4f2-6c51-4f11-ba54-747f665cedd6": {
       "election_id": "ee:election:parliament:2015",
@@ -69738,10 +69738,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "297",
-      "ballot_name": "TAAVI RÕIVAS",
       "votes": 15881,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "7111d35e-2c9f-44d2-b173-8da2cdd0fdec"
     },
     "ee:candidacy:eb5641a0-6e8c-4ecf-a108-dcf2ec5c7818": {
       "election_id": "ee:election:parliament:2015",
@@ -70287,10 +70287,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "743",
-      "ballot_name": "VLADIMIR ARHIPOV",
       "votes": 838,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "a78c3637-ba88-449e-899c-1492f828badd"
     },
     "ee:candidacy:543a0ee1-be68-4a15-82ef-33aef8f381e3": {
       "election_id": "ee:election:parliament:2015",
@@ -71178,10 +71178,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "6",
       "ballot_number": "322",
-      "ballot_name": "SIGNE KIVI",
       "votes": 995,
       "source": "https://rk2015.vvk.ee/detailed-6.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "52bc0a2a-0577-4a6b-896e-3e5a5a991e91"
     },
     "ee:candidacy:f07ac993-16e5-4aba-9352-eb6cce793a60": {
       "election_id": "ee:election:parliament:2015",
@@ -72222,10 +72222,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "340",
-      "ballot_name": "PEEP ARU",
       "votes": 416,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "c4c9d457-5ada-4388-bdff-22512006d7bb"
     },
     "ee:candidacy:12ac1432-1c79-420b-9072-7dd11ea680d8": {
       "election_id": "ee:election:parliament:2015",
@@ -72438,10 +72438,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "779",
-      "ballot_name": "KERSTI SARAPUU",
       "votes": 1164,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "cf79c5a2-b949-40d7-b5fe-836faf4c37e7"
     },
     "ee:candidacy:aec75cea-e06c-4db7-8bde-cafd95e69f87": {
       "election_id": "ee:election:parliament:2015",
@@ -72519,10 +72519,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "903",
-      "ballot_name": "JAANUS MARRANDI",
       "votes": 1050,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "b59899be-c4a6-4047-a55a-f088482d7d65"
     },
     "ee:candidacy:ba2ab17e-2338-4b9b-b4f1-f083e780b038": {
       "election_id": "ee:election:parliament:2015",
@@ -72744,10 +72744,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "349",
-      "ballot_name": "TERJE TREI",
       "votes": 557,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "d403fec8-2ce2-4a94-8e4a-426fb3fb1ca9"
     },
     "ee:candidacy:08c28e29-e8ea-4a6d-b350-a25b3adb0a4a": {
       "election_id": "ee:election:parliament:2015",
@@ -73329,10 +73329,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "10",
       "ballot_number": "356",
-      "ballot_name": "ANTS LAANEOTS",
       "votes": 5920,
       "source": "https://rk2015.vvk.ee/detailed-10.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "0422aef5-ad13-4cd1-97dd-9863cb5621fb"
     },
     "ee:candidacy:a802efbc-7942-49ff-83e4-9dda3acd9be6": {
       "election_id": "ee:election:parliament:2015",
@@ -73887,10 +73887,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "243",
-      "ballot_name": "ARNO SILD",
       "votes": 523,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "4ea341c7-3220-4f17-b33a-278067498ed2"
     },
     "ee:candidacy:87ccefb9-5036-4088-8c59-b6e1deae3417": {
       "election_id": "ee:election:parliament:2015",
@@ -74067,10 +74067,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "492",
-      "ballot_name": "PRIIT SIBUL",
       "votes": 1491,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "dafeb018-6b03-43e2-b7c0-8dca05a2453e"
     },
     "ee:candidacy:e988ce5c-0510-4e2a-8b18-a44688868f2e": {
       "election_id": "ee:election:parliament:2015",
@@ -74409,10 +74409,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "934",
-      "ballot_name": "KALVI KÕVA",
       "votes": 2081,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "d4da8854-b1b9-47d1-921e-fca453aaf7ff"
     },
     "ee:candidacy:8c3fd0ab-3731-4afb-9d0d-76c534c954e4": {
       "election_id": "ee:election:parliament:2015",
@@ -74643,10 +74643,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "12",
       "ballot_number": "378",
-      "ballot_name": "JÜRI JAANSON",
       "votes": 1328,
       "source": "https://rk2015.vvk.ee/detailed-12.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "3392159f-dd97-4b14-b5f7-5522d788fb7a"
     },
     "ee:candidacy:9b5b1388-ce15-471e-8978-3de69a0f998b": {
       "election_id": "ee:election:parliament:2015",
@@ -75021,10 +75021,10 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "12",
       "ballot_number": "942",
-      "ballot_name": "INDREK SAAR",
       "votes": 1944,
       "source": "https://rk2015.vvk.ee/detailed-12.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "0f9c9655-12a2-4482-a7be-023cd524018f"
     },
     "ee:candidacy:09fe0681-d956-4fd1-832b-621c57de7be5": {
       "election_id": "ee:election:parliament:2015",
@@ -75867,10 +75867,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "1",
       "ballot_number": "925",
-      "ballot_name": "VIKTOR VASSILJEV",
       "votes": 1708,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-1-voting-result.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "01c9179d-e4d4-4ff0-b4ff-6feb53707fe2"
     },
     "ee:candidacy:f4904c83-d33f-417d-96cb-4bd46fb94efe": {
       "election_id": "ee:election:parliament:2019",
@@ -76992,10 +76992,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "2",
       "ballot_number": "938",
-      "ballot_name": "MIHHAIL KORB",
       "votes": 1114,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-2-voting-result.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "764fce4d-cf60-4b28-9111-28f1fb36e0f9"
     },
     "ee:candidacy:9ca57e66-72c4-455f-bf2f-50c9bb0340a8": {
       "election_id": "ee:election:parliament:2019",
@@ -77073,10 +77073,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "2",
       "ballot_number": "939",
-      "ballot_name": "IMRE SOOÄÄR",
       "votes": 349,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-2-voting-result.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "51e8416b-f8f1-42e4-adcb-ec465814dfa9"
     },
     "ee:candidacy:c8a18766-508d-4475-8b07-be3bc435bd7d": {
       "election_id": "ee:election:parliament:2019",
@@ -77964,19 +77964,19 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "3",
       "ballot_number": "1087",
-      "ballot_name": "URMAS REINSALU",
       "votes": 2633,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-3-voting-result.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "91734b62-14ac-432a-9dd1-a3b783ae07ad"
     },
     "ee:candidacy:58dc8a7e-e194-4f1a-9e1b-87e19a43ec9b": {
       "election_id": "ee:election:parliament:2019",
       "district_code": "3",
       "ballot_number": "1088",
-      "ballot_name": "MART NUTT",
       "votes": 1135,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-3-voting-result.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "21aef8df-bfe9-443a-890c-8fcdddf0c1e3"
     },
     "ee:candidacy:fc11687f-5ace-4bbb-89b2-b73cdc7c8c98": {
       "election_id": "ee:election:parliament:2019",
@@ -79116,10 +79116,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "4",
       "ballot_number": "968",
-      "ballot_name": "VLADIMIR ARHIPOV",
       "votes": 944,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-4-voting-result.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "a78c3637-ba88-449e-899c-1492f828badd"
     },
     "ee:candidacy:197232d9-7670-4214-999f-7cf5f300807e": {
       "election_id": "ee:election:parliament:2019",
@@ -79566,10 +79566,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "5",
       "ballot_number": "284",
-      "ballot_name": "HEIKI KRANICH",
       "votes": 390,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-5-voting-result.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "b1aa78ad-489d-4e87-94a3-77b635aea870"
     },
     "ee:candidacy:0a3438c5-8e1b-4ca9-b1ef-ac953a6ff882": {
       "election_id": "ee:election:parliament:2019",
@@ -80160,10 +80160,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "6",
       "ballot_number": "288",
-      "ballot_name": "TAAVI RÕIVAS",
       "votes": 2847,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-6-voting-result.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "7111d35e-2c9f-44d2-b173-8da2cdd0fdec"
     },
     "ee:candidacy:e8150308-203c-444e-a516-2b596591893f": {
       "election_id": "ee:election:parliament:2019",
@@ -80286,10 +80286,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "6",
       "ballot_number": "538",
-      "ballot_name": "INDREK SAAR",
       "votes": 1332,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-6-voting-result.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "0f9c9655-12a2-4482-a7be-023cd524018f"
     },
     "ee:candidacy:15268831-5873-4434-9458-571bb1d7b7e4": {
       "election_id": "ee:election:parliament:2019",
@@ -81852,10 +81852,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "8",
       "ballot_number": "1003",
-      "ballot_name": "KERSTI SARAPUU",
       "votes": 1394,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-8-voting-result.html",
-      "party_id": "ee:reg:80053370"
+      "party_id": "ee:reg:80053370",
+      "person_id": "cf79c5a2-b949-40d7-b5fe-836faf4c37e7"
     },
     "ee:candidacy:aee53efa-8322-414d-9d3b-3cffba4bbf60": {
       "election_id": "ee:election:parliament:2019",
@@ -82824,19 +82824,19 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "10",
       "ballot_number": "324",
-      "ballot_name": "ANTS LAANEOTS",
       "votes": 3053,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-10-voting-result.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "0422aef5-ad13-4cd1-97dd-9863cb5621fb"
     },
     "ee:candidacy:ba3bbbb9-6159-49c0-ad5f-04be1b3b75e1": {
       "election_id": "ee:election:parliament:2019",
       "district_code": "10",
       "ballot_number": "326",
-      "ballot_name": "SIGNE KIVI",
       "votes": 1356,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-10-voting-result.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "52bc0a2a-0577-4a6b-896e-3e5a5a991e91"
     },
     "ee:candidacy:96cdd378-617d-4e47-b500-af577b2e1f17": {
       "election_id": "ee:election:parliament:2019",
@@ -83760,10 +83760,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "11",
       "ballot_number": "585",
-      "ballot_name": "KALVI KÕVA",
       "votes": 605,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-11-voting-result.html",
-      "party_id": "ee:reg:80052459"
+      "party_id": "ee:reg:80052459",
+      "person_id": "d4da8854-b1b9-47d1-921e-fca453aaf7ff"
     },
     "ee:candidacy:fbb6c2ad-bb43-46f8-8c8d-4d9ca7d5ae2d": {
       "election_id": "ee:election:parliament:2019",
@@ -83976,10 +83976,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "11",
       "ballot_number": "783",
-      "ballot_name": "ARNO SILD",
       "votes": 575,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-11-voting-result.html",
-      "party_id": "ee:reg:80040344"
+      "party_id": "ee:reg:80040344",
+      "person_id": "4ea341c7-3220-4f17-b33a-278067498ed2"
     },
     "ee:candidacy:ae5c4c85-7e05-443c-81ba-de7281990fa4": {
       "election_id": "ee:election:parliament:2019",
@@ -84183,10 +84183,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "11",
       "ballot_number": "1166",
-      "ballot_name": "PRIIT SIBUL",
       "votes": 1406,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-11-voting-result.html",
-      "party_id": "ee:reg:80243584"
+      "party_id": "ee:reg:80243584",
+      "person_id": "dafeb018-6b03-43e2-b7c0-8dca05a2453e"
     },
     "ee:candidacy:78dea4ca-f7b4-4a66-afb9-95562f48491c": {
       "election_id": "ee:election:parliament:2019",
@@ -84390,10 +84390,10 @@
       "election_id": "ee:election:parliament:2019",
       "district_code": "12",
       "ballot_number": "344",
-      "ballot_name": "JÜRI JAANSON",
       "votes": 1139,
       "source": "https://rk2019.valimised.ee/et/voting-result/district-12-voting-result.html",
-      "party_id": "ee:reg:80043147"
+      "party_id": "ee:reg:80043147",
+      "person_id": "3392159f-dd97-4b14-b5f7-5522d788fb7a"
     },
     "ee:candidacy:bcb51d08-2917-4c90-8639-a9cd1a6ef10e": {
       "election_id": "ee:election:parliament:2019",
