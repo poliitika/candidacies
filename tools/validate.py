@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
@@ -30,7 +31,9 @@ def validate(data, elections):
     if elections['country_code'] != data['country_code']:
         raise ValueError('Country mismatch')
     sources = set(data['sources'])
+    candidacy_ids = {key.split(':')[-1] for key in data['candidacies']}
     seen = set()
+    counts = Counter()
     group_votes = {}
     for key, row in data['candidacies'].items():
         eid = row['election_id']
@@ -47,6 +50,8 @@ def validate(data, elections):
         code = row['district_code']
         if code not in election.get('districts', {}):
             raise ValueError('Unknown district for election')
+        if row['person_id'] in candidacy_ids:
+            raise ValueError('Person and candidacy UUIDs must be separate')
         identity = (eid, row['person_id'])
         if identity in seen:
             raise ValueError('Duplicate person in election')
@@ -61,8 +66,12 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
+        group_key = (eid, row.get('party_id'), row.get('other_list_name'))
+        for bucket, scope in [(eid, election), ((eid, code), election['districts'][code]), (group_key, group)]:
+            counts[bucket] += 1
+            if 'candidates' in scope and counts[bucket] > scope['candidates']:
+                raise ValueError('Published candidate count exceeded')
         if 'votes' in row:
-            group_key = (eid, row.get('party_id'), row.get('other_list_name'))
             for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:
                 if limit is not None:
                     bucket = (group_key, scope)

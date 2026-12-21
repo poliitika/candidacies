@@ -55,6 +55,27 @@ class CandidacyTest(unittest.TestCase):
         self.data['elections'][other] = self.election
         validate(snapshot(row, {**row, 'election_id': other}), self.data)
 
+    def test_partial_counts_cannot_exceed_published_totals(self):
+        a, b = candidate(independent=True), candidate(party_id=PARTY)
+        for scope in [self.election, self.election['districts']['4'], self.election['results']['independents']]:
+            scope['candidates'] = 1
+            validate(snapshot(a), self.data)
+            with self.assertRaisesRegex(ValueError, 'candidate count'):
+                validate(snapshot(a, candidate(independent=True)), self.data)
+            del scope['candidates']
+        self.election['results']['independents']['candidates'] = 1
+        validate(snapshot(a, b), self.data)
+        self.election['districts']['4']['candidates'] = 1
+        with self.assertRaisesRegex(ValueError, 'candidate count'):
+            validate(snapshot(a, b), self.data)
+
+    def test_separate_person_and_candidacy_ids(self):
+        row = candidate(independent=True)
+        data = snapshot(row)
+        row['person_id'] = next(iter(data['candidacies'])).split(':')[-1]
+        with self.assertRaisesRegex(ValueError, 'UUID'):
+            validate(data, self.data)
+
     def test_partial_votes_cannot_exceed_group_totals(self):
         rows = [candidate(party_id=PARTY, votes=6), candidate(party_id=PARTY, votes=3)]
         with self.assertRaises(ValueError):

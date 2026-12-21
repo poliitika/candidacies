@@ -18,6 +18,6 @@ A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country
 
 With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.
 
-For Estonia, see `../people/docs/ESTONIA.md` in the sibling `people` checkout for the preliminary legal assessment. Its `tools/check_links.py` verifies that every candidacy is indexed by the right global UUID and every person has at least one candidacy.
+For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. `data/` is ignored to reduce accidental commits, not to authorise real-data intake. Its `tools/check_links.py` verifies that every candidacy is indexed by the right global UUID and every person has at least one candidacy.
 
-After a country is approved, run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. The link check cannot prove identity or that a URL establishes candidacy.
+After a country is approved, run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district or list totals. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
