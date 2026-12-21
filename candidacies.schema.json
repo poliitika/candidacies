@@ -20,7 +20,8 @@
     "candidacy": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["person_id", "election_id", "district_code", "ballot_name", "source"],
+      "required": ["election_id", "district_code", "ballot_name", "source"],
+      "anyOf": [{"required": ["person_id"]}, {"required": ["ballot_number"]}],
       "oneOf": [
         {"required": ["party_id"]},
         {"required": ["other_list_name"]},

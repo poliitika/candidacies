@@ -55,6 +55,16 @@ class CandidacyTest(unittest.TestCase):
         self.data['elections'][other] = self.election
         validate(snapshot(row, {**row, 'election_id': other}), self.data)
 
+    def test_unlinked_results_need_a_distinct_ballot_number(self):
+        row = candidate(independent=True)
+        del row['person_id']
+        with self.assertRaises(ValueError):
+            validate(snapshot(row), self.data)
+        first = dict(row, ballot_number='101')
+        validate(snapshot(first, dict(row, ballot_number='102')), self.data)
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            validate(snapshot(first, candidate(independent=True, ballot_number='101')), self.data)
+
     def test_ballot_number_is_election_scoped(self):
         a, b = [candidate(independent=True, ballot_number='101') for _ in range(2)]
         with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):

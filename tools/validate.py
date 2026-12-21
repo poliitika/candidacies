@@ -51,12 +51,13 @@ def validate(data, elections):
         code = row['district_code']
         if code not in election.get('districts', {}):
             raise ValueError('Unknown district for election')
-        if row['person_id'] in candidacy_ids:
-            raise ValueError('Person and candidacy UUIDs must be separate')
-        identity = (eid, row['person_id'])
-        if identity in seen:
-            raise ValueError('Duplicate person in election')
-        seen.add(identity)
+        if 'person_id' in row:
+            if row['person_id'] in candidacy_ids:
+                raise ValueError('Person and candidacy UUIDs must be separate')
+            identity = (eid, row['person_id'])
+            if identity in seen:
+                raise ValueError('Duplicate person in election')
+            seen.add(identity)
         if 'ballot_number' in row:
             number = (eid, row['ballot_number'])
             if number in ballot_numbers:

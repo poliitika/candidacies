@@ -179,8 +179,8 @@ def collect(year, elections, read=fetch):
         review['shortfall'] = 1
     if len(records) != expected or sum(r['votes'] for r in records.values()) != election['valid_ballots']:
         raise ValueError('Incomplete results')
-    # Validate district and list limits using disposable, unlinked placeholders only in memory.
-    check = {f'ee:candidacy:{uuid4()}': dict(row, person_id=str(uuid4())) for row in records.values()}
+    # Only the validation keys are disposable. Never allocate a person ID for an unlinked result.
+    check = {f'ee:candidacy:{uuid4()}': row for row in records.values()}
     meta = dict(country_code='ee', retrieved_on=date.today().isoformat(), sources=sources)
     validate(dict(meta, candidacies=check), elections)
     return dict(meta, pending=records, **review)

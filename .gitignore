@@ -1,2 +1,3 @@
-/data/
+/data/*
+!/data/ee.json
 __pycache__/

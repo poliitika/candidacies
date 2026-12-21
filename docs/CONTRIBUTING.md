@@ -1,6 +1,6 @@
 # Evidence and corrections
 
-This repository contains schemas, import tools, documentation and synthetic tests only. Do not submit real records, names, personal links or raw files, including in issues, logs, test fixtures or Git history. Use synthetic placeholders and `example.org` URLs in tests.
+Only reviewed election results belong in the country snapshot. Keep contributions to tools, documentation and synthetic tests. Do not submit real records, names, personal links or raw files, including in issues, logs, test fixtures or Git history. Use synthetic placeholders and `example.org` URLs in tests.
 
 ## Before collecting data
 
