@@ -15,6 +15,12 @@ A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
 
+## Private Estonian archive review
+
+`python3 -I -B tools/archive_ee.py YEAR "$review_dir"` checks final district results against the sibling `elections/data/ee.json`. Use an existing owner-only directory outside Git and `umask 077`. The tool reads official result tables in memory, checks totals, and reports counts only. See `--help` for supported elections.
+
+Each `rkYEAR-pending.json` holds one election's `pending` rows keyed by ballot number, not a `candidacies` snapshot. Neither person nor candidacy UUIDs are saved here. An identical rerun leaves the original retrieval date and bytes intact. Review any mismatch or incomplete file privately; never replace the original automatically.
+
 ## Checks
 
 With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.
