@@ -1,6 +1,6 @@
 # Election candidacies
 
-**Local draft. No people, country snapshots or releases.** The [schema](candidacies.schema.json) describes a candidate's participation in a public election, not party membership. [Evidence, privacy and corrections](docs/CONTRIBUTING.md).
+**No identifiable snapshots or releases in this repository.** The sibling `people/docs/RK2023.md` reports aggregate checks from the private 2023 Riigikogu import. The [schema](candidacies.schema.json) describes a candidate's participation in a public election, not party membership. [Evidence, privacy and corrections](docs/CONTRIBUTING.md).
 
 A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Each key is `<country_code>:candidacy:<uuid4>`. Allocate it once, separately from the person's ID. The current model covers one candidacy per person per election, in one electoral district. A national compensation list is not a second candidacy. Do not apply this constraint to other election systems without checking their rules.
 
