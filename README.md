@@ -2,12 +2,14 @@
 
 [Estonia: 9,434 named Riigikogu candidacies, 1992–2023 (JSON)](data/ee.json) · [Coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md). Source: State Electoral Office of Estonia, official election results. Each row cites its source. We normalized the records and assigned candidacy IDs; the authority did not assign these UUIDs. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) should not be assumed to cover all historic archives. The [schema](candidacies.schema.json) describes a candidate's participation in a public election, not party membership. [Evidence, privacy and corrections](docs/CONTRIBUTING.md).
 
+**Name lookup:** linked records no longer duplicate `ballot_name`. Use the matching [people snapshot and lookup example](https://github.com/poliitika/people#name-history) for 2023. The 8,466 unlinked results from 1992–2019 retain their ballot names.
+
 Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Each key is `<country_code>:candidacy:<uuid4>`. Allocate it once, separately from the person's ID. The current model covers one candidacy per person per election, in one electoral district. A national compensation list is not a second candidacy. Do not apply this constraint to other election systems without checking their rules.
 
 | Field | Meaning |
 | --- | --- |
 | `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Present for 2023; omitted when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
-| `ballot_name` | Official election-time name, not a matching key or a permanent preferred name. |
+| `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, falling back to `people[person_id].name`. Never match identities by name alone. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
 | `ballot_number` | Optional public candidate number as a string, only when unique within an election. Never match people across elections on this value. |
 | `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |

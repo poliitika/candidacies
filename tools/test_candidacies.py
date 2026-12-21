@@ -12,7 +12,7 @@ PARTY = 'ee:reg:80043147'
 
 def candidate(**fields):
     return dict(person_id=str(uuid4()), election_id=ELECTION, district_code='4',
-                ballot_name='Example', source=SOURCE, **fields)
+                source=SOURCE, **fields)
 
 
 def snapshot(*rows):
@@ -56,10 +56,14 @@ class CandidacyTest(unittest.TestCase):
         validate(snapshot(row, {**row, 'election_id': other}), self.data)
 
     def test_unlinked_results_need_a_distinct_ballot_number(self):
-        row = candidate(independent=True)
+        row = candidate(independent=True, ballot_name='Example')
+        with self.assertRaises(ValueError):
+            validate(snapshot(row), self.data)
         del row['person_id']
         with self.assertRaises(ValueError):
             validate(snapshot(row), self.data)
+        with self.assertRaises(ValueError):
+            validate(snapshot({**row, 'ballot_number': '101', 'ballot_name': ' '}), self.data)
         first = dict(row, ballot_number='101')
         validate(snapshot(first, dict(row, ballot_number='102')), self.data)
         with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
