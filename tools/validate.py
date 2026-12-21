@@ -67,9 +67,12 @@ def validate(data, elections):
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
         group_key = (eid, row.get('party_id'), row.get('other_list_name'))
-        for bucket, scope in [(eid, election), ((eid, code), election['districts'][code]), (group_key, group)]:
+        for bucket, limit in [(eid, election.get('candidates')),
+                              ((eid, code), election['districts'][code].get('candidates')),
+                              (group_key, group.get('candidates')),
+                              ((group_key, code), group.get('district_candidates', {}).get(code))]:
             counts[bucket] += 1
-            if 'candidates' in scope and counts[bucket] > scope['candidates']:
+            if limit is not None and counts[bucket] > limit:
                 raise ValueError('Published candidate count exceeded')
         if 'votes' in row:
             for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:

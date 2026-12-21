@@ -69,6 +69,20 @@ class CandidacyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'candidate count'):
             validate(snapshot(a, b), self.data)
 
+    def test_group_counts_are_scoped_to_the_district(self):
+        group = self.election['results']['parties'][PARTY]
+        group['district_candidates'] = {'4': 1, '5': 1}
+        a, b = candidate(party_id=PARTY), candidate(party_id=PARTY)
+        with self.assertRaisesRegex(ValueError, 'candidate count'):
+            validate(snapshot(a, b), self.data)
+        b['district_code'] = '5'
+        validate(snapshot(a, b, candidate(independent=True)), self.data)
+        group['district_candidates']['5'] = 0
+        with self.assertRaisesRegex(ValueError, 'candidate count'):
+            validate(snapshot(b), self.data)
+        del group['district_candidates']
+        validate(snapshot(b), self.data)
+
     def test_separate_person_and_candidacy_ids(self):
         row = candidate(independent=True)
         data = snapshot(row)
