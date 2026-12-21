@@ -12,6 +12,8 @@ Document the lawful basis, necessity, applicable rules for political information
 - Reuse a person's ID only when independent evidence resolves identity. Different election-time names may refer to one person; identical names may refer to different people. Omit uncertain matches. A flag is not permission to guess.
 - Keep electoral lists separate from membership. An alliance is not a particular member party. Membership would require separate evidence and is outside this schema.
 
+Where votes were cast for a list rather than for a named candidate, omit `votes` for all of that list's candidacies. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` is not evidence that personal votes exist. The 2009 Estonian European election illustrates the distinction; the existing Riigikogu privacy assessment does not cover that election.
+
 ## Review
 
 For schema changes, open an issue or a pull request with a synthetic case and run the tests. For a future unresolved factual discrepancy, use `flags` with a nonblank English `comment`, `checked_on`, a public HTTPS `source` in `sources` and optionally an existing `field`. Keep personal details out of comments. Remove only resolved flags. Never post sensitive corrections publicly.

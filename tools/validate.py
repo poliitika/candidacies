@@ -75,6 +75,8 @@ def validate(data, elections):
             if limit is not None and counts[bucket] > limit:
                 raise ValueError('Published candidate count exceeded')
         if 'votes' in row:
+            if not row.get('independent') and election.get('list_vote_target') == 'list':
+                raise ValueError('List-only ballots have no individual vote counts')
             for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:
                 if limit is not None:
                     bucket = (group_key, scope)

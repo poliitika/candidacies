@@ -11,7 +11,7 @@ A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
 | `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
-| `votes` | Optional individual vote count. Omit unknown values; zero is a known result. |
+| `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
 
 ## Checks

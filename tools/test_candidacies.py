@@ -90,6 +90,14 @@ class CandidacyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'UUID'):
             validate(data, self.data)
 
+    def test_list_only_ballots(self):
+        self.election['list_vote_target'] = 'list'
+        validate(snapshot(candidate(party_id=PARTY), candidate(independent=True, votes=1)), self.data)
+        for group in [dict(party_id=PARTY), dict(other_list_name='List A')]:
+            for votes in (0, 1):
+                with self.assertRaisesRegex(ValueError, 'List-only'):
+                    validate(snapshot(candidate(**group, votes=votes)), self.data)
+
     def test_partial_votes_cannot_exceed_group_totals(self):
         rows = [candidate(party_id=PARTY, votes=6), candidate(party_id=PARTY, votes=3)]
         with self.assertRaises(ValueError):
