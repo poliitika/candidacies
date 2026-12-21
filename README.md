@@ -1,0 +1,21 @@
+# Election candidacies
+
+**Local draft. No people, country snapshots or releases.** The [schema](candidacies.schema.json) describes a candidate's participation in a public election, not party membership. [Evidence, privacy and corrections](docs/CONTRIBUTING.md).
+
+A future `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Each key is `<country_code>:candidacy:<uuid4>`. Allocate it once, separately from the person's ID. The current model covers one candidacy per person per election, in one electoral district. A national compensation list is not a second candidacy. Do not apply this constraint to other election systems without checking their rules.
+
+| Field | Meaning |
+| --- | --- |
+| `person_id` | Random UUIDv4 assigned once to an eligible person. Reuse across elections and countries. No country prefix. |
+| `ballot_name` | Official election-time name, not a matching key or a permanent preferred name. |
+| `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
+| `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
+| `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
+| `votes` | Optional individual vote count. Omit unknown values; zero is a known result. |
+| `flags` | Optional sourced questions about an otherwise verified record. |
+
+## Checks
+
+With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.
+
+After a country is approved, run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. The link check cannot prove identity or that a URL establishes candidacy.

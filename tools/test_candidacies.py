@@ -1,0 +1,72 @@
+import unittest
+from uuid import uuid4
+
+from validate import ROOT, SCHEMA, Draft202012Validator, load, validate
+
+
+ELECTIONS = ROOT.parent / 'elections/data/ee.json'
+SOURCE = 'https://example.org/evidence'
+ELECTION = 'ee:election:parliament:2023'
+PARTY = 'ee:reg:80043147'
+
+
+def candidate(**fields):
+    return dict(person_id=str(uuid4()), election_id=ELECTION, district_code='4',
+                ballot_name='Example', source=SOURCE, **fields)
+
+
+def snapshot(*rows):
+    return {'country_code': 'ee', 'retrieved_on': '2026-12-21', 'sources': [SOURCE],
+            'candidacies': {f'ee:candidacy:{uuid4()}': row for row in rows}}
+
+
+class CandidacyTest(unittest.TestCase):
+    def setUp(self):
+        group = {'votes': 10, 'district_votes': {'4': 8, '5': 2}}
+        self.election = {'districts': {'4': {}, '5': {}}, 'results': {
+            'parties': {PARTY: group}, 'other_lists': [{'name': 'List A', **group}],
+            'independents': group}}
+        self.data = {'country_code': 'ee', 'elections': {ELECTION: self.election}}
+
+    def test_schema_and_group_types(self):
+        Draft202012Validator.check_schema(SCHEMA)
+        validate(snapshot(candidate(party_id=PARTY, votes=8), candidate(other_list_name='List A', votes=8),
+                          candidate(independent=True, votes=0)), self.data)
+
+    def test_reject_invalid_records(self):
+        row = candidate(independent=True)
+        for patch in [{'person_id': 'not-a-uuid'}, {'person_id': '00000000-0000-1000-8000-000000000000'},
+                      {'national_id': 'forbidden'}, {'membership': True}, {'party_id': PARTY},
+                      {'independent': False}, {'source': 'https://example.org/unlisted'},
+                      {'district_code': '8'}, {'election_id': 'lv:election:parliament:2023'},
+                      {'votes': -1}, {'votes': 9}, {'flags': [{'field': 'votes', 'comment': 'Check',
+                      'source': SOURCE, 'checked_on': '2020-01-01'}]}]:
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                validate(snapshot({**row, **patch}), self.data)
+        for invalid in [candidate(), candidate(party_id='ee:reg:00000000'), candidate(other_list_name='List B')]:
+            with self.assertRaises(ValueError):
+                validate(snapshot(invalid), self.data)
+
+    def test_person_id_spans_elections_not_two_entries_in_one(self):
+        row = candidate(independent=True)
+        with self.assertRaises(ValueError):
+            validate(snapshot(row, {**row, 'district_code': '5'}), self.data)
+        other = 'ee:election:parliament:2019'
+        self.data['elections'][other] = self.election
+        validate(snapshot(row, {**row, 'election_id': other}), self.data)
+
+    def test_partial_votes_cannot_exceed_group_totals(self):
+        rows = [candidate(party_id=PARTY, votes=6), candidate(party_id=PARTY, votes=3)]
+        with self.assertRaises(ValueError):
+            validate(snapshot(*rows), self.data)
+        del self.election['results']['parties'][PARTY]['district_votes']
+        validate(snapshot(*rows), self.data)
+        with self.assertRaises(ValueError):
+            validate(snapshot(*rows, candidate(party_id=PARTY, votes=2)), self.data)
+
+    @unittest.skipUnless(ELECTIONS.is_file(), 'Check out elections alongside candidacies')
+    def test_estonian_aggregate_links(self):
+        elections = load(ELECTIONS)
+        alliance = candidate(other_list_name='VL Isamaa')
+        alliance['election_id'] = 'ee:election:parliament:1992'
+        validate(snapshot(alliance, candidate(party_id=PARTY), candidate(independent=True)), elections)

@@ -1,0 +1,79 @@
+"""Check candidacy evidence and links against a local election snapshot."""
+
+import argparse
+import json
+from datetime import date
+from pathlib import Path
+
+from jsonschema import Draft202012Validator, FormatChecker
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMA = json.loads((ROOT / 'candidacies.schema.json').read_text(encoding='utf-8'))
+VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+
+
+def load(path):
+    def unique(pairs):
+        obj = dict(pairs)
+        if len(obj) != len(pairs):
+            raise ValueError('Duplicate JSON key')
+        return obj
+
+    return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique)
+
+
+def validate(data, elections):
+    if not VALIDATOR.is_valid(data):
+        raise ValueError('Invalid candidacy snapshot')
+    prefix = data['country_code'] + ':'
+    if elections['country_code'] != data['country_code']:
+        raise ValueError('Country mismatch')
+    sources = set(data['sources'])
+    seen = set()
+    group_votes = {}
+    for key, row in data['candidacies'].items():
+        eid = row['election_id']
+        if not key.startswith(prefix) or not eid.startswith(prefix) or eid not in elections['elections']:
+            raise ValueError('Invalid candidacy or election link')
+        if row['source'] not in sources:
+            raise ValueError('Unlisted candidacy evidence')
+        for flag in row.get('flags', []):
+            if flag['source'] not in sources or date.fromisoformat(flag['checked_on']) > date.today():
+                raise ValueError('Invalid flag evidence or date')
+            if 'field' in flag and flag['field'] not in row:
+                raise ValueError('Flag refers to a missing field')
+        election = elections['elections'][eid]
+        code = row['district_code']
+        if code not in election.get('districts', {}):
+            raise ValueError('Unknown district for election')
+        identity = (eid, row['person_id'])
+        if identity in seen:
+            raise ValueError('Duplicate person in election')
+        seen.add(identity)
+        results = election.get('results', {})
+        if 'party_id' in row:
+            group = results.get('parties', {}).get(row['party_id'])
+        elif 'other_list_name' in row:
+            matches = [r for r in results.get('other_lists', []) if r['name'] == row['other_list_name']]
+            group = matches[0] if len(matches) == 1 else None
+        else:
+            group = results.get('independents')
+        if group is None:
+            raise ValueError('Unknown or ambiguous electoral list')
+        if 'votes' in row:
+            group_key = (eid, row.get('party_id'), row.get('other_list_name'))
+            for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:
+                if limit is not None:
+                    bucket = (group_key, scope)
+                    group_votes[bucket] = group_votes.get(bucket, 0) + row['votes']
+                    if group_votes[bucket] > limit:
+                        raise ValueError('Candidate votes exceed group total')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('snapshot', type=Path)
+    parser.add_argument('elections', type=Path)
+    args = parser.parse_args()
+    validate(load(args.snapshot), load(args.elections))
