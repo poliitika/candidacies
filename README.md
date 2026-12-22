@@ -34,7 +34,15 @@ Each `rkYEAR-pending.json` holds one election's `pending` rows keyed by ballot n
 Two archive counts require explicit review against [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf):
 
 - 1992 (`excluded: 1`): all 25 independents on p. 38 matched the results. The extra district 12 entry is absent there. The importer pins that district page and stops on a change; zero votes alone never justify exclusion.
-- 1999 (`shortfall: 1`): 1,884 results, not the 1,885 on p. 50. Eesti Maarahva Erakond has 166 results versus 167 in the table. Do not invent a missing row or a zero vote. Both elections reconcile to every district and list vote total.
+- 1999 (`shortfall: 1`): the snapshot has 1,884 verified results. See the [1999 count discrepancy](#1999-count-discrepancy).
+
+## 1999 count discrepancy
+
+The commission assigned registration numbers consecutively from 101 and revised district lists when registrations changed. On 27 January, *Virumaa Teataja* reported 1,901 registrations, including 169 for Eesti Maarahva Erakond. On 4 February, *Maaleht* reported 16 withdrawals and counts of 1,885 nationally and 167 for the party. Those counts also appear in the later statistical volume, whose table already deducts withdrawals before and after registration. [Commission regulation no. 3, points 35–39](https://www.vvk.ee/varasemad/r99/yld_kandkord.stm) · [Virumaa Teataja, 27 January](https://dea.digar.ee/?a=d&d=virumaateataja19990127.2.17) · [Maaleht, 4 February](https://dea.digar.ee/?a=d&d=maaleht19990204.2.26.1) · [Statistical volume, PDF p. 50](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=50)
+
+The final returns contain 1,884 unique ballot numbers in the range 101–2,001, with 17 unused positions. The party's 11 district lists contain the same 166 entries as its national list. The returns and snapshot agree on the ballot numbers and vote counts in every district, and all district and list vote totals reconcile. The party's returned numbers have one gap inside its sequence in each of districts 5, 8 and 11. The parliamentary comparison also gives 1,884 candidates. [Archived party lists](https://www.vvk.ee/varasemad/r99/kan_erak_2.stm) · [Returns, district 5](https://www.vvk.ee/varasemad/r99/htl_3000000.stm) · [District 8](https://www.vvk.ee/varasemad/r99/htl_6000000.stm) · [District 11](https://www.vvk.ee/varasemad/r99/htl_9000000.stm) · [Parliamentary table 1.1, PDF p. 9](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9)
+
+The counts are consistent with one further registration change after the figures reported on 4 February. The reason remains unverified. The National Archives requires an access request for the commission's minutes, decisions and result protocol. The public review found no correction or additional vote result, so the snapshot retains the 1,884 verified returns. A gap does not establish a zero-vote candidacy. [Minutes, ERA.5101.1.673](https://ais.ra.ee/et/description-unit/view?id=110705366737) · [Decisions, ERA.5101.1.675](https://ais.ra.ee/et/description-unit/view?id=110705366739) · [Result protocol, ERA.5101.1.241](https://ais.ra.ee/et/description-unit/view?id=110704870793)
 
 ## Checks
 
