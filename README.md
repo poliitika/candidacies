@@ -19,11 +19,28 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 
 ## 1919 Constituent Assembly sources
 
-The Constituent Assembly was elected on 5–7 April 1919. The election committee's notice gives the members as of the opening on 23 April. The Riigikogu's roster covers members who served over the life of the Assembly. Candidate coverage also requires the lists of people who stood. [Election overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/) · [Election committee notice](https://dea.digar.ee/?a=d&d=AKriigiteataja19190430.2.16) · [Member roster](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/juhatus-ja-liikmed/)
+The Constituent Assembly was elected on 5–7 April 1919. The election committee's notice accounts for all ten numbered lists and gives the members as of the opening on 23 April. The Riigikogu's roster covers members who served over the life of the Assembly. [Election overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/) · [Election committee notice, 30 April, pp. 229–230](https://dea.digar.ee/?a=d&d=AKriigiteataja19190430.2.16) · [Member roster](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/juhatus-ja-liikmed/)
 
-The 26 March issue of *Sakala* prints lists 1–10. Lists 1, 9 and 10 end after 3, 5 and 7 numbered entries respectively. Lists 2–8 stop at 30. Six of those lists mark further entries with an abbreviation. A 5 April correction from the election committee confirms that ballot 4 had a 31st candidate and corrects that entry in the German-language printing. The newspaper establishes partial coverage and the final ballot spellings remain to be checked. [Sakala, p. 3](https://dea.digar.ee/?a=d&d=sakalaew19190326.2.9) · [Riigi Teataja correction](https://dea.digar.ee/?a=d&d=AKriigiteataja19190405.2.12)
+*Waba Maa* and *Rajalane* report the same lengths for lists 1–10, totaling 607 list positions. The identified prints cover **294 of those 607 positions**. Five lists are fully represented at their reported lengths (1, 4, 5, 9 and 10). The other five lists have 313 positions still to locate. [Waba Maa, 11 March, p. 1](https://dea.digar.ee/?a=d&d=wabamaa19190311.1.1) · [Rajalane, 22 March, p. 1](https://dea.digar.ee/?a=d&d=rajalane19190322.1.1)
 
-The National Archives catalog identifies a specimen ballot with candidate lists (ERA.15.1.4) and the election committee's minutes and returns (ERA.15.1.5). The digitized items require a Saaga login. The nomination files contain eleven submissions and need comparison with accepted ballots. Final coverage remains unverified. [Specimen ballot](https://ais.ra.ee/et/description-unit/view?id=110100546633) · [Committee minutes](https://ais.ra.ee/et/description-unit/view?id=110100546642) · [Nomination files](https://ais.ra.ee/et/description-unit/view?id=110100546601)
+| List | Reported length | Positions found |
+| ---: | ---: | ---: |
+| 1 | 3 | 3 |
+| 2 | 99 | 30 |
+| 3 | 120 | 30 |
+| 4 | 31 | 31 |
+| 5 | 98 | 98 |
+| 6 | 60 | 30 |
+| 7 | 120 | 30 |
+| 8 | 64 | 30 |
+| 9 | 5 | 5 |
+| 10 | 7 | 7 |
+
+*Sakala* prints lists 1, 9 and 10 through their reported ends and the first 30 positions of each of lists 2–8. The election committee's notice dated 3 April and published on 5 April identifies position 31 as the last on ballot 4 and corrects the candidate's name in the German translation. The notice confirms that the Estonian text was printed correctly. *Maaliit* prints all 98 positions of list 5 in two blocks on one page. [Sakala, 26 March, p. 3](https://dea.digar.ee/?a=d&d=sakalaew19190326.2.9) · [Riigi Teataja, 5 April, p. 166](https://dea.digar.ee/?a=d&d=AKriigiteataja19190405.2.12) · [Maaliit, 12 March, p. 1, positions 1–42](https://dea.digar.ee/?a=d&d=maaliit19190312.2.4) · [Positions 43–98](https://dea.digar.ee/?a=d&d=maaliit19190312.2.2)
+
+The National Archives catalog records eleven submissions. The submission in ERA.15.1.13 is the one absent from the ten numbered lists. *Maaliit* reported that it failed to meet the election law's requirements, and *Vaba Saaremaa* confirmed that it did not stand. [Nomination files](https://ais.ra.ee/et/description-unit/view?id=110100546601) · [ERA.15.1.13](https://ais.ra.ee/et/description-unit/view?id=110100546701) · [Maaliit, 7 March, p. 4 (PDF p. 3)](https://dea.digar.ee/?a=d&d=maaliit19190307.2.25) · [Vaba Saaremaa, 19 March, p. 1](https://dea.digar.ee/?a=d&d=vabasaaremaa19190319.1.1)
+
+The counts measure numbered position coverage. An authorized review of the final ballots is still needed to verify the printed entries, ordering and ballot spellings, and to locate the missing positions. The specimen with candidate lists (ERA.15.1.4) and the committee's minutes and returns (ERA.15.1.5) require a Saaga login. The catalog also records original ballots in EAA.3742.1.11 without a public scan link. [Specimen ballot](https://ais.ra.ee/et/description-unit/view?id=110100546633) · [Committee minutes](https://ais.ra.ee/et/description-unit/view?id=110100546642) · [Original ballots](https://ais.ra.ee/et/description-unit/view?id=200000322600)
 
 ## Private Estonian archive review
 
