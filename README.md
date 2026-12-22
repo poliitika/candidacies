@@ -17,6 +17,14 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
 
+## 1919 Constituent Assembly sources
+
+The Constituent Assembly was elected on 5–7 April 1919. The election committee's notice gives the members as of the opening on 23 April. The Riigikogu's roster covers members who served over the life of the Assembly. Candidate coverage also requires the lists of people who stood. [Election overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/) · [Election committee notice](https://dea.digar.ee/?a=d&d=AKriigiteataja19190430.2.16) · [Member roster](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/juhatus-ja-liikmed/)
+
+The 26 March issue of *Sakala* prints lists 1–10. Lists 1, 9 and 10 end after 3, 5 and 7 numbered entries respectively. Lists 2–8 stop at 30. Six of those lists mark further entries with an abbreviation. A 5 April correction from the election committee confirms that ballot 4 had a 31st candidate and corrects that entry in the German-language printing. The newspaper establishes partial coverage and the final ballot spellings remain to be checked. [Sakala, p. 3](https://dea.digar.ee/?a=d&d=sakalaew19190326.2.9) · [Riigi Teataja correction](https://dea.digar.ee/?a=d&d=AKriigiteataja19190405.2.12)
+
+The National Archives catalog identifies a specimen ballot with candidate lists (ERA.15.1.4) and the election committee's minutes and returns (ERA.15.1.5). The digitized items require a Saaga login. The nomination files contain eleven submissions and need comparison with accepted ballots. Final coverage remains unverified. [Specimen ballot](https://ais.ra.ee/et/description-unit/view?id=110100546633) · [Committee minutes](https://ais.ra.ee/et/description-unit/view?id=110100546642) · [Nomination files](https://ais.ra.ee/et/description-unit/view?id=110100546601)
+
 ## Private Estonian archive review
 
 `python3 -I -B tools/archive_ee.py YEAR "$review_dir"` checks final district results against the sibling `elections/data/ee.json`. Use an existing owner-only directory outside Git and `umask 077`. The tool reads official result tables in memory, checks totals, and reports counts only. See `--help` for supported elections.
