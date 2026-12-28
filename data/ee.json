@@ -45700,13 +45700,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "106",
-      "ballot_name": "Vladimir Velman",
       "votes": 2143,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6c475085-13f9-486e-9f1e-fb0adc74d666"
     },
     "ee:candidacy:21d1ab6a-e5c8-4ea0-ad8c-ab378f6995b8": {
       "election_id": "ee:election:parliament:2003",
@@ -45748,13 +45748,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "107",
-      "ballot_name": "Evelyn Sepp",
       "votes": 292,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "2e014d4f-6c01-4c82-bd0b-2e48bf691f68"
     },
     "ee:candidacy:541da284-6475-49f7-8ed5-8eb2b7a9c141": {
       "election_id": "ee:election:parliament:2003",
@@ -45787,13 +45787,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "230",
-      "ballot_name": "Eiki Nestor",
       "votes": 1233,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a0b4a1ec-3bca-46ff-b7d6-532903721abd"
     },
     "ee:candidacy:a4732c1b-1779-446e-8026-6b7f407794bf": {
       "election_id": "ee:election:parliament:2003",
@@ -46267,13 +46267,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "855",
-      "ballot_name": "Elle Kull",
       "votes": 2217,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "ebfd8bca-0a71-4c2d-9f68-6f3289c55ead"
     },
     "ee:candidacy:19f664c1-1f10-4290-bdfb-a835aff34d39": {
       "election_id": "ee:election:parliament:2003",
@@ -46300,13 +46300,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "858",
-      "ballot_name": "Avo Üprus",
       "votes": 372,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "9529f24e-e627-4255-9063-b1caf5fa9422"
     },
     "ee:candidacy:9be044fb-df47-44f0-aaf0-7480e41ea513": {
       "election_id": "ee:election:parliament:2003",
@@ -46462,13 +46462,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "116",
-      "ballot_name": "Nelli Privalova",
       "votes": 862,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "df0c7b3a-7c13-4f42-9f15-485b1fa41b6d"
     },
     "ee:candidacy:3a6df542-aa3b-49d5-bd0c-69cee5849b4b": {
       "election_id": "ee:election:parliament:2003",
@@ -46522,13 +46522,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "115",
-      "ballot_name": "Toivo Tootsen",
       "votes": 301,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1d996171-cb37-4915-9384-c4c0cf524a68"
     },
     "ee:candidacy:c58dc9f9-e2b2-4321-9c45-992528efe550": {
       "election_id": "ee:election:parliament:2003",
@@ -46561,13 +46561,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "240",
-      "ballot_name": "Katrin Saks",
       "votes": 1770,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1b6f570f-3ed3-43b1-9a3e-201cb884950e"
     },
     "ee:candidacy:9bb1aac1-edea-433f-932a-769fad656271": {
       "election_id": "ee:election:parliament:2003",
@@ -47119,13 +47119,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "863",
-      "ballot_name": "Tõnis Palts",
       "votes": 7514,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "f40b20d8-1ca2-45a6-8c4c-5b44ba79b132"
     },
     "ee:candidacy:852f9deb-facf-4186-84db-2f9a3926ba09": {
       "election_id": "ee:election:parliament:2003",
@@ -47503,13 +47503,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "377",
-      "ballot_name": "Mart Opmann",
       "votes": 396,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "42aad30c-95f0-4992-8f6c-3a32e9816b78"
     },
     "ee:candidacy:a3c204da-bbaf-48de-9e35-3de03752e1ae": {
       "election_id": "ee:election:parliament:2003",
@@ -47785,13 +47785,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "750",
-      "ballot_name": "Urmas Paet",
       "votes": 7560,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222"
     },
     "ee:candidacy:0b996537-4ccd-4cb9-a1be-d7adebcc1244": {
       "election_id": "ee:election:parliament:2003",
@@ -47881,13 +47881,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "875",
-      "ballot_name": "Olav Aarna",
       "votes": 4470,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a1bbf3a1-629d-492d-9eaf-32e860e83a94"
     },
     "ee:candidacy:d43f50dc-5f30-4b2f-9afc-3aa1c3c33cc4": {
       "election_id": "ee:election:parliament:2003",
@@ -48172,13 +48172,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "137",
-      "ballot_name": "Värner Lootsmann",
       "votes": 295,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "2f74c35c-a1aa-490e-aeec-e14f4a3ef54c"
     },
     "ee:candidacy:2fd93bd0-832e-477e-8015-3d3bbd13d2e2": {
       "election_id": "ee:election:parliament:2003",
@@ -48331,13 +48331,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "387",
-      "ballot_name": "Tiit Tammsaar",
       "votes": 1674,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "31037266-6b6c-4c5d-b9ae-457202201443"
     },
     "ee:candidacy:f86331b4-ae78-4afa-8a23-71d5190d0452": {
       "election_id": "ee:election:parliament:2003",
@@ -48460,13 +48460,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "513",
-      "ballot_name": "Tunne-Väldo Kelam",
       "votes": 2808,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a6824348-7975-4f58-b6d7-9ff0bf7d1591"
     },
     "ee:candidacy:dde76859-9f9f-4066-b713-4e1a2d39b779": {
       "election_id": "ee:election:parliament:2003",
@@ -48679,13 +48679,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "760",
-      "ballot_name": "Siim Kallas",
       "votes": 10008,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "5fe16fc7-7531-4a07-8e9b-9bbd377b5907"
     },
     "ee:candidacy:4fadcea3-7bcf-4730-87cd-47aa69472dc9": {
       "election_id": "ee:election:parliament:2003",
@@ -48703,13 +48703,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "763",
-      "ballot_name": "Leino Mägi",
       "votes": 520,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "822f4f0c-b516-4522-a07d-10b8fd491eb7"
     },
     "ee:candidacy:115c1689-5bb7-4cae-90ab-bc772cbfb495": {
       "election_id": "ee:election:parliament:2003",
@@ -48826,13 +48826,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "890",
-      "ballot_name": "Reet Roos",
       "votes": 3096,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "58c99673-4d14-45e3-b065-6471a325eeb8"
     },
     "ee:candidacy:8628ce47-3f93-4076-8a12-93a9fa406420": {
       "election_id": "ee:election:parliament:2003",
@@ -48868,13 +48868,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "4",
       "ballot_number": "886",
-      "ballot_name": "Henn Pärn",
       "votes": 946,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/2000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a6b93d70-92c1-43d1-a66d-ad44531888a4"
     },
     "ee:candidacy:1c917582-f6d9-46c5-a7b6-d903fd344f4a": {
       "election_id": "ee:election:parliament:2003",
@@ -49051,13 +49051,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "5",
       "ballot_number": "149",
-      "ballot_name": "Ain Seppik",
       "votes": 3216,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/3000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1ac6f91d-181d-4864-97b9-7bcd2ee2673e"
     },
     "ee:candidacy:4df30cc4-6948-489f-972c-79b54d2e35af": {
       "election_id": "ee:election:parliament:2003",
@@ -49216,13 +49216,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "5",
       "ballot_number": "401",
-      "ballot_name": "Jüri Saar",
       "votes": 2364,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/3000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "828e5c87-d467-4d82-b985-c26110975159"
     },
     "ee:candidacy:d9cef69e-b725-465f-b9b2-7b872e6cf578": {
       "election_id": "ee:election:parliament:2003",
@@ -49708,13 +49708,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "6",
       "ballot_number": "159",
-      "ballot_name": "Toomas Varek",
       "votes": 1221,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/4000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "53137dd0-bb9c-408e-9e74-3b2161d85889"
     },
     "ee:candidacy:29d99225-a23b-477e-8580-0fd81de62a75": {
       "election_id": "ee:election:parliament:2003",
@@ -49765,13 +49765,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "6",
       "ballot_number": "285",
-      "ballot_name": "Kadi Pärnits",
       "votes": 786,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/4000000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "ba4aa256-749b-4cb5-a0a4-5d0284278416"
     },
     "ee:candidacy:7ab4e2c9-19ed-4ab0-9f07-bf1c29a063f2": {
       "election_id": "ee:election:parliament:2003",
@@ -49840,13 +49840,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "6",
       "ballot_number": "410",
-      "ballot_name": "Vello Tafenau",
       "votes": 1481,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/4000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "932c1081-e166-424a-8dec-819bad3cfd64"
     },
     "ee:candidacy:0f708af7-c661-4267-be35-c234f74a9272": {
       "election_id": "ee:election:parliament:2003",
@@ -50119,13 +50119,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "6",
       "ballot_number": "908",
-      "ballot_name": "Marko Pomerants",
       "votes": 4324,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/4000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "6b37bb68-a4c8-46b4-a3d9-36a8e484d0ce"
     },
     "ee:candidacy:2ad9373e-1c6a-414a-a97c-60858d366a95": {
       "election_id": "ee:election:parliament:2003",
@@ -50239,13 +50239,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "166",
-      "ballot_name": "Mihhail Stalnuhhin",
       "votes": 4626,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "88d5374b-fee1-4fbe-9b44-9b7a69108dda"
     },
     "ee:candidacy:1da66ec9-f75a-40d3-b4fc-e327315d2e79": {
       "election_id": "ee:election:parliament:2003",
@@ -50263,13 +50263,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "170",
-      "ballot_name": "Kaarel Pürg",
       "votes": 1440,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "4735f931-af1f-4e4a-ba8c-074b11c83426"
     },
     "ee:candidacy:37f2257d-ac13-4850-ae16-854c41d626af": {
       "election_id": "ee:election:parliament:2003",
@@ -50707,13 +50707,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "791",
-      "ballot_name": "Rein Aidma",
       "votes": 1573,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a3a76d58-307d-4ca8-8f38-367f03e7eff4"
     },
     "ee:candidacy:0ca02c2a-714a-4c1c-ae70-2e2ebbd9ec8c": {
       "election_id": "ee:election:parliament:2003",
@@ -50803,13 +50803,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "916",
-      "ballot_name": "Ants Pauls",
       "votes": 1797,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "86ac60ce-d131-4a27-b885-a4cb79b937f3"
     },
     "ee:candidacy:3f196f24-c92c-4308-acb1-11dfe7622818": {
       "election_id": "ee:election:parliament:2003",
@@ -50824,13 +50824,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "919",
-      "ballot_name": "Nelli Kalikova",
       "votes": 755,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "d19d70ea-88eb-4f11-ae7a-1932ded27d80"
     },
     "ee:candidacy:8461c643-8f05-42a4-8b5d-a81da23e674f": {
       "election_id": "ee:election:parliament:2003",
@@ -51187,13 +51187,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "429",
-      "ballot_name": "Jaak Allik",
       "votes": 1937,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "875b052a-fea5-40d7-bddf-99477048a64e"
     },
     "ee:candidacy:e0270d99-524a-49d5-bc4a-d1de7a8dcfdf": {
       "election_id": "ee:election:parliament:2003",
@@ -51289,13 +51289,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "554",
-      "ballot_name": "Helir-Valdor Seeder",
       "votes": 2524,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0bbb9e9-bace-4545-affe-c25eea5c640e"
     },
     "ee:candidacy:d05fee98-7fd7-462b-ba1c-66b8a3b52883": {
       "election_id": "ee:election:parliament:2003",
@@ -51940,37 +51940,37 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "9",
       "ballot_number": "440",
-      "ballot_name": "Jaan Õunapuu",
       "votes": 4208,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/7000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cab4e969-0bcf-47a1-a15d-c376f0fe2175"
     },
     "ee:candidacy:8db08477-cb02-4fe8-b28d-adbb3ce987a3": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "9",
       "ballot_number": "441",
-      "ballot_name": "Margi Ein",
       "votes": 1881,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/7000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1e6d2453-7951-44cc-bfbb-21d710b74928"
     },
     "ee:candidacy:6b9bb1e8-1660-4171-8f45-d3b699ca3da3": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "9",
       "ballot_number": "443",
-      "ballot_name": "Mai Treial",
       "votes": 1704,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/7000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "dfa321db-1dc3-4b9c-b7ea-c9fe7e54dbd9"
     },
     "ee:candidacy:82e8dcdb-490e-4652-9a4a-362c66dc8a3f": {
       "election_id": "ee:election:parliament:2003",
@@ -52210,13 +52210,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "9",
       "ballot_number": "812",
-      "ballot_name": "Toomas Tein",
       "votes": 1867,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/7000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1f7f82c2-e97c-4d54-9904-ff78a506460a"
     },
     "ee:candidacy:b496ddd2-adc6-48ed-aee9-b687e23632fb": {
       "election_id": "ee:election:parliament:2003",
@@ -52432,13 +52432,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "197",
-      "ballot_name": "Sven Mikser",
       "votes": 1327,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37"
     },
     "ee:candidacy:70bd6550-984e-42a6-8eee-6981c76a893a": {
       "election_id": "ee:election:parliament:2003",
@@ -52705,25 +52705,25 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "575",
-      "ballot_name": "Tõnis Lukas",
       "votes": 2120,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3a3d69eb-1bfd-4f9c-9178-0e87812eba16"
     },
     "ee:candidacy:b3cfa1f6-1da3-468c-b422-e5ed35575c17": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "576",
-      "ballot_name": "Peeter Tulviste",
       "votes": 1572,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "817381c1-67e7-400f-8fa6-bf2ab8feb48a"
     },
     "ee:candidacy:b97fd21c-5cba-4770-a499-bbfb9190a223": {
       "election_id": "ee:election:parliament:2003",
@@ -52894,13 +52894,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "823",
-      "ballot_name": "Margus Hanson",
       "votes": 1082,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "f0769676-2083-422c-9d20-6f08d60c6a7e"
     },
     "ee:candidacy:e4ee2e3b-eb2f-4672-b924-9621017d9f61": {
       "election_id": "ee:election:parliament:2003",
@@ -52978,13 +52978,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "947",
-      "ballot_name": "Teet Jagomägi",
       "votes": 3753,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b642ac0d-5509-4771-b96c-350d0ba73ca2"
     },
     "ee:candidacy:30779c02-8c81-4b4c-a02e-bfbbf55f9dae": {
       "election_id": "ee:election:parliament:2003",
@@ -53002,13 +53002,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "949",
-      "ballot_name": "Ene Ergma",
       "votes": 979,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "12ba7881-213b-46f1-966b-c3e09366f1c4"
     },
     "ee:candidacy:2dd829ca-2a5e-43df-8389-06219d54a5da": {
       "election_id": "ee:election:parliament:2003",
@@ -53143,13 +53143,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "207",
-      "ballot_name": "Heimar Lenk",
       "votes": 2487,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b70a9d21-fd2a-4509-823b-44b1c4913bfc"
     },
     "ee:candidacy:e60ba59c-3392-4405-b610-854109fa3eb6": {
       "election_id": "ee:election:parliament:2003",
@@ -53236,13 +53236,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "334",
-      "ballot_name": "Ivari Padar",
       "votes": 5253,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195"
     },
     "ee:candidacy:a17ab469-5e8b-4289-8e62-1e7c7ef3253e": {
       "election_id": "ee:election:parliament:2003",
@@ -53338,13 +53338,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "459",
-      "ballot_name": "Rein Randver",
       "votes": 2568,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "53660417-35e5-4c74-8c25-c1c8fec1f177"
     },
     "ee:candidacy:4ee57e22-75d7-4312-a05a-9a6d5652c11a": {
       "election_id": "ee:election:parliament:2003",
@@ -53917,25 +53917,25 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "223",
-      "ballot_name": "Mark Soosaar",
       "votes": 1525,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3e59e1c9-9748-4d59-b564-dbfe7920d8f3"
     },
     "ee:candidacy:fd24b88e-3b80-4838-8481-dceeef6a661d": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "224",
-      "ballot_name": "Toomas Alatalu",
       "votes": 1384,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3ce7a4ed-3dad-4a63-8012-bdcb7da8a9d8"
     },
     "ee:candidacy:3d1e785e-a095-4254-9b1a-ec2af846c72f": {
       "election_id": "ee:election:parliament:2003",
@@ -54103,13 +54103,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "470",
-      "ballot_name": "Jaanus Männik",
       "votes": 2115,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "9f11c916-ab91-4757-9f85-72028e6857f8"
     },
     "ee:candidacy:c7bee12b-254e-4687-bca1-1b0b7badc874": {
       "election_id": "ee:election:parliament:2003",
@@ -54196,13 +54196,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "596",
-      "ballot_name": "Trivimi Velliste",
       "votes": 1424,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a2f8b730-e78d-403d-9300-ea5c17d7c799"
     },
     "ee:candidacy:fc56e674-3bea-44b1-bc11-d008faf6a708": {
       "election_id": "ee:election:parliament:2003",
@@ -54388,13 +54388,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "843",
-      "ballot_name": "Väino Linde",
       "votes": 1309,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b99f9b2e-3012-42d3-bd17-129bbc963afb"
     },
     "ee:candidacy:08fb86c3-800f-4500-82c1-3e3af4fe27ae": {
       "election_id": "ee:election:parliament:2003",
@@ -54481,25 +54481,25 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "968",
-      "ballot_name": "Külvar Mand",
       "votes": 5873,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "e9897fa4-3056-4bdd-96c0-504902ebb4a2"
     },
     "ee:candidacy:820dec8d-5eba-4772-a0d4-4be7c8b20502": {
       "election_id": "ee:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "971",
-      "ballot_name": "Ela Tomson",
       "votes": 1652,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/10000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "78d6cd77-9fd4-4132-b67d-ba39e852518e"
     },
     "ee:candidacy:f376b423-069d-4c0a-b77d-68af1795c0fc": {
       "election_id": "ee:election:parliament:2003",
@@ -54760,13 +54760,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "210",
-      "ballot_name": "Vladimir Velman",
       "votes": 3342,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6c475085-13f9-486e-9f1e-fb0adc74d666"
     },
     "ee:candidacy:deec934e-5bd0-4216-9b0e-1e6791cd0e2b": {
       "election_id": "ee:election:parliament:2007",
@@ -55258,13 +55258,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "821",
-      "ballot_name": "Eiki Nestor",
       "votes": 2615,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a0b4a1ec-3bca-46ff-b7d6-532903721abd"
     },
     "ee:candidacy:34c80745-1deb-4601-a918-8e14b3ade627": {
       "election_id": "ee:election:parliament:2007",
@@ -55369,13 +55369,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "948",
-      "ballot_name": "Maret Merisaar",
       "votes": 443,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
       "party_id": "ee:reg:80223139",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "9086adca-9c9f-4c95-830c-1aa6500c7adb"
     },
     "ee:candidacy:62f00547-4528-4720-b29f-4e952a380d8c": {
       "election_id": "ee:election:parliament:2007",
@@ -55591,13 +55591,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "230",
-      "ballot_name": "Olga Sõtnik",
       "votes": 2198,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "d851d1f2-e1c7-4ffd-a20d-48851c306383"
     },
     "ee:candidacy:9f4752a8-63bb-407b-a175-8b1356927433": {
       "election_id": "ee:election:parliament:2007",
@@ -55615,25 +55615,25 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "220",
-      "ballot_name": "Nelli Privalova",
       "votes": 934,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "df0c7b3a-7c13-4f42-9f15-485b1fa41b6d"
     },
     "ee:candidacy:9a5058f8-adb9-4d10-bb1a-74723811127b": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "225",
-      "ballot_name": "Evelyn Sepp",
       "votes": 565,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "2e014d4f-6c01-4c82-bd0b-2e48bf691f68"
     },
     "ee:candidacy:d24a0828-3519-4f4a-ba34-5de9a7b224c1": {
       "election_id": "ee:election:parliament:2007",
@@ -55867,13 +55867,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "495",
-      "ballot_name": "Toomas Tõniste",
       "votes": 909,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a62959a5-515c-4477-8873-530e9fa30b24"
     },
     "ee:candidacy:7f588ba2-e59f-4fee-84f0-743abb63ed56": {
       "election_id": "ee:election:parliament:2007",
@@ -56248,13 +56248,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "2",
       "ballot_number": "831",
-      "ballot_name": "Katrin Saks",
       "votes": 2026,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1020000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1b6f570f-3ed3-43b1-9a3e-201cb884950e"
     },
     "ee:candidacy:1b8345c4-f9f1-4049-bd0f-65fc6374051e": {
       "election_id": "ee:election:parliament:2007",
@@ -56575,13 +56575,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "232",
-      "ballot_name": "Jüri Ratas",
       "votes": 6109,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "9b281e22-9e0c-441f-9cde-15467d2cc0b7"
     },
     "ee:candidacy:55cc8eef-064e-4530-bed0-a3ec2ac74a8e": {
       "election_id": "ee:election:parliament:2007",
@@ -56617,13 +56617,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "234",
-      "ballot_name": "Helle Kalda",
       "votes": 838,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "0220e6fd-57ed-45b8-a218-cf07b4f38ef1"
     },
     "ee:candidacy:8783b5ca-e35a-415c-a7b3-0fe1466c96c9": {
       "election_id": "ee:election:parliament:2007",
@@ -56674,13 +56674,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "3",
       "ballot_number": "357",
-      "ballot_name": "Urmas Paet",
       "votes": 8685,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1030000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222"
     },
     "ee:candidacy:c7396bc3-deff-4f8c-93f1-ec7abcdc9811": {
       "election_id": "ee:election:parliament:2007",
@@ -57589,13 +57589,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "4",
       "ballot_number": "371",
-      "ballot_name": "Jaak Salumets",
       "votes": 597,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/2000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "4a0038ac-50db-49fd-ab20-34f88d4eb81e"
     },
     "ee:candidacy:d395c4a0-1f9f-466a-9e05-2c08e9c78ca1": {
       "election_id": "ee:election:parliament:2007",
@@ -58408,13 +58408,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "257",
-      "ballot_name": "Ain Seppik",
       "votes": 3989,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1ac6f91d-181d-4864-97b9-7bcd2ee2673e"
     },
     "ee:candidacy:5e505c3c-e957-4f71-a14c-c5226968584c": {
       "election_id": "ee:election:parliament:2007",
@@ -58492,13 +58492,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "382",
-      "ballot_name": "Jaanus Tamkivi",
       "votes": 3615,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0832d7d-4225-4f0d-8e13-c29b489122b5"
     },
     "ee:candidacy:7e2a6707-1a73-42bb-804a-12bdd4f6abe1": {
       "election_id": "ee:election:parliament:2007",
@@ -58600,13 +58600,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "531",
-      "ballot_name": "Tarmo Kõuts",
       "votes": 2847,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "8abc5db5-0a7b-456f-8364-c9a0a5e68300"
     },
     "ee:candidacy:483f95ba-831a-4669-a842-80578ec32b64": {
       "election_id": "ee:election:parliament:2007",
@@ -58876,13 +58876,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "5",
       "ballot_number": "995",
-      "ballot_name": "Aleksei Lotman",
       "votes": 1316,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/3000000.html",
       "party_id": "ee:reg:80223139",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "655c4363-2dba-4cbb-ae74-45983e130861"
     },
     "ee:candidacy:b2040425-7368-4a20-9d78-d37957e6eda0": {
       "election_id": "ee:election:parliament:2007",
@@ -59014,13 +59014,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "6",
       "ballot_number": "266",
-      "ballot_name": "Toomas Varek",
       "votes": 2890,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/4000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "53137dd0-bb9c-408e-9e74-3b2161d85889"
     },
     "ee:candidacy:b45b8e4a-67d5-4db2-9290-6eebae2ad7e2": {
       "election_id": "ee:election:parliament:2007",
@@ -59182,13 +59182,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "6",
       "ballot_number": "540",
-      "ballot_name": "Marko Pomerants",
       "votes": 3156,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/4000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6b37bb68-a4c8-46b4-a3d9-36a8e484d0ce"
     },
     "ee:candidacy:e5a383df-7978-4857-8feb-6ac77a76fdab": {
       "election_id": "ee:election:parliament:2007",
@@ -59548,49 +59548,49 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "283",
-      "ballot_name": "Mihhail Stalnuhhin",
       "votes": 5474,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "88d5374b-fee1-4fbe-9b44-9b7a69108dda"
     },
     "ee:candidacy:6b962381-594c-4f49-a15e-f6557bb24895": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "276",
-      "ballot_name": "Valeri Korb",
       "votes": 4039,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "7879acd5-b43f-4e43-ab0d-2b3b7092c048"
     },
     "ee:candidacy:a0e44d1a-5261-4a36-b842-6129556870b2": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "275",
-      "ballot_name": "Eldar Efendijev",
       "votes": 3751,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "17c8068f-d7b0-44f8-befb-f2068e133a13"
     },
     "ee:candidacy:25f4338e-5a6b-473f-b127-a92f405631d5": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "277",
-      "ballot_name": "Tiit Kuusmik",
       "votes": 1631,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "82f800cc-55eb-4c5f-bbaf-1acd080032b0"
     },
     "ee:candidacy:207962a4-90a6-46a0-8b40-754e06b1dba4": {
       "election_id": "ee:election:parliament:2007",
@@ -59662,13 +59662,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "7",
       "ballot_number": "400",
-      "ballot_name": "Rein Aidma",
       "votes": 1303,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/5000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a3a76d58-307d-4ca8-8f38-367f03e7eff4"
     },
     "ee:candidacy:8cfae330-0439-4e4c-b86e-c3f10853ad94": {
       "election_id": "ee:election:parliament:2007",
@@ -60373,13 +60373,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "286",
-      "ballot_name": "Jaan Kundla",
       "votes": 496,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "923a77a1-c9c7-4d24-bb35-6e9baec00fa7"
     },
     "ee:candidacy:7dfc514e-25fa-4d04-83fc-886404f20473": {
       "election_id": "ee:election:parliament:2007",
@@ -60433,13 +60433,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "411",
-      "ballot_name": "Tõnis Kõiv",
       "votes": 1926,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "bb7053f6-6834-46d8-8144-32949c3b64bb"
     },
     "ee:candidacy:54466d85-99d3-4d2d-9eac-52e9ba57807d": {
       "election_id": "ee:election:parliament:2007",
@@ -60538,25 +60538,25 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "558",
-      "ballot_name": "Helir-Valdor Seeder",
       "votes": 4089,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0bbb9e9-bace-4545-affe-c25eea5c640e"
     },
     "ee:candidacy:53697994-714b-43d8-b48e-efbec8381c74": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "560",
-      "ballot_name": "Kaia Iva",
       "votes": 886,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "afedde44-0269-4dab-9940-d73145841a7a"
     },
     "ee:candidacy:0b9de197-1b70-4280-b2de-c823931a9b97": {
       "election_id": "ee:election:parliament:2007",
@@ -60772,13 +60772,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "8",
       "ballot_number": "896",
-      "ballot_name": "Sven Mikser",
       "votes": 4280,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/6000000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37"
     },
     "ee:candidacy:19fb5970-4837-447f-af9b-75b02a3ca9a0": {
       "election_id": "ee:election:parliament:2007",
@@ -61093,13 +61093,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "9",
       "ballot_number": "419",
-      "ballot_name": "Igor Gräzin",
       "votes": 3001,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/7000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "bda808b7-71ed-400e-94d9-f8535b1f7fb3"
     },
     "ee:candidacy:3b92f18d-f8bc-485b-8598-b25fd1a79ff5": {
       "election_id": "ee:election:parliament:2007",
@@ -61195,13 +61195,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "9",
       "ballot_number": "568",
-      "ballot_name": "Ene Ergma",
       "votes": 3979,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/7000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "12ba7881-213b-46f1-966b-c3e09366f1c4"
     },
     "ee:candidacy:8c689039-1e83-449e-98a4-c423411f4bb9": {
       "election_id": "ee:election:parliament:2007",
@@ -61363,13 +61363,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "9",
       "ballot_number": "785",
-      "ballot_name": "Mai Treial",
       "votes": 922,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/7000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "dfa321db-1dc3-4b9c-b7ea-c9fe7e54dbd9"
     },
     "ee:candidacy:d81368f0-7df1-47b6-a7d7-e86bb61af523": {
       "election_id": "ee:election:parliament:2007",
@@ -61663,13 +61663,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "303",
-      "ballot_name": "Aadu Must",
       "votes": 2088,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cf9ef9c0-ca7a-4d62-a5b0-ef6c8bcdc621"
     },
     "ee:candidacy:f410bc6c-bb4c-4e74-a10d-7939a2d49754": {
       "election_id": "ee:election:parliament:2007",
@@ -61768,25 +61768,25 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "429",
-      "ballot_name": "Hannes Astok",
       "votes": 1465,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "781826ca-bfd3-4c56-a184-a2ef870c5f53"
     },
     "ee:candidacy:f6e0d59a-88a5-4d84-b1ea-f24e8129b3a7": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "430",
-      "ballot_name": "Silver Meikar",
       "votes": 902,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "4ee1cb17-f466-4469-8a75-ec8546979539"
     },
     "ee:candidacy:ad90c373-ef32-4628-9104-c233e0264db8": {
       "election_id": "ee:election:parliament:2007",
@@ -61864,25 +61864,25 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "577",
-      "ballot_name": "Tõnis Lukas",
       "votes": 3979,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3a3d69eb-1bfd-4f9c-9178-0e87812eba16"
     },
     "ee:candidacy:9a34a90e-66b4-4f01-8d33-b43ee5a2c1ac": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "578",
-      "ballot_name": "Peeter Tulviste",
       "votes": 2424,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "817381c1-67e7-400f-8fa6-bf2ab8feb48a"
     },
     "ee:candidacy:5c44d59e-ebfa-4c25-9c2c-deba65ba5edb": {
       "election_id": "ee:election:parliament:2007",
@@ -61987,13 +61987,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "790",
-      "ballot_name": "Karel Rüütli",
       "votes": 558,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "b86c72ca-e0ba-4f0c-ad73-6b46dbf9c85b"
     },
     "ee:candidacy:60d49970-181d-47a4-9406-145a343d9485": {
       "election_id": "ee:election:parliament:2007",
@@ -62365,25 +62365,25 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "313",
-      "ballot_name": "Heimar Lenk",
       "votes": 3711,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b70a9d21-fd2a-4509-823b-44b1c4913bfc"
     },
     "ee:candidacy:50f6f254-585c-4561-96af-e08e468b4e34": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "314",
-      "ballot_name": "Inara Luigas",
       "votes": 1910,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "fb1c5bb5-61e6-4d5c-a18c-185bf6eb451c"
     },
     "ee:candidacy:a23e16e4-2629-4240-ac4e-9bb6132c19d7": {
       "election_id": "ee:election:parliament:2007",
@@ -62398,13 +62398,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "315",
-      "ballot_name": "Toivo Tootsen",
       "votes": 761,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1d996171-cb37-4915-9384-c4c0cf524a68"
     },
     "ee:candidacy:a894d5af-807a-4795-900e-8e53967acbd7": {
       "election_id": "ee:election:parliament:2007",
@@ -62473,37 +62473,37 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "440",
-      "ballot_name": "Urmas Klaas",
       "votes": 3258,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "5821edb6-d069-46ce-ac7d-21d65f848653"
     },
     "ee:candidacy:19850a6f-def4-404c-b648-b1172aa6bde4": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "438",
-      "ballot_name": "Margus Lepik",
       "votes": 2176,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "2b906102-8285-48d4-b9bc-abf967c9d7cf"
     },
     "ee:candidacy:abbbe8da-362c-4de0-971f-2f3b297a1bdf": {
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "439",
-      "ballot_name": "Ivi Eenmaa",
       "votes": 2150,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "5eac5f76-3ed8-4ca0-911e-27473686ac12"
     },
     "ee:candidacy:ba996c50-10bb-4e6e-9ce6-d52a7e2a7324": {
       "election_id": "ee:election:parliament:2007",
@@ -62599,13 +62599,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "587",
-      "ballot_name": "Erki Nool",
       "votes": 3178,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "35b17c0a-a2d7-4c37-8716-e734658eb05c"
     },
     "ee:candidacy:f96355b6-004e-4c3c-9906-8db391816d75": {
       "election_id": "ee:election:parliament:2007",
@@ -62728,13 +62728,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "802",
-      "ballot_name": "Ester Tuiksoo",
       "votes": 1722,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "70123537-c1e8-4576-bb81-513da350eb24"
     },
     "ee:candidacy:38f710e7-ed32-4391-b7c7-7843654a3824": {
       "election_id": "ee:election:parliament:2007",
@@ -62830,13 +62830,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "925",
-      "ballot_name": "Ivari Padar",
       "votes": 5522,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/9000000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195"
     },
     "ee:candidacy:52387788-d544-4d2d-aabe-fd6dc432afc7": {
       "election_id": "ee:election:parliament:2007",
@@ -63133,13 +63133,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "325",
-      "ballot_name": "Kadri Must",
       "votes": 2008,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/10000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b5d82ad4-72f3-430b-91b0-b5cdb2deeec7"
     },
     "ee:candidacy:1830e06b-61c6-4d50-9871-ec36ad1bcff5": {
       "election_id": "ee:election:parliament:2007",
@@ -63229,13 +63229,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "450",
-      "ballot_name": "Väino Linde",
       "votes": 2855,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/10000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b99f9b2e-3012-42d3-bd17-129bbc963afb"
     },
     "ee:candidacy:83e88b0f-3f0d-4d17-b650-e0865503082e": {
       "election_id": "ee:election:parliament:2007",
@@ -63331,13 +63331,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "598",
-      "ballot_name": "Trivimi Velliste",
       "votes": 2982,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/10000000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a2f8b730-e78d-403d-9300-ea5c17d7c799"
     },
     "ee:candidacy:63c942bc-eb2b-47f6-9adb-88f330f5e3dd": {
       "election_id": "ee:election:parliament:2007",
@@ -63541,13 +63541,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "937",
-      "ballot_name": "Mark Soosaar",
       "votes": 1374,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/10000000.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3e59e1c9-9748-4d59-b564-dbfe7920d8f3"
     },
     "ee:candidacy:a69d7789-e5cd-4fc8-80a1-f762ccddb4c3": {
       "election_id": "ee:election:parliament:2007",
@@ -63634,13 +63634,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "1061",
-      "ballot_name": "Mart Jüssi",
       "votes": 1265,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/10000000.html",
       "party_id": "ee:reg:80223139",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "6fae4fd8-6e0a-4371-aff0-f876bc4b1a35"
     },
     "ee:candidacy:5ed3e8fd-7de1-4322-ba3b-ffff43bd361a": {
       "election_id": "ee:election:parliament:2007",

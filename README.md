@@ -4,13 +4,13 @@
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
-| Riigikogu results, 1992–2023 | 9,434 | 1,515 |
+| Riigikogu results, 1992–2023 | 9,434 | 1,618 |
 | Municipal candidate lists, 2013, 2021 and 2025 | 24,064 | 24,064 |
 | European Parliament candidate list, 2024 | 7 | 7 |
 | European Parliament winning results, 2024 | 7 | 7 |
-| Total | 33,512 | 25,593 |
+| Total | 33,512 | 25,696 |
 
-The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,919 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,816 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
 ## Initial Riigikogu mandates
 
@@ -21,13 +21,13 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 | [1992](https://www.vvk.ee/varasemad/r92/vtl_viis.stm) | 17 | 24 | 60 | 26 | 75 |
 | [1995](https://www.vvk.ee/varasemad/r95/vtl_viis.stm) | 15 | 34 | 52 | 33 | 68 |
 | [1999](https://www.vvk.ee/varasemad/r99/vtl_viis.stm) | 11 | 44 | 46 | 34 | 67 |
-| [2003](https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html) | 14 | 60 | 27 | 34 | 67 |
-| [2007](https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html) | 10 | 65 | 26 | 41 | 60 |
+| [2003](https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html) | 14 | 60 | 27 | 86 | 15 |
+| [2007](https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html) | 10 | 65 | 26 | 92 | 9 |
 | [2011](https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html) | 14 | 68 | 19 | 96 | 5 |
 | [2015](https://rk2015.vvk.ee/acquired-mandates.html) | 13 | 66 | 22 | 92 | 9 |
 | [2019](https://rk2019.valimised.ee/et/election-result/acquired-mandates.html) | 13 | 68 | 20 | 99 | 2 |
 | [2023](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) | 9 | 66 | 26 | 101 | 0 |
-| Total | 116 | 495 | 298 | 556 | 353 |
+| Total | 116 | 495 | 298 | 659 | 250 |
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
