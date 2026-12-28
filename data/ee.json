@@ -63931,13 +63931,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "348",
-      "ballot_name": "Eiki Nestor",
       "votes": 4003,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a0b4a1ec-3bca-46ff-b7d6-532903721abd"
     },
     "ee:candidacy:90a0c899-8daf-4475-8267-ca6b7855e4a4": {
       "election_id": "ee:election:parliament:2011",
@@ -64153,13 +64153,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "601",
-      "ballot_name": "Yana Toom",
       "votes": 4510,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1fa17860-c088-4fc7-8339-9c2f7f57eb52"
     },
     "ee:candidacy:9a6fa174-0f40-4894-adc4-5da4c04be09e": {
       "election_id": "ee:election:parliament:2011",
@@ -64879,25 +64879,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "610",
-      "ballot_name": "Olga Sõtnik",
       "votes": 1317,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5377.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "d851d1f2-e1c7-4ffd-a20d-48851c306383"
     },
     "ee:candidacy:36ed8d8f-2a22-4a64-9739-4b996f9a9b7d": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "619",
-      "ballot_name": "Mihhail Kõlvart",
       "votes": 1039,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5377.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "82b85173-ca1b-4206-b24a-c0117c4ec25a"
     },
     "ee:candidacy:4b1c3942-0a31-4540-a7b4-1d2f871b9e87": {
       "election_id": "ee:election:parliament:2011",
@@ -65257,13 +65257,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "248",
-      "ballot_name": "Siim Valmar Kiisler",
       "votes": 1388,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "0e483c69-5437-4827-b2b7-859ec7f7f8a8"
     },
     "ee:candidacy:5d6835f8-c5e5-495c-8ac0-c40627553ab6": {
       "election_id": "ee:election:parliament:2011",
@@ -65425,13 +65425,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "497",
-      "ballot_name": "Urmas Paet",
       "votes": 10779,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222"
     },
     "ee:candidacy:d9fef6d7-d998-43a4-a4ae-0abd37af3707": {
       "election_id": "ee:election:parliament:2011",
@@ -65521,25 +65521,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "622",
-      "ballot_name": "Jüri Ratas",
       "votes": 7620,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "9b281e22-9e0c-441f-9cde-15467d2cc0b7"
     },
     "ee:candidacy:a851648f-45be-4dbc-9569-124d3b3d8c91": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "3",
       "ballot_number": "624",
-      "ballot_name": "Rainer Vakra",
       "votes": 1259,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5378.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a28bfa51-db30-431c-b6a2-a9b111246b24"
     },
     "ee:candidacy:014501b4-2e54-46fc-b4c6-fde5fff1673a": {
       "election_id": "ee:election:parliament:2011",
@@ -65893,13 +65893,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "259",
-      "ballot_name": "Reet Roos",
       "votes": 848,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "58c99673-4d14-45e3-b065-6471a325eeb8"
     },
     "ee:candidacy:4d964fb1-66f1-4a5a-a278-9a0586200aed": {
       "election_id": "ee:election:parliament:2011",
@@ -66034,13 +66034,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "383",
-      "ballot_name": "Karel Rüütli",
       "votes": 1470,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b86c72ca-e0ba-4f0c-ad73-6b46dbf9c85b"
     },
     "ee:candidacy:ad88b7a1-c822-4608-bb52-b6f72e9468eb": {
       "election_id": "ee:election:parliament:2011",
@@ -66220,13 +66220,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "514",
-      "ballot_name": "Aare Heinvee",
       "votes": 1017,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "94e4633a-28ef-4592-8bfb-97f9402bf25e"
     },
     "ee:candidacy:f8d16d9f-5a53-402f-a451-b8c841ad1272": {
       "election_id": "ee:election:parliament:2011",
@@ -66268,13 +66268,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "512",
-      "ballot_name": "Kalev Lillo",
       "votes": 474,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "c87bb4d9-f296-4c77-bde3-be1ccef242e7"
     },
     "ee:candidacy:4f474d8e-d816-46b8-a546-48938890392b": {
       "election_id": "ee:election:parliament:2011",
@@ -66346,25 +66346,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "633",
-      "ballot_name": "Aivar Riisalu",
       "votes": 2189,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "097ef103-db4b-4f84-acf1-9b7e1d2fc064"
     },
     "ee:candidacy:b0c993bf-d664-42ac-8ddb-2c7acf42f061": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "4",
       "ballot_number": "634",
-      "ballot_name": "Vladimir Velman",
       "votes": 2016,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5379.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "6c475085-13f9-486e-9f1e-fb0adc74d666"
     },
     "ee:candidacy:8d60b239-aaf4-4d97-94b7-fec9bb4b89ca": {
       "election_id": "ee:election:parliament:2011",
@@ -66730,13 +66730,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "5",
       "ballot_number": "273",
-      "ballot_name": "Tõnis Palts",
       "votes": 2243,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5380.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "f40b20d8-1ca2-45a6-8c4c-5b44ba79b132"
     },
     "ee:candidacy:36b72f2c-b8a2-47ed-be2e-4e9fa7d31eeb": {
       "election_id": "ee:election:parliament:2011",
@@ -66805,13 +66805,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "5",
       "ballot_number": "401",
-      "ballot_name": "Neeme Suur",
       "votes": 1970,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5380.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "78fba81d-1850-4e3a-9abd-5fd05b91f2e7"
     },
     "ee:candidacy:b4fa9d9a-179c-4258-8651-d23ee3ea3cac": {
       "election_id": "ee:election:parliament:2011",
@@ -66838,13 +66838,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "5",
       "ballot_number": "398",
-      "ballot_name": "Kajar Lember",
       "votes": 1363,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5380.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "33a056a7-d7d6-4c4d-869e-71d20435e271"
     },
     "ee:candidacy:14a86dc1-b9d3-45dd-ab2a-8062dcf4ad2e": {
       "election_id": "ee:election:parliament:2011",
@@ -66886,25 +66886,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "5",
       "ballot_number": "523",
-      "ballot_name": "Jaanus Tamkivi",
       "votes": 3171,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5380.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0832d7d-4225-4f0d-8e13-c29b489122b5"
     },
     "ee:candidacy:29e0577b-a988-4cf8-8c67-f1b94c59d8b6": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "5",
       "ballot_number": "524",
-      "ballot_name": "Urve Tiidus",
       "votes": 3123,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5380.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6730b674-9735-4b72-9757-17e2ace473b1"
     },
     "ee:candidacy:27224a28-2bf6-4e0d-8edd-12a5203ee6b6": {
       "election_id": "ee:election:parliament:2011",
@@ -67240,13 +67240,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "6",
       "ballot_number": "281",
-      "ballot_name": "Marko Pomerants",
       "votes": 3455,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5381.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6b37bb68-a4c8-46b4-a3d9-36a8e484d0ce"
     },
     "ee:candidacy:c36a0645-9b38-4670-bf29-24b51b69173b": {
       "election_id": "ee:election:parliament:2011",
@@ -67318,13 +67318,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "6",
       "ballot_number": "407",
-      "ballot_name": "Rannar Vassiljev",
       "votes": 1960,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5381.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "30ccbc61-aafc-460d-b8e4-5ce68f0b7ae8"
     },
     "ee:candidacy:3dbc58f3-5824-43b5-b0f1-74103b3ad563": {
       "election_id": "ee:election:parliament:2011",
@@ -67441,13 +67441,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "6",
       "ballot_number": "656",
-      "ballot_name": "Peeter Võsa",
       "votes": 1936,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5381.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0414eeca-9eaf-4c19-80c4-de58b62aa40b"
     },
     "ee:candidacy:54d15299-74f4-4380-aea6-7a71582cb42d": {
       "election_id": "ee:election:parliament:2011",
@@ -67687,13 +67687,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "288",
-      "ballot_name": "Erki Nool",
       "votes": 1397,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "35b17c0a-a2d7-4c37-8716-e734658eb05c"
     },
     "ee:candidacy:3860f36d-0a3c-4041-83c0-07c6ff1f4770": {
       "election_id": "ee:election:parliament:2011",
@@ -67792,13 +67792,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "413",
-      "ballot_name": "Jaak Allik",
       "votes": 1518,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "875b052a-fea5-40d7-bddf-99477048a64e"
     },
     "ee:candidacy:003fa473-4b1e-4fda-9681-89ee83668dc0": {
       "election_id": "ee:election:parliament:2011",
@@ -67969,25 +67969,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "664",
-      "ballot_name": "Mihhail Stalnuhhin",
       "votes": 8584,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "88d5374b-fee1-4fbe-9b44-9b7a69108dda"
     },
     "ee:candidacy:0fe37dd2-74f4-4d52-99cc-d482125f0519": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "665",
-      "ballot_name": "Valeri Korb",
       "votes": 3596,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "7879acd5-b43f-4e43-ab0d-2b3b7092c048"
     },
     "ee:candidacy:b38e7dd6-d400-4ae5-a5f4-75b740046fa7": {
       "election_id": "ee:election:parliament:2011",
@@ -68005,13 +68005,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "666",
-      "ballot_name": "Eldar Efendijev",
       "votes": 1650,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "17c8068f-d7b0-44f8-befb-f2068e133a13"
     },
     "ee:candidacy:22e56733-f338-44c2-a072-550f0577ceea": {
       "election_id": "ee:election:parliament:2011",
@@ -68305,25 +68305,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "298",
-      "ballot_name": "Helir-Valdor Seeder",
       "votes": 4479,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0bbb9e9-bace-4545-affe-c25eea5c640e"
     },
     "ee:candidacy:cd5a40e8-d470-473a-bf6b-d478b02bbd38": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "299",
-      "ballot_name": "Kaia Iva",
       "votes": 1064,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "afedde44-0269-4dab-9940-d73145841a7a"
     },
     "ee:candidacy:dad41d68-d2da-45d6-bf6a-3632ee691673": {
       "election_id": "ee:election:parliament:2011",
@@ -68401,13 +68401,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "423",
-      "ballot_name": "Sven Mikser",
       "votes": 7431,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37"
     },
     "ee:candidacy:20245d65-5fa0-4c5f-bfcb-bb713eae4e8d": {
       "election_id": "ee:election:parliament:2011",
@@ -68509,25 +68509,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "551",
-      "ballot_name": "Kalle Jents",
       "votes": 1346,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "785e7cc9-d0ec-4c11-9316-059f12174f5a"
     },
     "ee:candidacy:ccac5e26-e50f-4790-953d-ef7b27bf2a4a": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "550",
-      "ballot_name": "Tõnis Kõiv",
       "votes": 961,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "bb7053f6-6834-46d8-8144-32949c3b64bb"
     },
     "ee:candidacy:a11a8d34-d81c-44db-899e-1ac141d3f825": {
       "election_id": "ee:election:parliament:2011",
@@ -68629,13 +68629,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "8",
       "ballot_number": "675",
-      "ballot_name": "Priit Toobal",
       "votes": 796,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5383.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "e0427366-a8d1-4ca3-8ede-3e0ff786416f"
     },
     "ee:candidacy:f44a817a-7800-41c1-9395-90477e52330d": {
       "election_id": "ee:election:parliament:2011",
@@ -68884,13 +68884,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "9",
       "ballot_number": "308",
-      "ballot_name": "Ene Ergma",
       "votes": 3873,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5384.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "12ba7881-213b-46f1-966b-c3e09366f1c4"
     },
     "ee:candidacy:8a64e77f-8fe9-4961-8206-303af579187d": {
       "election_id": "ee:election:parliament:2011",
@@ -68971,13 +68971,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "9",
       "ballot_number": "433",
-      "ballot_name": "Jaan Õunapuu",
       "votes": 3103,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5384.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cab4e969-0bcf-47a1-a15d-c376f0fe2175"
     },
     "ee:candidacy:df5e4a5e-5eea-4333-8551-4d584ad9841f": {
       "election_id": "ee:election:parliament:2011",
@@ -69055,13 +69055,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "9",
       "ballot_number": "558",
-      "ballot_name": "Igor Gräzin",
       "votes": 6109,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5384.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "bda808b7-71ed-400e-94d9-f8535b1f7fb3"
     },
     "ee:candidacy:926a7a5f-3140-4fef-88c3-b4a91f4ebb5f": {
       "election_id": "ee:election:parliament:2011",
@@ -69442,13 +69442,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "10",
       "ballot_number": "317",
-      "ballot_name": "Tõnis Lukas",
       "votes": 4807,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5385.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "3a3d69eb-1bfd-4f9c-9178-0e87812eba16"
     },
     "ee:candidacy:6bdf92fc-a86b-427a-b62d-a8b32ecf0589": {
       "election_id": "ee:election:parliament:2011",
@@ -69631,13 +69631,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "10",
       "ballot_number": "568",
-      "ballot_name": "Urmas Kruuse",
       "votes": 6824,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5385.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "4ccd4204-f31b-4a05-b0a7-94f53b6db009"
     },
     "ee:candidacy:4b440e1a-4045-44da-8dbe-2ef5770080ac": {
       "election_id": "ee:election:parliament:2011",
@@ -69730,13 +69730,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "10",
       "ballot_number": "692",
-      "ballot_name": "Aadu Must",
       "votes": 1901,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5385.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cf9ef9c0-ca7a-4d62-a5b0-ef6c8bcdc621"
     },
     "ee:candidacy:9a2577f7-5ef6-46a4-9ecb-f61942372a4b": {
       "election_id": "ee:election:parliament:2011",
@@ -70126,13 +70126,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "452",
-      "ballot_name": "Ivari Padar",
       "votes": 3227,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195"
     },
     "ee:candidacy:6613ddff-45a4-4bbd-b35d-c75610e355ab": {
       "election_id": "ee:election:parliament:2011",
@@ -70243,13 +70243,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "578",
-      "ballot_name": "Urmas Klaas",
       "votes": 2990,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "5821edb6-d069-46ce-ac7d-21d65f848653"
     },
     "ee:candidacy:1a0743d4-b451-4e01-86db-b978ac548b6c": {
       "election_id": "ee:election:parliament:2011",
@@ -70339,25 +70339,25 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "702",
-      "ballot_name": "Heimar Lenk",
       "votes": 2807,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b70a9d21-fd2a-4509-823b-44b1c4913bfc"
     },
     "ee:candidacy:58249003-931f-48ae-8fbe-a74cdc7ad36e": {
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "703",
-      "ballot_name": "Inara Luigas",
       "votes": 1482,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "fb1c5bb5-61e6-4d5c-a18c-185bf6eb451c"
     },
     "ee:candidacy:0982fd3a-6ab6-4d8b-9605-87d22868c6a4": {
       "election_id": "ee:election:parliament:2011",
@@ -70372,13 +70372,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "11",
       "ballot_number": "705",
-      "ballot_name": "Ester Tuiksoo",
       "votes": 971,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5386.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "70123537-c1e8-4576-bb81-513da350eb24"
     },
     "ee:candidacy:af903561-874f-4cfc-9249-10f14158d63a": {
       "election_id": "ee:election:parliament:2011",
@@ -70666,13 +70666,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "12",
       "ballot_number": "338",
-      "ballot_name": "Toomas Tõniste",
       "votes": 1864,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5387.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a62959a5-515c-4477-8873-530e9fa30b24"
     },
     "ee:candidacy:68ac7fd5-2082-4613-8486-e7987ceea87f": {
       "election_id": "ee:election:parliament:2011",
@@ -70750,13 +70750,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "12",
       "ballot_number": "464",
-      "ballot_name": "Marianne Mikko",
       "votes": 2093,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5387.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "ce6bcbdb-e4af-45f8-815a-cce86228eba5"
     },
     "ee:candidacy:b2ab546f-16f5-4a81-aee9-7f3bd3d6f4f1": {
       "election_id": "ee:election:parliament:2011",
@@ -70855,13 +70855,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "12",
       "ballot_number": "589",
-      "ballot_name": "Väino Linde",
       "votes": 2632,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5387.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b99f9b2e-3012-42d3-bd17-129bbc963afb"
     },
     "ee:candidacy:a032a86d-37ae-409d-a900-b41b656ca522": {
       "election_id": "ee:election:parliament:2011",
