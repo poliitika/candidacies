@@ -166,6 +166,14 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot(winner), self.data)
             group[field] = 1
 
+    def test_initial_winner_without_mandate_types(self):
+        self.election.update(candidates=2, seats=1)
+        self.election['results']['parties'][PARTY]['seats'] = 1
+        winner = candidate(party_id=PARTY, elected=True, elected_source=SOURCE)
+        validate(snapshot(winner, candidate(independent=True)), self.data)
+        with self.assertRaisesRegex(ValueError, 'mandate type'):
+            validate(snapshot(dict(winner, mandate_type='district')), self.data)
+
     def test_list_only_ballots(self):
         self.election['list_vote_target'] = 'list'
         validate(snapshot(candidate(party_id=PARTY), candidate(independent=True, votes=1)), self.data)

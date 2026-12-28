@@ -1,13 +1,14 @@
 # Election candidacies
 
-[Estonia](data/ee.json) has **33,505 candidacies** in 13 direct public elections. Each record cites the Estonian State Electoral Office. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+[Estonia](data/ee.json) has **33,512 candidacies** in 13 direct public elections. Each record cites the Estonian State Electoral Office. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
 | Riigikogu results, 1992–2023 | 9,434 | 1,430 |
 | Municipal candidate lists, 2013, 2021 and 2025 | 24,064 | 24,064 |
 | European Parliament candidate list, 2024 | 7 | 7 |
-| Total | 33,505 | 25,501 |
+| European Parliament winning results, 2024 | 7 | 7 |
+| Total | 33,512 | 25,508 |
 
 The four candidate lists have partial coverage. Their entries establish candidacy only. The 8,004 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
@@ -31,6 +32,12 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
 We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/8ead1fb749c07c2cbf0ca61f4771b1d58a9b0098). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+
+## European Parliament 2024
+
+We checked all 78 candidates against Estonia's [final results](https://opendata.valimised.ee/api/EP_2024/RESULTS.xml) and [candidate report](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml). Registration numbers, ballot names and groups matched. The individual votes sum to 367,975. The seven initial winners reconcile with the seat counts by list in the nationwide constituency. This election has no Riigikogu mandate types.
+
+The snapshot includes all seven winning results and seven different entries supported by the candidate list alone. The 64 other appearances remain outside the snapshot. See the [identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#european-parliament-2024).
 
 ## Reading the snapshot
 

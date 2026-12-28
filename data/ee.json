@@ -109,7 +109,8 @@
     "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
     "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
     "https://rk2015.vvk.ee/acquired-mandates.html",
-    "https://rk2019.valimised.ee/et/election-result/acquired-mandates.html"
+    "https://rk2019.valimised.ee/et/election-result/acquired-mandates.html",
+    "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
   ],
   "retrieved_on": "2026-12-28",
   "candidacies": {
@@ -233905,6 +233906,83 @@
       "election_id": "ee:election:european-parliament:2024",
       "candidate_list_row": 77,
       "source": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml"
+    },
+    "ee:candidacy:bd2cb688-99d6-4dab-8143-d5c7ccfeee1b": {
+      "person_id": "32e12f33-7cab-459d-8106-3b298fa5fbff",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "110",
+      "district_code": "1",
+      "votes": 32845,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80040344",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:830af890-2248-45ce-bb40-b49ee4e6dbc0": {
+      "person_id": "84d809bf-a368-4745-b9c9-e9d37e394a4f",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "122",
+      "district_code": "1",
+      "votes": 45626,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:c73017e8-1e88-43d4-b0ba-0a2b21ea005c": {
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "123",
+      "district_code": "1",
+      "votes": 9998,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:d34bdc2a-6971-466d-8f38-441f8f19f2aa": {
+      "person_id": "9085c8fe-7941-405e-aa3f-828dae71296d",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "131",
+      "district_code": "1",
+      "votes": 23917,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80243584",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:6024b3d3-9975-4b58-8cf8-71c1f008fa6c": {
+      "person_id": "9b281e22-9e0c-441f-9cde-15467d2cc0b7",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "139",
+      "district_code": "1",
+      "votes": 33612,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80243584",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:d353d2c2-a600-469e-abb4-ca4dc7c76439": {
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "140",
+      "district_code": "1",
+      "votes": 35577,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:88da1f73-a514-4e04-850f-598483ddcea5": {
+      "person_id": "82b85173-ca1b-4206-b24a-c0117c4ec25a",
+      "election_id": "ee:election:european-parliament:2024",
+      "ballot_number": "149",
+      "district_code": "1",
+      "votes": 27565,
+      "source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
     }
   }
 }
