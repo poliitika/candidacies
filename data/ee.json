@@ -71572,13 +71572,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "578",
-      "ballot_name": "KÜLLIKI KÜBARSEPP",
       "votes": 1032,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "60747eda-03af-452d-b513-ec91e1e4fe17"
     },
     "ee:candidacy:21bc4497-686f-4ea4-b7d3-8dc07bfc1f4e": {
       "election_id": "ee:election:parliament:2015",
@@ -71665,13 +71665,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "702",
-      "ballot_name": "MIHHAIL KÕLVART",
       "votes": 10996,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "82b85173-ca1b-4206-b24a-c0117c4ec25a"
     },
     "ee:candidacy:598d4b9f-f483-48ec-adaa-f9a85ae9c987": {
       "election_id": "ee:election:parliament:2015",
@@ -71689,13 +71689,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "712",
-      "ballot_name": "MÄRT SULTS",
       "votes": 1285,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6dbb82fe-76ea-4c5f-82b6-3612cc1d05ae"
     },
     "ee:candidacy:786fbfe7-53aa-42cd-a448-923fd5bbdc0c": {
       "election_id": "ee:election:parliament:2015",
@@ -71779,13 +71779,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "1",
       "ballot_number": "827",
-      "ballot_name": "EIKI NESTOR",
       "votes": 3744,
       "source": "https://rk2015.vvk.ee/detailed-1.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a0b4a1ec-3bca-46ff-b7d6-532903721abd"
     },
     "ee:candidacy:8e756513-c217-4730-a74e-d14aa9f254d5": {
       "election_id": "ee:election:parliament:2015",
@@ -72061,13 +72061,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "273",
-      "ballot_name": "KEIT PENTUS-ROSIMANNUS",
       "votes": 5716,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "d92aaef1-2311-497f-b263-6f73dfeea298"
     },
     "ee:candidacy:1cfa3559-0443-451a-bd2f-82bf43004b9f": {
       "election_id": "ee:election:parliament:2015",
@@ -72406,13 +72406,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "590",
-      "ballot_name": "MONIKA HAUKANÕMM",
       "votes": 450,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "b8d326a4-94e8-48a3-8d83-ef4598f7adf4"
     },
     "ee:candidacy:cee2c1eb-064e-41c2-a9a8-723fde72f9f6": {
       "election_id": "ee:election:parliament:2015",
@@ -72538,13 +72538,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "714",
-      "ballot_name": "OLGA IVANOVA",
       "votes": 1948,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "00e72fe0-4823-4798-9a66-85c41768781f"
     },
     "ee:candidacy:1aa29607-b4f6-4be2-9cf2-fc2b325e13cb": {
       "election_id": "ee:election:parliament:2015",
@@ -72562,13 +72562,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "715",
-      "ballot_name": "TOOMAS VITSUT",
       "votes": 503,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "b7667adf-7abd-4719-9bee-d2050b9952e1"
     },
     "ee:candidacy:f8481aee-17a6-471b-a965-2b2127d631c5": {
       "election_id": "ee:election:parliament:2015",
@@ -72958,13 +72958,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "287",
-      "ballot_name": "URMAS PAET",
       "votes": 7868,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222"
     },
     "ee:candidacy:71c3262e-f76f-4521-b898-3da40e125757": {
       "election_id": "ee:election:parliament:2015",
@@ -73000,13 +73000,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "290",
-      "ballot_name": "MARTIN KUKK",
       "votes": 456,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "381a5279-08e9-4d64-aae2-1ebac7aee5ff"
     },
     "ee:candidacy:c286f3a6-53f8-44b2-be3b-ab5c958f90c9": {
       "election_id": "ee:election:parliament:2015",
@@ -73318,13 +73318,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "729",
-      "ballot_name": "ERKI SAVISAAR",
       "votes": 1826,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "016f5b86-35e6-4ffb-9fcc-e68261ec6a4a"
     },
     "ee:candidacy:286ef0d1-1c9f-4089-877e-d4cf899b1c3e": {
       "election_id": "ee:election:parliament:2015",
@@ -73402,13 +73402,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "852",
-      "ballot_name": "RAINER VAKRA",
       "votes": 4132,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "a28bfa51-db30-431c-b6a2-a9b111246b24"
     },
     "ee:candidacy:9b612647-defc-4370-bfd8-8013eb30eac1": {
       "election_id": "ee:election:parliament:2015",
@@ -73756,13 +73756,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "298",
-      "ballot_name": "LAINE RANDJÄRV",
       "votes": 1698,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "e31b1b0b-f8f8-46db-bcb2-785091dd03cd"
     },
     "ee:candidacy:1a326ab8-ef22-4bf5-a691-88c4dca81bd3": {
       "election_id": "ee:election:parliament:2015",
@@ -74254,25 +74254,25 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "737",
-      "ballot_name": "JÜRI RATAS",
       "votes": 7932,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "9b281e22-9e0c-441f-9cde-15467d2cc0b7"
     },
     "ee:candidacy:75c2cd7e-686c-4d4e-ac39-dfd7f320c6c2": {
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "740",
-      "ballot_name": "VLADIMIR VELMAN",
       "votes": 1294,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6c475085-13f9-486e-9f1e-fb0adc74d666"
     },
     "ee:candidacy:e6461811-24ba-4c19-8450-5c756f6034db": {
       "election_id": "ee:election:parliament:2015",
@@ -74404,13 +74404,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "862",
-      "ballot_name": "SVEN MIKSER",
       "votes": 4969,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37"
     },
     "ee:candidacy:0b95f195-873a-4473-ae5f-8866a1bdca79": {
       "election_id": "ee:election:parliament:2015",
@@ -74671,13 +74671,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "5",
       "ballot_number": "313",
-      "ballot_name": "URVE TIIDUS",
       "votes": 4117,
       "source": "https://rk2015.vvk.ee/detailed-5.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6730b674-9735-4b72-9757-17e2ace473b1"
     },
     "ee:candidacy:2c9b7b75-eaad-4f90-bf6c-b2e80bd0385c": {
       "election_id": "ee:election:parliament:2015",
@@ -74752,13 +74752,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "5",
       "ballot_number": "438",
-      "ballot_name": "RAIVO AEG",
       "votes": 2001,
       "source": "https://rk2015.vvk.ee/detailed-5.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0ff5e322-027c-4b8d-a917-7cea4c81b42d"
     },
     "ee:candidacy:7d86bab3-9b67-4f28-883f-994ed4331dda": {
       "election_id": "ee:election:parliament:2015",
@@ -75004,13 +75004,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "5",
       "ballot_number": "878",
-      "ballot_name": "HANNES HANSO",
       "votes": 2038,
       "source": "https://rk2015.vvk.ee/detailed-5.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cdc09b3d-27c1-44f3-8711-1e7725112e83"
     },
     "ee:candidacy:d1d77423-a4c2-454a-8386-c0b19dcb0ad0": {
       "election_id": "ee:election:parliament:2015",
@@ -75244,13 +75244,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "6",
       "ballot_number": "446",
-      "ballot_name": "MARKO POMERANTS",
       "votes": 2681,
       "source": "https://rk2015.vvk.ee/detailed-6.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6b37bb68-a4c8-46b4-a3d9-36a8e484d0ce"
     },
     "ee:candidacy:1f81dd78-1abc-4774-8805-cbe15d2986a3": {
       "election_id": "ee:election:parliament:2015",
@@ -75919,25 +75919,25 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "7",
       "ballot_number": "768",
-      "ballot_name": "YANA TOOM",
       "votes": 11574,
       "source": "https://rk2015.vvk.ee/detailed-7.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "1fa17860-c088-4fc7-8339-9c2f7f57eb52"
     },
     "ee:candidacy:b0a4e160-4323-49f1-96ab-ac79f6939a18": {
       "election_id": "ee:election:parliament:2015",
       "district_code": "7",
       "ballot_number": "769",
-      "ballot_name": "MIHHAIL STALNUHHIN",
       "votes": 3648,
       "source": "https://rk2015.vvk.ee/detailed-7.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "88d5374b-fee1-4fbe-9b44-9b7a69108dda"
     },
     "ee:candidacy:d6096ecd-145a-475a-8652-0b46a78377d9": {
       "election_id": "ee:election:parliament:2015",
@@ -75955,13 +75955,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "7",
       "ballot_number": "770",
-      "ballot_name": "VALERI KORB",
       "votes": 1046,
       "source": "https://rk2015.vvk.ee/detailed-7.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "7879acd5-b43f-4e43-ab0d-2b3b7092c048"
     },
     "ee:candidacy:d2ed2e58-77c3-4783-9aa9-bff98b205f3f": {
       "election_id": "ee:election:parliament:2015",
@@ -76132,13 +76132,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "212",
-      "ballot_name": "JAAK MADISON",
       "votes": 1883,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "32e12f33-7cab-459d-8106-3b298fa5fbff"
     },
     "ee:candidacy:170b5c96-38a7-4007-897b-7623dfbaa184": {
       "election_id": "ee:election:parliament:2015",
@@ -76294,13 +76294,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "462",
-      "ballot_name": "HELIR-VALDOR SEEDER",
       "votes": 2908,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b0bbb9e9-bace-4545-affe-c25eea5c640e"
     },
     "ee:candidacy:81f25b7e-71c9-485c-a43a-786a9ef9fe74": {
       "election_id": "ee:election:parliament:2015",
@@ -76510,13 +76510,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "8",
       "ballot_number": "778",
-      "ballot_name": "PRIIT TOOBAL",
       "votes": 1045,
       "source": "https://rk2015.vvk.ee/detailed-8.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "e0427366-a8d1-4ca3-8ede-3e0ff786416f"
     },
     "ee:candidacy:dd966cbe-853b-46f1-bc91-f198a7d1e0c8": {
       "election_id": "ee:election:parliament:2015",
@@ -76699,13 +76699,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "222",
-      "ballot_name": "RAIVO PÕLDARU",
       "votes": 919,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "a5ad6211-075b-4d8d-ad26-974ccf3edcbd"
     },
     "ee:candidacy:463433d0-1800-4d01-b212-1d3401009684": {
       "election_id": "ee:election:parliament:2015",
@@ -76783,25 +76783,25 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "346",
-      "ballot_name": "URMAS KRUUSE",
       "votes": 5960,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "4ccd4204-f31b-4a05-b0a7-94f53b6db009"
     },
     "ee:candidacy:02d33dfd-020b-4e08-bfef-5255f61e3f73": {
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "347",
-      "ballot_name": "IGOR GRÄZIN",
       "votes": 1973,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "bda808b7-71ed-400e-94d9-f8535b1f7fb3"
     },
     "ee:candidacy:fd99f492-f040-4c77-8af6-af5c57530f84": {
       "election_id": "ee:election:parliament:2015",
@@ -77113,13 +77113,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "786",
-      "ballot_name": "MARIKA TUUS-LAUL",
       "votes": 2904,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "0eba3aac-b861-4988-bd43-446dc339763b"
     },
     "ee:candidacy:60b364a8-29bc-4ac5-a2b1-2732582b14b8": {
       "election_id": "ee:election:parliament:2015",
@@ -77206,13 +77206,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "9",
       "ballot_number": "912",
-      "ballot_name": "TANEL TALVE",
       "votes": 2294,
       "source": "https://rk2015.vvk.ee/detailed-9.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "82be739f-f403-4faf-9830-554e2d77b82f"
     },
     "ee:candidacy:ffdbf782-265a-4212-8e14-8e3ab37f20c6": {
       "election_id": "ee:election:parliament:2015",
@@ -77449,13 +77449,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "10",
       "ballot_number": "358",
-      "ballot_name": "URMAS KLAAS",
       "votes": 1501,
       "source": "https://rk2015.vvk.ee/detailed-10.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "5821edb6-d069-46ce-ac7d-21d65f848653"
     },
     "ee:candidacy:eb7d263a-bc2f-46c8-958c-35c08d6acc01": {
       "election_id": "ee:election:parliament:2015",
@@ -77662,13 +77662,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "10",
       "ballot_number": "671",
-      "ballot_name": "KRISTA ARU",
       "votes": 2529,
       "source": "https://rk2015.vvk.ee/detailed-10.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "5f53395c-1f8e-4c17-a728-91345fffc425"
     },
     "ee:candidacy:6c2cd91f-66ea-49d5-88eb-625563a85883": {
       "election_id": "ee:election:parliament:2015",
@@ -77758,13 +77758,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "10",
       "ballot_number": "796",
-      "ballot_name": "AADU MUST",
       "votes": 2139,
       "source": "https://rk2015.vvk.ee/detailed-10.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "cf9ef9c0-ca7a-4d62-a5b0-ef6c8bcdc621"
     },
     "ee:candidacy:dfe8a729-3979-45f9-90ca-6c045a187405": {
       "election_id": "ee:election:parliament:2015",
@@ -77992,13 +77992,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "241",
-      "ballot_name": "UNO KASKPEIT",
       "votes": 1807,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "589eeb2a-25c1-4032-9e41-0ad6f5474577"
     },
     "ee:candidacy:dc0e23fd-bbbc-4790-9017-ea7626c6a5eb": {
       "election_id": "ee:election:parliament:2015",
@@ -78442,25 +78442,25 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "806",
-      "ballot_name": "HEIMAR LENK",
       "votes": 3398,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "b70a9d21-fd2a-4509-823b-44b1c4913bfc"
     },
     "ee:candidacy:e2769a5f-3fde-4b07-ae7e-b018210349a5": {
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "808",
-      "ballot_name": "TARMO TAMM",
       "votes": 1721,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "64f5c5e1-93c6-44f7-a390-4952a761af87"
     },
     "ee:candidacy:08f5bcec-9c86-48d8-a12b-3f47381b9d99": {
       "election_id": "ee:election:parliament:2015",
@@ -78547,13 +78547,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "931",
-      "ballot_name": "IVARI PADAR",
       "votes": 3992,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195"
     },
     "ee:candidacy:72b7958c-5683-477b-bde0-1c88ddc4a411": {
       "election_id": "ee:election:parliament:2015",
