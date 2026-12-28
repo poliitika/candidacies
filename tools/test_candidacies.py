@@ -102,7 +102,8 @@ class CandidacyTest(unittest.TestCase):
         other = dict(row, person_id=str(uuid4()), candidate_list_row=2)
         validate(snapshot(row, other), self.data)
         for change in [{'candidate_list_row': 0}, {'candidate_list_row': 3}, {'candidate_list_row': 1.5},
-                       {'district_code': '4'}, {'votes': 0}, {'independent': True}]:
+                       {'district_code': '4'}, {'votes': 0}, {'independent': True},
+                       {'elected': True, 'elected_source': SOURCE}]:
             with self.assertRaises(ValueError):
                 validate(snapshot({**row, **change}), self.data)
         with self.assertRaisesRegex(ValueError, 'Duplicate candidate list row'):
@@ -138,6 +139,32 @@ class CandidacyTest(unittest.TestCase):
         row['person_id'] = next(iter(data['candidacies'])).split(':')[-1]
         with self.assertRaisesRegex(ValueError, 'UUID'):
             validate(data, self.data)
+
+    def test_election_outcomes_and_mandate_types(self):
+        self.election.update(candidates=2, seats=1, mandates_by_type={'district': 1, 'personal': 0})
+        self.election['results']['parties'][PARTY]['seats'] = 1
+        self.election['districts']['4'].update(allocated_seats=0, elected_candidates=1)
+        winner = candidate(party_id=PARTY, elected=True, mandate_type='district', elected_source=SOURCE)
+        other = candidate(independent=True, elected=False, elected_source=SOURCE)
+        validate(snapshot(winner, other), self.data)
+        validate(snapshot(other), self.data)
+        for change in [{'elected': False}, {'elected': 1}, {'mandate_type': 'personal'},
+                       {'mandate_type': 'reserve'}, {'elected_source': 'https://example.org/unlisted'}]:
+            with self.assertRaises(ValueError):
+                validate(snapshot({**winner, **change}), self.data)
+        for field in ('elected', 'elected_source', 'mandate_type'):
+            with self.assertRaises(ValueError):
+                validate(snapshot({k: v for k, v in winner.items() if k != field}), self.data)
+        with self.assertRaisesRegex(ValueError, 'every seat'):
+            validate(snapshot(other, dict(other, person_id=str(uuid4()))), self.data)
+        with self.assertRaisesRegex(ValueError, 'exceed published'):
+            validate(snapshot(winner, dict(winner, person_id=str(uuid4()))), self.data)
+        for group, field in [(self.election['results']['parties'][PARTY], 'seats'),
+                             (self.election['districts']['4'], 'elected_candidates')]:
+            group[field] = 0
+            with self.assertRaisesRegex(ValueError, 'exceed published'):
+                validate(snapshot(winner), self.data)
+            group[field] = 1
 
     def test_list_only_ballots(self):
         self.election['list_vote_target'] = 'list'

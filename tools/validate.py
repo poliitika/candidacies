@@ -42,12 +42,15 @@ def validate(data, elections):
     ballot_numbers = set()
     list_rows = set()
     counts = Counter()
+    winners = Counter()
+    mandates = Counter()
+    outcomes = Counter()
     group_votes = {}
     for key, row in data['candidacies'].items():
         eid = row['election_id']
         if not key.startswith(prefix) or not eid.startswith(prefix) or eid not in elections['elections']:
             raise ValueError('Invalid candidacy or election link')
-        if row['source'] not in sources:
+        if row['source'] not in sources or ('elected_source' in row and row['elected_source'] not in sources):
             raise ValueError('Unlisted candidacy evidence')
         for flag in row.get('flags', []):
             if flag['source'] not in sources or date.fromisoformat(flag['checked_on']) > date.today():
@@ -92,6 +95,20 @@ def validate(data, elections):
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
         group_key = (eid, row.get('party_id'), row.get('other_list_name'))
+        if 'elected' in row:
+            outcomes[eid] += 1
+        if row.get('elected'):
+            for bucket, limit in [(eid, election['seats']), (group_key, group['seats']),
+                                  ((eid, code), election['districts'][code].get('elected_candidates'))]:
+                winners[bucket] += 1
+                if limit is not None and winners[bucket] > limit:
+                    raise ValueError('Elected candidates exceed published total')
+            types = election.get('mandates_by_type', {})
+            kind = row.get('mandate_type')
+            if types or kind:
+                mandates[eid, kind] += 1
+                if mandates[eid, kind] > types.get(kind, 0):
+                    raise ValueError('Missing or inconsistent mandate type')
         for bucket, limit in [((eid, code), election['districts'][code].get('candidates')),
                               (group_key, group.get('candidates')),
                               ((group_key, code), group.get('district_candidates', {}).get(code))]:
@@ -107,6 +124,10 @@ def validate(data, elections):
                     group_votes[bucket] = group_votes.get(bucket, 0) + row['votes']
                     if group_votes[bucket] > limit:
                         raise ValueError('Candidate votes exceed group total')
+    for eid, count in outcomes.items():
+        election = elections['elections'][eid]
+        if count == election.get('candidates') and winners[eid] != election['seats']:
+            raise ValueError('Complete outcomes must account for every seat')
 
 
 if __name__ == '__main__':

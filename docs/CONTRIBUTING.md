@@ -6,7 +6,8 @@ Only reviewed official candidate list entries and election results belong in the
 
 Document the lawful basis, necessity, applicable rules for political information, permitted reuse, retention, correction and removal procedures for the country. Public candidacy is a scope restriction, not a legal basis. Review the consequences of publishing immutable releases and Git history before any import.
 
-- Require an official record of voluntary candidacy for political office chosen directly by voters. Check the rules in force for the specific contest. Exclude appointments, indirect elections, unrelated offices and organizational ties. A nomination alone, office, party membership or a matching name does not. Do not collect non-candidates or fetch party membership lists for filtering.
+- Map the election, districts and seats first. Verify the initial winners against the official allocation and resolve their identities before expanding to other candidates. Record outstanding gaps by election.
+- Require an official record of voluntary candidacy for political office chosen directly by voters. Check the rules in force for the specific contest. Exclude appointments, indirect elections, unrelated offices and organizational ties. A nomination, office, party membership or matching name alone cannot establish candidacy. Do not collect non-candidates or fetch party membership lists for filtering.
 - Reject sources requiring national personal identifiers. Never request, read, store, hash or use such codes for matching. Check that evidence URLs do not embed them. Do not retain source dumps.
 - Assign independent random UUIDv4 values for the person and the candidacy. Never derive them from names or source fields, regenerate them on refresh or reassign a retired ID. A UUID is not anonymization.
 - Reuse a person's ID only when independent evidence resolves identity. Different election-time names may refer to one person; identical names may refer to different people. Omit uncertain matches. A flag is not permission to guess.
@@ -15,6 +16,8 @@ Document the lawful basis, necessity, applicable rules for political information
 For a candidate list entry, verify the exact row against the dated report and link the person in both directions. Check the file against the official total and register its URL for that election in `tools/validate.py`. Never use a row position to match a person across files. Keep unresolved identities outside the person index.
 
 Where votes were cast for a list rather than for a named candidate, omit `votes` for all of that list's candidacies. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` is not evidence that personal votes exist. The 2009 Estonian European election illustrates the distinction; the existing Riigikogu privacy assessment does not cover that election.
+
+For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 
 ## Review
 

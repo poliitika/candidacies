@@ -4,12 +4,33 @@
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
-| Riigikogu results, 1992–2023 | 9,434 | 1,391 |
+| Riigikogu results, 1992–2023 | 9,434 | 1,430 |
 | Municipal candidate lists, 2013, 2021 and 2025 | 24,064 | 24,064 |
 | European Parliament candidate list, 2024 | 7 | 7 |
-| Total | 33,505 | 25,462 |
+| Total | 33,505 | 25,501 |
 
-The four candidate lists have partial coverage. Their entries establish candidacy only. The 8,043 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 8,004 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+
+## Initial Riigikogu mandates
+
+The nine elections account for **909 mandates**, 101 per election. A person can win more than once. Follow `elected: true` to find the winners, including those without a person ID. The initial result does not establish who took office or later served as a substitute.
+
+| Official allocation | Personal | District | Compensation | Winners linked to a person | Winners awaiting a link |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [1992](https://www.vvk.ee/varasemad/r92/vtl_viis.stm) | 17 | 24 | 60 | 26 | 75 |
+| [1995](https://www.vvk.ee/varasemad/r95/vtl_viis.stm) | 15 | 34 | 52 | 33 | 68 |
+| [1999](https://www.vvk.ee/varasemad/r99/vtl_viis.stm) | 11 | 44 | 46 | 34 | 67 |
+| [2003](https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html) | 14 | 60 | 27 | 34 | 67 |
+| [2007](https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html) | 10 | 65 | 26 | 41 | 60 |
+| [2011](https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html) | 14 | 68 | 19 | 49 | 52 |
+| [2015](https://rk2015.vvk.ee/acquired-mandates.html) | 13 | 66 | 22 | 54 | 47 |
+| [2019](https://rk2019.valimised.ee/et/election-result/acquired-mandates.html) | 13 | 68 | 20 | 99 | 2 |
+| [2023](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) | 9 | 66 | 26 | 101 | 0 |
+| Total | 116 | 495 | 298 | 471 | 438 |
+
+For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
+
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/8ead1fb749c07c2cbf0ca61f4771b1d58a9b0098). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## Reading the snapshot
 
@@ -29,6 +50,8 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
+| `elected`, `elected_source` | Optional pair. Use `true` for an initial win and `false` for an explicit negative result. Omit both when unverified. Cite the official outcome in `sources`, even when the result uses the same URL. |
+| `mandate_type` | For winners in elections with `mandates_by_type`, record `personal`, `district` or `compensation`. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
 
 ## 1919 Constituent Assembly sources
