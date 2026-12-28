@@ -1,14 +1,28 @@
 # Election candidacies
 
-[Estonia: 9,434 named Riigikogu candidacies, 1992–2023 (JSON)](data/ee.json) · [Coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md). Source: State Electoral Office of Estonia, official election results. Each row cites its source. We normalized the records and assigned candidacy IDs; the authority did not assign these UUIDs. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) should not be assumed to cover all historic archives. The [schema](candidacies.schema.json) describes a candidate's participation in a public election, not party membership. [Evidence, privacy and corrections](docs/CONTRIBUTING.md).
+[Estonia](data/ee.json) has **33,505 candidacies** in 13 direct public elections. Each record cites the Estonian State Electoral Office. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
-**Name lookup:** linked records no longer duplicate `ballot_name`. Use the matching [people snapshot and lookup example](https://github.com/poliitika/people#name-history) for the 1,391 linked results. The 8,043 unlinked results from 1992–2019 retain their ballot names. For repeat candidacies, the person record's `link_sources` cites the separate parliamentary evidence. Pin compatible commits from both repositories.
+| Evidence | Candidacies | Linked to a person |
+| --- | ---: | ---: |
+| Riigikogu results, 1992–2023 | 9,434 | 1,391 |
+| Municipal candidate lists, 2013, 2021 and 2025 | 24,064 | 24,064 |
+| European Parliament candidate list, 2024 | 7 | 7 |
+| Total | 33,505 | 25,462 |
 
-Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Each key is `<country_code>:candidacy:<uuid4>`. Allocate it once, separately from the person's ID. The current model covers one candidacy per person per election, in one electoral district. A national compensation list is not a second candidacy. Do not apply this constraint to other election systems without checking their rules.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 8,043 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+
+## Reading the snapshot
+
+Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Allocate each `<country_code>:candidacy:<uuid4>` once, separately from the person's ID. The current model allows one candidacy per person per election. A national compensation list does not create another candidacy. Check other electoral systems before applying these rules.
+
+**Readers that expect only results must check for `candidate_list_row` first.** Both forms have an `election_id` and a listed official HTTPS `source`.
+
+- A candidate list entry also has a required `person_id` and `candidate_list_row`. Count CSV data records after the header or XML `candidate` elements in document order, starting at one. Use the [report version and source checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#sources-and-identification). The row locates the entry in that report only. Keep the candidacy ID if a result is later verified and replaces the list entry.
+- A result has the fields below. A ballot label describes only that contest. Never infer party membership.
 
 | Field | Meaning |
 | --- | --- |
-| `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Present for 2023 and documented earlier matches; omitted when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
+| `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Omit when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
 | `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, then the person's `ballot_name`, falling back to `name`. For display use the person's `name`. Never match identities by name alone. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
 | `ballot_number` | Optional public candidate number as a string, only when unique within an election. Never match people across elections on this value. |
@@ -69,7 +83,7 @@ With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s
 
 For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Without a verified person link, a ballot number is required. Preserve published candidacy UUIDs on refresh; compare the election and ballot number and review changes before updating.
 
-Run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
+Run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. Both forms count towards that total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
 
 ## License
 

@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 from uuid import uuid4
 
 from validate import ROOT, SCHEMA, Draft202012Validator, load, validate
@@ -93,6 +94,29 @@ class CandidacyTest(unittest.TestCase):
         self.election['districts']['4']['candidates'] = 1
         with self.assertRaisesRegex(ValueError, 'candidate count'):
             validate(snapshot(a, b), self.data)
+
+    @patch.dict('validate.CANDIDATE_LISTS', {ELECTION: SOURCE})
+    def test_candidate_list_evidence(self):
+        self.election['candidates'] = 2
+        row = dict(election_id=ELECTION, source=SOURCE, candidate_list_row=1, person_id=str(uuid4()))
+        other = dict(row, person_id=str(uuid4()), candidate_list_row=2)
+        validate(snapshot(row, other), self.data)
+        for change in [{'candidate_list_row': 0}, {'candidate_list_row': 3}, {'candidate_list_row': 1.5},
+                       {'district_code': '4'}, {'votes': 0}, {'independent': True}]:
+            with self.assertRaises(ValueError):
+                validate(snapshot({**row, **change}), self.data)
+        with self.assertRaisesRegex(ValueError, 'Duplicate candidate list row'):
+            validate(snapshot(row, dict(other, candidate_list_row=1)), self.data)
+        with self.assertRaisesRegex(ValueError, 'Duplicate person'):
+            validate(snapshot(row, dict(other, person_id=row['person_id'])), self.data)
+        with self.assertRaisesRegex(ValueError, 'candidate count'):
+            validate(snapshot(row, other, candidate(independent=True)), self.data)
+        wrong = 'https://example.org/biography'
+        with self.assertRaisesRegex(ValueError, 'candidate list source'):
+            validate(dict(snapshot(dict(row, source=wrong)), sources=[wrong]), self.data)
+        del row['person_id']
+        with self.assertRaises(ValueError):
+            validate(snapshot(row), self.data)
 
     def test_group_counts_are_scoped_to_the_district(self):
         group = self.election['results']['parties'][PARTY]

@@ -12,6 +12,12 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / 'candidacies.schema.json').read_text(encoding='utf-8'))
 VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+CANDIDATE_LISTS = {
+    'ee:election:municipal:2013': 'https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv',
+    'ee:election:municipal:2021': 'https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml',
+    'ee:election:municipal:2025': 'https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml',
+    'ee:election:european-parliament:2024': 'https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml',
+}
 
 
 def load(path):
@@ -34,6 +40,7 @@ def validate(data, elections):
     candidacy_ids = {key.split(':')[-1] for key in data['candidacies']}
     seen = set()
     ballot_numbers = set()
+    list_rows = set()
     counts = Counter()
     group_votes = {}
     for key, row in data['candidacies'].items():
@@ -48,9 +55,9 @@ def validate(data, elections):
             if 'field' in flag and flag['field'] not in row:
                 raise ValueError('Flag refers to a missing field')
         election = elections['elections'][eid]
-        code = row['district_code']
-        if code not in election.get('districts', {}):
-            raise ValueError('Unknown district for election')
+        counts[eid] += 1
+        if 'candidates' in election and counts[eid] > election['candidates']:
+            raise ValueError('Published candidate count exceeded')
         if 'person_id' in row:
             if row['person_id'] in candidacy_ids:
                 raise ValueError('Person and candidacy UUIDs must be separate')
@@ -58,6 +65,17 @@ def validate(data, elections):
             if identity in seen:
                 raise ValueError('Duplicate person in election')
             seen.add(identity)
+        if 'candidate_list_row' in row:
+            position = row['candidate_list_row']
+            if CANDIDATE_LISTS.get(eid) != row['source'] or position > election.get('candidates', 0):
+                raise ValueError('Invalid candidate list source or row')
+            if (eid, position) in list_rows:
+                raise ValueError('Duplicate candidate list row')
+            list_rows.add((eid, position))
+            continue
+        code = row['district_code']
+        if code not in election.get('districts', {}):
+            raise ValueError('Unknown district for election')
         if 'ballot_number' in row:
             number = (eid, row['ballot_number'])
             if number in ballot_numbers:
@@ -74,8 +92,7 @@ def validate(data, elections):
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
         group_key = (eid, row.get('party_id'), row.get('other_list_name'))
-        for bucket, limit in [(eid, election.get('candidates')),
-                              ((eid, code), election['districts'][code].get('candidates')),
+        for bucket, limit in [((eid, code), election['districts'][code].get('candidates')),
                               (group_key, group.get('candidates')),
                               ((group_key, code), group.get('district_candidates', {}).get(code))]:
             counts[bucket] += 1

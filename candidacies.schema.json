@@ -12,11 +12,26 @@
       "type": "object",
       "minProperties": 1,
       "propertyNames": {"pattern": "^[a-z]{2}:candidacy:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
-      "additionalProperties": {"$ref": "#/$defs/candidacy"}
+      "additionalProperties": {
+        "if": {"required": ["candidate_list_row"]},
+        "then": {"$ref": "#/$defs/candidateListEntry"},
+        "else": {"$ref": "#/$defs/candidacy"}
+      }
     }
   },
   "$defs": {
     "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"},
+    "candidateListEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["person_id", "election_id", "source", "candidate_list_row"],
+      "properties": {
+        "person_id": {"$ref": "#/$defs/candidacy/properties/person_id"},
+        "election_id": {"$ref": "#/$defs/candidacy/properties/election_id"},
+        "source": {"$ref": "#/$defs/source"},
+        "candidate_list_row": {"type": "integer", "minimum": 1, "description": "One-based position among candidate records in the cited official report."}
+      }
+    },
     "candidacy": {
       "type": "object",
       "additionalProperties": false,
