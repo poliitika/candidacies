@@ -92,8 +92,16 @@ def validate(data, elections):
             results = election.get('results', {})
             district = election['districts'][code]
             seat_scope, seat_limit = (eid, code), district.get('elected_candidates')
+        number_scope = council_code
+        if eid == 'fi:election:parliament:2023':
+            # The inspection count numbers each constituency from 2 without gaps.
+            number_scope = code
+            ballot = row.get('ballot_number', '')
+            if (not ballot.isdecimal() or ballot.startswith('0')
+                    or not 2 <= int(ballot) <= district.get('candidates', 0) + 1):
+                raise ValueError('Invalid Finnish constituency ballot number')
         if 'ballot_number' in row:
-            number = (eid, council_code, row['ballot_number'])
+            number = (eid, number_scope, row['ballot_number'])
             if number in ballot_numbers:
                 raise ValueError('Duplicate ballot number in election')
             ballot_numbers.add(number)

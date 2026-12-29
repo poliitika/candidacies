@@ -72,6 +72,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_ballot_number_is_election_scoped(self):
         a, b = [candidate(independent=True, ballot_number='101') for _ in range(2)]
+        b['district_code'] = '5'
         with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
             validate(snapshot(a, b), self.data)
         b['election_id'] = 'ee:election:parliament:2019'
@@ -80,6 +81,30 @@ class CandidacyTest(unittest.TestCase):
         for value in (101, '1234567', '', 'A'):
             with self.assertRaises(ValueError):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
+
+    def test_finnish_2023_numbers_restart_at_two_in_each_constituency(self):
+        eid = 'fi:election:parliament:2023'
+        election = {'districts': {'01': {'candidates': 2}, '02': {'candidates': 1}},
+                    'results': {'independents': {'votes': 10}}}
+        elections = {'country_code': 'fi', 'elections': {eid: election}}
+        rows = [dict(candidate(independent=True, ballot_number='2'),
+                     election_id=eid, district_code=d) for d in ('01', '02')]
+        data = dict(snapshot(), country_code='fi',
+                    candidacies={f'fi:candidacy:{uuid4()}': row for row in rows})
+        validate(data, elections)
+        rows[1]['district_code'] = '01'
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            validate(data, elections)
+        rows[1]['ballot_number'] = '3'
+        validate(data, elections)
+        rows[1]['district_code'] = '02'
+        for value in ('3', '02', '1', None):
+            if value is None:
+                del rows[1]['ballot_number']
+            else:
+                rows[1]['ballot_number'] = value
+            with self.assertRaisesRegex(ValueError, 'constituency ballot'):
+                validate(data, elections)
 
     def test_council_results_use_local_numbers_and_seat_limits(self):
         eid = 'ee:election:municipal:2025'

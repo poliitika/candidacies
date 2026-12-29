@@ -56,7 +56,7 @@
         "district_code": {"type": "string", "pattern": "\\S"},
         "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
-        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Candidate number within the election and, for local contests, council. Never a person ID."},
+        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number. Check whether numbering restarts by council or constituency. Never a person ID."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
         "other_list_name": {"type": "string", "pattern": "\\S"},
