@@ -1,15 +1,15 @@
 # Election candidacies
 
-[Estonia](data/ee.json) has **35,294 candidacies** in 17 direct public elections. Each record cites an official Estonian election report. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+[Estonia](data/ee.json) has **36,915 candidacies** in 17 direct public elections. Each record cites an official Estonian election report. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
 | Riigikogu results, 1992–2023 | 9,434 | 1,709 |
-| Municipal candidate lists, 2013, 2021 and 2025 | 22,421 | 22,421 |
-| Municipal winning results, 2021 and 2025 | 3,401 | 3,395 |
+| Municipal candidate lists, 2013, 2021 and 2025 | 21,091 | 21,091 |
+| Municipal winning results, 2013, 2021 and 2025 | 6,352 | 6,346 |
 | European Parliament candidate list, 2024 | 7 | 7 |
 | European Parliament winning results, 2004–2024 | 31 | 31 |
-| Total | 35,294 | 27,563 |
+| Total | 36,915 | 29,184 |
 
 The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,725 unlinked Riigikogu results and six unlinked council wins retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
@@ -32,7 +32,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/920c0fd8d2afa9e6e8f6ddc226e2c36c08742f5c). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/cf6d4cd34b0d700ca3c8cb6f9c828873309dfd45). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -57,16 +57,19 @@ The snapshot includes all seven winning results and seven different entries supp
 
 ## Initial municipal council mandates
 
-We checked 3,401 initial wins in 157 council elections. The [official allocations](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2021-and-2025) agree with the winners by council, nomination group and mandate type. The 2021 results correct a reversal of the seat counts for Narva and Narva-Jõesuu in the archive candidate table.
+We checked 6,352 initial wins in 372 council elections. The official allocations for [2013](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#2013-municipal-group-coverage) and [2021 and 2025](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2021-and-2025) agree with the winners by council, nomination group and mandate type. The 2021 results correct a reversal of the seat counts for Narva and Narva-Jõesuu in the archive candidate table.
 
 | Results | Councils | Districts | Initial seats | Linked wins | Awaiting a link |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [2021](https://opendata.valimised.ee/api/KOV_2021/RESULTS.xml) | 79 | 89 | 1,717 | 1,715 | 2 |
-| [2025](https://opendata.valimised.ee/api/KOV_2025/RESULTS.xml) | 78 | 85 | 1,684 | 1,680 | 4 |
+| [2013](https://www.valimised.ee/sites/default/files/2022-02/KOV2013_election_result_data.zip) | 215 | 222 | 2,951 | 2,949 | 2 |
+| [2021](https://opendata.valimised.ee/api/KOV_2021/RESULTS.xml) | 79 | 89 | 1,717 | 1,716 | 1 |
+| [2025](https://opendata.valimised.ee/api/KOV_2025/RESULTS.xml) | 78 | 85 | 1,684 | 1,681 | 3 |
+
+In 2013 we matched all 2,951 winners to the [candidate list](https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv) by council, registration number, ballot name and nomination. The 215 council reports supply the district, votes and outcome. We kept the IDs for 1,330 existing list entries and added 1,621 results. The [identity review](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#municipal-councils-in-2013) also resolved one 2021 win and one 2025 win. The archive accounts for two fewer votes than the statistical volume. We used the published candidate totals without adjusting them.
 
 For [2021](https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml) and [2025](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) we matched each winning result to one official ballot entry by council, district, candidate number, both name fields and nomination. We replaced 1,643 list entries with results under their existing IDs and added 1,758 results. See the [identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#municipal-councils-in-2021-and-2025). An initial win does not establish a date of taking office.
 
-Use the election ID, council code and ballot number together. The 1,717 winners in 2021 share 272 distinct numbers. In 2025 there are 251 numbers for 1,684 winners. District numbers also repeat across councils. The local alliance field describes the type of nomination only. No local alliance names or affiliations are stored.
+Use the election ID, council code and ballot number together. The 2,951 winners in 2013 share 248 distinct numbers. The 1,717 winners in 2021 share 272 distinct numbers. In 2025 there are 251 numbers for 1,684 winners. District numbers also repeat across councils. The local alliance field describes the type of nomination only. No local alliance names or affiliations are stored.
 
 ## Reading the snapshot
 
