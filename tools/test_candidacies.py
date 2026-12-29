@@ -155,13 +155,26 @@ class CandidacyTest(unittest.TestCase):
         data = dict(snapshot(), country_code='lv', candidacies={f'lv:candidacy:{uuid4()}': row})
         group = dict(name='List', list_number=9, district_candidates={'3': 15})
         election = dict(districts={'3': {}}, results={'other_lists': [group]})
-        for year, valid, invalid in [(2011, '7', '16'), (2014, '7', '16'), (2018, '7', '16'),
+        for year, valid, invalid in [(2010, '7', '16'), (2011, '7', '16'), (2014, '7', '16'), (2018, '7', '16'),
                                      (2022, '16', '7'), (2026, '7', '16')]:
             eid = f'lv:election:parliament:{year}'
             elections = {'country_code': 'lv', 'elections': {eid: election}}
             row.update(election_id=eid, ballot_number=valid)
             validate(data, elections)
             row['ballot_number'] = invalid
+            with self.assertRaisesRegex(ValueError, 'district list position'):
+                validate(data, elections)
+
+    def test_latvian_2010_registration_excludes_one_original_position(self):
+        eid = 'lv:election:parliament:2010'
+        row = dict(candidate(other_list_name='List'), election_id=eid, district_code='4', ballot_number='13')
+        data = dict(snapshot(), country_code='lv', candidacies={f'lv:candidacy:{uuid4()}': row})
+        group = dict(name='List', list_number=13, district_candidates={'4': 12})
+        election = dict(districts={'4': {}}, results={'other_lists': [group]})
+        elections = {'country_code': 'lv', 'elections': {eid: election}}
+        validate(data, elections)
+        for number in ('9', '14'):
+            row['ballot_number'] = number
             with self.assertRaisesRegex(ValueError, 'district list position'):
                 validate(data, elections)
 

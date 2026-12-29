@@ -12,6 +12,12 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / 'candidacies.schema.json').read_text(encoding='utf-8'))
 VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+LV_EXCLUSIONS = {
+    ('lv:election:parliament:2010', 13, '4'): 9,
+    ('lv:election:parliament:2022', 9, '3'): 7,
+    ('lv:election:parliament:2022', 9, '4'): 14,
+    ('lv:election:parliament:2022', 17, '1'): 11,
+}
 CANDIDATE_LISTS = {
     'ee:election:municipal:2013': 'https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv',
     'ee:election:municipal:2021': 'https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml',
@@ -114,11 +120,10 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in ('lv:election:parliament:2011', 'lv:election:parliament:2014',
+        if eid in ('lv:election:parliament:2010', 'lv:election:parliament:2011', 'lv:election:parliament:2014',
                    'lv:election:parliament:2018', 'lv:election:parliament:2022', 'lv:election:parliament:2026'):
-            # CVK kept the original positions after three exclusions in 2022.
-            gaps = {(9, '3'): 7, (9, '4'): 14, (17, '1'): 11} if eid.endswith(':2022') else {}
-            excluded = gaps.get((group.get('list_number'), code))
+            # CVK kept the original positions after exclusions.
+            excluded = LV_EXCLUSIONS.get((eid, group.get('list_number'), code))
             limit = group.get('district_candidates', {}).get(code, 0) + (excluded is not None)
             ballot = row.get('ballot_number', '0')
             if ('other_list_name' not in row or ballot.startswith('0')
