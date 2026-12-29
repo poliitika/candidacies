@@ -93,7 +93,7 @@ def validate(data, elections):
             district = election['districts'][code]
             seat_scope, seat_limit = (eid, code), district.get('elected_candidates')
         number_scope = council_code
-        if eid in ('fi:election:parliament:2019', 'fi:election:parliament:2023'):
+        if eid in ('fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023'):
             # The inspection count numbers each constituency from 2 without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
@@ -113,7 +113,7 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in ('lv:election:parliament:2022', 'lv:election:parliament:2026'):
+        if eid in ('lv:election:parliament:2018', 'lv:election:parliament:2022', 'lv:election:parliament:2026'):
             # CVK kept the original positions after three exclusions in 2022.
             gaps = {(9, '3'): 7, (9, '4'): 14, (17, '1'): 11} if eid.endswith(':2022') else {}
             excluded = gaps.get((group.get('list_number'), code))

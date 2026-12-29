@@ -82,8 +82,12 @@ class CandidacyTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
-    def test_finnish_2023_numbers_restart_at_two_in_each_constituency(self):
-        eid = 'fi:election:parliament:2023'
+    def test_finnish_numbers_restart_at_two_in_each_constituency(self):
+        for year in (2015, 2019, 2023):
+            with self.subTest(year=year):
+                self.check_constituency_numbers(f'fi:election:parliament:{year}')
+
+    def check_constituency_numbers(self, eid):
         election = {'districts': {'01': {'candidates': 2}, '02': {'candidates': 1}},
                     'results': {'independents': {'votes': 10}}}
         elections = {'country_code': 'fi', 'elections': {eid: election}}
@@ -151,7 +155,7 @@ class CandidacyTest(unittest.TestCase):
         data = dict(snapshot(), country_code='lv', candidacies={f'lv:candidacy:{uuid4()}': row})
         group = dict(name='List', list_number=9, district_candidates={'3': 15})
         election = dict(districts={'3': {}}, results={'other_lists': [group]})
-        for year, valid, invalid in [(2022, '16', '7'), (2026, '7', '16')]:
+        for year, valid, invalid in [(2018, '7', '16'), (2022, '16', '7'), (2026, '7', '16')]:
             eid = f'lv:election:parliament:{year}'
             elections = {'country_code': 'lv', 'elections': {eid: election}}
             row.update(election_id=eid, ballot_number=valid)

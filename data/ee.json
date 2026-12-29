@@ -10956,13 +10956,13 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "1",
       "ballot_number": "168",
-      "ballot_name": "Tiit Käbin",
       "votes": 6427,
       "source": "https://www.vvk.ee/varasemad/r92/htl_1010000.stm",
       "other_list_name": "VL Isamaa",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r92/vtl_viis.stm",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "f0714e47-652e-493b-9a69-e83ce37d01a6"
     },
     "ee:candidacy:ebe89345-4d74-4797-b3a2-dfc3ccbecc40": {
       "election_id": "ee:election:parliament:1992",
@@ -14997,13 +14997,13 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "10",
       "ballot_number": "152",
-      "ballot_name": "Liia Hänni",
       "votes": 2672,
       "source": "https://www.vvk.ee/varasemad/r92/htl_7000000.stm",
       "other_list_name": "VL Mõõdukad",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r92/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "7fbf736b-bf46-4139-ac1c-fa70e58da6de"
     },
     "ee:candidacy:47a4a9f9-81bc-44cc-85e0-7638f9d32707": {
       "election_id": "ee:election:parliament:1992",
@@ -15081,13 +15081,13 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "10",
       "ballot_number": "241",
-      "ballot_name": "Tiit Sinissaar",
       "votes": 784,
       "source": "https://www.vvk.ee/varasemad/r92/htl_7000000.stm",
       "other_list_name": "VL Isamaa",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r92/vtl_viis.stm",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "6d018c7b-ba6d-4bb5-9fb7-1e0c3da22a64"
     },
     "ee:candidacy:d7258ae1-617c-4b6f-b325-ff2e57652ebf": {
       "election_id": "ee:election:parliament:1992",
@@ -16305,13 +16305,13 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "11",
       "ballot_number": "698",
-      "ballot_name": "Paul-Olev Mõtsküla",
       "votes": 154,
       "source": "https://www.vvk.ee/varasemad/r92/htl_8000000.stm",
       "other_list_name": "VL Eesti Kodanik",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r92/vtl_viis.stm",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "14392133-752e-4798-a043-e8b94455175e"
     },
     "ee:candidacy:ee78b38f-89cd-419a-a169-5b78c2f9adca": {
       "election_id": "ee:election:parliament:1992",
@@ -19803,13 +19803,13 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "3",
       "ballot_number": "1199",
-      "ballot_name": "Tiit Käbin",
       "votes": 9812,
       "source": "https://www.vvk.ee/varasemad/r95/htl_1030000.stm",
       "other_list_name": "Eesti Reformierakond",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "f0714e47-652e-493b-9a69-e83ce37d01a6"
     },
     "ee:candidacy:774f01ef-f066-4f30-9e10-7bc69eb29b37": {
       "election_id": "ee:election:parliament:1995",
@@ -24474,13 +24474,13 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "8",
       "ballot_number": "165",
-      "ballot_name": "Liia Hänni",
       "votes": 662,
       "source": "https://www.vvk.ee/varasemad/r95/htl_6000000.stm",
       "other_list_name": "VL Mõõdukad",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "7fbf736b-bf46-4139-ac1c-fa70e58da6de"
     },
     "ee:candidacy:22fd5265-47ef-4738-b9fe-994cc1cf573d": {
       "election_id": "ee:election:parliament:1995",
@@ -28155,13 +28155,13 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "11",
       "ballot_number": "1010",
-      "ballot_name": "Tiit Sinissaar",
       "votes": 1410,
       "source": "https://www.vvk.ee/varasemad/r95/htl_9000000.stm",
       "other_list_name": "VL Isamaa ja ERSP Liit",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "6d018c7b-ba6d-4bb5-9fb7-1e0c3da22a64"
     },
     "ee:candidacy:8eed664c-6e3e-4abb-802c-6880899419aa": {
       "election_id": "ee:election:parliament:1995",
@@ -29064,13 +29064,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "1",
       "ballot_number": "867",
-      "ballot_name": "Andres Herkel",
       "votes": 737,
       "source": "https://www.vvk.ee/varasemad/r99/htl_1010000.stm",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3"
     },
     "ee:candidacy:3706711a-e60a-4ccb-bead-c21b3ee77abc": {
       "election_id": "ee:election:parliament:1999",
@@ -32085,13 +32085,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "3",
       "ballot_number": "142",
-      "ballot_name": "Tiit Käbin",
       "votes": 1215,
       "source": "https://www.vvk.ee/varasemad/r99/htl_1050000.stm",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "f0714e47-652e-493b-9a69-e83ce37d01a6"
     },
     "ee:candidacy:d7eba8a0-ef88-45f6-b293-16464a6c4855": {
       "election_id": "ee:election:parliament:1999",
@@ -40635,13 +40635,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "8",
       "ballot_number": "771",
-      "ballot_name": "Liia Hänni",
       "votes": 804,
       "source": "https://www.vvk.ee/varasemad/r99/htl_6000000.stm",
       "party_id": "ee:reg:80052459",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "7fbf736b-bf46-4139-ac1c-fa70e58da6de"
     },
     "ee:candidacy:3351f8b8-d810-4fae-adae-c2cdc7854b09": {
       "election_id": "ee:election:parliament:1999",
@@ -41649,13 +41649,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "9",
       "ballot_number": "500",
-      "ballot_name": "Tõnu Kauba",
       "votes": 1244,
       "source": "https://www.vvk.ee/varasemad/r99/htl_7000000.stm",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "69dc6826-145c-4f2c-a433-fdd8298a2567"
     },
     "ee:candidacy:fce82fd9-1ddd-40d2-9a35-897190f0ac08": {
       "election_id": "ee:election:parliament:1999",
@@ -44979,13 +44979,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "11",
       "ballot_number": "1037",
-      "ballot_name": "Tiit Sinissaar",
       "votes": 408,
       "source": "https://www.vvk.ee/varasemad/r99/htl_9000000.stm",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "6d018c7b-ba6d-4bb5-9fb7-1e0c3da22a64"
     },
     "ee:candidacy:60424a37-56b3-4e5b-a411-92f7609ff96e": {
       "election_id": "ee:election:parliament:1999",
@@ -45981,13 +45981,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "1",
       "ballot_number": "481",
-      "ballot_name": "Andres Herkel",
       "votes": 1238,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1010000.html",
       "party_id": "ee:reg:80039766",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3"
     },
     "ee:candidacy:d657dd25-a4b2-4f1f-8d15-9966e8055500": {
       "election_id": "ee:election:parliament:2003",
@@ -46461,13 +46461,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "2",
       "ballot_number": "117",
-      "ballot_name": "Jüri Šehovtsov",
       "votes": 1117,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1020000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "42be1dc3-d09b-4dd2-a596-db4bcf06b46a"
     },
     "ee:candidacy:aae1118a-e782-479e-bfff-f8a1375d340b": {
       "election_id": "ee:election:parliament:2003",
@@ -49521,13 +49521,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "5",
       "ballot_number": "899",
-      "ballot_name": "Olari Taal",
       "votes": 3816,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/3000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "730f3093-5409-4040-9892-926a1ca14cf7"
     },
     "ee:candidacy:d91a6211-8e59-4571-8bfe-e695b5ec1ad1": {
       "election_id": "ee:election:parliament:2003",
@@ -51003,13 +51003,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "8",
       "ballot_number": "178",
-      "ballot_name": "Arnold Kimber",
       "votes": 1830,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/6000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "24022c65-61bb-4933-801b-25e184180897"
     },
     "ee:candidacy:d2ad099a-412a-4a82-ad43-9c19db372d31": {
       "election_id": "ee:election:parliament:2003",
@@ -53001,13 +53001,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "10",
       "ballot_number": "948",
-      "ballot_name": "Urmo Kööbi",
       "votes": 1558,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/8000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "ba7dbcc5-3094-4ce3-9322-8ae581a95175"
     },
     "ee:candidacy:b23f5afe-63e2-4e31-a6d1-0d919866547b": {
       "election_id": "ee:election:parliament:2003",
@@ -53391,13 +53391,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "461",
-      "ballot_name": "Margus Leivo",
       "votes": 792,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
       "party_id": "ee:reg:80040344",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "7f66431e-e4a9-4251-9d6e-808f2a4b0e5f"
     },
     "ee:candidacy:9c4880d1-682a-4ce4-80ae-a8901b5b72e1": {
       "election_id": "ee:election:parliament:2003",
@@ -53760,13 +53760,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "11",
       "ballot_number": "957",
-      "ballot_name": "Hannes Võrno",
       "votes": 3584,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/9000000.html",
       "party_id": "ee:reg:80131035",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "7077aea2-9271-4998-95d9-9dea9f38e0f4"
     },
     "ee:candidacy:edf401c1-4303-4108-b71c-9ddfb738cb71": {
       "election_id": "ee:election:parliament:2003",
@@ -54996,13 +54996,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "1",
       "ballot_number": "484",
-      "ballot_name": "Andres Herkel",
       "votes": 1244,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/1010000.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3"
     },
     "ee:candidacy:bfa8fdaf-d1f2-4b7e-b9c7-608455f4c5fd": {
       "election_id": "ee:election:parliament:2007",
@@ -58200,13 +58200,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "4",
       "ballot_number": "980",
-      "ballot_name": "Valdur Lahtvee",
       "votes": 475,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/2000000.html",
       "party_id": "ee:reg:80223139",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "6205e75e-f0c8-49df-a1e9-cc4403b0679b"
     },
     "ee:candidacy:4314a9e6-eec6-49be-9688-5c9d4e9acb11": {
       "election_id": "ee:election:parliament:2007",
@@ -62184,13 +62184,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "1040",
-      "ballot_name": "Toomas Trapido",
       "votes": 1691,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/8000000.html",
       "party_id": "ee:reg:80223139",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "ebb9950c-962b-4473-88f3-fcca948dea44"
     },
     "ee:candidacy:b05b978e-4000-4463-a5e6-5827dcb1414e": {
       "election_id": "ee:election:parliament:2007",
@@ -63849,13 +63849,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "1",
       "ballot_number": "224",
-      "ballot_name": "Andres Herkel",
       "votes": 1765,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5376.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3"
     },
     "ee:candidacy:e906adce-a70f-46c4-baaa-b07384666e05": {
       "election_id": "ee:election:parliament:2011",
@@ -72405,13 +72405,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "2",
       "ballot_number": "588",
-      "ballot_name": "ANDRES HERKEL",
       "votes": 4227,
       "source": "https://rk2015.vvk.ee/detailed-2.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3"
     },
     "ee:candidacy:6f25a6d8-d916-44d4-89d4-1b7947098a26": {
       "election_id": "ee:election:parliament:2015",
@@ -73224,13 +73224,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "3",
       "ballot_number": "602",
-      "ballot_name": "AIN LUTSEPP",
       "votes": 4109,
       "source": "https://rk2015.vvk.ee/detailed-3.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "360c92b9-573f-4da8-9ba4-fd397765be74"
     },
     "ee:candidacy:573f583a-0b8b-483e-9f20-9dc35b9b69ea": {
       "election_id": "ee:election:parliament:2015",
@@ -74118,13 +74118,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "4",
       "ballot_number": "612",
-      "ballot_name": "ARTUR TALVIK",
       "votes": 7308,
       "source": "https://rk2015.vvk.ee/detailed-4.html",
       "party_id": "ee:reg:80366548",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "76215363-4de4-4ea3-8620-0a367373c5ba"
     },
     "ee:candidacy:afec3223-9e88-4e46-a5ec-7ca74ac2be90": {
       "election_id": "ee:election:parliament:2015",
@@ -77448,13 +77448,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "10",
       "ballot_number": "357",
-      "ballot_name": "ANNE SULLING",
       "votes": 4197,
       "source": "https://rk2015.vvk.ee/detailed-10.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "47c927ba-626b-4167-9470-233a1caa55cf"
     },
     "ee:candidacy:ebcb1724-b104-4191-9eba-b35fb4e937b1": {
       "election_id": "ee:election:parliament:2015",
@@ -78234,13 +78234,13 @@
       "election_id": "ee:election:parliament:2015",
       "district_code": "11",
       "ballot_number": "491",
-      "ballot_name": "MAIRE AUNASTE",
       "votes": 679,
       "source": "https://rk2015.vvk.ee/detailed-11.html",
       "party_id": "ee:reg:80243584",
       "elected": true,
       "elected_source": "https://rk2015.vvk.ee/acquired-mandates.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "0678b851-3742-4472-8962-6e419aeaf181"
     },
     "ee:candidacy:9aa0789a-fbc8-4069-b06f-d0c7534caa46": {
       "election_id": "ee:election:parliament:2015",
