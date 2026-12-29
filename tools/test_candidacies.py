@@ -81,6 +81,33 @@ class CandidacyTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
+    def test_council_results_use_local_numbers_and_seat_limits(self):
+        eid = 'ee:election:municipal:2025'
+        councils = {code: {'district_candidates': {'1': 2, '2': 1}, 'seats': 1}
+                    for code in ('0001', '0002')}
+        results = {'alliances': {'candidates': 3, 'votes': 12, 'seats': 2},
+                   'independents': {'candidates': 3, 'votes': 1, 'seats': 0}}
+        self.data['elections'][eid] = dict(seats=2, mandates_by_type={'district': 2},
+                                          municipal=dict(councils=councils, results=results))
+        a = dict(candidate(alliance=True, votes=6, elected=True, elected_source=SOURCE),
+                 election_id=eid, council_code='0001', district_code='1',
+                 ballot_number='101', mandate_type='district')
+        b = dict(a, person_id=str(uuid4()), council_code='0002')
+        validate(snapshot(a, b), self.data)
+        for change in [dict(council_code='0003'), dict(council_code='1'), dict(district_code='3'),
+                       dict(votes=7), dict(independent=True), dict(alliance=False)]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                validate(snapshot(a, {**b, **change}), self.data)
+        for field in ('council_code', 'ballot_number'):
+            with self.assertRaises(ValueError):
+                validate(snapshot({k: v for k, v in a.items() if k != field}), self.data)
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            validate(snapshot(a, dict(b, council_code='0001', district_code='2')), self.data)
+        with self.assertRaisesRegex(ValueError, 'exceed published'):
+            validate(snapshot(a, dict(b, council_code='0001', district_code='2', ballot_number='102')), self.data)
+        with self.assertRaises(ValueError):
+            validate(snapshot(candidate(council_code='0001', independent=True, ballot_number='101')), self.data)
+
     def test_partial_counts_cannot_exceed_published_totals(self):
         a, b = candidate(independent=True), candidate(party_id=PARTY)
         for scope in [self.election, self.election['districts']['4'], self.election['results']['independents']]:

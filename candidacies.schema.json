@@ -36,7 +36,10 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["election_id", "district_code", "source"],
-      "dependentRequired": {"elected": ["elected_source"], "elected_source": ["elected"]},
+      "dependentRequired": {
+        "elected": ["elected_source"], "elected_source": ["elected"],
+        "council_code": ["ballot_number"], "alliance": ["council_code"]
+      },
       "dependentSchemas": {"mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}}},
       "if": {"required": ["person_id"]},
       "then": {"properties": {"ballot_name": false}},
@@ -44,17 +47,20 @@
       "oneOf": [
         {"required": ["party_id"]},
         {"required": ["other_list_name"]},
+        {"required": ["alliance"]},
         {"required": ["independent"]}
       ],
       "properties": {
         "person_id": {"type": "string", "format": "uuid", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
         "election_id": {"type": "string", "pattern": "^[a-z]{2}:election:[a-z0-9-]+:[a-z0-9-]+$"},
         "district_code": {"type": "string", "pattern": "\\S"},
+        "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
-        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Public candidate number where unique within the election. Never a person ID."},
+        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Candidate number within the election and, for local contests, council. Never a person ID."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
         "other_list_name": {"type": "string", "pattern": "\\S"},
+        "alliance": {"const": true, "description": "Local electoral alliance nomination. No organization or membership information."},
         "independent": {"const": true},
         "votes": {"type": "integer", "minimum": 0},
         "elected": {"type": "boolean", "description": "Initial election result only. Omit when unverified."},
@@ -69,7 +75,7 @@
             "additionalProperties": false,
             "required": ["checked_on", "comment", "source"],
             "properties": {
-              "field": {"enum": ["person_id", "election_id", "district_code", "ballot_name", "ballot_number", "party_id", "other_list_name", "independent", "votes", "elected", "elected_source", "mandate_type", "source"]},
+              "field": {"enum": ["person_id", "election_id", "district_code", "council_code", "ballot_name", "ballot_number", "party_id", "other_list_name", "alliance", "independent", "votes", "elected", "elected_source", "mandate_type", "source"]},
               "checked_on": {"type": "string", "format": "date"},
               "comment": {"type": "string", "pattern": "\\S"},
               "source": {"$ref": "#/$defs/source"}

@@ -1,16 +1,17 @@
 # Election candidacies
 
-[Estonia](data/ee.json) has **33,536 candidacies** in 17 direct public elections. Each record cites an official Estonian election report. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+[Estonia](data/ee.json) has **35,294 candidacies** in 17 direct public elections. Each record cites an official Estonian election report. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
 | Riigikogu results, 1992–2023 | 9,434 | 1,709 |
-| Municipal candidate lists, 2013, 2021 and 2025 | 24,064 | 24,064 |
+| Municipal candidate lists, 2013, 2021 and 2025 | 22,421 | 22,421 |
+| Municipal winning results, 2021 and 2025 | 3,401 | 3,395 |
 | European Parliament candidate list, 2024 | 7 | 7 |
 | European Parliament winning results, 2004–2024 | 31 | 31 |
-| Total | 33,536 | 25,811 |
+| Total | 35,294 | 27,563 |
 
-The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,725 unlinked parliamentary results retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,725 unlinked Riigikogu results and six unlinked council wins retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
 ## Initial Riigikogu mandates
 
@@ -31,7 +32,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/765657a4505f5d9b358eb39bd01c2ae8c199a869). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/920c0fd8d2afa9e6e8f6ddc226e2c36c08742f5c). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -54,6 +55,19 @@ We checked all 78 candidates against Estonia's [final results](https://opendata.
 
 The snapshot includes all seven winning results and seven different entries supported by the candidate list alone. The 64 other appearances remain outside the snapshot. See the [identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#european-parliament-2024).
 
+## Initial municipal council mandates
+
+We checked 3,401 initial wins in 157 council elections. The [official allocations](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2021-and-2025) agree with the winners by council, nomination group and mandate type. The 2021 results correct a reversal of the seat counts for Narva and Narva-Jõesuu in the archive candidate table.
+
+| Results | Councils | Districts | Initial seats | Linked wins | Awaiting a link |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [2021](https://opendata.valimised.ee/api/KOV_2021/RESULTS.xml) | 79 | 89 | 1,717 | 1,715 | 2 |
+| [2025](https://opendata.valimised.ee/api/KOV_2025/RESULTS.xml) | 78 | 85 | 1,684 | 1,680 | 4 |
+
+For [2021](https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml) and [2025](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) we matched each winning result to one official ballot entry by council, district, candidate number, both name fields and nomination. We replaced 1,643 list entries with results under their existing IDs and added 1,758 results. See the [identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#municipal-councils-in-2021-and-2025). An initial win does not establish a date of taking office.
+
+Use the election ID, council code and ballot number together. The 1,717 winners in 2021 share 272 distinct numbers. In 2025 there are 251 numbers for 1,684 winners. District numbers also repeat across councils. The local alliance field describes the type of nomination only. No local alliance names or affiliations are stored.
+
 ## Reading the snapshot
 
 Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Allocate each `<country_code>:candidacy:<uuid4>` once, separately from the person's ID. The current model allows one candidacy per person per election. A national compensation list does not create another candidacy. Check other electoral systems before applying these rules.
@@ -67,9 +81,10 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | --- | --- |
 | `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Omit when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
 | `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, then the person's `ballot_name`, falling back to `name`. For display use the person's `name`. Never match identities by name alone. |
-| `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` in the same country's election snapshot. |
-| `ballot_number` | Optional public candidate number as a string, only when unique within an election. Never match people across elections on this value. |
-| `party_id` **or** `other_list_name` **or** `independent: true` | Exactly one. Match `results.parties` by ID, `results.other_lists` by election-time name, or the combined independent group. |
+| `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` for national elections. For council results, use the local district under the council below. |
+| `council_code` | Required for municipal results. Preserve leading zeros. Check `municipal.councils[council_code].district_candidates[district_code]`. |
+| `ballot_number` | Candidate number as a string. Required for council results, where it is unique within one council and election. Other results use election-wide numbering where available. Never use this to match people across elections. |
+| `party_id` **or** `other_list_name` **or** `alliance: true` **or** `independent: true` | Exactly one. Use `results` for national contests or `municipal.results` for local contests. Match the party ID, historical list name, combined local alliances or combined independents. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `elected`, `elected_source` | Optional pair. Use `true` for an initial win and `false` for an explicit negative result. Omit both when unverified. Cite the official outcome in `sources`, even when the result uses the same URL. |

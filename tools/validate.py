@@ -77,16 +77,30 @@ def validate(data, elections):
             list_rows.add((eid, position))
             continue
         code = row['district_code']
-        if code not in election.get('districts', {}):
-            raise ValueError('Unknown district for election')
+        council_code = row.get('council_code')
+        local = election.get('municipal')
+        if local is not None:
+            council = local.get('councils', {}).get(council_code)
+            if not council or code not in council['district_candidates']:
+                raise ValueError('Unknown council or local district')
+            results = local.get('results', {})
+            district = {'candidates': council['district_candidates'][code]}
+            seat_scope, seat_limit = (eid, council_code), council['seats']
+        else:
+            if council_code or code not in election.get('districts', {}):
+                raise ValueError('Unknown district for election')
+            results = election.get('results', {})
+            district = election['districts'][code]
+            seat_scope, seat_limit = (eid, code), district.get('elected_candidates')
         if 'ballot_number' in row:
-            number = (eid, row['ballot_number'])
+            number = (eid, council_code, row['ballot_number'])
             if number in ballot_numbers:
                 raise ValueError('Duplicate ballot number in election')
             ballot_numbers.add(number)
-        results = election.get('results', {})
         if 'party_id' in row:
             group = results.get('parties', {}).get(row['party_id'])
+        elif 'alliance' in row:
+            group = results.get('alliances')
         elif 'other_list_name' in row:
             matches = [r for r in results.get('other_lists', []) if r['name'] == row['other_list_name']]
             group = matches[0] if len(matches) == 1 else None
@@ -94,12 +108,12 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        group_key = (eid, row.get('party_id'), row.get('other_list_name'))
+        group_key = (eid, row.get('party_id'), row.get('other_list_name'), row.get('alliance'))
         if 'elected' in row:
             outcomes[eid] += 1
         if row.get('elected'):
             for bucket, limit in [(eid, election['seats']), (group_key, group['seats']),
-                                  ((eid, code), election['districts'][code].get('elected_candidates'))]:
+                                  (seat_scope, seat_limit)]:
                 winners[bucket] += 1
                 if limit is not None and winners[bucket] > limit:
                     raise ValueError('Elected candidates exceed published total')
@@ -109,7 +123,7 @@ def validate(data, elections):
                 mandates[eid, kind] += 1
                 if mandates[eid, kind] > types.get(kind, 0):
                     raise ValueError('Missing or inconsistent mandate type')
-        for bucket, limit in [((eid, code), election['districts'][code].get('candidates')),
+        for bucket, limit in [((eid, council_code, code), district.get('candidates')),
                               (group_key, group.get('candidates')),
                               ((group_key, code), group.get('district_candidates', {}).get(code))]:
             counts[bucket] += 1

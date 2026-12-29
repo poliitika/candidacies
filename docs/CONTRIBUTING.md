@@ -19,6 +19,8 @@ Where votes were cast for a list rather than for a named candidate, omit `votes`
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 
+For [municipal results](../README.md#initial-municipal-council-mandates), verify the election, council code, local district, candidate number, ballot name and nomination against the official list. Use the same candidacy ID when a verified result replaces a list entry. Check each council’s seat total and the election totals by group and mandate type. Use `alliance: true` for a local alliance nomination. Do not retain the alliance name or a candidate’s membership details.
+
 ## Review
 
 For schema changes, open an issue or a pull request with a synthetic case and run the tests. For a future unresolved factual discrepancy, use `flags` with a nonblank English `comment`, `checked_on`, a public HTTPS `source` in `sources` and optionally an existing `field`. Keep personal details out of comments. Remove only resolved flags. Never post sensitive corrections publicly.
