@@ -4,14 +4,14 @@
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
-| Riigikogu results, 1992–2023 | 9,434 | 1,709 |
+| Riigikogu results, 1992–2023 | 9,434 | 1,791 |
 | Municipal candidate lists, 2013, 2021 and 2025 | 21,091 | 21,091 |
 | Municipal winning results, 2013, 2021 and 2025 | 6,352 | 6,346 |
 | European Parliament candidate list, 2024 | 7 | 7 |
 | European Parliament winning results, 2004–2024 | 31 | 31 |
-| Total | 36,915 | 29,184 |
+| Total | 36,915 | 29,266 |
 
-The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,725 unlinked Riigikogu results and six unlinked council wins retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,643 unlinked Riigikogu results and six unlinked council wins retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
 ## Initial Riigikogu mandates
 
@@ -19,20 +19,20 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 | Official allocation | Personal | District | Compensation | Winners linked to a person | Winners awaiting a link |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1992](https://www.vvk.ee/varasemad/r92/vtl_viis.stm) | 17 | 24 | 60 | 47 | 54 |
-| [1995](https://www.vvk.ee/varasemad/r95/vtl_viis.stm) | 15 | 34 | 52 | 63 | 38 |
-| [1999](https://www.vvk.ee/varasemad/r99/vtl_viis.stm) | 11 | 44 | 46 | 69 | 32 |
+| [1992](https://www.vvk.ee/varasemad/r92/vtl_viis.stm) | 17 | 24 | 60 | 82 | 19 |
+| [1995](https://www.vvk.ee/varasemad/r95/vtl_viis.stm) | 15 | 34 | 52 | 89 | 12 |
+| [1999](https://www.vvk.ee/varasemad/r99/vtl_viis.stm) | 11 | 44 | 46 | 90 | 11 |
 | [2003](https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html) | 14 | 60 | 27 | 88 | 13 |
 | [2007](https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html) | 10 | 65 | 26 | 94 | 7 |
 | [2011](https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html) | 14 | 68 | 19 | 97 | 4 |
 | [2015](https://rk2015.vvk.ee/acquired-mandates.html) | 13 | 66 | 22 | 92 | 9 |
 | [2019](https://rk2019.valimised.ee/et/election-result/acquired-mandates.html) | 13 | 68 | 20 | 99 | 2 |
 | [2023](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) | 9 | 66 | 26 | 101 | 0 |
-| Total | 116 | 495 | 298 | 750 | 159 |
+| Total | 116 | 495 | 298 | 832 | 77 |
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/1c8ac22d33b38ac4a82f7bba416305051973efcb). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/78cfdd694a41ef670ec1ed692174aabd7bcf9b68). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -86,13 +86,21 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, then the person's `ballot_name`, falling back to `name`. For display use the person's `name`. Never match identities by name alone. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` for national elections. For council results, use the local district under the council below. |
 | `council_code` | Required for municipal results. Preserve leading zeros. Check `municipal.councils[council_code].district_candidates[district_code]`. |
-| `ballot_number` | Candidate number as a string. Estonia uses election-wide numbering for national contests and requires a number per council for municipal results. In [Finland in 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2023-initial-winners) each constituency starts at 2. Include the constituency and number when checking a result. Never use a number to match people across elections. |
+| `ballot_number` | Candidate number as a string. Estonia uses election-wide numbering for national contests and requires a number per council for municipal results. In [Finland in 2019 and 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2019-initial-winners) each constituency starts at 2. In [Latvia in 2022 and 2026](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election) use the original position within the list and constituency. Never use a number to match people across elections. |
 | `party_id` **or** `other_list_name` **or** `alliance: true` **or** `independent: true` | Exactly one. Use `results` for national contests or `municipal.results` for local contests. Match the party ID, election-time list name, combined local alliances or combined independents. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `elected`, `elected_source` | Optional pair. Use `true` for an initial win and `false` for an explicit negative result. Omit both when unverified. Cite the official outcome in `sources`, even when the result uses the same URL. |
 | `mandate_type` | For winners in elections with `mandates_by_type`, record `personal`, `district` or `compensation`. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
+
+### Checking constituency results
+
+A Finnish ballot number needs its constituency. Two joint lists shared a name in 2019. Check `district_candidates` to distinguish them. Use `district_seats` as the limit for winning entries from each group in that district.
+
+In Latvia, original positions and final ranks can differ. The 2022 CVK returns left gaps on list 9 at position 7 in Latgale and 14 in Kurzeme, and on list 17 at position 11 in Rīga. In 2026 the positions run from one through the full count in each district list. Keep the election, district, exact list label and position together. Omit candidate scores, marks and list votes from `votes`.
+
+The public candidacy file currently covers Estonia. In Lithuania a single candidacy can have two ballot entries. The [aggregate results](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) separate the two ballots. The current candidacy schema cannot represent both entries together.
 
 ## 1919 Constituent Assembly sources
 
@@ -144,7 +152,7 @@ The press dates establish when the figures were published. The effective date an
 
 With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.
 
-For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Without a verified person link, a ballot number is required. Preserve published candidacy UUIDs on refresh. Compare ballot numbers within the relevant election, council or constituency and review changes before updating.
+For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Without a verified person link, a ballot number is required. Preserve published candidacy UUIDs on refresh. Compare ballot numbers within the relevant election, council, constituency or district list and review changes before updating.
 
 Run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. Both forms count towards that total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
 

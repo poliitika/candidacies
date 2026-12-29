@@ -106,6 +106,60 @@ class CandidacyTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'constituency ballot'):
                 validate(data, elections)
 
+    def test_same_finnish_joint_list_label_in_distinct_constituencies(self):
+        eid = 'fi:election:parliament:2019'
+        lists = [dict(name='List', list_number=n, candidates=1, district_candidates={code: 1})
+                 for n, code in [(20, '02'), (17, '06')]]
+        election = dict(districts={d: {'candidates': 1} for d in ('02', '06')}, results={'other_lists': lists})
+        elections = {'country_code': 'fi', 'elections': {eid: election}}
+        data = dict(snapshot(), country_code='fi', candidacies={
+            f'fi:candidacy:{uuid4()}': dict(candidate(other_list_name='List', ballot_number='2'),
+                                            election_id=eid, district_code=d) for d in ('02', '06')})
+        validate(data, elections)
+        lists[0]['district_candidates']['06'] = 1
+        with self.assertRaisesRegex(ValueError, 'ambiguous'):
+            validate(data, elections)
+
+    def test_latvian_positions_and_seats_are_local_to_a_list_and_district(self):
+        eid = 'lv:election:parliament:2022'
+        lists = [dict(name=name, seats=2, district_seats={'1': 1, '2': 1},
+                      district_candidates={'1': 4, '2': 3}) for name in ('A', 'B')]
+        election = dict(seats=4, districts={'1': {}, '2': {}}, list_vote_target='list',
+                        results={'other_lists': lists})
+        elections = {'country_code': 'lv', 'elections': {eid: election}}
+        rows = [dict(candidate(other_list_name=name, ballot_number='3', elected=True, elected_source=SOURCE),
+                     election_id=eid, district_code=d) for name, d in [('A', '1'), ('B', '1'), ('A', '2')]]
+        data = dict(snapshot(), country_code='lv',
+                    candidacies={f'lv:candidacy:{uuid4()}': row for row in rows})
+        validate(data, elections)
+        rows[2]['district_code'] = '1'
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            validate(data, elections)
+        rows[2]['ballot_number'] = '4'
+        with self.assertRaisesRegex(ValueError, 'Elected candidates'):
+            validate(data, elections)
+        for value in ('0', '01', '5', None):
+            if value is None:
+                del rows[2]['ballot_number']
+            else:
+                rows[2]['ballot_number'] = value
+            with self.assertRaisesRegex(ValueError, 'district list position'):
+                validate(data, elections)
+
+    def test_latvian_withdrawal_does_not_renumber_later_positions(self):
+        row = dict(candidate(other_list_name='List'), district_code='3')
+        data = dict(snapshot(), country_code='lv', candidacies={f'lv:candidacy:{uuid4()}': row})
+        group = dict(name='List', list_number=9, district_candidates={'3': 15})
+        election = dict(districts={'3': {}}, results={'other_lists': [group]})
+        for year, valid, invalid in [(2022, '16', '7'), (2026, '7', '16')]:
+            eid = f'lv:election:parliament:{year}'
+            elections = {'country_code': 'lv', 'elections': {eid: election}}
+            row.update(election_id=eid, ballot_number=valid)
+            validate(data, elections)
+            row['ballot_number'] = invalid
+            with self.assertRaisesRegex(ValueError, 'district list position'):
+                validate(data, elections)
+
     def test_council_results_use_local_numbers_and_seat_limits(self):
         eid = 'ee:election:municipal:2025'
         councils = {code: {'district_candidates': {'1': 2, '2': 1}, 'seats': 1}

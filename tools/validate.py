@@ -93,35 +93,49 @@ def validate(data, elections):
             district = election['districts'][code]
             seat_scope, seat_limit = (eid, code), district.get('elected_candidates')
         number_scope = council_code
-        if eid == 'fi:election:parliament:2023':
+        if eid in ('fi:election:parliament:2019', 'fi:election:parliament:2023'):
             # The inspection count numbers each constituency from 2 without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
             if (not ballot.isdecimal() or ballot.startswith('0')
                     or not 2 <= int(ballot) <= district.get('candidates', 0) + 1):
                 raise ValueError('Invalid Finnish constituency ballot number')
-        if 'ballot_number' in row:
-            number = (eid, number_scope, row['ballot_number'])
-            if number in ballot_numbers:
-                raise ValueError('Duplicate ballot number in election')
-            ballot_numbers.add(number)
         if 'party_id' in row:
             group = results.get('parties', {}).get(row['party_id'])
         elif 'alliance' in row:
             group = results.get('alliances')
         elif 'other_list_name' in row:
             matches = [r for r in results.get('other_lists', []) if r['name'] == row['other_list_name']]
+            if len(matches) > 1 and eid == 'fi:election:parliament:2019':
+                matches = [g for g in matches if g.get('district_candidates', {}).get(code, 0)]
             group = matches[0] if len(matches) == 1 else None
         else:
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        group_key = (eid, row.get('party_id'), row.get('other_list_name'), row.get('alliance'))
+        if eid in ('lv:election:parliament:2022', 'lv:election:parliament:2026'):
+            # CVK kept the original positions after three exclusions in 2022.
+            gaps = {(9, '3'): 7, (9, '4'): 14, (17, '1'): 11} if eid.endswith(':2022') else {}
+            excluded = gaps.get((group.get('list_number'), code))
+            limit = group.get('district_candidates', {}).get(code, 0) + (excluded is not None)
+            ballot = row.get('ballot_number', '0')
+            if ('other_list_name' not in row or ballot.startswith('0')
+                    or int(ballot) == excluded or int(ballot) > limit):
+                raise ValueError('Invalid Latvian district list position')
+            number_scope = (code, row['other_list_name'])
+        if 'ballot_number' in row:
+            number = (eid, number_scope, row['ballot_number'])
+            if number in ballot_numbers:
+                raise ValueError('Duplicate ballot number in election')
+            ballot_numbers.add(number)
+        group_key = (eid, row.get('party_id'), row.get('other_list_name'),
+                     row.get('alliance'), group.get('list_number'))
         if 'elected' in row:
             outcomes[eid] += 1
         if row.get('elected'):
             for bucket, limit in [(eid, election['seats']), (group_key, group['seats']),
-                                  (seat_scope, seat_limit)]:
+                                  (seat_scope, seat_limit),
+                                  ((group_key, code), group.get('district_seats', {}).get(code))]:
                 winners[bucket] += 1
                 if limit is not None and winners[bucket] > limit:
                     raise ValueError('Elected candidates exceed published total')
