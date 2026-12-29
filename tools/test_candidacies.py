@@ -83,7 +83,7 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
     def test_finnish_numbers_restart_at_two_in_each_constituency(self):
-        for year in (2015, 2019, 2023):
+        for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
                 self.check_constituency_numbers(f'fi:election:parliament:{year}')
 
@@ -155,7 +155,8 @@ class CandidacyTest(unittest.TestCase):
         data = dict(snapshot(), country_code='lv', candidacies={f'lv:candidacy:{uuid4()}': row})
         group = dict(name='List', list_number=9, district_candidates={'3': 15})
         election = dict(districts={'3': {}}, results={'other_lists': [group]})
-        for year, valid, invalid in [(2018, '7', '16'), (2022, '16', '7'), (2026, '7', '16')]:
+        for year, valid, invalid in [(2011, '7', '16'), (2014, '7', '16'), (2018, '7', '16'),
+                                     (2022, '16', '7'), (2026, '7', '16')]:
             eid = f'lv:election:parliament:{year}'
             elections = {'country_code': 'lv', 'elections': {eid: election}}
             row.update(election_id=eid, ballot_number=valid)
