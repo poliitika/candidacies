@@ -1,10 +1,12 @@
 # Evidence and corrections
 
-Only reviewed official candidate list entries and election results belong in the country snapshot. Keep contributions to tools, documentation and synthetic tests. Do not submit real records, names, personal links or raw files, including in issues, logs, test fixtures or Git history. Use synthetic placeholders and `example.org` URLs in tests.
+To correct a published candidacy or result, [open an issue](https://github.com/poliitika/candidacies/issues/new) or [submit a pull request](https://github.com/poliitika/candidacies/compare). Give the record ID or the election, district and ballot position. Include the council or list where numbers repeat. Identify the disputed field and cite the official return. For a wrong link to a person, one report in [either repository](https://github.com/poliitika/people/blob/main/docs/CONTRIBUTING.md) is enough.
+
+Issues and pull requests are public. Anyone can report an error without proving their identity. Limit the change to the relevant public record. Leave out identity documents, personal contact details, source dumps and unrelated information. Use invented examples in tests and keep personal details out of logs.
 
 ## Before collecting data
 
-Document the lawful basis, necessity, applicable rules for political information, permitted reuse, retention, correction and removal procedures for the country. Public candidacy is a scope restriction, not a legal basis. Review the consequences of publishing immutable releases and Git history before any import.
+Use official candidate lists and results. Voluntary participation in a public election supports public scrutiny of that result. Document the purpose, lawful basis, necessary fields and rules for political information. Check reuse terms for each source and how corrections or removals affect earlier releases and Git history.
 
 - Map the election, districts and seats first. Verify the initial winners against the official allocation and resolve their identities before expanding to other candidates. Record outstanding gaps by election.
 - Require an official record of voluntary candidacy for political office chosen directly by voters. Check the rules in force for the specific contest. Exclude appointments, indirect elections, unrelated offices and organizational ties. A nomination, office, party membership or matching name alone cannot establish candidacy. Do not collect non-candidates or fetch party membership lists for filtering.
@@ -23,7 +25,7 @@ For [municipal results](../README.md#initial-municipal-council-mandates), verify
 
 ## Review
 
-For schema changes, open an issue or a pull request with a synthetic case and run the tests. For a future unresolved factual discrepancy, use `flags` with a nonblank English `comment`, `checked_on`, a public HTTPS `source` in `sources` and optionally an existing `field`. Keep personal details out of comments. Remove only resolved flags. Never post sensitive corrections publicly.
+For schema changes, open an issue or a pull request with a synthetic case and run the tests. For a future unresolved factual discrepancy, use `flags` with a nonblank English `comment`, `checked_on`, a public HTTPS `source` in `sources` and optionally an existing `field`. Keep personal details out of comments. Remove only resolved flags. Check [both datasets](https://github.com/poliitika/people#checks) when a correction affects a person link.
 
 ## Licensing
 
