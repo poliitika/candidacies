@@ -110,9 +110,17 @@
     "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
     "https://rk2015.vvk.ee/acquired-mandates.html",
     "https://rk2019.valimised.ee/et/election-result/acquired-mandates.html",
-    "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml",
+    "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+    "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11250",
+    "https://ep2014.vvk.ee/mandates.html",
+    "https://ep2014.vvk.ee/ep-members.html",
+    "https://ep2019.valimised.ee/et/elected-members/index.html",
+    "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
   ],
-  "retrieved_on": "2026-12-28",
+  "retrieved_on": "2026-12-29",
   "candidacies": {
     "ee:candidacy:038a5e43-3674-43e3-a727-e4f3dfb15a8e": {
       "person_id": "9632124e-036c-4a24-8ab4-828b59424227",
@@ -12238,13 +12246,13 @@
       "election_id": "ee:election:parliament:1992",
       "district_code": "4",
       "ballot_number": "477",
-      "ballot_name": "Siiri Oviir",
       "votes": 2749,
       "source": "https://www.vvk.ee/varasemad/r92/htl_1040000.stm",
       "other_list_name": "VL Rahvarinne",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r92/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9"
     },
     "ee:candidacy:f6dd4921-7ba2-400e-8b65-6d9c7d1938c5": {
       "election_id": "ee:election:parliament:1992",
@@ -18136,13 +18144,13 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "2",
       "ballot_number": "481",
-      "ballot_name": "Siiri Oviir",
       "votes": 5455,
       "source": "https://www.vvk.ee/varasemad/r95/htl_1020000.stm",
       "other_list_name": "Keskerakond",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9"
     },
     "ee:candidacy:4ca9e5a8-75a1-4b33-9b3e-4e2d715c5ae6": {
       "election_id": "ee:election:parliament:1995",
@@ -23227,13 +23235,13 @@
       "election_id": "ee:election:parliament:1995",
       "district_code": "6",
       "ballot_number": "1228",
-      "ballot_name": "Kristiina Ojuland",
       "votes": 492,
       "source": "https://www.vvk.ee/varasemad/r95/htl_4000000.stm",
       "other_list_name": "Eesti Reformierakond",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc"
     },
     "ee:candidacy:6bc27ee4-815a-4652-8bcf-ca2810a05eaf": {
       "election_id": "ee:election:parliament:1995",
@@ -30346,13 +30354,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "2",
       "ballot_number": "339",
-      "ballot_name": "Siiri Oviir",
       "votes": 5346,
       "source": "https://www.vvk.ee/varasemad/r99/htl_1030000.stm",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "personal"
+      "mandate_type": "personal",
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9"
     },
     "ee:candidacy:de070793-2b19-4324-a275-94b6be163110": {
       "election_id": "ee:election:parliament:1999",
@@ -36904,13 +36912,13 @@
       "election_id": "ee:election:parliament:1999",
       "district_code": "6",
       "ballot_number": "206",
-      "ballot_name": "Kristiina Ojuland",
       "votes": 3112,
       "source": "https://www.vvk.ee/varasemad/r99/htl_4000000.stm",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc"
     },
     "ee:candidacy:7a857a38-ac63-4249-945e-25cd9dc9762d": {
       "election_id": "ee:election:parliament:1999",
@@ -47329,13 +47337,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "3",
       "ballot_number": "125",
-      "ballot_name": "Siiri Oviir",
       "votes": 2631,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/1030000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9"
     },
     "ee:candidacy:a7146260-108b-4977-b723-39e134ebdf17": {
       "election_id": "ee:election:parliament:2003",
@@ -50719,13 +50727,13 @@
       "election_id": "ee:election:parliament:2003",
       "district_code": "7",
       "ballot_number": "792",
-      "ballot_name": "Kristiina Ojuland",
       "votes": 1208,
       "source": "https://www.vvk.ee/varasemad/r03/tulemus/5000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html",
-      "mandate_type": "compensation"
+      "mandate_type": "compensation",
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc"
     },
     "ee:candidacy:770b5d44-3d5a-448c-86e5-265bb83f49e1": {
       "election_id": "ee:election:parliament:2003",
@@ -57400,13 +57408,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "4",
       "ballot_number": "242",
-      "ballot_name": "Siiri Oviir",
       "votes": 3643,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/2000000.html",
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9"
     },
     "ee:candidacy:a68127f3-cfc3-4f13-9e0f-1883dea362dc": {
       "election_id": "ee:election:parliament:2007",
@@ -59089,13 +59097,13 @@
       "election_id": "ee:election:parliament:2007",
       "district_code": "6",
       "ballot_number": "391",
-      "ballot_name": "Kristiina Ojuland",
       "votes": 3519,
       "source": "https://www.vvk.ee/varasemad/r07/tulemus/4000000.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc"
     },
     "ee:candidacy:5a9b4f69-77b7-4373-9138-22896c115721": {
       "election_id": "ee:election:parliament:2007",
@@ -67876,13 +67884,13 @@
       "election_id": "ee:election:parliament:2011",
       "district_code": "7",
       "ballot_number": "538",
-      "ballot_name": "Kristiina Ojuland",
       "votes": 2127,
       "source": "https://www.vvk.ee/varasemad/rk2011/election_result_di_5382.html",
       "party_id": "ee:reg:80043147",
       "elected": true,
       "elected_source": "https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html",
-      "mandate_type": "district"
+      "mandate_type": "district",
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc"
     },
     "ee:candidacy:65804af8-7350-4f6b-ac67-ea232877915a": {
       "election_id": "ee:election:parliament:2011",
@@ -233983,6 +233991,260 @@
       "party_id": "ee:reg:80053370",
       "elected": true,
       "elected_source": "https://opendata.valimised.ee/api/EP_2024/RESULTS.xml"
+    },
+    "ee:candidacy:53202fb1-1b10-4946-95a1-c609e42ab317": {
+      "person_id": "ec527d73-f531-4aed-b984-51fd5dabf029",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "101",
+      "district_code": "1",
+      "votes": 76120,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:5613f88b-4304-4b9b-8416-8f535129a15d": {
+      "person_id": "ce6bcbdb-e4af-45f8-815a-cce86228eba5",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "102",
+      "district_code": "1",
+      "votes": 5263,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:e09ddc13-84f5-497e-a6e4-08d566b97f09": {
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "115",
+      "district_code": "1",
+      "votes": 16633,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:7bd0fdb2-c6c6-418e-8fa9-539558038bc6": {
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "105",
+      "district_code": "1",
+      "votes": 1012,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:2b9dda26-2416-4bf0-99d1-420f68a22c03": {
+      "person_id": "664e58a8-cdb3-4276-8fa1-03c48d0d0355",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "169",
+      "district_code": "1",
+      "votes": 11198,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:552ebaa4-1484-48e8-b6fd-b3de45abc3b1": {
+      "person_id": "a6824348-7975-4f58-b6d7-9ff0bf7d1591",
+      "election_id": "ee:election:european-parliament:2004",
+      "ballot_number": "125",
+      "district_code": "1",
+      "votes": 12609,
+      "source": "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+      "party_id": "ee:reg:80039766",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep04/tulemus/liikmed.html"
+    },
+    "ee:candidacy:4397414c-21f1-44b0-9b17-7c2b3e5b4ab8": {
+      "person_id": "88010fff-6528-48dd-a0bf-26d333239420",
+      "election_id": "ee:election:european-parliament:2009",
+      "district_code": "1",
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:18cf00c7-1f59-4e70-a52d-d6ee5bf4309e": {
+      "person_id": "fe345ac8-f648-4228-9548-bfa2515c3c75",
+      "election_id": "ee:election:european-parliament:2009",
+      "ballot_number": "115",
+      "district_code": "1",
+      "votes": 102460,
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "independent": true,
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:3fdf6649-c236-4b55-b63d-2cbb4c82cb8d": {
+      "person_id": "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc",
+      "election_id": "ee:election:european-parliament:2009",
+      "district_code": "1",
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:4bef3178-0b5a-4a1b-981a-2d6681ea02b4": {
+      "person_id": "06ed0917-0ecc-4add-a307-e3052c9bddb9",
+      "election_id": "ee:election:european-parliament:2009",
+      "district_code": "1",
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:87cf7b36-65f4-4490-b027-51302e19845a": {
+      "person_id": "a6824348-7975-4f58-b6d7-9ff0bf7d1591",
+      "election_id": "ee:election:european-parliament:2009",
+      "district_code": "1",
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "party_id": "ee:reg:80243584",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:2ce0864c-1dee-4925-ad9d-99cc73206322": {
+      "person_id": "c5de09c5-add3-4252-a309-97c5ec274195",
+      "election_id": "ee:election:european-parliament:2009",
+      "district_code": "1",
+      "source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11250"
+    },
+    "ee:candidacy:c14014e3-ac3a-4eab-9afc-0300eace808f": {
+      "person_id": "7431b09f-bfa1-485f-b712-0b237fe2686c",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "154",
+      "district_code": "1",
+      "votes": 45022,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:b0b04935-9bf0-4fff-958b-bd5e55631f2b": {
+      "person_id": "1fa17860-c088-4fc7-8339-9c2f7f57eb52",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "141",
+      "district_code": "1",
+      "votes": 25251,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:ab45939a-88be-4675-8ffd-ce80dec82881": {
+      "person_id": "a6824348-7975-4f58-b6d7-9ff0bf7d1591",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "118",
+      "district_code": "1",
+      "votes": 18767,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "party_id": "ee:reg:80243584",
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:f4d3e79d-f93a-4b97-817f-0d700a25cfc5": {
+      "person_id": "0958a2a9-74ab-48b6-8bed-5f07bf9774ed",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "102",
+      "district_code": "1",
+      "votes": 26868,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:41818a62-032d-4373-a508-c8d72dec7720": {
+      "person_id": "fe345ac8-f648-4228-9548-bfa2515c3c75",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "183",
+      "district_code": "1",
+      "votes": 43369,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "independent": true,
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:0b477078-f1ec-4680-bdf1-6738055a866d": {
+      "person_id": "5fae4d55-e974-4151-9907-b32217df88a0",
+      "election_id": "ee:election:european-parliament:2014",
+      "ballot_number": "155",
+      "district_code": "1",
+      "votes": 21498,
+      "source": "https://ep2014.vvk.ee/mandates.html",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://ep2014.vvk.ee/ep-members.html"
+    },
+    "ee:candidacy:2de73f50-9fcb-4ffe-9243-0f06278d2d26": {
+      "person_id": "7431b09f-bfa1-485f-b712-0b237fe2686c",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "135",
+      "district_code": "1",
+      "votes": 41017,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
+    },
+    "ee:candidacy:94e80d46-b8a9-47ed-be51-0c70b8009a5b": {
+      "person_id": "84d809bf-a368-4745-b9c9-e9d37e394a4f",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "113",
+      "district_code": "1",
+      "votes": 65549,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
+    },
+    "ee:candidacy:10c968bc-54e7-4ffd-aaf3-3343bbced9f3": {
+      "person_id": "1fa17860-c088-4fc7-8339-9c2f7f57eb52",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "153",
+      "district_code": "1",
+      "votes": 26990,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80053370",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
+    },
+    "ee:candidacy:38f74dce-6d29-4730-b103-7e2a5808c344": {
+      "person_id": "8ac38595-0555-4ade-bac4-0f6370474222",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "137",
+      "district_code": "1",
+      "votes": 30014,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80043147",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
+    },
+    "ee:candidacy:4e8daebe-a110-4ea3-88d6-2ce0911dafea": {
+      "person_id": "32e12f33-7cab-459d-8106-3b298fa5fbff",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "152",
+      "district_code": "1",
+      "votes": 22819,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80040344",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
+    },
+    "ee:candidacy:43064384-7f93-4cb9-91f3-47bc1688523b": {
+      "person_id": "0e89311b-3b72-448e-b987-6a0ee32f5b37",
+      "election_id": "ee:election:european-parliament:2019",
+      "ballot_number": "114",
+      "district_code": "1",
+      "votes": 2886,
+      "source": "https://ep2019.valimised.ee/et/elected-members/index.html",
+      "party_id": "ee:reg:80052459",
+      "elected": true,
+      "elected_source": "https://ep2019.valimised.ee/et/elected-members/acquired-mandates.html"
     }
   }
 }
