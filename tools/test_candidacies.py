@@ -83,6 +83,7 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
     def test_finnish_numbers_restart_at_two_in_each_constituency(self):
+        self.check_constituency_numbers('fi:election:european-parliament:2019')
         self.check_constituency_numbers('fi:election:european-parliament:2024')
         for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
@@ -295,6 +296,23 @@ class CandidacyTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'list position'):
                     check(dict(a, ballot_number=str(gap)))
 
+    def test_lithuanian_european_list_gaps_apply_only_to_their_election(self):
+        for year, number, gap, valid in [(2019, 14, 9, 11), (2024, 11, 15, 14)]:
+            eid = f'lt:election:european-parliament:{year}'
+            group = dict(name='A', list_number=number, candidates=20, votes=10)
+            election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': [group]})
+            elections = dict(country_code='lt', elections={eid: election})
+            row = dict(candidate(other_list_name='A', ballot_number=str(gap), preference_votes=10),
+                       election_id=eid, district_code='1')
+            data = dict(snapshot(), country_code='lt', candidacies={f'lt:candidacy:{uuid4()}': row})
+            with self.assertRaisesRegex(ValueError, 'list position'):
+                validate(data, elections)
+            row['ballot_number'] = '21'
+            validate(data, elections)
+            group['list_number'] = valid
+            row['ballot_number'] = '15' if year == 2019 else '9'
+            validate(data, elections)
+
     def test_cypriot_preferences_and_independent_votes_without_positions(self):
         eid = 'cy:election:european-parliament:2024'
         election = dict(districts={'0': {}}, list_vote_target='list', results={
@@ -318,9 +336,10 @@ class CandidacyTest(unittest.TestCase):
             check(marks, marks, dict(marks, preference_votes=1))
 
     def test_european_positions_and_types_of_personal_votes(self):
-        for cc, target in [('lv', 'list'), ('mt', 'candidate'), ('nl', 'candidate'),
-                           ('pl', 'candidate'), ('lu', 'list_or_candidates')]:
-            eid = f'{cc}:election:european-parliament:2024'
+        for cc, year, target in [('lv', 2019, 'list'), ('lv', 2024, 'list'), ('mt', 2024, 'candidate'),
+                                 ('nl', 2024, 'candidate'), ('pl', 2024, 'candidate'),
+                                 ('lu', 2024, 'list_or_candidates')]:
+            eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, list_number=n, candidates=10, votes=10)
                      for n, name in [(8, 'A'), (9, 'B')]]
             election = dict(districts={'1': {}, '3': {}}, list_vote_target=target,

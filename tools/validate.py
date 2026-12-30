@@ -28,6 +28,7 @@ EP_PREFERENCES = {
     'gr:election:european-parliament:2024': 4,
     'hr:election:european-parliament:2024': 1,
     'hu:election:european-parliament:2024': 0,
+    'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2024': 0,
@@ -39,6 +40,7 @@ EP_PREFERENCES = {
 EP_TARGETS = {
     'be:election:european-parliament:2024': 'list',
     'lu:election:european-parliament:2024': 'list_or_candidates',
+    'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
     'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
@@ -46,12 +48,13 @@ EP_TARGETS = {
 }
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
-    ('bg', 29): {12},
-    ('cz', 10): {6},
-    ('lt', 11): {15},
-    ('se', 'Sverigedemokraterna'): {12, 37},
-    ('se', 'Liberalerna (tidigare Folkpartiet)'): {42},
-    ('sk', 1): {15},
+    ('bg:election:european-parliament:2024', 29): {12},
+    ('cz:election:european-parliament:2024', 10): {6},
+    ('lt:election:european-parliament:2019', 14): {9},
+    ('lt:election:european-parliament:2024', 11): {15},
+    ('se:election:european-parliament:2024', 'Sverigedemokraterna'): {12, 37},
+    ('se:election:european-parliament:2024', 'Liberalerna (tidigare Folkpartiet)'): {42},
+    ('sk:election:european-parliament:2024', 1): {15},
 }
 LV_EXCLUSIONS = {
     ('lv:election:parliament:2010', 13, '4'): 9,
@@ -258,7 +261,7 @@ def validate(data, elections):
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
-                   'fi:election:european-parliament:2024'):
+                   'fi:election:european-parliament:2019', 'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
@@ -313,7 +316,7 @@ def validate(data, elections):
                 raise ValueError('Expected a European Parliament list ballot')
             number_scope = (code, row['other_list_name'])
             list_id = group.get('list_number', row['other_list_name'])
-            gaps = EP_GAPS.get((data['country_code'], list_id), ())
+            gaps = EP_GAPS.get((eid, list_id), ())
             size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
             if eid == 'pl:election:european-parliament:2024' and (code, list_id) == ('3', 8):
                 gaps = {7}

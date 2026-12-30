@@ -1613,7 +1613,15 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7277/KandidataiApygardos7277.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7278/KandidataiApygardos7278.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7279/KandidataiApygardos7279.html",
-    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7280/KandidataiApygardos7280.html"
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7280/KandidataiApygardos7280.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28032.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28038.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28056.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28068.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-29804.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-30084.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -26171,6 +26179,127 @@
       "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
       "elected": true,
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:d5cecc68-d02b-4170-9d20-10d45d30b60d": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Bronis ROPĖ",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos valstiečių ir žaliųjų sąjunga",
+      "preference_votes": 56649,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28038.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:b1d2def8-d130-4f2a-8c9a-fe75a13bc20d": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Raimondas Šarūnas MARČIULIONIS",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Lietuvos valstiečių ir žaliųjų sąjunga",
+      "preference_votes": 33377,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28038.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:679e536d-c7d0-43f2-8eb2-0048c088a5c6": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Vilija BLINKEVIČIŪTĖ",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 104501,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28056.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:e93f6aac-a42a-4ddd-ac2b-b4063a26ed82": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Juozas OLEKAS",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 62418,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28056.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:ea289a76-1f3e-4e82-a4c1-a30ac6893724": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Andrius KUBILIUS",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 112375,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:fee1b064-e755-4f97-913d-0e8060caf721": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Liudas MAŽYLIS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 111100,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:07e7c473-7503-485f-9f1c-1b5a347d7fbc": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Rasa JUKNEVIČIENĖ",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 100994,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:7175fa8b-ecb4-4525-9771-8bf89575e4e5": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Valdemar TOMAŠEVSKI",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "„Valdemaro Tomaševskio blokas“ – Krikščioniškų šeimų sąjungos ir Rusų aljanso koalicija",
+      "preference_votes": 29142,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-30084.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:dd9daa72-754d-411c-a694-fc7e8b1ee5fc": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Viktor USPASKICH",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 37676,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28032.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:0fbd0399-426d-4184-8182-5b2a7fd70921": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Aušra MALDEIKIENĖ",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Visuomeninis rinkimų komitetas „Aušros Maldeikienės traukinys“",
+      "preference_votes": 47714,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-29804.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499": {
+      "election_id": "lt:election:european-parliament:2019",
+      "ballot_name": "Petras AUŠTREVIČIUS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos Respublikos liberalų sąjūdis",
+      "preference_votes": 46815,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28068.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     }
   }
 }

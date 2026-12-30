@@ -37,6 +37,7 @@
     "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
   ],
   "retrieved_on": "2026-12-30",
@@ -8391,10 +8392,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip"
     },
     "fi:candidacy:0d1dcaea-878a-4e60-a138-514a34a97333": {
+      "person_id": "1496b89b-7182-40d5-91e4-95b47be6eca9",
       "election_id": "fi:election:parliament:2011",
       "district_code": "12",
       "ballot_number": "89",
-      "ballot_name": "Miapetra Kumpula-Natri",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
       "votes": 7324,
       "elected": true,
@@ -9073,11 +9074,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2007_fi.px"
     },
     "fi:candidacy:f51a8c8f-9030-4604-9741-51351a6e1414": {
+      "person_id": "e626cbe7-f378-4029-9398-95cb32204be0",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "22",
       "other_list_name": "Perussuomalaiset",
-      "ballot_name": "Pirkko Ruohonen-Lerner",
       "votes": 1058,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9117,11 +9118,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:87b13a2a-09c0-4dc3-8f3e-541d119cc6c7": {
+      "person_id": "f6881b92-18b8-496a-a8f3-75f2a303083e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "50",
       "other_list_name": "Vihreä liitto",
-      "ballot_name": "Johanna Karimäki",
       "votes": 2659,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9139,33 +9140,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:41fa2ee0-27d7-406d-89f9-94d96cdc2dd5": {
+      "person_id": "e2d25d05-573a-4bc4-a441-b5ac7e96b0cc",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "72",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Thomas Blomqvist",
       "votes": 7280,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:b58e03de-cec9-41d8-ad94-ee19f8d6676c": {
+      "person_id": "89c445df-3a1b-46db-879c-b49e71d1b1d8",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "74",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Christina Gestrin",
       "votes": 6402,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:7338b4c0-7894-440b-9e3e-e71cb7307788": {
+      "person_id": "845a63dc-2503-4db9-bd3b-8f290dff4d7c",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "92",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Mikaela Nylander",
       "votes": 4825,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9227,22 +9228,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:a3e17be8-8b5f-4afb-a741-4b069083d631": {
+      "person_id": "0b731531-a24c-4583-ac03-4f9577457d2a",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "191",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Matti Saarinen",
       "votes": 5430,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:f6ec26de-8d8b-4a27-943d-ae260c1e2560": {
+      "person_id": "1cb0e266-a7f8-4d37-81b3-711baccbc279",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "195",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Merja Kuusisto",
       "votes": 5130,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9260,11 +9261,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:a990b48a-2f7a-421a-9aa9-adb192c85c6b": {
+      "person_id": "a9751108-a2cb-44eb-aac2-2da6f1810317",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "217",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Maarit Feldt-Ranta",
       "votes": 5949,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9293,11 +9294,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:24700f68-5c83-4d1b-896b-6bd744cf8dfc": {
+      "person_id": "25500192-909b-4577-900a-6e71580dc29c",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "272",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Leena Harkimo",
       "votes": 4074,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9315,33 +9316,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:cd9f175b-edb5-42c0-9a30-0e4502e25f2c": {
+      "person_id": "eaa7c925-f968-4cf4-afe6-607f8a4fbb04",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "282",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Sanna Lauslahti",
       "votes": 3544,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:988f0b18-1412-4f15-9110-2fc19916b352": {
+      "person_id": "3c1babf5-3c9a-4dbb-baf8-681637d6d3fb",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "283",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Eero Lehti",
       "votes": 3215,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a": {
+      "person_id": "8948399e-27bb-457f-8b7f-ff424020abc4",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "285",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Marjo Matikainen-Kallström",
       "votes": 6249,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9359,22 +9360,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:5e7de674-16ab-4495-8a47-7adea8e7fcad": {
+      "person_id": "95e3dc30-669c-4aa2-bbf5-651d6d30613c",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "287",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Outi Mäkelä",
       "votes": 5808,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:81a91f31-bb13-4be9-90c0-5b6708d6b86e": {
+      "person_id": "e22c504b-003b-406c-888e-6672ad523abc",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "288",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Tapani Mäkinen",
       "votes": 4450,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9392,22 +9393,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:317229dd-e8d5-429f-9e8f-d84969da45ee": {
+      "person_id": "6820faa7-ee9c-4e91-95b8-2b5df9cef767",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "301",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Raija Vahasalo",
       "votes": 5296,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:4fa1df0a-fe57-4e27-aaa7-24da8b72b708": {
+      "person_id": "f2d6c256-83c9-41e8-8b05-47274c2e03f9",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "310",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Antti Kaikkonen",
       "votes": 4263,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9447,44 +9448,44 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:2f09d6aa-278c-4a6b-be5a-05fb902c2775": {
+      "person_id": "5681f3d1-cc5e-4b72-bcce-a7f4643a5cbc",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "9",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Annika Lapintie",
       "votes": 5575,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:2c76888f-c43f-410c-9873-45a13f6d4a66": {
+      "person_id": "e1c32741-b996-4ad9-9888-5264d531b6c3",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "18",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Jyrki Yrttiaho",
       "votes": 4492,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:af37cf51-9b30-4398-a78d-5652badd2e1e": {
+      "person_id": "dc8ee0e8-08d3-480c-a93f-63d6509fd947",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "21",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Pertti Hemmilä",
       "votes": 6188,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:d57ed930-826c-4890-a7ff-2d442b0d208b": {
+      "person_id": "4edb8ae3-53b1-4a0f-9cc8-696989a4256f",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "24",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Ilkka Kanerva",
       "votes": 11079,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
@@ -9502,22 +9503,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:25cfdf9a-ae85-47c9-a4ba-5953b8812611": {
+      "person_id": "a6aaf3ab-f186-410e-af54-16cb9e325724",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "27",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Petteri Orpo",
       "votes": 6069,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:d17a55ca-f4d4-4b5a-b3d4-fbdfb41aecbd": {
+      "person_id": "0cb9ddb5-4b01-47bf-8990-c856c857c841",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "35",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Anne-Mari Virolainen",
       "votes": 6812,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
@@ -9546,33 +9547,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:bf1a002a-9c1b-4c38-927c-7feffeab7607": {
+      "person_id": "1c2fff5d-2dbd-4850-a54f-1361792b1c2a",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "46",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Esko Kiviranta",
       "votes": 6210,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:dd1270fd-7a0c-4949-a738-a3bfe7d64018": {
+      "person_id": "268795a6-b7f4-4c13-b8db-b0b628ecf457",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "56",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Stefan Wallin",
       "votes": 12097,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:247224b9-9261-4faa-92d6-922c0844eb18": {
+      "person_id": "e02dd572-41ff-4395-a45b-e49cf80155b1",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "57",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Heli Paasio",
       "votes": 11233,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
@@ -9590,22 +9591,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:1fe55a87-d8de-4934-be95-82a5592425ab": {
+      "person_id": "8d486e71-3c90-470a-bd6d-e94ebc5ffb6e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "61",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Katja Taimela",
       "votes": 5984,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:d05dfecf-41e1-41f4-be7d-a82eefebe1e2": {
+      "person_id": "bce5ee77-e9e3-4732-af05-136bbd984477",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "72",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Ilkka Kantola",
       "votes": 5091,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
@@ -9623,33 +9624,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:480da243-ea93-41fb-b2e3-0d90c17d6af5": {
+      "person_id": "e3038891-760c-4c62-8452-c21c5dc2efd9",
       "election_id": "fi:election:parliament:2007",
       "district_code": "03",
       "ballot_number": "81",
       "other_list_name": "Vihreä liitto",
-      "ballot_name": "Ville Niinistö",
       "votes": 5182,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2007_fi.px"
     },
     "fi:candidacy:3dd61a61-ada0-4c02-9b31-97a59c6bcb3d": {
+      "person_id": "0d68520c-2f53-4e51-ba54-470de92ad0cf",
       "election_id": "fi:election:parliament:2007",
       "district_code": "04",
       "ballot_number": "7",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Anne Holmlund",
       "votes": 3896,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px"
     },
     "fi:candidacy:de7ad6c1-4737-487d-bee9-dd7bc4810a5c": {
+      "person_id": "ae533e19-428d-45eb-8f64-a39b072a4f3a",
       "election_id": "fi:election:parliament:2007",
       "district_code": "04",
       "ballot_number": "10",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Sampsa Kataja",
       "votes": 8463,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px",
@@ -9667,11 +9668,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px"
     },
     "fi:candidacy:6452687f-4301-4920-ac03-3dc3fea05c97": {
+      "person_id": "2d9f1c75-52ef-421a-8e54-b876dc1cfb54",
       "election_id": "fi:election:parliament:2007",
       "district_code": "04",
       "ballot_number": "24",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Krista Kiuru",
       "votes": 5560,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px",
@@ -9689,11 +9690,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px"
     },
     "fi:candidacy:4d3a3b88-f7aa-4add-a839-af227b89093c": {
+      "person_id": "e7a9585e-825f-4f3b-a4ba-f5e6c63f27d6",
       "election_id": "fi:election:parliament:2007",
       "district_code": "04",
       "ballot_number": "37",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Timo Kalli",
       "votes": 5836,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px",
@@ -9766,11 +9767,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:3af8e9b3-94c5-41ac-b143-061308734010": {
+      "person_id": "9a3a8180-1cfd-418d-a283-602387acb343",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "17",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Tarja Filatov",
       "votes": 5696,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
@@ -9788,22 +9789,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:fdd8fa5d-75d5-4ee4-b020-4d959c09b9eb": {
+      "person_id": "8a21ba60-b9fb-435a-9489-1b171c66ddc5",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "19",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Jouko Skinnari",
       "votes": 5565,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:473c2559-1b8a-4640-834e-7638e41904fd": {
+      "person_id": "2152198c-2b8f-4577-bc8e-f0e37f20f03a",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "59",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Sirkka-Liisa Anttila",
       "votes": 6880,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
@@ -9821,22 +9822,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:a59b11e7-7903-4d90-b5b8-746a50d71cbc": {
+      "person_id": "f52f9d21-19c4-47f7-9b6f-d2e30c9a18fc",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "69",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Juha Rehula",
       "votes": 4549,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:ddc4619b-62c4-4e0d-9e0f-28a38a367938": {
+      "person_id": "e200c316-8edd-42ec-b711-ea55323b92a3",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "75",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Timo Heinonen",
       "votes": 4524,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
@@ -9887,33 +9888,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:852255bf-c29a-4766-810b-3dfc41083b74": {
+      "person_id": "78c3c00f-662f-4ac1-a77b-7753e1593f93",
       "election_id": "fi:election:parliament:2007",
       "district_code": "06",
       "ballot_number": "134",
       "other_list_name": "Suomen Kristillisdemokraatit (KD)",
-      "ballot_name": "Päivi Räsänen",
       "votes": 8053,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px"
     },
     "fi:candidacy:c23db657-4f63-431d-9ff4-49d783e207be": {
+      "person_id": "c23e722b-7807-4f8d-80f9-bafaf63bf06d",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "16",
       "other_list_name": "Suomen Kristillisdemokraatit (KD)",
-      "ballot_name": "Leena Rauhala",
       "votes": 4197,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:60de6578-0347-4b36-9c94-1ee9006a4c3c": {
+      "person_id": "39206c1f-bb69-4c6f-b06f-62e3f000bb40",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "68",
       "other_list_name": "Perussuomalaiset",
-      "ballot_name": "Pertti \"Veltto\" Virtanen",
       "votes": 4124,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -9942,33 +9943,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:71fb8ac3-792b-4a83-84d0-e369af7118df": {
+      "person_id": "4a38ee5a-9a1a-4d6b-acbe-c7d2d66a414e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "106",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Pia Viitanen",
       "votes": 9752,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:963b780b-0c09-447d-90bd-0c32e97041a6": {
+      "person_id": "1b6a60e7-894a-4294-bba3-3ff6ab32532e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "107",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Saara Karhu",
       "votes": 11477,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:57e6b262-de14-424a-92dc-3fd33831ff73": {
+      "person_id": "5e9f1590-402b-4cc9-b1c5-d80fb9072d87",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "108",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Jukka Gustafsson",
       "votes": 7057,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -9997,11 +9998,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:686931ec-c19b-4dc7-9b57-417ba2070664": {
+      "person_id": "5f236d86-4a23-4855-9b08-b293356e83ed",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "127",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Harri Jaskari",
       "votes": 4812,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -10019,22 +10020,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:85acb28e-0a29-421a-9155-fb8841e8ddab": {
+      "person_id": "2471f504-4c77-4cb0-a319-26439d5f775c",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "136",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Kimmo Sasi",
       "votes": 6505,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:94cad8ca-caa8-4f73-b55f-f18c47d1ce11": {
+      "person_id": "2c21c1c6-d523-4486-b487-58c4063c4dcc",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "137",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Arto Satonen",
       "votes": 6678,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -10063,11 +10064,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:ebc3a801-3cde-4ec6-b82a-1d53150fd096": {
+      "person_id": "d8032f0c-4bdf-4c7c-a081-521c4623161e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "162",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Mikko Alatalo",
       "votes": 5646,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -10096,33 +10097,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:90d33ca0-9abb-4ca2-9767-fc099c980858": {
+      "person_id": "d17909a2-bcd8-45f9-8bcb-64a014038900",
       "election_id": "fi:election:parliament:2007",
       "district_code": "08",
       "ballot_number": "39",
       "other_list_name": "Suomen Kristillisdemokraatit (KD)",
-      "ballot_name": "Sari Palm",
       "votes": 1749,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px"
     },
     "fi:candidacy:e4d1bc89-eb50-4426-a83a-32d0853e6c3e": {
+      "person_id": "d97645f1-c905-49f2-a8d8-8b89cc1e03b6",
       "election_id": "fi:election:parliament:2007",
       "district_code": "08",
       "ballot_number": "44",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Sirpa Paatero",
       "votes": 6176,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px"
     },
     "fi:candidacy:88ca660a-11cc-4d51-bf31-3ddbd8f66a99": {
+      "person_id": "ccede7a3-65e9-4492-8027-8dc8db21087d",
       "election_id": "fi:election:parliament:2007",
       "district_code": "08",
       "ballot_number": "45",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Anneli Kiljunen",
       "votes": 10770,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
@@ -10151,11 +10152,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px"
     },
     "fi:candidacy:caff278c-f606-4aad-b17a-e8cde6f73d5d": {
+      "person_id": "71361219-e38b-427e-8974-eaf75c062f15",
       "election_id": "fi:election:parliament:2007",
       "district_code": "08",
       "ballot_number": "60",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Jyri Häkämies",
       "votes": 7857,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
@@ -10206,11 +10207,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px"
     },
     "fi:candidacy:973e78e3-c959-4f4e-b806-471d52adc52c": {
+      "person_id": "3a542d4d-af1e-4f79-b6b7-460005520690",
       "election_id": "fi:election:parliament:2007",
       "district_code": "08",
       "ballot_number": "98",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Kimmo Tiilikainen",
       "votes": 6632,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
@@ -10228,11 +10229,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px"
     },
     "fi:candidacy:242ea76c-47d2-49ac-a3c7-9b7fe2c70225": {
+      "person_id": "14576fc0-3a77-45b3-afe4-a7a2e6ddea45",
       "election_id": "fi:election:parliament:2007",
       "district_code": "09",
       "ballot_number": "11",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Pauliina Viitamies",
       "votes": 6690,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px",
@@ -10261,55 +10262,55 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px"
     },
     "fi:candidacy:16475c4c-243b-4a7d-b6a0-7d924fe45d0e": {
+      "person_id": "e64a0c1d-fae3-4101-9e99-21c557224a39",
       "election_id": "fi:election:parliament:2007",
       "district_code": "09",
       "ballot_number": "31",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Lenita Toivakka",
       "votes": 3233,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px"
     },
     "fi:candidacy:045c3262-e090-4920-b1d1-2f94eec364f0": {
+      "person_id": "cd42b9a3-64ad-4605-a464-ff8db3d9c707",
       "election_id": "fi:election:parliament:2007",
       "district_code": "09",
       "ballot_number": "39",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Katri Komi",
       "votes": 5885,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px"
     },
     "fi:candidacy:cea44087-42f7-4297-8752-6e590f99f950": {
+      "person_id": "16b3e405-a466-4d5b-b1a0-9601631e5d6f",
       "election_id": "fi:election:parliament:2007",
       "district_code": "09",
       "ballot_number": "42",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Jari Leppä",
       "votes": 5762,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px"
     },
     "fi:candidacy:92855a70-5709-400b-9690-eb4b4dddfa60": {
+      "person_id": "f461f099-9877-4854-93a3-626fc728225e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "11",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Kari Rajamäki",
       "votes": 7850,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px"
     },
     "fi:candidacy:3ba74a88-dac7-46f5-823a-446cca6f481e": {
+      "person_id": "6f5e60a3-3e63-41bc-a2eb-97575a67cbf8",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "15",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Tuula Väätäinen",
       "votes": 5018,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
@@ -10349,11 +10350,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px"
     },
     "fi:candidacy:a4a81b9f-6253-4144-be9d-291b4aeec191": {
+      "person_id": "281a18a3-6bfa-4e24-9d25-128c23b3d42d",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "69",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Erkki Virtanen",
       "votes": 3808,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
@@ -10371,33 +10372,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px"
     },
     "fi:candidacy:f1c4c14c-614d-4e9f-838f-5b9a9f9ed6af": {
+      "person_id": "c10fe69d-2302-44c9-b986-c9dc64ecf2d3",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "77",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Elsi Katainen",
       "votes": 5683,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px"
     },
     "fi:candidacy:5e1f58d9-a863-4fdc-b58d-9d188ec75b4e": {
+      "person_id": "4cb5ce0b-1378-4c7d-bd72-d238c29deedd",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "79",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Seppo Kääriäinen",
       "votes": 7629,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px"
     },
     "fi:candidacy:95cde42a-0847-4796-932d-fcd5c3536fdc": {
+      "person_id": "9e6f4efe-007f-41e7-8ced-f177541e2325",
       "election_id": "fi:election:parliament:2007",
       "district_code": "10",
       "ballot_number": "86",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Markku Rossi",
       "votes": 4233,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
@@ -10426,11 +10427,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px"
     },
     "fi:candidacy:e398afa4-b62e-45a9-8410-ebb9d825c8f3": {
+      "person_id": "aea3849c-f2ae-4c88-a3d1-5b9591de0288",
       "election_id": "fi:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "29",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Pekka Ravi",
       "votes": 4589,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px",
@@ -10448,22 +10449,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px"
     },
     "fi:candidacy:f37d04f6-7a9f-4be8-8a2b-c8d4b5bcc97a": {
+      "person_id": "0a41b715-028d-4465-a040-2e08e53d4016",
       "election_id": "fi:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "52",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Eero Reijonen",
       "votes": 5021,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px"
     },
     "fi:candidacy:5a973be2-16eb-4e81-bda3-970f200b8b86": {
+      "person_id": "11c3004a-f9f2-4ada-8260-ff1d4c54affb",
       "election_id": "fi:election:parliament:2007",
       "district_code": "11",
       "ballot_number": "55",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Anu Vehviläinen",
       "votes": 6789,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok11_2007_fi.px",
@@ -10492,33 +10493,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:c470b0c1-d08c-4e2f-a08b-680ed4515545": {
+      "person_id": "1496b89b-7182-40d5-91e4-95b47be6eca9",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "55",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Miapetra Kumpula-Natri",
       "votes": 7285,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:c27bb69a-4a8d-40e8-9660-cc6009bd0237": {
+      "person_id": "3aea0ece-131e-4ffb-8e7b-0041722a0fd3",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "66",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Jutta Urpilainen",
       "votes": 7244,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:25381ad9-aea4-4e82-a023-e96e687cd622": {
+      "person_id": "505e7351-5ec4-485e-a815-b2fbf1ed62f1",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "74",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Anna-Maja Henriksson",
       "votes": 4600,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
@@ -10536,22 +10537,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:4942b02a-ff5e-4a67-bd87-d39326b45d09": {
+      "person_id": "6deb35d4-4cbd-46a4-92f6-d96d1938e218",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "80",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Mats Nylund",
       "votes": 7084,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:b4d217c7-5910-4ca4-95d9-af38c608d56e": {
+      "person_id": "ce9e7048-139f-40e6-83dc-1ddd54a6a7f2",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "84",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Ulla-Maj Wideroos",
       "votes": 9141,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
@@ -10580,11 +10581,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:926fbc6b-2cb3-40d3-a2d4-ae81303adfd5": {
+      "person_id": "c01aaf3f-4ee6-4ad5-9b34-bfe283fb744e",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "95",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Mika Lintilä",
       "votes": 7697,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
@@ -10602,11 +10603,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:26d467ae-441a-41a8-b347-578cb0b40563": {
+      "person_id": "77239351-c7bc-49c7-b30d-52ce089ae215",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "97",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Tuomo Puumala",
       "votes": 7335,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
@@ -10635,11 +10636,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px"
     },
     "fi:candidacy:804e7de2-902a-4938-8778-776db96501db": {
+      "person_id": "12f96773-ba5f-480d-8909-86e5bd848201",
       "election_id": "fi:election:parliament:2007",
       "district_code": "12",
       "ballot_number": "141",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Paula Risikko",
       "votes": 9265,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
@@ -10679,11 +10680,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:95d9ea73-b275-48de-b1ca-b016cc81017e": {
+      "person_id": "de7d19b5-c57d-477e-8076-d30eb2359563",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "84",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Anne Kalmari",
       "votes": 8266,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
@@ -10701,33 +10702,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:ae91351c-539e-4695-9613-9b165fd33cbf": {
+      "person_id": "3289aacb-b999-41f4-b990-0208ad2472b9",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "88",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Aila Paloniemi",
       "votes": 5461,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:a02d6d5f-3177-44ac-a495-433079bb1068": {
+      "person_id": "7de71eb8-1fd4-4b3a-9a89-ec7662c3704f",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "89",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Mauri Pekkarinen",
       "votes": 9102,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:3e95cc19-4c02-40a4-9114-1e77d228e9ae": {
+      "person_id": "108e910c-d080-45bc-b9f7-2f74669b3306",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "99",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Susanna Huovinen",
       "votes": 8365,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
@@ -10745,22 +10746,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:78b9ddc7-1e3e-4bad-a62c-10307ccd67ad": {
+      "person_id": "5cf4335f-76c7-4331-acd0-afe242da47af",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "108",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Tuula Peltonen",
       "votes": 5382,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px"
     },
     "fi:candidacy:69d9d561-e207-441f-8a72-6fde15581eb3": {
+      "person_id": "1a6a3437-3647-48ac-a616-ebae2c23715c",
       "election_id": "fi:election:parliament:2007",
       "district_code": "13",
       "ballot_number": "125",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Henna Virkkunen",
       "votes": 6133,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
@@ -10811,22 +10812,22 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:1c3cd041-c38d-43ab-86b6-e4f1a27d4f53": {
+      "person_id": "5ccb41ee-fa97-41a4-9e58-4ad54cefaf85",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "27",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Inkeri Kerola",
       "votes": 6431,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:3e9d9dc3-4d55-4aeb-9522-f5df086227ef": {
+      "person_id": "dcb5623c-e642-4326-8cc4-0c4db8f395f5",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "29",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Timo Korhonen",
       "votes": 5597,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
@@ -10844,33 +10845,33 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:bb1301e9-52fc-4a61-9fa8-258d1aa839e5": {
+      "person_id": "8a112511-8b9c-42a1-a0ac-a5d52bd3e2a5",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "35",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Antti Rantakangas",
       "votes": 5933,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:763fc9b2-9c59-407d-831e-105cee8b6f44": {
+      "person_id": "930ca02a-2695-4db6-accc-850bbb9fe76d",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "37",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Tapani Tölli",
       "votes": 8458,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:9b4ef9d9-24a7-4738-a821-57ced572bb0b": {
+      "person_id": "37fe48b2-d973-4418-aa64-648843947012",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "38",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Mirja Vehkaperä",
       "votes": 6933,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
@@ -10899,11 +10900,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:e58a12b6-6416-466e-81b5-07d460a6bdb7": {
+      "person_id": "3d089b88-5904-4231-b521-be06f99c887b",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "69",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Martti Korhonen",
       "votes": 8234,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
@@ -10998,11 +10999,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px"
     },
     "fi:candidacy:e6aac81b-e096-4fc4-9ae8-348c3058b465": {
+      "person_id": "95daac30-7b7f-40f6-9251-b4d7672cf8b7",
       "election_id": "fi:election:parliament:2007",
       "district_code": "15",
       "ballot_number": "31",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Markus Mustajärvi",
       "votes": 7675,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px",
@@ -11031,11 +11032,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px"
     },
     "fi:candidacy:9a049b98-0e9c-46bf-8d0b-983a04a78ae2": {
+      "person_id": "90f173ac-2ba8-48c0-9979-5743a7efdb47",
       "election_id": "fi:election:parliament:2007",
       "district_code": "15",
       "ballot_number": "62",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Johanna Ojala-Niemelä",
       "votes": 6252,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px",
@@ -17805,6 +17806,149 @@
       "elected": true,
       "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:1e50c901-e40e-4fbb-b737-b5aacaa53f3f": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_name": "Sirpa Pietikäinen",
+      "ballot_number": "52",
+      "votes": 77588,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:a0e373cc-aabc-41e2-94ae-707e95d74cb0": {
+      "person_id": "e3038891-760c-4c62-8452-c21c5dc2efd9",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "242",
+      "votes": 111714,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:12b8f3d8-a01d-4e5f-a921-92bcd504ce72": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_name": "Eero Heinäluoma",
+      "ballot_number": "87",
+      "votes": 128234,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:c4ddfce9-b455-4dc0-8710-61d29b96f9b9": {
+      "person_id": "c9d9b944-7d58-4c4d-91d1-6f837d86621b",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "146",
+      "votes": 92760,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:1ea3374f-36ea-49c1-a87b-81ca0259a605": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_name": "Mauri Pekkarinen",
+      "ballot_number": "33",
+      "votes": 68487,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:b3d33e22-12e0-485a-a0ea-325988c86b83": {
+      "person_id": "1a6a3437-3647-48ac-a616-ebae2c23715c",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "60",
+      "votes": 70687,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:54c2d1e5-2ab2-48df-9c6a-b6f2763dadab": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_name": "Heidi Hautala",
+      "ballot_number": "236",
+      "votes": 89769,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:fa0e1ac7-235f-447d-97f8-09ad7a90041b": {
+      "person_id": "1496b89b-7182-40d5-91e4-95b47be6eca9",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "90",
+      "votes": 68542,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:db8a9ee3-07fb-42a1-b3b0-303d6691b55d": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_name": "Petri Sarvamaa",
+      "ballot_number": "55",
+      "votes": 64560,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:218b10c2-b283-4125-9489-346dbc98c07a": {
+      "person_id": "9acb8016-f8c0-48a8-9199-edc3bbdad21f",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "144",
+      "votes": 29083,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:5523f7a5-e798-47d9-a8c3-6efd8d926201": {
+      "person_id": "adcf558e-bb9c-40fa-baf1-552fc94203b4",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Vasemmistoliitto",
+      "ballot_number": "175",
+      "votes": 51844,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:87965f30-371f-4cd8-b76a-51ce26dc89b3": {
+      "person_id": "c10fe69d-2302-44c9-b986-c9dc64ecf2d3",
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "26",
+      "votes": 54627,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:4b9bcd3d-3bdd-4e9b-82f7-e2c6b0b8d92c": {
+      "election_id": "fi:election:european-parliament:2019",
+      "district_code": "FI",
+      "other_list_name": "Suomen ruotsalainen kansanpuolue",
+      "ballot_name": "Nils Torvalds",
+      "ballot_number": "267",
+      "votes": 46473,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
     }
   }
 }
