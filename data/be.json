@@ -4,7 +4,11 @@
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf",
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L63023_2024.xlsx",
-    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx"
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L63023.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+    "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -249,6 +253,237 @@
       "elected": true,
       "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
       "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:9e46585d-b448-4750-9711-f3220fe34b86": {
+      "person_id": "bc893589-d9db-4f2e-a843-e0ab3de5bfc6",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "Open Vld",
+      "ballot_number": "1",
+      "preference_votes": 342460,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:a8077794-8b20-4fb4-9071-decaef736a93": {
+      "person_id": "034d4c1f-0411-4d27-89a7-b8014a03147d",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "Open Vld",
+      "ballot_number": "2",
+      "preference_votes": 63225,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:40af7015-5540-4acd-9658-d471197fd4cd": {
+      "person_id": "1093911e-9bbf-4f34-b7c9-8de85431f6f4",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "1",
+      "preference_votes": 343290,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:22a16ac5-fd66-48d3-a730-c394ddadf3bd": {
+      "person_id": "e1e044d2-9610-4ded-a718-747fd125ee2e",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "2",
+      "preference_votes": 85950,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:25ddb5bf-d62a-4e18-8180-056a5fd67186": {
+      "person_id": "6ba54c92-a877-4607-b8a2-5bf816d784a5",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "3",
+      "preference_votes": 104723,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:a26e9ff3-a703-40a6-ba69-8784fa99cd56": {
+      "person_id": "7a00f291-f761-403f-b546-128cd4d6e847",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "1",
+      "preference_votes": 207054,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:e9d16843-8a83-47b6-9ab6-3eb75ede5cc6": {
+      "person_id": "bac74052-a69f-4a02-8297-1db328cd0e85",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "2",
+      "preference_votes": 51978,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:d07bdf4f-505d-48d2-a8f8-8e23c106bfa9": {
+      "person_id": "18e8ebf8-16cb-461f-8388-92307dbb50cd",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "3",
+      "preference_votes": 58486,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:8d88ed9a-5f2a-415a-9260-68857f1ff99a": {
+      "person_id": "6f0f917e-2fdf-44f7-89e5-c8e593f24b98",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "CD&V",
+      "ballot_number": "1",
+      "preference_votes": 256822,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:dcf7f1a1-3d31-4daa-9e68-e53b4cb2cb29": {
+      "person_id": "66feb871-fd54-4250-9d3f-ea6ac4fcdaaa",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "CD&V",
+      "ballot_number": "2",
+      "preference_votes": 50014,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:ca9b9f7f-189b-45a7-a6c7-a8b784c4616c": {
+      "person_id": "c41a66c5-0fdb-4ea1-a2c1-ce85764edf08",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "GROEN",
+      "ballot_number": "1",
+      "preference_votes": 143377,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:4219c11a-a06a-4553-ad20-625c63ed33e5": {
+      "person_id": "1d25f936-63ea-4b02-a1a8-6a948af4b907",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L12025",
+      "other_list_name": "sp.a",
+      "ballot_number": "1",
+      "preference_votes": 127053,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:c6c8d54b-29bd-4c4a-bd3f-970208f3738b": {
+      "person_id": "44984d16-1c99-406c-9953-661b589e9c77",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "ballot_number": "1",
+      "preference_votes": 115922,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:5dcc757a-3e59-4eb3-8661-eef65f8ceb08": {
+      "person_id": "0e4c6dda-5576-492f-b4be-c25a59fe8ed2",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "ballot_number": "2",
+      "preference_votes": 57261,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:cbb82d38-a402-4710-bca2-3a72f047c83b": {
+      "person_id": "834ec931-9982-42f2-85c5-b65f4036e768",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "CDH",
+      "ballot_number": "1",
+      "preference_votes": 95783,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:7c8f5162-27bd-4d61-ac86-0ca7ac9fa73c": {
+      "person_id": "4aca299f-3e04-4676-ad31-1a966afe0533",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "1",
+      "preference_votes": 123331,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:f92362e3-74cb-43c4-b8bf-7869e355b9d6": {
+      "person_id": "2460275b-f39a-4485-b4b6-63fece08224c",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "2",
+      "preference_votes": 111477,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:f9d07076-19c4-448b-9729-eda27e4aa9bb": {
+      "person_id": "92c39494-ac13-41f8-8dad-84c916ce5afe",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "PTB",
+      "ballot_number": "1",
+      "preference_votes": 68033,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:e5a779cb-17af-4f2d-8740-ca491098c3ef": {
+      "person_id": "09b6cd81-c324-4d6d-8301-2adbaad3e144",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "1",
+      "preference_votes": 295339,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:3a160b53-7d87-40c6-aacc-f9f38f1326f6": {
+      "person_id": "0202d431-ef72-4463-8522-07f9bb56d06c",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "2",
+      "preference_votes": 68981,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    },
+    "be:candidacy:72f45c45-fd16-43be-a222-4e696ee0d447": {
+      "person_id": "913255f9-4565-42fc-970a-ef7db365e8ec",
+      "election_id": "be:election:european-parliament:2019",
+      "district_code": "L63023",
+      "other_list_name": "CSP",
+      "ballot_number": "1",
+      "preference_votes": 8992,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_L63023.xlsx",
+      "elected_source": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
     }
   }
 }

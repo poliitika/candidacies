@@ -1,9 +1,13 @@
 {
   "country_code": "ie",
   "sources": [
+    "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city",
+    "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
     "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
     "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024",
+    "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019",
     "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
     "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
   ],
   "retrieved_on": "2026-12-30",
@@ -161,6 +165,127 @@
       "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
       "elected": true,
       "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    },
+    "ie:candidacy:6d5dbe9e-8187-47c0-836b-e6cf10a0ef1f": {
+      "person_id": "1cdcad43-9c65-4e27-af3f-b40f74ca6d8d",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Green Party/Comhaontas Glas",
+      "votes": 63849,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019"
+    },
+    "ie:candidacy:00c67fda-6d0f-49b0-9ca1-8cee41db9bc5": {
+      "person_id": "812ffe74-6dc9-4b0c-b87c-e1b820dd8b54",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Independents 4 Change",
+      "votes": 42305,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019"
+    },
+    "ie:candidacy:dc27d010-0cca-416d-bf5e-47432750212a": {
+      "person_id": "d0d28af8-9374-4a01-8a34-98a161dcdcbf",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Fine Gael",
+      "votes": 59067,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019"
+    },
+    "ie:candidacy:f33b6c0f-36f6-4ed0-b0f0-70bd171db932": {
+      "person_id": "6a6b1f89-9836-4cfa-afbc-a9a3db6777b7",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Sinn Féin",
+      "votes": 77619,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf"
+    },
+    "ie:candidacy:46ac5300-189f-4648-996a-ca7d386a158c": {
+      "person_id": "23f5716e-dc8c-4c42-b883-f1a2199772fe",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "2",
+      "ballot_number": "4",
+      "independent": true,
+      "votes": 85034,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf"
+    },
+    "ie:candidacy:04b546c7-f3e6-43e4-ab9a-6187f3fc4dad": {
+      "person_id": "7e50c4d5-d2c7-45bb-ac11-0ea9bf35739a",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "2",
+      "ballot_number": "9",
+      "other_list_name": "Fine Gael",
+      "votes": 134630,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf"
+    },
+    "ie:candidacy:6a714a62-d8ec-4614-9d29-bd2f8b3614e0": {
+      "person_id": "c1b91406-6510-4d3f-9ae0-88ba0ef381df",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "2",
+      "ballot_number": "17",
+      "other_list_name": "Fine Gael",
+      "votes": 64500,
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf"
+    },
+    "ie:candidacy:aea0b265-4b1c-4193-a4f7-64d5fe49166f": {
+      "person_id": "a2b27df6-0977-4ce5-96dc-47a6b429fb65",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "3",
+      "ballot_number": "9",
+      "other_list_name": "Fianna Fáil",
+      "votes": 84084,
+      "source": "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+    },
+    "ie:candidacy:6b5a3a09-5ba5-45e0-be42-17462569dd52": {
+      "person_id": "cb542a18-9060-4bba-af7b-43d4fcb91c6b",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "3",
+      "ballot_number": "10",
+      "other_list_name": "Fine Gael",
+      "votes": 118446,
+      "source": "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+    },
+    "ie:candidacy:3d3a53f5-50c3-473c-a1ee-f74510251048": {
+      "person_id": "957b7aba-9035-42f2-b67c-6e6cbf399a1b",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "3",
+      "ballot_number": "17",
+      "other_list_name": "Green Party/Comhaontas Glas",
+      "votes": 75887,
+      "source": "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+    },
+    "ie:candidacy:9cff3911-1cff-4ce8-a908-51847b51b944": {
+      "person_id": "b3942bbd-a845-4801-b4e5-114834998757",
+      "election_id": "ie:election:european-parliament:2019",
+      "district_code": "3",
+      "ballot_number": "22",
+      "other_list_name": "Independents 4 Change",
+      "votes": 81780,
+      "source": "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
     }
   }
 }

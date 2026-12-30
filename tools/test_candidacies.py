@@ -369,7 +369,8 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, year, target in [('lv', 2014, 'list'), ('lv', 2019, 'list'), ('lv', 2024, 'list'),
-                                 ('mt', 2024, 'candidate'), ('nl', 2024, 'candidate'), ('pl', 2024, 'candidate'),
+                                 ('mt', 2024, 'candidate'), ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
+                                 ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, list_number=n, candidates=10, votes=10)
@@ -389,8 +390,9 @@ class CandidacyTest(unittest.TestCase):
                 lists[0].update(district_candidates={'1': 1, '3': 9})
                 lists[1].update(district_candidates={'1': 10, '3': 0})
                 check(a, dict(b, other_list_name='A', district_code='3'))
-                check(dict(a, district_code='3', ballot_number='10'))
-                for code, number in [('3', '7'), ('3', '11'), ('1', '2')]:
+                gap = year == 2024
+                check(dict(a, district_code='3', ballot_number='10' if gap else '7'))
+                for code, number in [('3', '7' if gap else '10'), ('3', '11'), ('1', '2')]:
                     with self.assertRaisesRegex(ValueError, 'list position'):
                         check(dict(a, district_code=code, ballot_number=number))
             check(a, b)
@@ -417,8 +419,8 @@ class CandidacyTest(unittest.TestCase):
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
 
     def test_college_preferences_constituency_order_and_independent_options(self):
-        for cc in ('be', 'ie', 'ro'):
-            eid = f'{cc}:election:european-parliament:2024'
+        for cc, year in [('be', 2019), ('be', 2024), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
+            eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
                          district_votes={'1': 10, '2': 20})
             election = dict(districts={'1': {'candidates': 3}, '2': {'candidates': 4}}, seats=1,

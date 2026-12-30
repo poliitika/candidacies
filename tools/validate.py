@@ -50,6 +50,7 @@ EP_PREFERENCES = {
 }
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
+    'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
     'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
@@ -57,7 +58,9 @@ EP_TARGETS = {
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
+    'pl:election:european-parliament:2019': 'candidate',
     'pl:election:european-parliament:2024': 'candidate',
 }
 # Original positions survive withdrawals and ineligible entries.
@@ -319,7 +322,7 @@ def validate(data, elections):
             if entry in list_rows:
                 raise ValueError('Duplicate Italian proclamation row')
             list_rows.add(entry)
-        if eid == 'ie:election:european-parliament:2024':
+        if eid in ('ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
             ballot = row.get('ballot_number', '0')
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
@@ -359,7 +362,7 @@ def validate(data, elections):
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
                 total = group['votes']
-                if eid == 'be:election:european-parliament:2024':
+                if eid in ('be:election:european-parliament:2019', 'be:election:european-parliament:2024'):
                     # A voter can mark every principal candidate once on the selected college list.
                     limit, total = size, group['district_votes'][code]
                 if target == 'list_or_candidates':

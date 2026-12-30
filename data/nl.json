@@ -2,6 +2,8 @@
   "country_code": "nl",
   "sources": [
     "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+    "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+    "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
     "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
   ],
   "retrieved_on": "2026-12-30",
@@ -346,6 +348,292 @@
       "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
       "elected": true,
       "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:1af1c23a-0ca6-4ed2-9604-86f12154f25c": {
+      "person_id": "6505e50f-9da2-4c52-a33f-9a4244dbcc01",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 248383,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:5ecc4bbf-9d15-4bb7-876b-8969afc3d221": {
+      "person_id": "688942fd-fbcc-408a-bae1-ac6cbf67f259",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 32510,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:4f60fcb7-f46d-47b0-a605-340fe8d369cc": {
+      "person_id": "526dbd85-b3bb-447e-ada3-b810e579cc24",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 402975,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:b7a3e820-2d66-4df7-8505-f1dbab778c88": {
+      "person_id": "755e9d61-692d-4b2c-bed8-f3ffb493da59",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 113914,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:c28ba801-2054-4bb6-aaa2-b05f17377e98": {
+      "person_id": "f0fda155-a577-455c-a99d-32f7339ac27b",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 50121,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:0f2c710e-4a82-4a4b-93a5-744a7a748eb8": {
+      "person_id": "5bbdc659-b8e4-4654-bf4e-5f387e2c4a96",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 28579,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:0db4eeff-6553-4977-9d40-d841c2c64962": {
+      "person_id": "8b1ae61e-a069-44fb-9a1a-faa2ea452e8e",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD",
+      "votes": 365155,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:86a6f316-8bc5-455b-a86e-14a7ed2d9689": {
+      "person_id": "1d0e1f5f-7f9e-49d2-b5d0-de74285ed6d2",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD",
+      "votes": 163279,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:cb2b195b-6824-42eb-90af-ceff140edadb": {
+      "person_id": "28ad8da6-0ca0-43a8-989f-cb4e7a3cdc39",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD",
+      "votes": 115738,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:baecbd2f-0e39-4e92-8cc6-c82d8baaf871": {
+      "person_id": "5c90c3b0-a509-400e-a4c0-0aaa6f350e23",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "VVD",
+      "votes": 37519,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:8a7a57ee-ab80-4d20-b9c0-eda1564095a7": {
+      "person_id": "16238292-6d6b-4d58-bed9-756476b43d7a",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 839240,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:87b3c85a-1d20-4bb7-8229-78daebffad35": {
+      "person_id": "5f33801c-6536-4028-a565-6b8aa9a70a73",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 109987,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:3da4b0f1-a13c-45b9-b27d-82fb87aa8bac": {
+      "person_id": "83bffe49-9f71-42b5-990d-bfc3e583f5d2",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 29475,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:599151b0-f718-49fd-9f75-140bdcf1fd9c": {
+      "person_id": "89015346-3e17-4efb-811c-b75099bacf10",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 8497,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:b67c735c-2a03-4165-9acc-ba7972055061": {
+      "person_id": "b45394ca-0e3e-4d70-89c5-5f2f2f3b6a84",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 12760,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:1268da65-3cbf-4fbb-b9b4-be5cdb2ba111": {
+      "person_id": "461c9ace-5c58-46a8-840d-5309f9636461",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 2825,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:c9a0da03-2fd4-43df-a550-166c1d0c114a": {
+      "person_id": "33ef1cbb-e1bd-4a21-a1b5-384fd2cbc412",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 240459,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:dc754c29-a5f7-44db-b22c-9242f4c1ecde": {
+      "person_id": "8652496b-0a05-412b-89f1-adeb6f7a7d41",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 44416,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:b9fda397-acf1-4ad0-a697-969bf9fa899b": {
+      "person_id": "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "votes": 263034,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:22d6cf9b-23cc-4236-a043-12942a7140e0": {
+      "person_id": "ac4a85bc-8b83-4215-ab94-1a2f22e4be96",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS",
+      "votes": 149628,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:e3e70ec0-c745-4650-bea1-c8a65dc4d410": {
+      "person_id": "47a340dd-b4c9-43c1-a3df-ec2474481a7c",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "GROENLINKS",
+      "votes": 32505,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:965f02be-e461-4419-945d-5fadaa0cf458": {
+      "person_id": "9ebe6b00-1273-48b0-80db-0ba38099184b",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partij voor de Dieren",
+      "votes": 136224,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:15ee7cc5-89dd-46f5-ab83-b331c3629a16": {
+      "person_id": "292115f9-bb04-498e-a484-4db98dc038c8",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "50PLUS",
+      "votes": 127228,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:aec016b2-eff7-496f-bd9b-794069d40a49": {
+      "person_id": "ea004548-ba36-40f8-ac71-0ee83b24422f",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Forum voor Democratie",
+      "votes": 339988,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:7ebec7de-2ec4-42c4-8542-03ff18cbc605": {
+      "person_id": "49e6fc9a-7024-472d-a91b-cff32a220e27",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "Forum voor Democratie",
+      "votes": 164711,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:d9d81e95-0f23-465f-813f-a17d81a5a05b": {
+      "person_id": "86c1fca0-7d6b-44c2-9038-76c006cdb470",
+      "election_id": "nl:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Forum voor Democratie",
+      "votes": 41323,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
     }
   }
 }
