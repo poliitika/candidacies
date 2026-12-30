@@ -4,7 +4,9 @@
     "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js",
     "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
     "https://ekloges.ypes.gr/current/dyn/e/21.js",
-    "https://ekloges.ypes.gr/current/stat/e/cd_0.js"
+    "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -469,6 +471,237 @@
       "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
       "elected": true,
       "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:33b22632-aed0-4846-b14b-5b3f2251e8fd": {
+      "person_id": "b5693f8c-6981-4b6b-ba7f-a227ae15e76c",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 466902,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:b3e52971-7680-49c1-a013-bc501c4e43e5": {
+      "person_id": "c6b82771-2eb2-4308-831d-36672dbf5c83",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "30",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 298263,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4": {
+      "person_id": "66d2dcdf-256e-403d-912c-dfd0e79b7434",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "25",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 200611,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:89bd558d-caee-4ebc-bb62-3f183306c332": {
+      "person_id": "ccf682c4-efd3-4bfd-9c50-d899e3fde4e5",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "14",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 174873,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:8a36fa7d-0cb4-44c1-8008-8aba96ab9c24": {
+      "person_id": "693a4fc9-8d76-4711-a830-9ab5112821bf",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 173309,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:e1dc255c-c911-42ba-9cdd-9b20e66b111f": {
+      "person_id": "c95586a9-ff24-4b91-b0e8-44a4cb3d217d",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "42",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+      "preference_votes": 150702,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:c039c20e-d233-48a0-8a5b-594493b0c2e2": {
+      "person_id": "6986bd65-6d6f-4b1f-af73-08929c6f2cf8",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "34",
+      "other_list_name": "Νέα Δημοκρατία",
+      "preference_votes": 249053,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:3fcb7423-163b-4d5f-9fec-95e961b4b3e1": {
+      "person_id": "de9473d1-5404-4fbe-8afe-9ead53085d68",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "Νέα Δημοκρατία",
+      "preference_votes": 247072,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:d2f76459-f393-42a6-a8bd-b34362819143": {
+      "person_id": "ecac8a74-2c51-4f2f-86ca-1f64f3b9ecc7",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Νέα Δημοκρατία",
+      "preference_votes": 222497,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:addb9b10-be96-4a07-8fee-5b6c596b6706": {
+      "person_id": "1a313dea-450e-4cac-bba9-9de0b52eba5d",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "21",
+      "other_list_name": "Νέα Δημοκρατία",
+      "preference_votes": 214716,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:b2425f18-e3bb-4262-8deb-ec6eac735914": {
+      "person_id": "9702cea1-79ab-4e19-a226-5f43250ab2d8",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Νέα Δημοκρατία",
+      "preference_votes": 193271,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:6643971e-01f0-4c1b-9b3f-18a99b5f1050": {
+      "person_id": "49e77e46-c0af-4c6f-8c03-f3be2d4779d0",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "31",
+      "other_list_name": "Λαικός Σύνδεσμος - Χρυσή Αυγή",
+      "preference_votes": 98482,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:9b5bc3da-d62d-4084-b19d-f78ba942d83d": {
+      "person_id": "b0138a9b-f965-4532-8392-fd6990deb7b7",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "39",
+      "other_list_name": "Λαικός Σύνδεσμος - Χρυσή Αυγή",
+      "preference_votes": 90026,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:3780a748-8570-4e0b-8a81-94d27a2eb8df": {
+      "person_id": "72971191-cc13-42b9-bbcf-cc9ddf191051",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Λαικός Σύνδεσμος - Χρυσή Αυγή",
+      "preference_votes": 84909,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:b091717d-1e57-4200-b18f-0c1421c2b1af": {
+      "person_id": "d1adb788-79d2-4423-99be-1a6c271377fd",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "15",
+      "other_list_name": "ελιά ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ [(ΠΑ.ΣΟ.Κ)-Συμφ. για τη Ν. Ελλάδα-Δυν. Ελλάδα-Μεταρ/κή Αριστ.-Ν. Μετ/στές-ΠΟΛ. 2012-ΠΡΩΤ/ΛΙΑ Β΄]",
+      "preference_votes": 122054,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:3a2a2a46-625f-4cb0-898b-e4ed3fd430d3": {
+      "person_id": "df094c3f-144e-484e-ab60-a27dc7da32ce",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ελιά ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ [(ΠΑ.ΣΟ.Κ)-Συμφ. για τη Ν. Ελλάδα-Δυν. Ελλάδα-Μεταρ/κή Αριστ.-Ν. Μετ/στές-ΠΟΛ. 2012-ΠΡΩΤ/ΛΙΑ Β΄]",
+      "preference_votes": 113719,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:02ba1ed4-54b2-4a5c-aff7-1a996a982068": {
+      "person_id": "48fa89cb-9155-4733-a88e-2f1c79268abe",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "ΤΟ ΠΟΤΑΜΙ",
+      "preference_votes": 73769,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:20e97e3d-a1c3-4b77-aea7-026789e07791": {
+      "person_id": "bdb98872-dfff-4d16-b7da-ef85eb81b573",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "24",
+      "other_list_name": "ΤΟ ΠΟΤΑΜΙ",
+      "preference_votes": 28657,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:bc2ba1d0-6981-42a2-8208-a729429e7c08": {
+      "person_id": "5c1dc2f8-fd7f-46a3-985b-a758b43ec77a",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "28",
+      "other_list_name": "Κ.Κ.Ε. - ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 105075,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:4a4347aa-20bc-49f7-985b-a204ef24d9c3": {
+      "person_id": "536ae7a4-bc2c-4022-b5ff-b1ac968c928b",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "Κ.Κ.Ε. - ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 101812,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:d3d28db3-43ef-4131-b0c2-fd75d459c6ff": {
+      "person_id": "a1de88f6-92ca-4805-8df0-ee8f185f5d13",
+      "election_id": "gr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "29",
+      "other_list_name": "Ανεξάρτητοι Ελληνες - Πάνος Καμμένος",
+      "preference_votes": 38444,
+      "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
     }
   }
 }

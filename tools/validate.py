@@ -24,6 +24,7 @@ EP_PREFERENCES = {
     'at:election:european-parliament:2014': 1,
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
+    'bg:election:european-parliament:2014': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
     'cy:election:european-parliament:2014': 2,
@@ -38,8 +39,10 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:2014': 0,
     'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
+    'gr:election:european-parliament:2014': 4,
     'gr:election:european-parliament:2019': 4,
     'gr:election:european-parliament:2024': 4,
     'hr:election:european-parliament:2014': 1,
@@ -67,6 +70,7 @@ EP_PREFERENCES = {
 }
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
+    'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
     'lu:election:european-parliament:2014': 'list_or_candidates',
@@ -403,14 +407,21 @@ def validate(data, elections):
             if not cyprus and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')
             limit = EP_PREFERENCES.get(eid)
-            if limit == 0 and 'elected' in row and row['elected'] != (int(ballot) <= group['seats']):
-                raise ValueError('Outcome conflicts with closed list order')
+            if limit == 0 and 'elected' in row:
+                seats = group['district_seats'][code] if 'district_seats' in group else group['seats']
+                won = int(ballot) <= seats
+                # France split the overseas seats by section. The Atlantic winner was third on this list.
+                if eid == 'fr:election:european-parliament:2014' and code == '8' and list_id == 'CHOISIR NOTRE EUROPE':
+                    won = ballot == '3'
+                if row['elected'] != won:
+                    raise ValueError('Outcome conflicts with closed list order')
             if 'preference_votes' in row:
                 votes = row['preference_votes']
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
                 total = group['votes']
-                if eid in ('be:election:european-parliament:2019', 'be:election:european-parliament:2024'):
+                if eid in ('be:election:european-parliament:2014', 'be:election:european-parliament:2019',
+                           'be:election:european-parliament:2024'):
                     # A voter can mark every principal candidate once on the selected college list.
                     limit, total = size, group['district_votes'][code]
                 if target == 'list_or_candidates':

@@ -5,7 +5,9 @@
     "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992",
     "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -1557,6 +1559,746 @@
       "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:7523626d-2c07-4919-8895-4441b5df0d1e": {
+      "person_id": "15df2ef3-bbbc-4e60-ba2b-b85045b4a2c9",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LISTE EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:8f826bf3-9691-4317-881c-0d6a6a1a576c": {
+      "person_id": "a3412d7b-9286-4ec3-94ea-f384ef66d992",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "UDI MODEM LES EUROPÉENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:9d1088aa-31b1-45eb-ab69-083d2f9d36bf": {
+      "person_id": "17a18da1-415c-4716-98d2-84c3b06fd906",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:2998ab75-e9cf-414c-aa4b-0766cd202fd7": {
+      "person_id": "05a0b3b5-0a78-41e0-82e8-6670cdc1f763",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC JÉRÔME LAVRILLEUX",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:2981c743-9951-4bdc-994d-023ecda6a3b9": {
+      "person_id": "54208d4d-f5b4-457b-851b-583422383776",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC JÉRÔME LAVRILLEUX",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:fddd0f5d-d3c2-4aac-9e19-cff4edf631c5": {
+      "person_id": "4f9dbe12-5e4b-4a75-bf50-f1d85d1499dc",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:e3701aad-71af-4e57-b6f9-712079212e52": {
+      "person_id": "3f6c0318-dd9c-453f-8736-bfabd8714ce8",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:59a188c3-c1bf-49d5-b6c8-9fb159003659": {
+      "person_id": "64e70d31-75d8-438d-a2e5-cf2f95b5f763",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:8670efe9-87eb-47f8-b1ec-31ca38c67a67": {
+      "person_id": "b77cb8f4-7b95-4e33-a494-90c9750d7c68",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:1c79d0fe-cf96-4c76-ae0d-31d17cf7c216": {
+      "person_id": "b69994a3-736e-44da-96cc-a31868b1b139",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:a3d01940-9167-4236-a05a-2e461f2afef7": {
+      "person_id": "040abe9f-1ec6-41a6-abed-d7c65a80d294",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:cf4cc793-0958-4983-83ad-6049778f3c30": {
+      "person_id": "206f1d94-7bce-41f9-aa86-33d5ed78585e",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:a29878e8-7704-48af-bfdb-a204f6e1fe0a": {
+      "person_id": "ac4140c2-554a-4ca3-9360-c667725e676f",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "LISTE EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:2599fbc5-14d8-4e41-9c3f-5717c77fc14a": {
+      "person_id": "8556eb7d-53ad-4b58-a801-e7fcb9c3f14a",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN CADEC",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:5411e04d-1d1c-4ca1-aecb-913d34011cc8": {
+      "person_id": "618797f7-41be-40ca-a606-557b0436797a",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN CADEC",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:48111935-9282-4314-9b8c-5613be3a1a60": {
+      "person_id": "a324b87b-f49d-4c22-b730-1f709c82538f",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN CADEC",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:9f313a00-63be-4e61-b9ab-f3e5f99dd3c7": {
+      "person_id": "68789101-3747-43ac-9017-85331a9236a9",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "LISTE BLEU MARINE- NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:11936163-8813-45a6-b3c8-b3cb95b24b93": {
+      "person_id": "983190a8-7866-4d17-9189-2d9b3eda64fc",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "LISTE BLEU MARINE- NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:830fc791-b2a6-4dbc-87b3-52b9a2e36ba6": {
+      "person_id": "a00f37df-5405-466b-9c40-b956e03ccba3",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "UDI MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:4537d811-a757-4b89-94a3-2b6f586ab018": {
+      "person_id": "19991048-3090-4932-bab2-25268254f597",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC NADINE MORANO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:4459d0ed-abe6-477d-9b80-e7f7b613279c": {
+      "person_id": "824c0c9d-e2b7-46f5-9ed8-d5b60220d8ff",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC NADINE MORANO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:660911fb-67c2-43ab-8d27-95fd9b18d1f1": {
+      "person_id": "1396934f-125b-4d75-989a-b8ffc82e73aa",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC NADINE MORANO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:6943b0b0-42b0-4561-8345-9b828d8e187b": {
+      "person_id": "6e265844-088a-43f0-83ea-25090a181daa",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:00b4dbf1-e5b6-42ec-9a64-43d4575a510d": {
+      "person_id": "c216ae8b-3e73-4686-91ab-34c659e35328",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "UDI  MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:e343f3d0-0cc3-463c-ab55-56f30ff6b597": {
+      "person_id": "9d003dab-04f0-4466-99ef-0796bbbb9bf7",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:51a2482e-23bd-4874-a52e-59a218ef1956": {
+      "person_id": "3fd98f74-402a-487d-bedb-ab4ac5c0d7ac",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b90b259a-c341-41a1-b788-529e123eb277": {
+      "person_id": "756f7775-882d-4d49-ae57-8bdafc3d4c5a",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:8fc0f9bd-a272-4fa7-b7df-1861b1ba4721": {
+      "person_id": "71327f74-3ecd-4357-b9b5-cd95abae489f",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "4",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:99134e5c-06f5-48c6-ab07-ece132c6fc8c": {
+      "person_id": "b8acbd71-db55-4a5f-8845-9c8b02436423",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "BLEU MARINE OUI A LA FRANCE NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:f0e8ff00-8280-4e1c-b0cd-0e4af8ce27a4": {
+      "person_id": "b6a8ff85-799c-4648-896c-0f0544a19ed2",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "BLEU MARINE OUI A LA FRANCE NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:de07fbb7-8531-4c4a-b656-476142fd7754": {
+      "person_id": "d85e4331-1d2c-4db3-b794-a91a6381ca83",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "BLEU MARINE OUI A LA FRANCE NON A BRUXELLES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:50fe6399-ba17-4e5f-9662-c3a9a4ee810e": {
+      "person_id": "1457c920-e3d7-46dd-a629-f6b92b7702d8",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "UDI MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:057d8ee6-021f-4903-8397-6e11e9c797b5": {
+      "person_id": "7a207b12-9766-4555-b12a-bed06b7755b4",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "FRONT DE GAUCHE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:bf30e5ad-6410-43ba-9d1a-978df1163199": {
+      "person_id": "47ab004f-3091-4092-95f4-9d3eee52091d",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:bee7b21a-a452-4ad0-8cdd-ebc99b24353f": {
+      "person_id": "086356e1-cc60-4656-b18e-ce78fbb6558c",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:fdad8d80-6ccc-4d74-8234-18fd8a7d87e7": {
+      "person_id": "4a2e649e-a1dc-4d41-a552-10b908e3759d",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:bb769ef4-f518-45c6-8eb3-18b9862c8a01": {
+      "person_id": "fdcde098-dbd1-4842-a560-1ffa202fe7ba",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC MICHÈLE ALLIOT-MARIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:634f2d11-2e07-4ecb-8a5f-bd43a79dffa8": {
+      "person_id": "3c0c79b5-e2da-430d-8955-2a6a4833d892",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC MICHÈLE ALLIOT-MARIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:92926c7f-efe8-420f-913e-cdd57b4f2703": {
+      "person_id": "6a2e98b4-cf96-409b-beac-90cf10bc0c12",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC RENAUD MUSELIER",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:9d631895-298b-420d-b790-abbfef5a5f9b": {
+      "person_id": "e1d7792a-dd15-4cc7-b873-fcd556133fce",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC RENAUD MUSELIER",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:80b9fe2d-3939-47c2-913e-7a44fc73209d": {
+      "person_id": "e6394376-3083-4cee-a603-2d74e450b8c0",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC RENAUD MUSELIER",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:6b57ebbb-e05d-4fc3-831c-0e01576ccd34": {
+      "person_id": "551e54df-9ad2-4843-881f-af9b802998ff",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:12394972-fbb1-4a9f-8872-ef28d1117b46": {
+      "person_id": "fc46c7ab-8afa-4f17-bb43-e48ee990b722",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "FRONT NATIONAL",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:cdac55d0-5ce5-4425-87e5-abf9da1ebb60": {
+      "person_id": "c1f7da3c-411e-4e9a-94ef-bd27cf32e7c4",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "FRONT NATIONAL",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:bdadcc68-9466-4d93-a77e-1d4453193c3c": {
+      "person_id": "815cdc18-9cad-4bd9-89cc-c3783ab8ab79",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "FRONT NATIONAL",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:f9a5e91e-1972-40d8-89c5-6628888779ba": {
+      "person_id": "23a22ea4-eea5-449b-8261-a12b2ea9499a",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "4",
+      "other_list_name": "FRONT NATIONAL",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:96590171-492f-459d-9085-3b43c28b0c35": {
+      "person_id": "4d940880-173f-4877-9ff3-426a82b0f16a",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "5",
+      "other_list_name": "FRONT NATIONAL",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:f5efc15d-2858-489c-be1e-0e478da7359a": {
+      "person_id": "d557c9e9-44a6-4054-b64f-3f571cc54b03",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "L'EUROPE DE LA FINANCE, ÇA SUFFIT ! PLACE AU PEUPLE !",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:8215d848-5164-42a7-a19e-edd4bc295155": {
+      "person_id": "4ebed9ce-846c-41a2-90af-d161ee80f918",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "UDI MODEM LES EUROPÉENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:8971a7d2-35f1-4e7c-a93b-0f2d6ca6cf38": {
+      "person_id": "f79b2546-25ca-418d-a859-a14098fe9680",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:76224657-778b-49d4-b943-44c0e102088d": {
+      "person_id": "ac4e06db-9a04-495e-a986-ea192f4400b9",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:0b3e95ec-44d8-406a-bd30-9f9eb5e34e23": {
+      "person_id": "f4050a8a-c41e-46e8-acab-0a5a7d7dff85",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b48ca654-c9d6-47df-a1fa-d6ef363f33bd": {
+      "person_id": "32a70c0a-d42e-4833-88a6-aea6b5df9299",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "6",
+      "ballot_number": "2",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:1d584701-e764-4069-825e-60aba0204918": {
+      "person_id": "83b6b887-210e-4ba5-9949-1d8b6985e491",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC BRICE HORTEFEUX",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:1d0a8604-b003-4cdc-a729-13cdb8e5f141": {
+      "person_id": "636bbd0d-86e7-4ad1-99ce-d301c5813d9f",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "6",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC BRICE HORTEFEUX",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:44f9b5df-f852-4664-86db-98f4ace0049e": {
+      "person_id": "0a09b298-4c7c-44e6-a4c1-152037da0e89",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:1361d2f6-f1bd-4d76-b4b5-156845bd5b60": {
+      "person_id": "055d0da2-7b9e-437f-857b-7afa6397cea4",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "LISTE EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b71b2cd2-762c-4582-bc39-1e65bdfe69cd": {
+      "person_id": "9fdae02c-3db5-4836-9dbf-ee1a1aef8e76",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "LISTE EUROPE ECOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:f4ae9520-1629-43b7-9261-29cb613ceef0": {
+      "person_id": "e43bd343-2021-4d47-a560-b61a7f8a1e01",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN LAMASSOURE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:9d2b3766-2825-4d29-b73c-85237bee4ef7": {
+      "person_id": "c6107305-351f-4dec-8eac-7d9ca2a27fc1",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN LAMASSOURE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:995ac37f-2869-44c2-80ef-0768c2c517c6": {
+      "person_id": "8d3db2ad-8678-4737-87c0-61d4fd8fb070",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN LAMASSOURE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:e141ff3a-de38-488b-9f8f-a2e06541e2af": {
+      "person_id": "647c5e7c-7bec-457c-8cf9-eee4bb60dae5",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "4",
+      "other_list_name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN LAMASSOURE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:18873096-1110-4c59-9f3b-0ddf103ff3f8": {
+      "person_id": "9cb438fe-acdd-405b-ace6-d39b47653c1e",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "UDI MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:c64b8a22-fb3f-45aa-959e-645f74988a94": {
+      "person_id": "d54d3cbd-73eb-4155-8c28-863595ace86e",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "UDI MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:6a58d1c9-51b6-475b-b679-2550a659a69c": {
+      "person_id": "8ecf6f44-0e1c-461d-8d1a-262612b617a5",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b1cb6f1d-3063-4aab-a565-ada29aa2be0d": {
+      "person_id": "1076e454-c15b-4468-be87-e0ef7dc88dd7",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:7f9eb9bf-a943-4d73-bb6c-9e0bf9fe36ef": {
+      "person_id": "c87fefee-6cd7-4527-8c1a-2ad72a26e652",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b2404fc7-741e-4094-b328-ab52f8bb36cf": {
+      "person_id": "9a38942b-0c9a-4283-a803-ceb2ff812b61",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "STOP A L'EUROPE DE LA FINANCE-L'HUMAIN D'ABORD ! FRONT DE GAUCHE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:b2eef9b4-6d44-40ef-a148-e2911aface4a": {
+      "person_id": "b8e8ffae-e921-46ba-a6a6-1171d8f20604",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:cbe53182-f408-4aa0-9eee-3923931dd3ff": {
+      "person_id": "00d2b5c4-b673-4844-b2b2-c7a3ee0eb1cd",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:4db301cb-6a8d-4c72-af34-824723ec8be5": {
+      "person_id": "7f793da6-608d-4bdf-88a0-fcdd17897316",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:73fc2963-a114-4e68-9d3c-60b97272c07d": {
+      "person_id": "b41607e0-8230-41be-aebc-29b30a085eb2",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "L'UNION POUR LES OUTREMER",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:3e315af7-e8fc-4155-a356-d0419be55bf0": {
+      "person_id": "d169357d-fd28-4e05-a1c0-bbe7e140b8a1",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "8",
+      "ballot_number": "3",
+      "other_list_name": "CHOISIR NOTRE EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:574142f0-93e7-45ec-abb6-9584c503e9a2": {
+      "person_id": "8e603ace-bf0d-4651-9286-65e02745da2b",
+      "election_id": "fr:election:european-parliament:2014",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "POUR LA FRANCE DES OUTRE-MER, AGIR EN EUROPE AVEC L'UMP",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
     }
   }
 }

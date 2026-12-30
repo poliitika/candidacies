@@ -4,7 +4,9 @@
     "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
     "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680",
     "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
-    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242",
+    "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -381,6 +383,193 @@
       "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
       "elected": true,
       "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:7e15c2e7-3746-4226-bc98-bc08608bed17": {
+      "person_id": "9e731a10-4c8a-4cef-bd00-339460ed7079",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "РЕФОРМАТОРСКИ БЛОК",
+      "preference_votes": 39173,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:b79d576b-caf7-48de-9e6a-ef2a0a753ff5": {
+      "person_id": "0949364b-920a-4c82-b89f-2bd21e49d6cd",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 28039,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:0bce115f-5133-4151-9ddd-a3a9b75b818e": {
+      "person_id": "dd1981ff-e8f0-47ed-b6be-23247d219906",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 12452,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:86f8c66b-1830-4ac1-b48a-fd01ca3265fd": {
+      "person_id": "e0d4472d-6326-4b18-b9b8-d333d0429fb4",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 12692,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:a6143faf-62e1-4964-a78a-368767b92698": {
+      "person_id": "3e210889-fd24-42d9-98e5-b764fad148f0",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "15",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 34124,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:15429bcb-dbcd-4881-9521-16d6e29872f6": {
+      "person_id": "9bcd43a2-6599-4940-94e3-2fb301606f4c",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 108340,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:80ac2eca-2d18-4121-a418-2a5a286fecb7": {
+      "person_id": "84298206-7413-4145-b214-7b8095dff743",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 7625,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:842b3b98-3931-4469-9ba4-1a111eea2524": {
+      "person_id": "05105266-f62f-4006-a190-1880e2007dc3",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 9874,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:aa82fb40-e934-4598-a752-2ec869197fb9": {
+      "person_id": "00fdc5e4-d8c3-4d38-9b77-34197124f9c0",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 3608,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:5b7a0036-0343-4405-afa2-198bf937bef5": {
+      "person_id": "f2cfa382-4210-442c-a28b-736a4d60527f",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 2796,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:93d84e72-b2aa-4a90-a445-c9df1592050a": {
+      "person_id": "db55819a-587a-45ec-b147-be04508ea0fd",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 3275,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:8132a848-9c7f-4898-82dd-f97bf7088f2e": {
+      "person_id": "af0dcecf-4792-4a8d-8d2b-4d1a9731bac1",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "БЪЛГАРИЯ БЕЗ ЦЕНЗУРА,ВМРО,ЗНС,ГЕРГЬОВДЕН",
+      "preference_votes": 26141,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:7e2b6914-f3a0-436a-8432-fa214afcf6ad": {
+      "person_id": "fca453c5-13b5-44b7-87ca-a92d3fff9f6d",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "БЪЛГАРИЯ БЕЗ ЦЕНЗУРА,ВМРО,ЗНС,ГЕРГЬОВДЕН",
+      "preference_votes": 20469,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:0f94d2ed-1b4c-42aa-a7cd-aa321499b3fb": {
+      "person_id": "8b2682f0-f382-471d-b5a9-4d7653162b39",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ДПС - Движение за права и свободи",
+      "preference_votes": 11753,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:8a8eb1d3-06ee-465f-b27f-8a30354df683": {
+      "person_id": "7693bd27-7e34-44eb-be98-f562a2fb547a",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ДПС - Движение за права и свободи",
+      "preference_votes": 3203,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:d1a66f7c-922b-4264-ba8e-76b280d17b7c": {
+      "person_id": "a9302f2e-8778-4ff6-8c3b-4eb39f2f8393",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ДПС - Движение за права и свободи",
+      "preference_votes": 2873,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:1a97f81a-c678-49ef-a669-598cc14c18ec": {
+      "person_id": "9c5cc71b-cd0f-460c-a365-f66d9dbc10f6",
+      "election_id": "bg:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ДПС - Движение за права и свободи",
+      "preference_votes": 2613,
+      "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
     }
   }
 }
