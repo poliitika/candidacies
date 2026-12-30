@@ -20,7 +20,7 @@
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json"
   ],
-  "retrieved_on": "2026-12-29",
+  "retrieved_on": "2026-12-30",
   "candidacies": {
     "lv:candidacy:a5047d8f-830f-4c6e-a6b5-d6f81191a1ba": {
       "person_id": "1d222cd8-e7f9-4782-a017-0bf5f496bebc",
@@ -2153,20 +2153,20 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:a4f37032-2ed9-4a80-b826-7356ffdd3e88": {
+      "person_id": "437646f1-89f1-4495-ab2b-ad8849bd3a9f",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "13",
-      "ballot_name": "Ņikita Ņikiforovs",
       "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:7af86001-2585-45a0-a5c9-8fe1706caa40": {
+      "person_id": "a95c17ab-f9d6-440c-aaa9-5318b3f20ae1",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "17",
-      "ballot_name": "Mihails Zemļinskis",
       "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2233,30 +2233,30 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:1af341b3-156e-4f4b-a445-68bed29c4144": {
+      "person_id": "5bbedf6e-8d84-4633-b1b6-6e48612f926d",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "4",
-      "ballot_name": "Lolita Čigāne",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:eb04291d-2580-4cbf-ac5d-431014abe7f8": {
+      "person_id": "f23d703f-0fce-459b-bbaa-25f835fba2a9",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "1",
-      "ballot_name": "Guntis Belēvičs",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:81812b2a-cf4b-4496-8328-caec5e1d4225": {
+      "person_id": "0189f506-4610-49aa-ae84-ab06f006d386",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "2",
-      "ballot_name": "Kārlis Seržants",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2303,20 +2303,20 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:e0b95585-e7bb-40f3-b242-f61ae7e6726b": {
+      "person_id": "a9f26d6d-c8d3-473e-beac-b56aecf37b79",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "3",
-      "ballot_name": "Einārs Cilinskis",
       "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:161f472a-757c-4d97-a387-07a1c023d6df": {
+      "person_id": "fb38b403-04cd-4429-8dbe-faae59a0db2a",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "2",
-      "ballot_name": "Dzintars Rasnačs",
       "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2393,10 +2393,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:90b8ecce-ad2c-4097-9e7f-1a98f3a81106": {
+      "person_id": "0da6f4a4-144a-432f-81f2-36053980bc76",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "1",
-      "ballot_name": "Laimdota Straujuma",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2413,10 +2413,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:7a11ba2e-81fa-4bab-ae44-5529c2c1375c": {
+      "person_id": "1c258677-bfe0-4aef-85f4-657db1f44712",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "2",
-      "ballot_name": "Inesis Boķis",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2433,30 +2433,30 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:5bccf25b-33fb-4842-9a43-4b4d35e52336": {
+      "person_id": "f8dc1e79-7614-4cee-9f6d-48a275f13bf1",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "5",
-      "ballot_name": "Kārlis Šadurskis",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:f10fdf9e-7c6e-4090-8e25-35c20753499c": {
+      "person_id": "57f17d06-55d6-41ce-a077-eb1c4f264fd1",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "12",
-      "ballot_name": "Vilnis Ķirsis",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:993afd3c-9507-4f64-b982-19e04d31ad94": {
+      "person_id": "325dd970-d10b-411a-b4fa-31f0a3f90796",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "14",
-      "ballot_name": "Romualds Ražuks",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2533,10 +2533,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:99ed70fe-7476-4955-a327-a720cbd2e53f": {
+      "person_id": "ae99823c-6e53-4c12-9d58-e0f329605044",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "4",
-      "ballot_name": "Arvīds Platpers",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2583,10 +2583,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:edcbc854-ff32-42e3-9931-a8ea68833005": {
+      "person_id": "5da7179d-575b-4d94-8fab-726b0e5c8e59",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "9",
-      "ballot_name": "Kārlis Krēsliņš",
       "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2653,10 +2653,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:8d767182-925a-4670-b800-88d70d15447c": {
+      "person_id": "a53ed3e2-724f-4654-bc34-b552090d55a4",
       "election_id": "lv:election:parliament:2014",
       "district_code": "3",
       "ballot_number": "9",
-      "ballot_name": "Marjana Ivanova-Jevsejeva",
       "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2673,10 +2673,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:c15086f5-fa4f-4bd0-8c36-0cab0227d3a7": {
+      "person_id": "ccdb6660-b0a7-463f-85f8-2513dd7e5c1c",
       "election_id": "lv:election:parliament:2014",
       "district_code": "3",
       "ballot_number": "3",
-      "ballot_name": "Dzintars Zaķis",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2693,10 +2693,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:6bbe3548-971f-4fe0-90c4-93cb53a5150e": {
+      "person_id": "45ba5eb8-2a89-4234-90e7-a62674cd40f4",
       "election_id": "lv:election:parliament:2014",
       "district_code": "3",
       "ballot_number": "1",
-      "ballot_name": "Anrijs Matīss",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2733,10 +2733,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:bf483b0c-7e87-49f4-9c2d-6acd36c4c2dc": {
+      "person_id": "b02e32de-ac51-4950-a79b-673053567bb2",
       "election_id": "lv:election:parliament:2014",
       "district_code": "3",
       "ballot_number": "1",
-      "ballot_name": "Silvija Šimfa",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2753,10 +2753,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:083503c8-ee83-4de8-9cfc-2519e4a7fecd": {
+      "person_id": "affb16da-b035-4b60-b0ea-a784644a2a90",
       "election_id": "lv:election:parliament:2014",
       "district_code": "4",
       "ballot_number": "1",
-      "ballot_name": "Nellija Kleinberga",
       "other_list_name": "Latvijas Reģionu Apvienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2793,10 +2793,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:9d6366a7-d71b-4e0c-a681-1c8008c9d123": {
+      "person_id": "7a94010d-6c7c-42d6-9712-93b2548fe213",
       "election_id": "lv:election:parliament:2014",
       "district_code": "4",
       "ballot_number": "2",
-      "ballot_name": "Ints Dālderis",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2813,10 +2813,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:27babe01-7078-4d3f-ba7d-ba49f669664d": {
+      "person_id": "e4adbb20-25dc-46b8-9c1e-dc2f898158a4",
       "election_id": "lv:election:parliament:2014",
       "district_code": "4",
       "ballot_number": "2",
-      "ballot_name": "Aija Barča",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2843,20 +2843,20 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:d737b18a-1893-4c41-9e2e-58f27e55a881": {
+      "person_id": "57999472-abd2-4718-8138-bb8e2774d3ea",
       "election_id": "lv:election:parliament:2014",
       "district_code": "4",
       "ballot_number": "16",
-      "ballot_name": "Valdis Skujiņš",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:496621f9-bef7-49f5-90b4-1d9448e2dbaf": {
+      "person_id": "ca01b079-ffd6-43cb-82d0-44a08d56f0d2",
       "election_id": "lv:election:parliament:2014",
       "district_code": "4",
       "ballot_number": "1",
-      "ballot_name": "Ringolds Balodis",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2883,10 +2883,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:e064ef99-e89b-45ac-8740-551075ccd4a6": {
+      "person_id": "cddde229-111d-4539-a0b2-73282237e206",
       "election_id": "lv:election:parliament:2014",
       "district_code": "5",
       "ballot_number": "1",
-      "ballot_name": "Dainis Liepiņš",
       "other_list_name": "Latvijas Reģionu Apvienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2903,10 +2903,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:4edb1438-71a1-4dce-af3c-7da1241c629d": {
+      "person_id": "33e2f69d-71c0-4359-9ce6-f0dbb36c0cba",
       "election_id": "lv:election:parliament:2014",
       "district_code": "5",
       "ballot_number": "6",
-      "ballot_name": "Zenta Tretjaka",
       "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2983,10 +2983,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:08232ad8-37a5-414a-b19d-dfc598387f64": {
+      "person_id": "42fa85a8-14a1-49a9-a7ab-4d9e388e368b",
       "election_id": "lv:election:parliament:2014",
       "district_code": "5",
       "ballot_number": "1",
-      "ballot_name": "Aivars Meija",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -3003,10 +3003,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:954f88da-47a5-4ad9-a4b9-bac68bde0f7b": {
+      "person_id": "e722c805-b96d-4ab1-94e3-97428621f032",
       "election_id": "lv:election:parliament:2014",
       "district_code": "5",
       "ballot_number": "2",
-      "ballot_name": "Imants Parādnieks",
       "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,

@@ -1,12 +1,12 @@
 # Election candidacies
 
-The dataset covers **39,744 candidacies in 25 direct public elections**. Of 10,121 initial wins, 8,210 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **39,744 candidacies in 25 direct public elections**. Of 10,121 initial wins, 8,237 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
 | [Finland](data/fi.json) | 4 | 800 | 786 | 800 |
-| [Latvia](data/lv.json) | 3 | 300 | 173 | 300 |
+| [Latvia](data/lv.json) | 3 | 300 | 200 | 300 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
@@ -20,7 +20,7 @@ These files cover all initial parliamentary winners in the seven elections below
 | Eduskunta 2015 | 13 | 2,146 | 200 | 196 |
 | Eduskunta 2019 | 13 | 2,468 | 200 | 198 |
 | Eduskunta 2023 | 13 | 2,424 | 200 | 200 |
-| Saeima 2014 | 5 | 1,156 | 100 | 0 |
+| Saeima 2014 | 5 | 1,156 | 100 | 27 |
 | Saeima 2018 | 5 | 1,461 | 100 | 73 |
 | Saeima 2022 | 5 | 1,829 | 100 | 100 |
 
