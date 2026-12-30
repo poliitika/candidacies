@@ -3,7 +3,9 @@
   "sources": [
     "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
     "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
-    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
+    "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -138,6 +140,72 @@
       "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
       "elected": true,
       "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:9fe08a64-1575-43a6-81c8-48e0a751ada3": {
+      "person_id": "d0f3c090-7404-4ac3-b25c-0a34f92593ce",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "preference_votes": 18186,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:ac7ec356-be8e-46f6-a2ad-dac0b9409545": {
+      "person_id": "a1ba4f9f-5926-4703-8766-1d7da1bdbdf5",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DP - Demokratesch Partei",
+      "preference_votes": 69798,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:915079b1-fa31-4d1d-92e8-16dfdb782a04": {
+      "person_id": "7cf5eae0-ef68-4a9d-b325-468f32326c97",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CSV - Chrëschtlech-Sozial Vollekspartei",
+      "preference_votes": 78071,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:b6d9dc7a-06a6-4e9d-b9bb-57a11b51a27f": {
+      "person_id": "c9b0e84f-fa86-4aa7-8e82-6e4624ee3d1b",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CSV - Chrëschtlech-Sozial Vollekspartei",
+      "preference_votes": 19361,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:5bbf5af7-5eb9-4e74-b5f0-4981d3769c65": {
+      "person_id": "94446539-9edc-4e2a-b333-2c73b57e2ed8",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CSV - Chrëschtlech-Sozial Vollekspartei",
+      "preference_votes": 17003,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:844cba59-a549-4774-92be-575fb1674993": {
+      "person_id": "e2bc1e2c-2500-4e97-bade-9a7632426367",
+      "election_id": "lu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "déi gréng",
+      "preference_votes": 53682,
+      "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
     }
   }
 }

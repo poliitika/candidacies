@@ -5,7 +5,9 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
-    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
   ],
   "candidacies": {
     "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
@@ -425,6 +427,204 @@
       "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
       "elected": true,
       "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:53038e7e-0e89-4e3c-9a59-acfad14629b6": {
+      "person_id": "933a35c7-5c06-445b-9fbc-fd9ab617f22a",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei - Liste Othmar Karas",
+      "preference_votes": 82875,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:6232b62f-e15d-4a02-9a2a-513806225b22": {
+      "person_id": "167d047f-79d9-42e6-9b0b-9353627d4272",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei - Liste Othmar Karas",
+      "preference_votes": 58893,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:8866182b-0933-4464-bc34-828fb8cc1876": {
+      "person_id": "0bf8fd24-e481-41c1-8f02-f48579d30f79",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei - Liste Othmar Karas",
+      "preference_votes": 10048,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:d7825501-3a26-4919-a4f5-3c3a1cfa71d4": {
+      "person_id": "d731d4de-b397-4b72-a6d9-37c73584d72a",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei - Liste Othmar Karas",
+      "preference_votes": 4657,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:7d495b30-87ce-40fc-be44-666a72d811aa": {
+      "person_id": "e84da32e-f5b3-4ef5-831a-2cb5f23557cd",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei - Liste Othmar Karas",
+      "preference_votes": 4527,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:d6faedb9-6a47-4f4f-81ed-1c3247de702d": {
+      "person_id": "acb8456c-23ef-4153-a0d3-45c9afffef3c",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 45989,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:1b8213f0-cd69-45da-8756-fae78a3c2192": {
+      "person_id": "1a267f8a-4047-408b-91c5-0429bd068169",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 4441,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:7116da87-6aa7-4d2f-a8e4-46979c7c8924": {
+      "person_id": "754cb224-ff41-448c-b214-d6ca39daaebf",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 9987,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:415f350a-84f6-42f4-b1aa-e96c5d9a293b": {
+      "person_id": "2ab7b456-2e0a-4ac1-8691-903228ab90a6",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 5536,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:acae043f-334b-4d1f-9302-b50874f9f6ed": {
+      "person_id": "ff93a254-9bd7-4193-ada1-d207f836f2fd",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 28336,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:d30b3b07-11f1-45b6-b9e8-4b840bc2a099": {
+      "person_id": "15d00a7b-8833-44a0-bfe3-89cd1306f196",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 20889,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:77c6df71-2bd8-415b-8a2e-c082afde8659": {
+      "person_id": "c6496819-3a34-4d6f-abe4-dabd761f6cb9",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 2009,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:8328bb34-d2b3-496a-a9c7-2580817d6315": {
+      "person_id": "92aa4bb9-ac01-48ef-8641-7b70bd2512db",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 1591,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:574895d3-b0e2-494b-b12c-db2fe291380f": {
+      "person_id": "4f962915-b93b-4b7a-a9b7-2d8765a86fc0",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 919,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:f75a1eb6-365a-4f46-9a08-620624590bca": {
+      "person_id": "5c781600-8594-4f63-a8d1-163e1d10faa8",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 36120,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:3d99606c-644f-4aa3-b481-5e8f794535cd": {
+      "person_id": "52b48ec9-15a0-45b6-8427-c2cd9131c692",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 7331,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:26fbf8e1-5596-42ee-bfba-a115ffca721c": {
+      "person_id": "48acd699-5e07-4cef-a1aa-f32bc719e8d6",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 1389,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:48028163-d1cd-4f64-b2be-4e5ea47e6e8b": {
+      "person_id": "ec309a89-4fad-43ed-9f87-2b223fa79458",
+      "election_id": "at:election:european-parliament:2014",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "NEOS Das Neue Österreich und Liberales Forum",
+      "preference_votes": 12604,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
     }
   }
 }

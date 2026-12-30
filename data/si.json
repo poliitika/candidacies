@@ -5,7 +5,9 @@
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
-    "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+    "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
   ],
   "candidacies": {
     "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00": {
@@ -194,6 +196,94 @@
       "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
       "elected": true,
       "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:b037ec5e-959e-4fa0-8928-cf027c718723": {
+      "person_id": "4960aa0a-e4e8-47c3-89cd-33f48e7eee77",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "VERJAMEM! LISTA DR. IGORJA ŠOLTESA",
+      "ballot_number": "1",
+      "preference_votes": 30697,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe": {
+      "person_id": "eace4d7d-adb2-4869-9e43-7d0890c8a8c7",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "NSi in SLS",
+      "ballot_number": "1",
+      "preference_votes": 32720,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:3b579091-1786-47f1-8b0c-c9ba043755c4": {
+      "person_id": "20614dac-8cf1-4764-b7d7-12e23d1f5899",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "NSi in SLS",
+      "ballot_number": "8",
+      "preference_votes": 7809,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:4e339830-b539-4bb7-bce3-046069340fc0": {
+      "person_id": "cadde21f-66f4-463a-a3e8-f81f67e3d2c7",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI IN STRANKA EVROPSKIH SOCIALISTOV",
+      "ballot_number": "2",
+      "preference_votes": 11691,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8": {
+      "person_id": "e78d5139-1335-4c86-b34c-ebb2ecbb81b6",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA – SDS",
+      "ballot_number": "1",
+      "preference_votes": 58041,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:1c9f415f-d8e3-4aa4-8b2e-fbd7af8eec87": {
+      "person_id": "75cf867e-4408-49f8-8311-656537616f41",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA – SDS",
+      "ballot_number": "2",
+      "preference_votes": 10835,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:fa6ae24c-d598-485f-8cb5-40d2f5364f2a": {
+      "person_id": "7e2f0fc3-8e07-4a1e-8a00-db1e52319783",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA – SDS",
+      "ballot_number": "3",
+      "preference_votes": 1079,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:de73e777-749b-4b49-b474-7951221a4263": {
+      "person_id": "ba213192-4c9a-424e-b2d9-f480c0bc303e",
+      "election_id": "si:election:european-parliament:2014",
+      "district_code": "1",
+      "other_list_name": "DeSUS - DEMOKRATIČNA STRANKA UPOKOJENCEV SLOVENIJE",
+      "ballot_number": "1",
+      "preference_votes": 21569,
+      "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
     }
   }
 }

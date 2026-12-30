@@ -21,12 +21,14 @@ ITALIAN_DECLARATIONS = {
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
 EP_PREFERENCES = {
+    'at:election:european-parliament:2014': 1,
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
     'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
+    'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2019': 1,
@@ -49,6 +51,7 @@ EP_PREFERENCES = {
     'ro:election:european-parliament:2024': 0,
     'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
+    'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
     'sk:election:european-parliament:2019': 2,
@@ -58,6 +61,7 @@ EP_PREFERENCES = {
 EP_TARGETS = {
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
+    'lu:election:european-parliament:2014': 'list_or_candidates',
     'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
     'lv:election:european-parliament:2014': 'list',
@@ -73,6 +77,13 @@ EP_TARGETS = {
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
     ('bg:election:european-parliament:2024', 29): {12},
+    ('cz:election:european-parliament:2014', 2): {6},
+    ('cz:election:european-parliament:2014', 16): {26},
+    ('cz:election:european-parliament:2014', 21): {1, 3},
+    ('cz:election:european-parliament:2014', 22): {1},
+    ('cz:election:european-parliament:2014', 34): {8},
+    ('cz:election:european-parliament:2014', 35): {8, 12, 19},
+    ('cz:election:european-parliament:2014', 39): {5},
     ('cz:election:european-parliament:2019', 13): {3, 8},
     ('cz:election:european-parliament:2019', 18): {2},
     ('cz:election:european-parliament:2024', 10): {6},
