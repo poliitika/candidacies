@@ -37,6 +37,7 @@
     "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
   ],
@@ -6819,10 +6820,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip"
     },
     "fi:candidacy:377929d6-86b6-44eb-864f-e6ac7699be6f": {
+      "person_id": "9e8d35a2-0f94-418b-a79e-a7ddbe6b9705",
       "election_id": "fi:election:parliament:2011",
       "district_code": "01",
       "ballot_number": "127",
-      "ballot_name": "Jussi Halla-aho",
       "other_list_name": "Perussuomalaiset",
       "votes": 15074,
       "elected": true,
@@ -8700,10 +8701,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip"
     },
     "fi:candidacy:05dad84a-fbb7-46d0-a107-93d3770a0a6c": {
+      "person_id": "283b2c40-e3e4-4d16-8940-357fdbcdc931",
       "election_id": "fi:election:parliament:2011",
       "district_code": "14",
       "ballot_number": "67",
-      "ballot_name": "Merja Kyllönen",
       "other_list_name": "Vasemmistoliitto",
       "votes": 7837,
       "elected": true,
@@ -10911,11 +10912,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px"
     },
     "fi:candidacy:c6897a53-12e9-47a1-ab74-9819a758af5e": {
+      "person_id": "283b2c40-e3e4-4d16-8940-357fdbcdc931",
       "election_id": "fi:election:parliament:2007",
       "district_code": "14",
       "ballot_number": "71",
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Merja Kyllönen",
       "votes": 7019,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
@@ -17808,10 +17809,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
     },
     "fi:candidacy:1e50c901-e40e-4fbb-b737-b5aacaa53f3f": {
+      "person_id": "52b32885-ba36-4523-b2c9-dc16bb1633a6",
       "election_id": "fi:election:european-parliament:2019",
       "district_code": "FI",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Sirpa Pietikäinen",
       "ballot_number": "52",
       "votes": 77588,
       "elected": true,
@@ -17874,10 +17875,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
     },
     "fi:candidacy:54c2d1e5-2ab2-48df-9c6a-b6f2763dadab": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
       "election_id": "fi:election:european-parliament:2019",
       "district_code": "FI",
       "other_list_name": "Vihreä liitto",
-      "ballot_name": "Heidi Hautala",
       "ballot_number": "236",
       "votes": 89769,
       "elected": true,
@@ -17940,15 +17941,158 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
     },
     "fi:candidacy:4b9bcd3d-3bdd-4e9b-82f7-e2c6b0b8d92c": {
+      "person_id": "30876cf3-1af0-49ff-9656-c5a62753a946",
       "election_id": "fi:election:european-parliament:2019",
       "district_code": "FI",
       "other_list_name": "Suomen ruotsalainen kansanpuolue",
-      "ballot_name": "Nils Torvalds",
       "ballot_number": "267",
       "votes": 46473,
       "elected": true,
       "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:bcba7765-9987-4382-b3cf-9cb23dce7902": {
+      "person_id": "045b4ae3-5e7a-4b45-8503-da44e0764b44",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "228",
+      "votes": 148190,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:e64019b1-bf88-47a6-b8a9-167a5bb22e7f": {
+      "person_id": "b343c69f-4234-4eeb-8561-727a6eb9e205",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "207",
+      "votes": 70398,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:aefa8dcf-4fda-4b3e-bc90-0fd063d56aeb": {
+      "person_id": "9e8d35a2-0f94-418b-a79e-a7ddbe6b9705",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "84",
+      "votes": 80772,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:60951775-a046-4ffc-9a18-3c86eca423ab": {
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_name": "Liisa Jaakonsaari",
+      "ballot_number": "233",
+      "votes": 44061,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:59ee73f7-2063-465e-b3c7-bd600b56d06c": {
+      "person_id": "52b32885-ba36-4523-b2c9-dc16bb1633a6",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "220",
+      "votes": 49842,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:8782faba-08b5-4b38-8284-49b9aeb4fee8": {
+      "person_id": "fc1e41b7-6e92-43b2-ba57-a21b56146e5c",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "210",
+      "votes": 69360,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:f4d6a51f-0fcd-4b37-929b-b88b865ef781": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "159",
+      "votes": 31725,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:6c0f8da9-dc20-49b5-a241-b9d0e3c305f9": {
+      "person_id": "283b2c40-e3e4-4d16-8940-357fdbcdc931",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Vasemmistoliitto",
+      "ballot_number": "137",
+      "votes": 58611,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:9055813b-f71a-4020-86b5-3f9009fa2b63": {
+      "person_id": "1a6a3437-3647-48ac-a616-ebae2c23715c",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "230",
+      "votes": 43829,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:161c217e-ef1e-4285-887a-42a2bb8aa322": {
+      "person_id": "30876cf3-1af0-49ff-9656-c5a62753a946",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen ruotsalainen kansanpuolue",
+      "ballot_number": "190",
+      "votes": 29355,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:b7f4c776-661e-4aff-8ec6-8aa5d5e92029": {
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_name": "Anneli Jäätteenmäki",
+      "ballot_number": "195",
+      "votes": 59538,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:941bbb60-83cd-41ef-a731-452ce793c42e": {
+      "person_id": "9d839938-62b6-40d4-ad37-d21d7cedb275",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "98",
+      "votes": 33833,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:ab56e650-5620-4b3b-83a0-8c5d5a5d2238": {
+      "person_id": "1496b89b-7182-40d5-91e4-95b47be6eca9",
+      "election_id": "fi:election:european-parliament:2014",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "239",
+      "votes": 40734,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
     }
   }
 }

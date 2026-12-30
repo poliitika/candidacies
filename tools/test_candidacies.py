@@ -83,8 +83,8 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
     def test_finnish_numbers_restart_at_two_in_each_constituency(self):
-        self.check_constituency_numbers('fi:election:european-parliament:2019')
-        self.check_constituency_numbers('fi:election:european-parliament:2024')
+        for year in (2014, 2019, 2024):
+            self.check_constituency_numbers(f'fi:election:european-parliament:{year}')
         for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
                 self.check_constituency_numbers(f'fi:election:parliament:{year}')
@@ -336,9 +336,9 @@ class CandidacyTest(unittest.TestCase):
             check(marks, marks, dict(marks, preference_votes=1))
 
     def test_european_positions_and_types_of_personal_votes(self):
-        for cc, year, target in [('lv', 2019, 'list'), ('lv', 2024, 'list'), ('mt', 2024, 'candidate'),
-                                 ('nl', 2024, 'candidate'), ('pl', 2024, 'candidate'),
-                                 ('lu', 2024, 'list_or_candidates')]:
+        for cc, year, target in [('lv', 2014, 'list'), ('lv', 2019, 'list'), ('lv', 2024, 'list'),
+                                 ('mt', 2024, 'candidate'), ('nl', 2024, 'candidate'), ('pl', 2024, 'candidate'),
+                                 ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, list_number=n, candidates=10, votes=10)
                      for n, name in [(8, 'A'), (9, 'B')]]

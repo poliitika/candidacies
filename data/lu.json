@@ -1,7 +1,9 @@
 {
   "country_code": "lu",
   "sources": [
-    "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx"
+    "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+    "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -70,6 +72,72 @@
       "source": "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
       "elected": true,
       "elected_source": "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx"
+    },
+    "lu:candidacy:03290dcd-a7f3-435a-a414-d85bbff36730": {
+      "election_id": "lu:election:european-parliament:2019",
+      "ballot_name": "GOERENS Charles",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Demokratesch Partei",
+      "preference_votes": 75643,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:ae0f2fc6-e82c-4287-b6bc-8a5304a7af58": {
+      "person_id": "7b317f7d-a37e-4508-bd1c-82f1c2ba938c",
+      "election_id": "lu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Demokratesch Partei",
+      "preference_votes": 29013,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:21c34c1c-e593-41f7-b878-32009c484736": {
+      "election_id": "lu:election:european-parliament:2019",
+      "ballot_name": "METZ Tilly",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "déi gréng",
+      "preference_votes": 28049,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:d6b699a0-fd9e-4edd-a2d0-0de715a5d9ad": {
+      "person_id": "2e791dfc-c34b-4eaa-82f9-a1e25dce76c1",
+      "election_id": "lu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "d'Sozialisten",
+      "preference_votes": 23800,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:8fc532b4-54ff-44b5-994d-5c9acee9c87d": {
+      "election_id": "lu:election:european-parliament:2019",
+      "ballot_name": "HANSEN Christophe",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Chrëschtlech-Sozial Vollekspartei",
+      "preference_votes": 32858,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
+    },
+    "lu:candidacy:e02ec484-f868-46b2-954a-f60e6a6d90d8": {
+      "election_id": "lu:election:european-parliament:2019",
+      "ballot_name": "WISELER-SANTOS LIMA Isabel",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Chrëschtlech-Sozial Vollekspartei",
+      "preference_votes": 19708,
+      "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf"
     }
   }
 }

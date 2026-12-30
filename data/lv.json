@@ -41,7 +41,13 @@
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json",
     "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
-    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json",
+    "https://www.vestnesis.lv/op/2014/107.14",
+    "https://www.vestnesis.lv/op/2014/84.13",
+    "https://www.vestnesis.lv/op/2014/84.21",
+    "https://www.vestnesis.lv/op/2014/84.23",
+    "https://www.vestnesis.lv/op/2014/84.24",
+    "https://www.vestnesis.lv/op/2014/84.26"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -4366,20 +4372,20 @@
       "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:b6e73602-cfd4-4152-b5da-7ef43ce5e557": {
+      "person_id": "5beb7668-c15f-405d-892e-c4622a827f73",
       "election_id": "lv:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "9",
-      "ballot_name": "Iveta Grigule",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850": {
+      "person_id": "bd564b3c-b2a2-4b87-9687-68b27e04bca9",
       "election_id": "lv:election:parliament:2011",
       "district_code": "2",
       "ballot_number": "1",
-      "ballot_name": "Valdis Dombrovskis",
       "other_list_name": "VIENOTĪBA",
       "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
       "elected": true,
@@ -6214,6 +6220,86 @@
       "source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/56c90a93-6413-49f5-8c9d-1b9380826c35/download/candidatesresults.json",
       "elected": true,
       "elected_source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/02a08965-01d3-4c83-b1b5-a1e736f91cca/download/elected.json"
+    },
+    "lv:candidacy:567cd6bd-183e-47ac-ba7e-dd18d3993667": {
+      "person_id": "2a8435ed-7e75-4ef6-9b13-783758628b2b",
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
+      "source": "https://www.vestnesis.lv/op/2014/84.13",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
+    },
+    "lv:candidacy:2b22393b-2e04-40c9-9c92-921c60ea8f12": {
+      "person_id": "5beb7668-c15f-405d-892e-c4622a827f73",
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://www.vestnesis.lv/op/2014/84.21",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
+    },
+    "lv:candidacy:e1500117-79ff-4013-8c03-c07890c105c5": {
+      "person_id": "bd564b3c-b2a2-4b87-9687-68b27e04bca9",
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partija \"VIENOTĪBA\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.23",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
+    },
+    "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b": {
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partija \"VIENOTĪBA\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.23",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
+      "ballot_name": "Sandra Kalniete"
+    },
+    "lv:candidacy:b32abb98-1d1e-4f7d-9159-b0912b3dc22e": {
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partija \"VIENOTĪBA\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.23",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
+      "ballot_name": "Artis Pabriks"
+    },
+    "lv:candidacy:4b2fe203-9226-46b2-bb97-51aeadd0051d": {
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Partija \"VIENOTĪBA\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.23",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
+      "ballot_name": "Arturs Krišjānis Kariņš"
+    },
+    "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665": {
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Latvijas Krievu savienība\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.24",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
+      "ballot_name": "Tatjana Ždanoka"
+    },
+    "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed": {
+      "person_id": "dfc7b153-b89f-4310-ac5d-67795e08c265",
+      "election_id": "lv:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://www.vestnesis.lv/op/2014/84.26",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
     }
   }
 }

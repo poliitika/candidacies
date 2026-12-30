@@ -39,7 +39,9 @@ EP_PREFERENCES = {
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
     'be:election:european-parliament:2024': 'list',
+    'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
+    'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
     'mt:election:european-parliament:2024': 'candidate',
@@ -261,7 +263,8 @@ def validate(data, elections):
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
-                   'fi:election:european-parliament:2019', 'fi:election:european-parliament:2024'):
+                   'fi:election:european-parliament:2014', 'fi:election:european-parliament:2019',
+                   'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
