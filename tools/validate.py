@@ -20,10 +20,12 @@ ITALIAN_DECLARATION = 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg
 EP_PREFERENCES = {
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
+    'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
     'cy:election:european-parliament:2024': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
@@ -32,15 +34,18 @@ EP_PREFERENCES = {
     'gr:election:european-parliament:2024': 4,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
+    'hu:election:european-parliament:2019': 0,
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
     'pt:election:european-parliament:2019': 0,
     'pt:election:european-parliament:2024': 0,
+    'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
+    'sk:election:european-parliament:2019': 2,
     'sk:election:european-parliament:2024': 2,
 }
 # These ballots also use list positions, with different rules for individual votes.
@@ -65,6 +70,15 @@ EP_GAPS = {
     ('lt:election:european-parliament:2024', 11): {15},
     ('se:election:european-parliament:2024', 'Sverigedemokraterna'): {12, 37},
     ('se:election:european-parliament:2024', 'Liberalerna (tidigare Folkpartiet)'): {42},
+    ('sk:election:european-parliament:2019', 3): {13},
+    ('sk:election:european-parliament:2019', 7): {1},
+    ('sk:election:european-parliament:2019', 10): {2},
+    ('sk:election:european-parliament:2019', 18): {1},
+    ('sk:election:european-parliament:2019', 22): {8},
+    ('sk:election:european-parliament:2019', 24): {2, 5, 11, 12},
+    ('sk:election:european-parliament:2019', 25): {7},
+    ('sk:election:european-parliament:2019', 26): {8},
+    ('sk:election:european-parliament:2019', 28): {6},
     ('sk:election:european-parliament:2024', 1): {15},
 }
 LV_EXCLUSIONS = {
@@ -317,10 +331,12 @@ def validate(data, elections):
         if cyprus and row.get('independent'):
             if election.get('list_vote_target') != 'list' or 'votes' not in row:
                 raise ValueError('Expected Cypriot independent votes')
-        elif eid == 'ro:election:european-parliament:2024' and row.get('independent'):
+        elif eid in ('ro:election:european-parliament:2019', 'ro:election:european-parliament:2024') and row.get('independent'):
             ballot = row.get('ballot_number')
-            if (election.get('list_vote_target') != 'list' or ballot not in ('13', '14', '15', '16')
-                    or ('elected' in row and row['elected'] != (ballot == '15'))):
+            options = ('14', '15', '16') if eid.endswith(':2019') else ('13', '14', '15', '16')
+            won = eid.endswith(':2024') and ballot == '15'
+            if (election.get('list_vote_target') != 'list' or ballot not in options
+                    or ('elected' in row and row['elected'] != won)):
                 raise ValueError('Invalid Romanian independent ballot option or outcome')
         elif eid in EP_PREFERENCES or eid in EP_TARGETS:
             target = EP_TARGETS.get(eid, 'list')

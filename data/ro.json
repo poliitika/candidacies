@@ -2,7 +2,9 @@
   "country_code": "ro",
   "sources": [
     "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
-    "https://www.ilegis.ro/oficiale/index/act/284123"
+    "https://www.ilegis.ro/oficiale/index/act/284123",
+    "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+    "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -336,6 +338,326 @@
       "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
       "elected": true,
       "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:81aa4dd1-7d9a-43f2-904f-c5e92ce1f2cd": {
+      "person_id": "8edfd5dc-8486-4353-9d80-9c82e8281005",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:217f7527-cd3b-46e2-bd92-b965060a1bf5": {
+      "person_id": "32683481-e375-47c2-9bda-653678d83f23",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:d351769f-97d3-4b99-affe-dc482add3ff9": {
+      "ballot_name": "Iulian-Claudiu Manda",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:e8f3793c-e188-43b7-8604-fef534227954": {
+      "ballot_name": "Cristian-Vasile Terheș",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:85def2d6-80c6-43a2-8126-f74c60c96f6f": {
+      "ballot_name": "Dan Nica",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:60dac49d-f969-4379-b074-921c0b82fbf3": {
+      "ballot_name": "Maria Grapini",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:db54478f-3d74-4838-ac8d-345f3c0faf9e": {
+      "person_id": "4ec50356-2435-4952-845d-387abc1b72e7",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:7d882d89-584d-4381-9c86-ba6b0dfe38f4": {
+      "ballot_name": "Adrian-Dragoș Benea",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:00319d61-1e13-4631-8d93-847fa84bd44a": {
+      "person_id": "29dc166c-80d5-40bc-88e2-5081f1fefe40",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:e3fc6121-690d-46f6-a6ad-0d86552ceba5": {
+      "person_id": "2f470dc2-a774-42c9-a247-58ccb630c216",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:49d072be-19fd-4664-89ca-d5271ed65e11": {
+      "person_id": "b340be0d-691e-4794-8992-59019aa07b30",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:3b6cb7d5-b13e-4991-8e25-015984207b74": {
+      "person_id": "f315e11e-225c-4084-8e9d-af927eeddd72",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:a3ee52fe-ebf1-4d19-af59-e9b20d693f59": {
+      "person_id": "7285233a-0fbc-430b-a929-079e2bcd69f5",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:065727bc-1e8e-45ae-a7fe-367d9793b21c": {
+      "ballot_name": "Nicolae-Bogdănel Ștefănuță",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:406d884b-5cab-4cb2-83ad-c3543ab611ff": {
+      "person_id": "462b0023-6266-4540-a86b-f69af798044d",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:bfa25b17-5fe8-45e8-a563-abca9b284e1e": {
+      "person_id": "f1b02abc-bac2-437a-9d81-e47eb29d0a46",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "ALIANȚA 2020 USR PLUS",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:e6a88eb9-f838-44fd-af01-d495007f8ca5": {
+      "person_id": "f94d192e-8919-4cc3-8d5a-fa1b1ef6a1bf",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PARTIDUL PRO ROMÂNIA",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:30527c8d-7de7-4056-88bb-e2cd07b5422b": {
+      "person_id": "10d1e09f-78cc-4db1-9ecb-7243e6f09a85",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PARTIDUL PRO ROMÂNIA",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:54c2ba1d-a8b2-4ee7-8eed-9400a86ef3e7": {
+      "ballot_name": "Iuliu Winkler",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:3180ffc4-d1d4-4f00-99cf-7d81410fa73f": {
+      "ballot_name": "Loránt-Győrgy Vincze",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:ba7dfe35-b57f-4a92-853c-06ed562dd70f": {
+      "ballot_name": "Ioan-Rareș Bogdan",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:7754bfe3-4a91-40a1-b124-1af14ffb3ee0": {
+      "ballot_name": "Mircea-Gheorghe Hava",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:6913b560-712e-4766-ab44-8d83f0d21a40": {
+      "ballot_name": "Siegfried Vasile Mureșan",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:3c618437-7391-48cd-a524-019066d0ff3a": {
+      "person_id": "ab1e6f95-4d9e-455b-ace1-0a34157d66a7",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:cd1a55c6-5ad6-44db-81bc-ba011473a0eb": {
+      "ballot_name": "Adina-Ioana Valean",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:62442608-0f8c-45b2-a1d3-82bd800eb94d": {
+      "ballot_name": "Daniel Buda",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:fd52f42b-c04f-4ebd-8379-cc22aa51cf96": {
+      "ballot_name": "Dan-Ștefan Motreanu",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:34cfd633-864a-4bbd-bc74-9663bf46e567": {
+      "ballot_name": "Gheorghe Falcă",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:5f30a311-2bd3-4138-af6c-50fd47113139": {
+      "person_id": "c75ca0f4-e880-4039-b8a3-f7062ef66c6e",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:6e3f2463-6d70-4c93-8301-5d64ac0115f2": {
+      "person_id": "00f2b1b7-b9b6-47ea-8912-55cdb3724285",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "PARTIDUL NAȚIONAL LIBERAL",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:a26e00d1-a9d6-4d44-8bd0-e720a861b310": {
+      "person_id": "55a96818-4b7e-417c-98bc-182785fad72f",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PARTIDUL MIȘCAREA POPULARĂ",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:b4add369-6eb1-4c15-a2ca-dbd2bca4e03a": {
+      "ballot_name": "Eugen Tomac",
+      "election_id": "ro:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PARTIDUL MIȘCAREA POPULARĂ",
+      "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
     }
   }
 }

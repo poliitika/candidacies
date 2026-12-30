@@ -2,7 +2,9 @@
   "country_code": "bg",
   "sources": [
     "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
-    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -192,6 +194,193 @@
       "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
       "elected": true,
       "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:30f78d5b-6d4d-4e82-9c2b-1a8b357d5534": {
+      "person_id": "fca453c5-13b5-44b7-87ca-a92d3fff9f6d",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ПП ВМРО – БЪЛГАРСКО НАЦИОНАЛНО ДВИЖЕНИЕ",
+      "preference_votes": 49109,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:cb243ef8-5eee-481e-9d0e-46495c916564": {
+      "person_id": "8356c43e-3935-491e-b8f8-af0f29db1e1f",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ПП ВМРО – БЪЛГАРСКО НАЦИОНАЛНО ДВИЖЕНИЕ",
+      "preference_votes": 9425,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:9cf2de10-6ccb-4a9e-ae06-5c8334142d98": {
+      "person_id": "05105266-f62f-4006-a190-1880e2007dc3",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 82536,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:5308ecc7-8cc0-4c02-af8b-93387f5d805f": {
+      "person_id": "84298206-7413-4145-b214-7b8095dff743",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 9357,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:d7fde566-539a-4e97-b63c-2b4da77a3d47": {
+      "person_id": "650700b6-678a-4678-8c37-6e93dc145b18",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 9218,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:60b5f6da-cf8c-4529-b85a-0c22c7363bd7": {
+      "person_id": "f2cfa382-4210-442c-a28b-736a4d60527f",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 7432,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:3a30b291-dd66-4ddd-b6a0-691542380bc7": {
+      "person_id": "6b962389-7f1b-47d1-8cf4-e83bf782a406",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 7220,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:f30e225a-5b4f-489f-a81e-ac0756bb81bf": {
+      "person_id": "b2a538a8-942a-429a-9c6a-20f090032c25",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ПП ГЕРБ",
+      "preference_votes": 13752,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:513f3192-fc1c-4828-b16b-ac521231e440": {
+      "person_id": "58713606-c67d-4319-8bc2-5a29bda08d07",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ДЕМОКРАТИЧНА БЪЛГАРИЯ – ОБЕДИНЕНИЕ (ДА България и ДСБ)",
+      "preference_votes": 34735,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:ac03cd5c-add8-46c5-b918-086385e141ea": {
+      "person_id": "f26ab0f9-0189-4da8-91a2-4cfe5ee573fd",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "БСП ЗА БЪЛГАРИЯ",
+      "preference_votes": 82009,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:62072074-c131-4003-a844-37cf041fa6d0": {
+      "person_id": "0949364b-920a-4c82-b89f-2bd21e49d6cd",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "БСП ЗА БЪЛГАРИЯ",
+      "preference_votes": 30268,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:8d93d6eb-7957-4338-9425-5e25ae402e4b": {
+      "person_id": "eafebaf6-4a0a-408e-ad89-a7a59e935116",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "БСП ЗА БЪЛГАРИЯ",
+      "preference_votes": 3601,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:5c296786-c898-4045-8e41-298ffff2b9bf": {
+      "person_id": "b98dd053-b57f-4a0e-b2c1-fad75f6d200c",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "БСП ЗА БЪЛГАРИЯ",
+      "preference_votes": 2670,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:f5b3a739-2b6a-4ea9-b9b6-b717c98dfefb": {
+      "person_id": "8b95be85-ee88-4e2d-8f33-fed6962fa843",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "БСП ЗА БЪЛГАРИЯ",
+      "preference_votes": 13958,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:980e2d16-6d70-4a3a-a896-d0662559ac5a": {
+      "person_id": "a9302f2e-8778-4ff6-8c3b-4eb39f2f8393",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 4377,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:3f5337af-dc80-429c-af46-1441c82101db": {
+      "person_id": "9c5cc71b-cd0f-460c-a365-f66d9dbc10f6",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 3565,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
+    },
+    "bg:candidacy:38bff581-93e7-4077-8a29-3017f165362a": {
+      "person_id": "b3d0faa3-99a5-4552-9aac-2b68203664d6",
+      "election_id": "bg:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 2591,
+      "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242"
     }
   }
 }

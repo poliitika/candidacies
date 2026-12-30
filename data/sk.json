@@ -7,7 +7,9 @@
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK18.pdf",
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK19.pdf",
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK21.pdf",
-    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf"
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf",
+    "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+    "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
   ],
   "candidacies": {
     "sk:candidacy:859bdbe4-aa68-4aa8-b94a-77f257c7759f": {
@@ -174,6 +176,149 @@
       "source": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf",
       "elected": true,
       "elected_source": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf"
+    },
+    "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a": {
+      "person_id": "94df24ca-6a56-4ece-adad-31df8fcbf66a",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 89472,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:2b05f524-1b38-4968-8c05-89085cc5a166": {
+      "person_id": "6863daa3-9864-40ff-84b0-628d975472a3",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 51362,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:ee310a78-8dc7-4205-b4f4-355fd2691aa8": {
+      "person_id": "f2e49a0c-573b-43d5-bffc-e746267b5c08",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 13773,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:5b56295d-bca3-4fd9-959d-4120d24b30fb": {
+      "ballot_name": "Milan Uhrík",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "14",
+      "other_list_name": "Kotleba - Ľudová strana Naše Slovensko",
+      "preference_votes": 42779,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:9fcd5b7b-8eb3-4634-ab9e-218588e73b21": {
+      "person_id": "dae9c185-b78c-46c0-b93b-da9f91337570",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Kotleba - Ľudová strana Naše Slovensko",
+      "preference_votes": 42276,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:75c9cb4c-b210-4f0b-9d11-7578abc24d5f": {
+      "person_id": "6cbe71bc-3a41-46c0-9ef2-344cef4c6fce",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "OBYČAJNÍ ĽUDIA a nezávislé osobnosti (OĽANO)",
+      "preference_votes": 23815,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:dc597838-f764-4803-b216-e0f341294447": {
+      "person_id": "59c95a6f-23c9-4047-b353-26202cd02aa1",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Kresťanskodemokratické hnutie",
+      "preference_votes": 33128,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:5a127c6e-620b-46c7-93b8-dc0021a05ed7": {
+      "person_id": "94644d17-d8ae-4018-9489-33b5dbe9dea4",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Sloboda a Solidarita",
+      "preference_votes": 52331,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:b60b49e4-c863-4875-baf2-84868502e20e": {
+      "person_id": "e2e94214-ce9e-48cc-8213-7ba245f3d560",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Sloboda a Solidarita",
+      "preference_votes": 33540,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:f0229474-76ab-401c-ac13-037604ecd644": {
+      "person_id": "6d9f2cce-1b77-4422-abf3-3d044fbaaf41",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Koalícia Progresívne Slovensko a SPOLU - občianska demokracia",
+      "preference_votes": 81735,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:a3b9cc88-4eb8-4e1b-9634-e0df1086ef1b": {
+      "person_id": "b7a72a46-64e1-4dcd-bfd0-be6c525dbef2",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Koalícia Progresívne Slovensko a SPOLU - občianska demokracia",
+      "preference_votes": 29998,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:5a0cb252-ae54-4e54-98ac-9ac8d3203e36": {
+      "person_id": "91f5c343-06e9-4788-8b45-ba373de16d04",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Koalícia Progresívne Slovensko a SPOLU - občianska demokracia",
+      "preference_votes": 27549,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:a0c40d5a-1427-4108-a16d-6d4d82f4e7f4": {
+      "person_id": "6fd44511-871b-45e8-b066-61c571478ca9",
+      "election_id": "sk:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Koalícia Progresívne Slovensko a SPOLU - občianska demokracia",
+      "preference_votes": 26202,
+      "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
     }
   }
 }

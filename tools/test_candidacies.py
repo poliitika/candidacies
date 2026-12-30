@@ -251,7 +251,7 @@ class CandidacyTest(unittest.TestCase):
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, 2024) for cc in countries]
-        contests += [(cc, 2019) for cc in ('at', 'cz', 'es', 'fr', 'hr', 'lt', 'pt', 'si')]
+        contests += [(cc, 2019) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'hr', 'hu', 'lt', 'pt', 'ro', 'si', 'sk')]
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
@@ -303,7 +303,8 @@ class CandidacyTest(unittest.TestCase):
         for cc, year, number, gaps, valid in [
                 ('lt', 2019, 14, [9], 11), ('lt', 2024, 11, [15], 14),
                 ('cz', 2019, 13, [3, 8], 18), ('cz', 2019, 18, [2], 13),
-                ('cz', 2024, 10, [6], 13)]:
+                ('cz', 2024, 10, [6], 13), ('sk', 2019, 3, [13], 4),
+                ('sk', 2019, 24, [2, 5, 11, 12], 23), ('sk', 2024, 1, [15], 2)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', list_number=number, candidates=20, votes=10)
             election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': [group]})
@@ -324,6 +325,25 @@ class CandidacyTest(unittest.TestCase):
             row['election_id'] = eid[:-4] + ('2024' if year == 2019 else '2019')
             elections['elections'] = {row['election_id']: election}
             validate(data, elections)
+
+    def test_romanian_independent_options_and_outcomes(self):
+        for year in (2019, 2024):
+            eid = f'ro:election:european-parliament:{year}'
+            election = dict(districts={'1': {}}, list_vote_target='list', seats=1,
+                            results={'independents': dict(seats=int(year == 2024))})
+            elections = dict(country_code='ro', elections={eid: election})
+            row = dict(candidate(independent=True, elected_source=SOURCE), election_id=eid, district_code='1')
+            data = dict(snapshot(), country_code='ro', candidacies={f'ro:candidacy:{uuid4()}': row})
+            for number in ('13', '14', '15', '16'):
+                row.update(ballot_number=number, elected=year == 2024 and number == '15')
+                if number == '13' and year == 2019:
+                    with self.assertRaisesRegex(ValueError, 'Romanian independent'):
+                        validate(data, elections)
+                    continue
+                validate(data, elections)
+                row['elected'] = not row['elected']
+                with self.assertRaisesRegex(ValueError, 'Romanian independent'):
+                    validate(data, elections)
 
     def test_cypriot_preferences_and_independent_votes_without_positions(self):
         eid = 'cy:election:european-parliament:2024'

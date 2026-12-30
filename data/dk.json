@@ -3,7 +3,9 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
-    "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -155,6 +157,136 @@
       "elected": true,
       "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
       "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:7b7a3724-8586-4718-8536-fff7e4f2a70e": {
+      "person_id": "36e28e3c-7ee8-4a81-8820-1dac28d6b057",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03": {
+      "person_id": "5bec3086-f8a7-49ea-82a7-283a9afd880f",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:d756fcf5-7e24-44d3-affc-d0911f50210b": {
+      "person_id": "9a862266-d460-4892-96a5-a3f1b7649c94",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:6a009a4e-e1da-4d74-bb2d-6dc7f10821c1": {
+      "person_id": "ea9fa7b2-4d84-4e5f-a8ce-39f00ff0aa1c",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Radikale Venstre",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:d482513c-2e22-4f6d-a209-a4e7a0aeb252": {
+      "person_id": "7f2c16ce-9ec6-47f9-a9fd-918bb07f65b3",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Radikale Venstre",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:f184db1d-3499-4568-b27d-197284e6d764": {
+      "person_id": "b6a4ac95-3a4f-4991-a3f6-aa11c71b6115",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:9c2d03f0-04c2-4cb7-bebc-4875c394bcee": {
+      "person_id": "0e089551-2db3-4e82-97dc-4cd5203be3fc",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:dcf3d943-80ca-40b7-9dfd-ba43152b0722": {
+      "person_id": "625d8400-cc11-4d00-bfbd-9933ea0e3277",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:1100e4fe-cb82-4de2-b1fe-265ee5a62223": {
+      "person_id": "ac5f05a4-c7f2-436f-90ee-fccf266e2bee",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:e40e99a1-c236-4072-8bc4-a32bd3286a04": {
+      "person_id": "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:22286f77-e696-4853-8966-d690cb087a71": {
+      "person_id": "fe1e6f92-93d3-4e02-acd3-7f4a349c6b68",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:985d1577-eed2-472a-99c9-eff0085bb669": {
+      "person_id": "6c19e4e2-5cd2-45c7-bf48-97aeb9f54311",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:f8db1af2-438d-4d45-8afd-1fe1975bd7ad": {
+      "person_id": "b6f3f56d-0349-4da8-a40f-25c834ee55dc",
+      "election_id": "dk:election:european-parliament:2019",
+      "district_code": "DK",
+      "other_list_name": "Enhedslisten - De Rød-Grønne",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
     }
   }
 }

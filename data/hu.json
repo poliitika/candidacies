@@ -3,7 +3,9 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
-    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
   ],
   "candidacies": {
     "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": {
@@ -215,6 +217,216 @@
       "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
       "elected": true,
       "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:8a609097-9cb3-4de8-a654-7b1aee2ea6ac": {
+      "person_id": "82863acf-b51e-4a12-8a39-1ebd821d6385",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MSZP-PÁRBESZÉD",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:210d0e47-755a-48c4-a71d-3f1946a8a706": {
+      "person_id": "a27c1ba5-0d06-499e-a850-a97129764cbc",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "JOBBIK",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:43fd1021-6b67-4ee3-b517-c72c49e94309": {
+      "person_id": "a0214b21-183a-4b67-85a1-d7b289ce2167",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:215ef017-f4ce-43fa-aeb8-f85600d0ba1a": {
+      "person_id": "821f5163-78a2-4d06-81a2-78834799e205",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:3f1b5b26-0475-412e-a5f8-b18274d3aa50": {
+      "person_id": "12c945c2-ef90-4e82-a7b3-13cffc09f6dc",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:8c5e942d-4b59-4222-933c-69e4071cb771": {
+      "ballot_name": "DEUTSCH TAMÁS",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437": {
+      "ballot_name": "GYÜRK ANDRÁS",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519": {
+      "ballot_name": "GÁL KINGA",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:32420c2b-76e7-48e4-908e-779a34db8cb0": {
+      "ballot_name": "HÖLVÉNYI GYÖRGY",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:8cab001c-0cb9-42c0-a946-5954ce4d78c5": {
+      "ballot_name": "GYŐRI ENIKŐ",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:1b4fdb1a-df77-4267-bd61-1f6ed6452e06": {
+      "person_id": "2ec3f980-1bef-4cf0-8c70-87d70330eb14",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:481daf51-5602-47c9-95da-314b751321be": {
+      "person_id": "a1a7f120-5245-4fa7-b95d-beac1fa4d587",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:0cca524f-242e-4b2e-999f-ac7d37d04701": {
+      "person_id": "454ca363-7eec-4bcd-85b5-35c61104e1f2",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:2fdbfcda-20ee-43d4-a291-f29a66b50e1a": {
+      "person_id": "ae148325-bdbf-4da4-96b9-3766ab4668fd",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:ce27e3c8-b9eb-41ad-aba3-8758da039051": {
+      "person_id": "4428fcc0-cbe6-4fd7-847f-85276ee832ff",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "13",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:8b2f8cfb-384b-4014-9479-1c48ed80f336": {
+      "person_id": "4247fc97-3b20-461f-9e5a-b9e95f35dee3",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MOMENTUM",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:2686efec-5ddd-4c7e-8f84-a08b76c5ad7f": {
+      "person_id": "e8750aa6-1dbd-466a-bb01-8fe30dfee969",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "MOMENTUM",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:f3d63d1e-54cd-450a-a199-99ab2bd3e616": {
+      "ballot_name": "DOBREV KLÁRA",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DK",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:3e105610-053e-4434-a0c6-508ddbbcdf8f": {
+      "ballot_name": "MOLNÁR CSABA",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "DK",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:34a0ad33-915c-4e8e-bdf0-32ae1b6dbd27": {
+      "person_id": "ed2015d7-863d-4678-9ac9-3cfce633faee",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "DK",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:6209e96e-4b40-482b-a1a1-3a247bb5b260": {
+      "person_id": "6bb250c6-f530-49d0-9415-f1bc01f369af",
+      "election_id": "hu:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "DK",
+      "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     }
   }
 }
