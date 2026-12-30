@@ -17897,10 +17897,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip"
     },
     "fi:candidacy:db8a9ee3-07fb-42a1-b3b0-303d6691b55d": {
+      "person_id": "c25fdc24-29f5-4f72-a418-4acf76f61791",
       "election_id": "fi:election:european-parliament:2019",
       "district_code": "FI",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Petri Sarvamaa",
       "ballot_number": "55",
       "votes": 64560,
       "elected": true,

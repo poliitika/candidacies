@@ -1,13 +1,13 @@
 # Election candidacies
 
-The dataset covers **43,306 candidacies in 97 direct public elections**. Of 13,683 initial wins, 10,258 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **43,306 candidacies in 97 direct public elections**. Of 13,683 initial wins, 10,265 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 11 | 1,641 | 1,122 | 1,641 |
+| [Finland](data/fi.json) | 11 | 1,641 | 1,123 | 1,641 |
 | [Latvia](data/lv.json) | 9 | 625 | 334 | 625 |
-| [Lithuania](data/lt.json) | 10 | 1,144 | 301 | 1,144 |
+| [Lithuania](data/lt.json) | 10 | 1,144 | 307 | 1,144 |
 | [Austria](data/at.json) | 3 | 56 | 56 | 56 |
 | [Belgium](data/be.json) | 2 | 43 | 43 | 43 |
 | [Bulgaria](data/bg.json) | 2 | 34 | 34 | 34 |
@@ -36,7 +36,7 @@ Use the [person index and lookup example](https://github.com/poliitika/people#na
 
 ## European Parliament list ballots in 2024
 
-Outside Estonia, the files cover all 617 initial winners in 25 countries. Of these, 604 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
+Outside Estonia, the files cover all 617 initial winners in 25 countries. Of these, 607 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
 
 [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2024.md) · [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md) · [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) · [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) · [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) · [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2024.md) · [Italy](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2024.md) · [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2024.md) · [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2024.md) · [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) · [Malta](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2024.md) · [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) · [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Romania](https://github.com/poliitika/elections/blob/main/docs/RO-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
 
@@ -56,7 +56,7 @@ Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia
 
 ## European Parliament in 2019
 
-The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 655 initial wins. The six [Estonian winners](#european-parliament-20042019) and 633 of the 649 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
+The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 655 initial wins. The six [Estonian winners](#european-parliament-20042019) and 637 of the 649 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2019.md) allowed one preference. We kept the 18 awards in the 12 June declaration, including positions 8 and 11 on list 1. Their selection differs from the calculation using the full April register. The winners received 871,708 preferences.
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2019.md) elected 21 principal candidates in three colleges. The winners received 2,779,551 personal marks before transfers. Positions restart on each college list. We excluded substitute positions.
@@ -172,7 +172,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/42b14b8ed57a3fbdcb5317695f2647d7204d2d01). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/189a40b6a2320deebcf830596a21dfa8221f7599). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 

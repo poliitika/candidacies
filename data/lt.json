@@ -26126,7 +26126,7 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199": {
-      "ballot_name": "Petras AUŠTREVIČIUS",
+      "person_id": "0fcb8e3c-0cf1-4088-a88f-29b88b2af697",
       "election_id": "lt:election:european-parliament:2024",
       "district_code": "1",
       "ballot_number": "2",
@@ -26148,7 +26148,7 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:48056de9-0155-45a5-9cbd-aa44cb6dfdaf": {
-      "ballot_name": "Andrius KUBILIUS",
+      "person_id": "57053094-4b68-47ff-8501-643d5b15033b",
       "election_id": "lt:election:european-parliament:2024",
       "district_code": "1",
       "ballot_number": "1",
@@ -26159,7 +26159,7 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:a222f6b5-5ccc-40b8-8b8f-f77ab76656c6": {
-      "ballot_name": "Rasa JUKNEVIČIENĖ",
+      "person_id": "fd0c39cd-13d6-41e6-b899-7fadce0f5c62",
       "election_id": "lt:election:european-parliament:2024",
       "district_code": "1",
       "ballot_number": "2",
@@ -26225,8 +26225,8 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:ea289a76-1f3e-4e82-a4c1-a30ac6893724": {
+      "person_id": "57053094-4b68-47ff-8501-643d5b15033b",
       "election_id": "lt:election:european-parliament:2019",
-      "ballot_name": "Andrius KUBILIUS",
       "district_code": "1",
       "ballot_number": "2",
       "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
@@ -26247,8 +26247,8 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:07e7c473-7503-485f-9f1c-1b5a347d7fbc": {
+      "person_id": "fd0c39cd-13d6-41e6-b899-7fadce0f5c62",
       "election_id": "lt:election:european-parliament:2019",
-      "ballot_name": "Rasa JUKNEVIČIENĖ",
       "district_code": "1",
       "ballot_number": "4",
       "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
@@ -26291,8 +26291,8 @@
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     },
     "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499": {
+      "person_id": "0fcb8e3c-0cf1-4088-a88f-29b88b2af697",
       "election_id": "lt:election:european-parliament:2019",
-      "ballot_name": "Petras AUŠTREVIČIUS",
       "district_code": "1",
       "ballot_number": "1",
       "other_list_name": "Lietuvos Respublikos liberalų sąjūdis",
