@@ -211,7 +211,7 @@
       "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
     },
     "sk:candidacy:5b56295d-bca3-4fd9-959d-4120d24b30fb": {
-      "ballot_name": "Milan Uhrík",
+      "person_id": "da28c920-34dd-46cf-bbe0-4246de4d86fe",
       "election_id": "sk:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "14",

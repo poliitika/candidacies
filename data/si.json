@@ -187,7 +187,7 @@
       "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
     },
     "si:candidacy:e243634d-cd41-42d4-94f7-ff6858bc2331": {
-      "ballot_name": "MILAN BRGLEZ",
+      "person_id": "973db088-c7b0-4180-870a-e3ec21829e29",
       "election_id": "si:election:european-parliament:2019",
       "district_code": "1",
       "other_list_name": "SOCIALNI DEMOKRATI - SD",

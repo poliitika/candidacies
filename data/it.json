@@ -960,7 +960,7 @@
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
     },
     "it:candidacy:72c38d1b-d5e1-4957-824d-668ec30f42e0": {
-      "ballot_name": "CECCARDI Susanna",
+      "person_id": "e53b8bf5-bf4f-4cb4-8c97-a5a486f66f20",
       "election_id": "it:election:european-parliament:2019",
       "district_code": "III",
       "other_list_name": "LEGA SALVINI PREMIER",
@@ -1440,7 +1440,7 @@
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
     },
     "it:candidacy:9417b35b-4a98-4bd0-8384-752e0a667d7c": {
-      "ballot_name": "PATRICIELLO Aldo",
+      "person_id": "d15ccfbc-6693-4f82-97cf-d012d08ee8ed",
       "election_id": "it:election:european-parliament:2019",
       "district_code": "IV",
       "other_list_name": "FORZA ITALIA",
@@ -1460,7 +1460,7 @@
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
     },
     "it:candidacy:6b1bc568-6442-4cb3-9575-ad1b695d10b6": {
-      "ballot_name": "MILAZZO Giuseppe",
+      "person_id": "293d9ffc-1ddf-4732-b985-dff225944006",
       "election_id": "it:election:european-parliament:2019",
       "district_code": "V",
       "other_list_name": "FORZA ITALIA",
@@ -1480,7 +1480,7 @@
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
     },
     "it:candidacy:d58fd9ba-7813-4b11-86b4-c513fca5547c": {
-      "ballot_name": "FIOCCHI Pietro",
+      "person_id": "0de3a236-bdc8-4504-aa28-1d85fd592704",
       "election_id": "it:election:european-parliament:2019",
       "district_code": "I",
       "other_list_name": "FRATELLI D'ITALIA",

@@ -859,7 +859,7 @@
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
     },
     "fr:candidacy:b5e1d265-5f23-4d6f-aa66-346a02c539e2": {
-      "ballot_name": "Anne-Sophie PELLETIER",
+      "person_id": "1b1588ca-1691-4a8a-959d-38dd5ad81cb1",
       "election_id": "fr:election:european-parliament:2019",
       "district_code": "FE",
       "ballot_number": "5",
@@ -1289,7 +1289,7 @@
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
     },
     "fr:candidacy:b328c4c3-15a0-43d7-ad31-d215c89d8408": {
-      "ballot_name": "Julie LECHANTEUX",
+      "person_id": "8ebb8a9b-3c44-43ab-ad85-be91119f9f14",
       "election_id": "fr:election:european-parliament:2019",
       "district_code": "FE",
       "ballot_number": "16",
@@ -1519,7 +1519,7 @@
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
     },
     "fr:candidacy:c4795015-ab87-4760-a54c-cf52ee538473": {
-      "ballot_name": "François ALFONSI",
+      "person_id": "0e9de30e-5421-4cb4-8a7f-3947bca31979",
       "election_id": "fr:election:european-parliament:2019",
       "district_code": "FE",
       "ballot_number": "9",

@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **43,306 candidacies in 97 direct public elections**. Of 13,683 initial wins, 10,207 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **43,306 candidacies in 97 direct public elections**. Of 13,683 initial wins, 10,258 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,20 +15,20 @@ The dataset covers **43,306 candidacies in 97 direct public elections**. Of 13,6
 | [Cyprus](data/cy.json) | 2 | 12 | 12 | 12 |
 | [Czechia](data/cz.json) | 3 | 63 | 63 | 63 |
 | [Denmark](data/dk.json) | 2 | 28 | 28 | 28 |
-| [France](data/fr.json) | 2 | 155 | 152 | 155 |
+| [France](data/fr.json) | 2 | 155 | 155 | 155 |
 | [Greece](data/gr.json) | 2 | 42 | 42 | 42 |
 | [Hungary](data/hu.json) | 2 | 42 | 42 | 42 |
 | [Ireland](data/ie.json) | 2 | 25 | 25 | 25 |
-| [Italy](data/it.json) | 2 | 149 | 145 | 149 |
+| [Italy](data/it.json) | 2 | 149 | 149 | 149 |
 | [Luxembourg](data/lu.json) | 3 | 18 | 18 | 18 |
 | [Malta](data/mt.json) | 2 | 12 | 12 | 12 |
 | [Netherlands](data/nl.json) | 2 | 57 | 57 | 57 |
-| [Poland](data/pl.json) | 2 | 104 | 102 | 104 |
+| [Poland](data/pl.json) | 2 | 104 | 104 | 104 |
 | [Portugal](data/pt.json) | 2 | 42 | 42 | 42 |
-| [Romania](data/ro.json) | 2 | 65 | 49 | 65 |
-| [Slovakia](data/sk.json) | 2 | 28 | 27 | 28 |
-| [Slovenia](data/si.json) | 3 | 25 | 24 | 25 |
-| [Spain](data/es.json) | 2 | 115 | 90 | 115 |
+| [Romania](data/ro.json) | 2 | 65 | 65 | 65 |
+| [Slovakia](data/sk.json) | 2 | 28 | 28 | 28 |
+| [Slovenia](data/si.json) | 3 | 25 | 25 | 25 |
+| [Spain](data/es.json) | 2 | 115 | 114 | 115 |
 | [Sweden](data/se.json) | 2 | 41 | 41 | 41 |
 | [United Kingdom](data/gb.json) | 1 | 73 | 73 | 73 |
 
@@ -56,7 +56,7 @@ Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia
 
 ## European Parliament in 2019
 
-The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 655 initial wins. The six [Estonian winners](#european-parliament-20042019) and 582 of the 649 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
+The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 655 initial wins. The six [Estonian winners](#european-parliament-20042019) and 633 of the 649 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2019.md) allowed one preference. We kept the 18 awards in the 12 June declaration, including positions 8 and 11 on list 1. Their selection differs from the calculation using the full April register. The winners received 871,708 preferences.
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2019.md) elected 21 principal candidates in three colleges. The winners received 2,779,551 personal marks before transfers. Positions restart on each college list. We excluded substitute positions.
@@ -172,7 +172,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/e9c9f0a685682effe503929adade8c936ce22f99). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/42b14b8ed57a3fbdcb5317695f2647d7204d2d01). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 

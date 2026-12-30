@@ -867,7 +867,7 @@
       "elected_source": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf"
     },
     "pl:candidacy:111ad6f3-7945-42fc-b9c1-b0762b6fae40": {
-      "ballot_name": "Krzysztof Andrzej HETMAN",
+      "person_id": "32606ef6-04f4-4506-abcf-93f686b5de62",
       "election_id": "pl:election:european-parliament:2019",
       "district_code": "8",
       "other_list_name": "KOALICYJNY KOMITET WYBORCZY KOALICJA EUROPEJSKA PO PSL SLD .N ZIELONI",
@@ -1120,7 +1120,7 @@
       "elected_source": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf"
     },
     "pl:candidacy:1c48d7df-a13d-45a1-97e1-4a134572719e": {
-      "ballot_name": "Bartosz Adam ARŁUKOWICZ",
+      "person_id": "e1d1f21c-035d-4e6a-9705-5b761b9238ce",
       "election_id": "pl:election:european-parliament:2019",
       "district_code": "13",
       "other_list_name": "KOALICYJNY KOMITET WYBORCZY KOALICJA EUROPEJSKA PO PSL SLD .N ZIELONI",
