@@ -1,6 +1,32 @@
 # Election candidacies
 
-[Estonia](data/ee.json) has **38,644 candidacies** in 18 direct public elections. Each record cites an official Estonian election report. We normalized the records and assigned the IDs. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md), [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **39,744 candidacies in 25 direct public elections**. Of 10,121 initial wins, 8,210 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+
+| Country | Elections | Candidacies | Linked to a person | Initial wins |
+| --- | ---: | ---: | ---: | ---: |
+| [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
+| [Finland](data/fi.json) | 4 | 800 | 786 | 800 |
+| [Latvia](data/lv.json) | 3 | 300 | 173 | 300 |
+
+Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
+
+## Finland and Latvia
+
+These files cover all initial parliamentary winners in the seven elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
+
+| Election | Constituencies | Candidates | Initial wins | Linked wins |
+| --- | ---: | ---: | ---: | ---: |
+| Eduskunta 2011 | 15 | 2,315 | 200 | 192 |
+| Eduskunta 2015 | 13 | 2,146 | 200 | 196 |
+| Eduskunta 2019 | 13 | 2,468 | 200 | 198 |
+| Eduskunta 2023 | 13 | 2,424 | 200 | 200 |
+| Saeima 2014 | 5 | 1,156 | 100 | 0 |
+| Saeima 2018 | 5 | 1,461 | 100 | 73 |
+| Saeima 2022 | 5 | 1,829 | 100 | 100 |
+
+The [Finnish inspection files](https://github.com/poliitika/elections/blob/main/docs/FI.md#2011-initial-winners) supply 5,648,109 personal votes for the 800 winners. In [Latvia](https://github.com/poliitika/people/blob/main/docs/LATVIA.md#the-2014-election) we kept original list positions and omitted ranking scores. In 2014 the results XML gives no usable winner flag. We calculated the winners from the CC0 file and district seat counts. The archive cited in `elected_source` confirms the outcome. See [how to check each entry](#checking-constituency-results).
+
+## Estonia
 
 | Evidence | Candidacies | Linked to a person |
 | --- | ---: | ---: |
@@ -11,7 +37,7 @@
 | European Parliament winning results, 2004–2024 | 31 | 31 |
 | Total | 38,644 | 29,308 |
 
-The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,601 unlinked Riigikogu results and 1,735 unlinked council wins retain their ballot names. Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. Pin compatible commits from both repositories. The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
+The four candidate lists have partial coverage. Their entries establish candidacy only. The 7,601 unlinked Riigikogu results and 1,735 unlinked council wins retain their ballot names. See [coverage and discrepancies](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md). The [open data terms](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) may differ for historical archives.
 
 ## Initial Riigikogu mandates
 
@@ -85,7 +111,7 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 
 | Field | Meaning |
 | --- | --- |
-| `person_id` | Optional link to the [person index](https://github.com/poliitika/people/blob/main/data/ee.json). Omit when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
+| `person_id` | Optional link to the [person index for the same country](https://github.com/poliitika/people#country-files). Omit when unresolved. Reuse the same verified UUID across elections and countries. No country prefix. |
 | `ballot_name` | Required only when `person_id` is absent. Otherwise read `people[person_id].name_history[candidacy_id]` if present, then the person's `ballot_name`, falling back to `name`. For display use the person's `name`. Never match identities by name alone. |
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` for national elections. For council results, use the local district under the council below. |
 | `council_code` | Required for municipal results. Preserve leading zeros. Check `municipal.councils[council_code].district_candidates[district_code]`. |
@@ -103,7 +129,7 @@ A Finnish ballot number needs its constituency. The [2015 nomination file](https
 
 In Latvia, original positions and final ranks can differ. In [1993](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993), [1995](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-30-september-and-1-october-1995), [1998](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-1998-election), [2002](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-5-october-2002-election) and [2006](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-7-october-2006-election), the same person could stand in several constituencies. The current model cannot describe all those placements together. The 2010 and 2011 elected tables number winners separately from the ballot. For [2010](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election), the detailed returns give original positions under `Numurs sarakstā`. The [original list](https://www.vestnesis.lv/ta/id/217476) has 13 positions on list 13 in Kurzeme. [CVK Decision No. 52](https://www.vestnesis.lv/ta/id/217505) excluded position 9. Validation accepts positions 1–8 and 10–13 for the 12 registrations there. Use the [2011 published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) for original positions. In the 2014 XML use `NrSar` from `PamatTabulas/Kandidati`. The same field in the results gives the final rank. The 2022 CVK returns left gaps on list 9 at position 7 in Latgale and 14 in Kurzeme, and on list 17 at position 11 in Rīga. In 2011, 2014, 2018 and 2026 the positions run from one through the full count in each district list. Keep the election, district, exact list label and position together. Omit candidate scores, marks and list votes from `votes`.
 
-The public candidacy file currently covers Estonia. In Lithuania a single candidacy can have two ballot entries. The [aggregate results](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) separate the two ballots. The current candidacy schema cannot represent both entries together.
+In Lithuania a single candidacy can have two ballot entries. The [aggregate results](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) separate the two ballots. The current candidacy schema cannot represent both entries together.
 
 ## 1919 Constituent Assembly sources
 
@@ -157,7 +183,17 @@ With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s
 
 For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Without a verified person link, a ballot number is required. Preserve published candidacy UUIDs on refresh. Compare ballot numbers within the relevant election, council, constituency or district list and review changes before updating.
 
-Run `python3 -I tools/validate.py data/ee.json ../elections/data/ee.json` on reviewed inputs. Check the election snapshot with its own validator first. For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. Both forms count towards that total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
+Check the election snapshots with their own validator first. Then run the checks for each country with the sibling repositories present.
+
+```sh
+set -e
+for file in data/*.json; do
+  python3 -I tools/validate.py "$file" "../elections/$file"
+  python3 -I ../people/tools/check_links.py "../people/$file" "$file" "../elections/$file"
+done
+```
+
+For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. Both forms count towards that total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
 
 ## License
 
@@ -167,4 +203,6 @@ The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this rep
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
 
-Neither license provides a legal basis for processing personal data.
+Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 datasets under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
+
+These terms do not provide a legal basis for processing personal data.
