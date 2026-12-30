@@ -269,7 +269,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:8c5e942d-4b59-4222-933c-69e4071cb771": {
-      "ballot_name": "DEUTSCH TAMÁS",
+      "person_id": "b7167f12-00bd-4f05-9b22-d3272da8dbf7",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "4",
@@ -279,7 +279,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437": {
-      "ballot_name": "GYÜRK ANDRÁS",
+      "person_id": "a2ee19c5-bb84-41ce-9c4b-f883731e6e78",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "5",
@@ -289,7 +289,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519": {
-      "ballot_name": "GÁL KINGA",
+      "person_id": "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "6",
@@ -299,7 +299,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:32420c2b-76e7-48e4-908e-779a34db8cb0": {
-      "ballot_name": "HÖLVÉNYI GYÖRGY",
+      "person_id": "6f2b240e-931a-4c44-bbae-ffa457081b77",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "7",
@@ -309,7 +309,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:8cab001c-0cb9-42c0-a946-5954ce4d78c5": {
-      "ballot_name": "GYŐRI ENIKŐ",
+      "person_id": "a3cc1fce-ffd9-475b-8bb1-7caa40c23db0",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "8",
@@ -389,7 +389,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:f3d63d1e-54cd-450a-a199-99ab2bd3e616": {
-      "ballot_name": "DOBREV KLÁRA",
+      "person_id": "ad9aa7fa-a5b3-4fb6-a47f-110d3f09e37c",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "1",
@@ -399,7 +399,7 @@
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
     },
     "hu:candidacy:3e105610-053e-4434-a0c6-508ddbbcdf8f": {
-      "ballot_name": "MOLNÁR CSABA",
+      "person_id": "19595772-63eb-4c44-88ce-b526ccf53a86",
       "election_id": "hu:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "2",

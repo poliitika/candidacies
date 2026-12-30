@@ -75,7 +75,7 @@
     },
     "lu:candidacy:03290dcd-a7f3-435a-a414-d85bbff36730": {
       "election_id": "lu:election:european-parliament:2019",
-      "ballot_name": "GOERENS Charles",
+      "person_id": "a1ba4f9f-5926-4703-8766-1d7da1bdbdf5",
       "district_code": "1",
       "ballot_number": "1",
       "other_list_name": "Demokratesch Partei",
@@ -97,7 +97,7 @@
     },
     "lu:candidacy:21c34c1c-e593-41f7-b878-32009c484736": {
       "election_id": "lu:election:european-parliament:2019",
-      "ballot_name": "METZ Tilly",
+      "person_id": "d51dd958-cb78-4efe-a19b-c128c0e70a6f",
       "district_code": "1",
       "ballot_number": "1",
       "other_list_name": "déi gréng",
@@ -119,7 +119,7 @@
     },
     "lu:candidacy:8fc532b4-54ff-44b5-994d-5c9acee9c87d": {
       "election_id": "lu:election:european-parliament:2019",
-      "ballot_name": "HANSEN Christophe",
+      "person_id": "6f475493-4568-483c-b4f0-34d1a32d50f6",
       "district_code": "1",
       "ballot_number": "1",
       "other_list_name": "Chrëschtlech-Sozial Vollekspartei",
@@ -130,7 +130,7 @@
     },
     "lu:candidacy:e02ec484-f868-46b2-954a-f60e6a6d90d8": {
       "election_id": "lu:election:european-parliament:2019",
-      "ballot_name": "WISELER-SANTOS LIMA Isabel",
+      "person_id": "a609d2f7-cbe2-4893-b8bc-a69772d28a22",
       "district_code": "1",
       "ballot_number": "2",
       "other_list_name": "Chrëschtlech-Sozial Vollekspartei",

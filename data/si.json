@@ -108,7 +108,7 @@
       "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
     },
     "si:candidacy:3e58cdcd-5c3a-4d18-a218-fc5ef5943f9a": {
-      "ballot_name": "IRENA JOVEVA",
+      "person_id": "4e587ced-c716-472e-acea-ba0f774597f9",
       "election_id": "si:election:european-parliament:2019",
       "district_code": "1",
       "other_list_name": "LISTA MARJANA ŠARCA",
@@ -141,7 +141,7 @@
       "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
     },
     "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": {
-      "ballot_name": "MILAN ZVER",
+      "person_id": "e78d5139-1335-4c86-b34c-ebb2ecbb81b6",
       "election_id": "si:election:european-parliament:2019",
       "district_code": "1",
       "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS in SLS - SLOVENSKA LJUDSKA STRANKA",
@@ -152,7 +152,7 @@
       "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
     },
     "si:candidacy:6e355d81-6b51-474a-b966-3be92d161494": {
-      "ballot_name": "ROMANA TOMC",
+      "person_id": "75cf867e-4408-49f8-8311-656537616f41",
       "election_id": "si:election:european-parliament:2019",
       "district_code": "1",
       "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS in SLS - SLOVENSKA LJUDSKA STRANKA",
