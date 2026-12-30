@@ -6172,14 +6172,14 @@
       "elected_source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/02a08965-01d3-4c83-b1b5-a1e736f91cca/download/elected.json"
     },
     "lv:candidacy:e9c55dfc-c34b-46ec-a997-9eb77bf393d2": {
+      "person_id": "54d43227-fa84-43dc-9067-0255d21a3ac5",
       "election_id": "lv:election:european-parliament:2019",
       "district_code": "1",
       "ballot_number": "2",
       "other_list_name": "Jaunā VIENOTĪBA",
       "source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/56c90a93-6413-49f5-8c9d-1b9380826c35/download/candidatesresults.json",
       "elected": true,
-      "elected_source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/02a08965-01d3-4c83-b1b5-a1e736f91cca/download/elected.json",
-      "ballot_name": "Sandra Kalniete"
+      "elected_source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/02a08965-01d3-4c83-b1b5-a1e736f91cca/download/elected.json"
     },
     "lv:candidacy:de6f4fe2-ccbf-45a8-a03b-acb1509488b4": {
       "person_id": "e86a6298-2cdd-45e8-8ace-11ee4b30ccac",
@@ -6252,14 +6252,14 @@
       "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
     },
     "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b": {
+      "person_id": "54d43227-fa84-43dc-9067-0255d21a3ac5",
       "election_id": "lv:election:european-parliament:2014",
       "district_code": "1",
       "ballot_number": "2",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://www.vestnesis.lv/op/2014/84.23",
       "elected": true,
-      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
-      "ballot_name": "Sandra Kalniete"
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
     },
     "lv:candidacy:b32abb98-1d1e-4f7d-9159-b0912b3dc22e": {
       "election_id": "lv:election:european-parliament:2014",

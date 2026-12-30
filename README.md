@@ -1,12 +1,12 @@
 # Election candidacies
 
-The dataset covers **42,642 candidacies in 71 direct public elections**. Of 13,019 initial wins, 9,462 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **42,642 candidacies in 71 direct public elections**. Of 13,019 initial wins, 9,592 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 11 | 1,641 | 994 | 1,641 |
-| [Latvia](data/lv.json) | 9 | 625 | 332 | 625 |
+| [Finland](data/fi.json) | 11 | 1,641 | 1,122 | 1,641 |
+| [Latvia](data/lv.json) | 9 | 625 | 334 | 625 |
 | [Lithuania](data/lt.json) | 10 | 1,144 | 301 | 1,144 |
 | [Austria](data/at.json) | 1 | 20 | 20 | 20 |
 | [Belgium](data/be.json) | 1 | 22 | 22 | 22 |
@@ -55,7 +55,7 @@ Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia
 
 ## European Parliament in 2019
 
-The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 44 initial wins. The six [Estonian winners](#european-parliament-20042019) and 19 of the 38 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional Estonian and Finnish seats separately from 1 February 2020.
+The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 44 initial wins. The six [Estonian winners](#european-parliament-20042019) and 20 of the 38 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional Estonian and Finnish seats separately from 1 February 2020.
 
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) numbered candidates 2–270 nationwide. The Ministry of Justice returns give personal votes for all candidates. The 13 winners received 954,368 votes.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2019.md) numbered candidates within each list. The CVK open data under CC0 give original positions without gaps. Adding positive marks and subtracting strikes from the list total reproduces each score. We retained the original positions.
@@ -64,7 +64,7 @@ The [national totals](https://github.com/poliitika/elections#european-parliament
 
 ## European Parliament in 2014
 
-We verified [27 initial wins](https://github.com/poliitika/elections#european-parliament-in-2014). The six [Estonian winners](#european-parliament-20042019) and 15 of the other 21 have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2014).
+We verified [27 initial wins](https://github.com/poliitika/elections#european-parliament-in-2014). The six [Estonian winners](#european-parliament-20042019) and 16 of the other 21 have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2014).
 
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2014.md) numbered candidates 2–252 nationally. The Ministry of Justice returns give the 13 winners a total of 760,248 personal votes.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2014.md) numbered candidates within each list. We verified the eight winners against CVK Decision 50 and retained the original positions on the nominations. The individual marks and final ranking scores remain unknown.
@@ -77,8 +77,8 @@ These files cover all initial parliamentary winners in the fourteen elections be
 | --- | ---: | ---: | ---: | ---: |
 | Eduskunta 1995 | 15 | 2,083 | 200 | 12 |
 | Eduskunta 1999 | 15 | 1,993 | 200 | 14 |
-| Eduskunta 2003 | 15 | 2,029 | 200 | 23 |
-| Eduskunta 2007 | 15 | 2,004 | 200 | 122 |
+| Eduskunta 2003 | 15 | 2,029 | 200 | 118 |
+| Eduskunta 2007 | 15 | 2,004 | 200 | 155 |
 | Eduskunta 2011 | 15 | 2,315 | 200 | 195 |
 | Eduskunta 2015 | 13 | 2,146 | 200 | 196 |
 | Eduskunta 2019 | 13 | 2,468 | 200 | 198 |
