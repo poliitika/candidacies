@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import FI_WORKBOOKS, ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, ITALIAN_DECLARATION, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -274,6 +274,8 @@ class CandidacyTest(unittest.TestCase):
                 continue
             a['preference_votes'] = b['preference_votes'] = 10
             check(a, b)
+            with self.assertRaises(ValueError):
+                check({k: v for k, v in a.items() if k != 'ballot_number'})
             for change in (dict(ballot_number='0'), dict(ballot_number='01'), dict(ballot_number='4'),
                            dict(preference_votes=11), dict(preference_votes=-1), dict(votes=1)):
                 with self.assertRaises(ValueError):
@@ -292,6 +294,28 @@ class CandidacyTest(unittest.TestCase):
                 check(dict(a, ballot_number=str(gap + 1)))
                 with self.assertRaisesRegex(ValueError, 'list position'):
                     check(dict(a, ballot_number=str(gap)))
+
+    def test_cypriot_preferences_and_independent_votes_without_positions(self):
+        eid = 'cy:election:european-parliament:2024'
+        election = dict(districts={'0': {}}, list_vote_target='list', results={
+            'other_lists': [dict(name='A', candidates=3, votes=10)], 'independents': dict(votes=5)})
+
+        def check(*rows):
+            data = dict(snapshot(), country_code='cy', candidacies={
+                f'cy:candidacy:{uuid4()}': dict(candidate(**row), election_id=eid, district_code='0')
+                for row in rows})
+            validate(data, dict(country_code='cy', elections={eid: election}))
+
+        marks = dict(other_list_name='A', preference_votes=10)
+        independent = dict(independent=True, votes=5)
+        check(marks, marks, independent)
+        for row in (dict(marks, preference_votes=11), dict(marks, ballot_number='1'),
+                    dict(independent, votes=6), dict(independent, ballot_number='13'),
+                    dict(independent=True), dict(independent=True, preference_votes=1)):
+            with self.assertRaises(ValueError):
+                check(row)
+        with self.assertRaisesRegex(ValueError, 'preference votes'):
+            check(marks, marks, dict(marks, preference_votes=1))
 
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, target in [('lv', 'list'), ('mt', 'candidate'), ('nl', 'candidate'),
@@ -380,6 +404,31 @@ class CandidacyTest(unittest.TestCase):
                 for pos in ('12', '13', '17', '015'):
                     with self.assertRaisesRegex(ValueError, 'Romanian'):
                         check(dict(win, ballot_number=pos))
+
+    def test_italian_winners_use_proclamation_rows_within_district_lists(self):
+        eid = 'it:election:european-parliament:2024'
+        groups = [dict(name=name, seats=3, district_seats={'I': 2, 'II': 1}) for name in ('A', 'B')]
+        election = dict(districts={'I': {}, 'II': {}}, list_vote_target='list', seats=6,
+                        results={'other_lists': groups})
+        elections = dict(country_code='it', elections={eid: election})
+
+        def check(*rows):
+            data = dict(snapshot(), country_code='it', sources=[SOURCE, ITALIAN_DECLARATION],
+                        candidacies={f'it:candidacy:{uuid4()}': row for row in rows})
+            validate(data, elections)
+
+        a = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
+                 district_code='I', source=ITALIAN_DECLARATION, elected_source=ITALIAN_DECLARATION)
+        b = dict(a, person_id=str(uuid4()))
+        check(a, dict(b, district_code='II'))
+        check(a, dict(b, other_list_name='B'))
+        check(a, dict(b, result_row=2))
+        with self.assertRaisesRegex(ValueError, 'Duplicate Italian'):
+            check(a, b)
+        for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
+                       dict(result_row=2, district_code='II'), dict(votes=1), dict(ballot_number='1')):
+            with self.assertRaises(ValueError):
+                check(dict(a, **change))
 
     def test_latvian_positions_and_seats_are_local_to_a_list_and_district(self):
         eid = 'lv:election:parliament:2022'

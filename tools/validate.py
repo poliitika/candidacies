@@ -16,9 +16,11 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
+ITALIAN_DECLARATION = 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf'
 EP_PREFERENCES = {
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2024': 1,
+    'cy:election:european-parliament:2024': 2,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2024': 1,
     'es:election:european-parliament:2024': 0,
@@ -278,13 +280,29 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
+        if eid == 'it:election:european-parliament:2024':
+            position = row['result_row']
+            if (election.get('list_vote_target') != 'list' or row['source'] != ITALIAN_DECLARATION
+                    or row['elected_source'] != ITALIAN_DECLARATION
+                    or position > group.get('district_seats', {}).get(code, 0)):
+                raise ValueError('Invalid Italian proclamation row')
+            entry = (eid, code, row['other_list_name'], position)
+            if entry in list_rows:
+                raise ValueError('Duplicate Italian proclamation row')
+            list_rows.add(entry)
         if eid == 'ie:election:european-parliament:2024':
             number_scope = code
             ballot = row.get('ballot_number', '0')
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
                     or int(ballot) > district['candidates']):
                 raise ValueError('Invalid Irish constituency ballot position')
-        if eid == 'ro:election:european-parliament:2024' and row.get('independent'):
+        cyprus = eid == 'cy:election:european-parliament:2024'
+        if cyprus and 'ballot_number' in row:
+            raise ValueError('Cypriot return serials do not establish ballot positions')
+        if cyprus and row.get('independent'):
+            if election.get('list_vote_target') != 'list' or 'votes' not in row:
+                raise ValueError('Expected Cypriot independent votes')
+        elif eid == 'ro:election:european-parliament:2024' and row.get('independent'):
             ballot = row.get('ballot_number')
             if (election.get('list_vote_target') != 'list' or ballot not in ('13', '14', '15', '16')
                     or ('elected' in row and row['elected'] != (ballot == '15'))):
@@ -300,7 +318,7 @@ def validate(data, elections):
             if eid == 'pl:election:european-parliament:2024' and (code, list_id) == ('3', 8):
                 gaps = {7}
             ballot = row.get('ballot_number', '0')
-            if ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps):
+            if not cyprus and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')
             limit = EP_PREFERENCES.get(eid)
             if limit == 0 and 'elected' in row and row['elected'] != (int(ballot) <= group['seats']):

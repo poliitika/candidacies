@@ -23,6 +23,10 @@ For the [2024 European Parliament list results](../README.md#european-parliament
 
 For the Belgian colleges in 2024, verify list positions and personal marks within each college before the distribution of list votes. Ireland and Malta used the single transferable vote. Record first preferences in `votes` and check the outcome after transfers. Ireland used one order per constituency. In Malta the position restarts by party. Check Romania’s independent options 13–16 separately from the closed lists.
 
+For Cyprus in 2024 keep individual preference marks separate from the independent winner’s votes. The Ministry’s serial numbers refer to aggregate entries. Omit unavailable ballot positions.
+
+For Italy in 2024 use the 3 July declaration after district choices. Count `result_row` from one within each district list, including separate counts for the two linked lists in district II. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
+
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 
 In the Finnish results for 1995 and 1999, cite the [reviewed workbook](../README.md#checking-constituency-results) and its original worksheet row. Never convert a row number to a ballot number. Use the combined category only where the result supports that category.

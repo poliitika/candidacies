@@ -1,0 +1,71 @@
+{
+  "country_code": "cy",
+  "sources": [
+    "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+    "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f": {
+      "person_id": "2644d526-0993-4858-ad0f-e7567dff4672",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+      "preference_votes": 52590
+    },
+    "cy:candidacy:87378303-2090-4134-bc4a-eeb06cccc076": {
+      "person_id": "325b9311-f40f-4b11-8598-877542954cbd",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+      "preference_votes": 30953
+    },
+    "cy:candidacy:7a3d9e66-3cf2-4f9e-80b6-cd77cb36f4d3": {
+      "person_id": "e5da572d-dd4d-4032-aa15-d83b741a6c3e",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "other_list_name": "ΑΚΕΛ (Α.Κ.Ε.Λ.) ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ",
+      "preference_votes": 32759
+    },
+    "cy:candidacy:9341c724-7e4b-4fff-a1af-b0fbc444593e": {
+      "person_id": "d9a2b288-a1f1-457c-b875-ad7e497e2033",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "other_list_name": "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)",
+      "preference_votes": 14705
+    },
+    "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a": {
+      "person_id": "3a67dc24-9446-4c9d-82a4-5691a7c09257",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+      "preference_votes": 20494
+    },
+    "cy:candidacy:a2b84c67-884f-4b4b-b2bc-2f05867ac118": {
+      "person_id": "fe732877-4a16-4f16-a17f-39d250588097",
+      "election_id": "cy:election:european-parliament:2024",
+      "district_code": "0",
+      "source": "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+      "elected": true,
+      "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+      "independent": true,
+      "votes": 71330
+    }
+  }
+}

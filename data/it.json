@@ -1,0 +1,792 @@
+{
+  "country_code": "it",
+  "sources": [
+    "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+    "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8": {
+      "person_id": "474a53a9-9c41-4c86-b7e8-2c0d6c585add",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:cb3c45a9-e060-4beb-b3bf-4c8c5e9de700": {
+      "person_id": "9de6fe86-3b7e-460f-86a7-434701f543d4",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:f8f49bdb-e2a0-4839-aca8-166a5e1b4750": {
+      "person_id": "ed302821-5dfa-46f8-874d-731298662eea",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:f96937b3-82c4-439b-af9b-b7e76387439a": {
+      "person_id": "36942a94-f19a-4a48-8739-0c8c526d444f",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a891c84b-8e2c-47b2-a78b-11a942bbe2a0": {
+      "person_id": "0de3a236-bdc8-4504-aa28-1d85fd592704",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:14cb33bc-0411-4936-85d2-02db278fab2a": {
+      "person_id": "4663255d-7ca9-4ea7-8d54-d50bfbe14d5f",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:9db62438-c109-49f9-8cfc-60d85bd20b71": {
+      "person_id": "cde837d9-5042-4246-b60e-1060f3b1b1d4",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:f7a957e9-ee75-4a7d-b787-352adbb90b3d": {
+      "person_id": "cb9e2a1b-04d3-4cc1-945c-dbb707e66304",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:5f1af0ce-ff4c-418c-898b-6ef75b332f8b": {
+      "person_id": "58d7745b-9597-4afc-a592-6ce5293e192e",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:bdcce1de-d403-45d1-83b6-d4a786372b55": {
+      "person_id": "f1fddf0a-ac88-4dde-9ba8-5eee44c1a156",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:6b6ccc94-b378-4aa6-8533-f3bd1cb64fa0": {
+      "person_id": "742aa738-028f-4cab-b171-8c469761089c",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:e9e8fe4d-a63b-4ae9-9ad4-ece220f0c794": {
+      "person_id": "b6a1514c-3a4e-46ff-9551-cb5e25fcb95c",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:7a6266b7-dcec-4c1d-a1d5-a8d59bf44b21": {
+      "person_id": "b794c66a-d67f-4761-b6ab-16fcb0bdb361",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:3b13e461-d6e3-4956-b226-dc3a9aeeeabc": {
+      "person_id": "1ec2c166-a6b5-4369-9dd9-d95fff736d6d",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a3d11b70-4bac-4fa7-ba43-4d82a415a52c": {
+      "person_id": "2264ad0a-6d15-4fba-a29e-f52193aa53f1",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:8877d538-1cf4-44d5-86ec-d9b8ac571f05": {
+      "person_id": "eb30ff04-b9f6-4c8d-80a4-d5501603b004",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:8cd64739-07bd-4f00-b856-3003726cd4bc": {
+      "person_id": "1a5e80be-42fb-4c05-8e16-65fc777bc37e",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:3553a99a-d6ea-4b05-aab3-913db3103458": {
+      "person_id": "f5d5c8b4-01fd-41f8-9372-7dd980f0b919",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a1fb413d-161b-4be9-beb5-f6ba8541fa31": {
+      "person_id": "2eed3298-b154-48d5-aa38-ef27b4b54332",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:d2544683-7ecb-4d58-a76e-90e8d46ab1ed": {
+      "person_id": "c475185c-81e4-4c2b-97e1-71a74cf3eeb6",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:d0299e5a-4a6e-4df9-97ab-6b202ff564ec": {
+      "person_id": "57614655-a7fa-4a8f-b115-42caec0f32e4",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:0ae5768b-19da-4706-8c3e-e0a23c52a418": {
+      "person_id": "d4e43c1e-a7da-448e-a91f-2b5208b2676f",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a06f740e-a7e7-486a-83e5-081d627016cf": {
+      "person_id": "293d9ffc-1ddf-4732-b985-dff225944006",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:40bb225b-6505-4d8f-a6ab-1c023b3c4151": {
+      "person_id": "417dd4eb-2e8a-42b5-a840-c8e4241902fe",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:0592c6f0-11ca-40ed-934a-06cb98aeb48a": {
+      "person_id": "dacb1cf9-6693-4142-8700-076e80df50ca",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:984a5664-540b-49c8-bd2a-5632d5fb6eac": {
+      "person_id": "2b9b7eb7-3fde-4e39-a1a4-4b4177b01292",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:cf779700-48bb-4524-be86-151081fd1d47": {
+      "person_id": "086bbfdd-b04e-4779-9f57-4d98ac63a32b",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:59be6758-6319-40c8-8b2d-a5b91f70b052": {
+      "person_id": "d5248928-9e6f-472e-b670-61881a42f704",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
+          "comment": "The initial proclamation on p. 2 omits Maria. The post-option return on p. 13 and the gazette use both given names."
+        }
+      ]
+    },
+    "it:candidacy:7d616d00-b531-461f-a282-6d4399204d79": {
+      "person_id": "c2b4509f-4222-454a-a5c7-136b6d0c9c0e",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a1e8b40e-d997-47e6-adc6-b4e851efbc74": {
+      "person_id": "3ff10158-8ab2-4462-b32b-11d09a30bf44",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:71d63d9f-e40c-4f9c-a13d-ac9b29cc2ff7": {
+      "person_id": "7760a3af-8eb5-4dfa-8798-acf480173136",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:027d54b7-08db-4789-8de4-b0e1522b51e1": {
+      "person_id": "f170d640-8955-428a-b8e9-ed9a87db0084",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:9a45a394-e8ef-47ef-956c-20988f3a8cdf": {
+      "person_id": "eceb30e4-786e-44c4-9976-bbc71d58ca50",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:ca90f96f-98f7-45bf-8e55-c272e24a7be4": {
+      "person_id": "f7cdc007-b1e3-40ec-b5d4-b9aecf59ff92",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:1fa81b9d-ac88-4424-ba64-ecfd4c72dfdf": {
+      "person_id": "9fcc1e98-49b4-4124-8f14-8be0b91f7272",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a733ae4a-a848-45d9-82a3-a61805f8d8e9": {
+      "person_id": "5eb98f35-fae3-4350-974f-15bd0d276e7c",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:175b6d0d-a524-47ff-90ef-18cc2ef3ba35": {
+      "person_id": "8e0a4ac8-2cf2-4569-9eb5-d9802869a8e6",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:01313c8a-2b87-4c7e-8905-96484904520a": {
+      "person_id": "ef6dd728-0eda-42d4-be91-13b616f6eaad",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:172cb43f-a9f2-483b-95c6-8d28753fe9db": {
+      "person_id": "f756025e-cddd-4876-94fc-4ec3a5cc025c",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:2385cd17-6f8c-49dc-b9d7-4da53a21d645": {
+      "person_id": "0b594987-3007-4e25-970f-98527d377873",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:89b5571a-f576-44a8-a947-638a584ec125": {
+      "person_id": "4ed975f1-252c-4490-b149-045aaf0b0a37",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:cfca1af0-98e1-4432-ae2b-ee28c8fce4db": {
+      "person_id": "270aafdb-8bd9-434d-89a4-68151c65e654",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:e7730c8f-b845-427f-9c9d-f506f28a271b": {
+      "person_id": "906336ad-dc88-4af2-86ee-4d5aebbcbe74",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:e037c39a-924f-42ae-acd1-cbd614bb65d7": {
+      "person_id": "33db8172-e2e7-477b-80e2-9b09e7d2a240",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:25793c1f-d512-43a4-80fe-1342c136d4a5": {
+      "person_id": "8aa03d6c-0d1d-4fa5-8d5d-c7f755a42548",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:8943a1af-75df-4f50-a64e-3f1d8cc821ea": {
+      "person_id": "864b2a4b-a8db-48f3-8f66-a7dd1bbde8aa",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:c1caa99a-43a4-4ab2-be59-605927091418": {
+      "person_id": "05e51c04-2eef-4401-b12e-7a147ed67570",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:85d6894d-ebc8-46ca-aed5-d45ba75edfa7": {
+      "person_id": "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "SÜDTIROLER VOLKSPARTEI (SVP)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+          "comment": "The gazetted return on p. 101 and the 3 July record on pp. 3 and 14 print DORFAMANN. The district II SVP preference table in Corriere della Sera prints DORFMANN. We keep the proclaimed spelling."
+        }
+      ]
+    },
+    "it:candidacy:e80e148f-1e2b-4060-bf4d-188d6ef2b3ac": {
+      "person_id": "4a7e3693-8c7d-4249-98ac-4d9bda7595fd",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+          "comment": "The district II Forza Italia preference table in Corriere della Sera confirms this list. The gazette ranks FI and SVP together. This entry is second in the linked group and the sole winner on the FI list."
+        }
+      ]
+    },
+    "it:candidacy:7cab52f0-4eb7-40d9-8007-503795d85d14": {
+      "person_id": "5ba51820-501b-4355-bd7a-35ea738d2e51",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:cc904b31-1756-4732-9aa5-f23d71550835": {
+      "person_id": "9e9b1aaa-35b8-4928-a7b8-c8a92f787a45",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:bf9383a5-f1e9-416e-a18f-aaa7adad6e68": {
+      "person_id": "7355b5ce-3ab2-4879-9b34-38b56e49223f",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:57f4960b-9156-4f4c-99d8-1eceec7863ad": {
+      "person_id": "e5a1b98e-8718-4d75-89ab-72cc848a19b9",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:a946df06-283f-4e47-a886-bae6de6087a3": {
+      "person_id": "10bb9d61-6748-4e09-be63-ad7eb551ea4b",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "FORZA ITALIA - NOI MODERATI - PPE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:58eb493d-a4c5-4be0-82f8-facb825276d5": {
+      "person_id": "56e2cb7f-dc3f-4126-9d38-177792097380",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:21c259d7-a7f9-4d61-99af-20f3f723bedb": {
+      "person_id": "7fec7566-237a-47cf-bd52-3c6f83b04e2e",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:b0fb96f4-7c38-4189-93b8-1bc739f139f4": {
+      "person_id": "d66e9455-d53e-4840-8039-9151cb265992",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:b0b6ca15-ad91-4b69-b12c-b614559ee053": {
+      "person_id": "d982199c-b8ed-440b-882e-fc3af814d951",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:c8122ad5-ffb1-4495-b49c-9d4dc674c860": {
+      "person_id": "1bbe9765-8296-43af-9278-a688a15bab83",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:63c13534-e874-4208-a731-44e5db6cbea7": {
+      "person_id": "4b4b1afe-daf1-4afc-852c-6b55b2126361",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:160dab23-8365-44d1-bae4-1854874fd229": {
+      "person_id": "88c656c4-1796-41d3-8df3-aa232d48ca17",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:0335eb93-f3f2-42fa-8d7c-7c4600d27492": {
+      "person_id": "61258a2e-07e7-4935-a1b7-f22cd6bad2bf",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:44395f66-4a07-4ed0-9116-157a4ac0579d": {
+      "person_id": "23be474f-1d5b-4190-bd82-e492edb2d8aa",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:41dd03b1-60e3-4a2c-b8a3-677ef6e0ad9c": {
+      "person_id": "458f1d0d-6822-454a-ae99-99e2075e7046",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:03ed2b7f-6794-4b5f-b2d2-a098c84da1a4": {
+      "person_id": "80a726c1-7fb2-43fa-a342-0fe7118290e1",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:d6f7f0e9-4d7b-4246-88ec-8c9411b836e5": {
+      "person_id": "cb71450d-ed0a-4035-a220-cf2fb96d5484",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:3410d1a4-61b0-43e2-a4d7-78026c3f9a5c": {
+      "person_id": "8ec74d1e-0809-467a-91f8-ec1019487fe7",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:52f55970-ea33-4852-98fe-31f1778d9605": {
+      "person_id": "e53b8bf5-bf4f-4cb4-8c97-a5a486f66f20",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:74012d81-0c46-4166-ad93-d173a3742d29": {
+      "person_id": "d15ccfbc-6693-4f82-97cf-d012d08ee8ed",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:4bd8b740-92cc-4995-9400-1bb9111856ab": {
+      "person_id": "8a098421-984b-492e-b44e-bde31eb0405b",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:d006b0c6-7e5e-4b3b-ab0f-a921d42c01e6": {
+      "person_id": "4444a477-6c21-4358-adba-0a849d85b66e",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:95522223-d7ac-44a0-a618-3da004f2d682": {
+      "person_id": "e9005154-a1c7-4111-b5cc-44e249bdd034",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "I",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:928edd19-a92d-4e0d-9298-eb5df32db0c9": {
+      "person_id": "fa7858ef-68b9-4c33-94c2-b65baf92bb46",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "II",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:1fac7d3c-b4ba-4874-a236-eb97f5858338": {
+      "person_id": "999d6482-88de-424a-af35-406dadecdafa",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "III",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:4a4a99f6-5be0-4701-82ff-0ba451c39574": {
+      "person_id": "3e3ed5c7-1bb8-49f2-9899-78e7848b8ac2",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "IV",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a": {
+      "person_id": "875539b2-bc16-419f-9b44-94c7b50bd373",
+      "election_id": "it:election:european-parliament:2024",
+      "district_code": "V",
+      "other_list_name": "ALLEANZA VERDI E SINISTRA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    }
+  }
+}
