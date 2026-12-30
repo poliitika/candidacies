@@ -1,21 +1,23 @@
 # Election candidacies
 
-The dataset covers **39,744 candidacies in 25 direct public elections**. Of 10,121 initial wins, 8,237 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **40,144 candidacies in 27 direct public elections**. Of 10,521 initial wins, 8,279 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 4 | 800 | 786 | 800 |
+| [Finland](data/fi.json) | 6 | 1,200 | 828 | 1,200 |
 | [Latvia](data/lv.json) | 3 | 300 | 200 | 300 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
 ## Finland and Latvia
 
-These files cover all initial parliamentary winners in the seven elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
+These files cover all initial parliamentary winners in the nine elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
 
 | Election | Constituencies | Candidates | Initial wins | Linked wins |
 | --- | ---: | ---: | ---: | ---: |
+| Eduskunta 2003 | 15 | 2,029 | 200 | 23 |
+| Eduskunta 2007 | 15 | 2,004 | 200 | 19 |
 | Eduskunta 2011 | 15 | 2,315 | 200 | 192 |
 | Eduskunta 2015 | 13 | 2,146 | 200 | 196 |
 | Eduskunta 2019 | 13 | 2,468 | 200 | 198 |
@@ -24,7 +26,7 @@ These files cover all initial parliamentary winners in the seven elections below
 | Saeima 2018 | 5 | 1,461 | 100 | 73 |
 | Saeima 2022 | 5 | 1,829 | 100 | 100 |
 
-The [Finnish inspection files](https://github.com/poliitika/elections/blob/main/docs/FI.md#2011-initial-winners) supply 5,648,109 personal votes for the 800 winners. In [Latvia](https://github.com/poliitika/people/blob/main/docs/LATVIA.md#the-2014-election) we kept original list positions and omitted ranking scores. In 2014 the results XML gives no usable winner flag. We calculated the winners from the CC0 file and district seat counts. The archive cited in `elected_source` confirms the outcome. See [how to check each entry](#checking-constituency-results).
+The [StatFin tables](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#finland) give 1,374,767 personal votes for the winners in 2003 and 1,353,275 in 2007. The [Finnish inspection files](https://github.com/poliitika/elections/blob/main/docs/FI.md#2011-initial-winners) supply 5,648,109 personal votes for the 800 winners in 2011–2023. In [Latvia](https://github.com/poliitika/people/blob/main/docs/LATVIA.md#the-2014-election) we kept original list positions and omitted ranking scores. In 2014 the results XML gives no usable winner flag. We calculated the winners from the CC0 file and district seat counts. The archive cited in `elected_source` confirms the outcome. See [how to check each entry](#checking-constituency-results).
 
 ## Estonia
 
@@ -203,6 +205,6 @@ The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this rep
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
 
-Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 datasets under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
+We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) StatFin constituency tables for the 2003 and 2007 parliamentary elections, reformatted names and expanded list labels. The StatFin material remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 datasets under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
 
 These terms do not provide a legal basis for processing personal data.
