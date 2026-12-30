@@ -15,7 +15,11 @@
       "additionalProperties": {
         "if": {"required": ["candidate_list_row"]},
         "then": {"$ref": "#/$defs/candidateListEntry"},
-        "else": {"$ref": "#/$defs/candidacy"}
+        "else": {
+          "if": {"properties": {"election_id": {"pattern": "^lt:election:parliament:"}}},
+          "then": {"$ref": "#/$defs/seimasWinner"},
+          "else": {"$ref": "#/$defs/candidacy"}
+        }
       }
     }
   },
@@ -32,6 +36,57 @@
         "candidate_list_row": {"type": "integer", "minimum": 1, "description": "One-based position among candidate records in the cited official report."}
       }
     },
+    "seimasWinner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["election_id", "source", "elected", "elected_source", "winning_tier"],
+      "oneOf": [{"required": ["person_id"]}, {"required": ["ballot_name"]}],
+      "if": {"properties": {"winning_tier": {"const": "list"}}},
+      "then": {"required": ["list_ballot"]},
+      "else": {"required": ["single_member_ballot"]},
+      "allOf": [{
+        "if": {"properties": {"election_id": {"const": "lt:election:parliament:2004"}}},
+        "then": {"properties": {"list_ballot": {"properties": {"preference_votes": false}}}},
+        "else": {"properties": {"list_ballot": {"required": ["preference_votes"]}}}
+      }],
+      "properties": {
+        "person_id": {"$ref": "#/$defs/candidacy/properties/person_id"},
+        "ballot_name": {"$ref": "#/$defs/candidacy/properties/ballot_name"},
+        "election_id": {"type": "string", "pattern": "^lt:election:parliament:(2004|2008|2012|2016|2020|2024)$"},
+        "source": {"$ref": "#/$defs/source"},
+        "elected": {"const": true},
+        "elected_source": {"$ref": "#/$defs/source"},
+        "winning_tier": {"enum": ["list", "single_member"]},
+        "flags": {"$ref": "#/$defs/candidacy/properties/flags"},
+        "list_ballot": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["list_number", "position", "final_rank", "registration_source", "source"],
+          "properties": {
+            "list_number": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+            "position": {"type": "integer", "minimum": 1},
+            "final_rank": {"type": "integer", "minimum": 1},
+            "preference_votes": {"$ref": "#/$defs/candidacy/properties/votes"},
+            "registration_source": {"$ref": "#/$defs/source"},
+            "source": {"$ref": "#/$defs/source"}
+          }
+        },
+        "single_member_ballot": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["district_code", "nomination", "first_round_votes", "source"],
+          "dependentRequired": {"runoff_votes": ["runoff_source"], "runoff_source": ["runoff_votes"]},
+          "properties": {
+            "district_code": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+            "nomination": {"type": "string", "pattern": "\\S"},
+            "first_round_votes": {"$ref": "#/$defs/candidacy/properties/votes"},
+            "runoff_votes": {"$ref": "#/$defs/candidacy/properties/votes"},
+            "source": {"$ref": "#/$defs/source"},
+            "runoff_source": {"$ref": "#/$defs/source"}
+          }
+        }
+      }
+    },
     "candidacy": {
       "type": "object",
       "additionalProperties": false,
@@ -43,10 +98,20 @@
       "dependentSchemas": {"mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}}},
       "if": {"required": ["person_id"]},
       "then": {"properties": {"ballot_name": false}},
-      "else": {"required": ["ballot_number", "ballot_name"]},
+      "else": {"required": ["ballot_name"], "oneOf": [{"required": ["ballot_number"]}, {"required": ["result_row"]}]},
+      "allOf": [{
+        "if": {"properties": {"election_id": {"enum": ["fi:election:parliament:1995", "fi:election:parliament:1999"]}}},
+        "then": {
+          "required": ["result_row", "votes", "elected"],
+          "properties": {"elected": {"const": true}, "ballot_number": false},
+          "anyOf": [{"required": ["other_list_name"]}, {"required": ["combined_nominations"]}]
+        },
+        "else": {"properties": {"result_row": false, "combined_nominations": false}}
+      }],
       "oneOf": [
         {"required": ["party_id"]},
         {"required": ["other_list_name"]},
+        {"required": ["combined_nominations"]},
         {"required": ["alliance"]},
         {"required": ["independent"]}
       ],
@@ -57,6 +122,8 @@
         "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
         "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number. Check whether numbering restarts by council, constituency or district list. Never a person ID."},
+        "result_row": {"type": "integer", "minimum": 1, "description": "One-based worksheet row in the cited Statistics Finland results workbook, counting headings and blanks."},
+        "combined_nominations": {"const": true, "description": "Only the combined constituency association category is verified."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
         "other_list_name": {"type": "string", "pattern": "\\S"},
@@ -75,7 +142,7 @@
             "additionalProperties": false,
             "required": ["checked_on", "comment", "source"],
             "properties": {
-              "field": {"enum": ["person_id", "election_id", "district_code", "council_code", "ballot_name", "ballot_number", "party_id", "other_list_name", "alliance", "independent", "votes", "elected", "elected_source", "mandate_type", "source"]},
+              "field": {"enum": ["person_id", "election_id", "district_code", "council_code", "ballot_name", "ballot_number", "result_row", "combined_nominations", "party_id", "other_list_name", "alliance", "independent", "votes", "elected", "elected_source", "mandate_type", "winning_tier", "list_ballot", "single_member_ballot", "source"]},
               "checked_on": {"type": "string", "format": "date"},
               "comment": {"type": "string", "pattern": "\\S"},
               "source": {"$ref": "#/$defs/source"}

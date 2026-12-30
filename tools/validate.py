@@ -12,11 +12,30 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / 'candidacies.schema.json').read_text(encoding='utf-8'))
 VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+FI_WORKBOOKS = {
+    'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
+    'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
+}
 LV_EXCLUSIONS = {
     ('lv:election:parliament:2010', 13, '4'): 9,
     ('lv:election:parliament:2022', 9, '3'): 7,
     ('lv:election:parliament:2022', 9, '4'): 14,
     ('lv:election:parliament:2022', 17, '1'): 11,
+}
+# Original VRK positions skipped in the published registers. Final ranks are consecutive.
+LT_GAPS = {
+    '2004': {'3': {89}, '4': {27}, '5': {77}, '7': {67}, '8': {82, 118}, '9': {19},
+             '10': {27}, '15': {63, 70}},
+    '2008': {'4': {35, 40}, '7': {30}, '9': {14}, '10': {67}, '13': {132}, '16': {12}},
+    '2012': {'2': {53, 55}, '4': {6, 13, 30, 32, 43, 44, 47, 48, 53, 57, 59, 69, 84, 85, 86, 87},
+             '6': {60, 72}, '10': {105}, '12': {30, 32}, '16': {111}},
+    '2016': {'1': {101}, '2': {96}, '4': {42, 60}, '5': {66, 79, 94, 115},
+             '6': {74, 98, 133}, '8': {45, 64, 79, 137}, '9': {4}},
+    '2020': {'1': {1, 5}, '2': {71, 74}, '4': {9, 13, 27}, '6': {56, 62, 73, 82},
+             '7': {45}, '8': {75}, '9': {69, 80, 81, 107, 129}, '11': {19, 38, 40},
+             '14': {94}, '15': {17, 27, 87, 98, 101}, '16': {79}, '17': {91, 94}},
+    '2024': {'1': {55, 98, 102}, '3': {96}, '5': {22, 36}, '6': {4, 124}, '9': {2, 5},
+             '10': {14}, '11': {132}, '12': {8}, '16': {106}, '17': {88}},
 }
 CANDIDATE_LISTS = {
     'ee:election:municipal:2013': 'https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv',
@@ -34,6 +53,79 @@ def load(path):
         return obj
 
     return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique)
+
+
+def check_seimas_winner(row, election, sources, counts, winners):
+    eid = row['election_id']
+    year = eid.rsplit(':', 1)[1]
+    mixed = election.get('mixed_member', {})
+    on_list = row['winning_tier'] == 'list'
+    if 'list_ballot' in row:
+        entry = row['list_ballot']
+        number = entry['list_number']
+        group = mixed.get('list_results', {}).get(number)
+        if not group or not {entry['source'], entry['registration_source']} <= sources:
+            raise ValueError('Unknown Seimas list or unlisted evidence')
+        gaps = LT_GAPS[year].get(number, set())
+        for field in ('position', 'final_rank'):
+            value = entry[field]
+            skipped = gaps if field == 'position' else set()
+            counts[eid, number, field, value] += 1
+            limit = group['candidates'] + len(skipped)
+            if (year, number, field) == ('2012', '3', 'final_rank'):
+                limit -= 5  # Five registered entries were unranked.
+            if (value in skipped or value > limit
+                    or counts[eid, number, field, value] > 1):
+                raise ValueError('Invalid or duplicate Seimas list position or rank')
+        if 'preference_votes' in entry and entry['preference_votes'] > group['votes']:
+            raise ValueError('Preference votes exceed list votes')
+        if on_list:
+            winners[eid, 'list', number] += 1
+            if winners[eid, 'list', number] > group['seats']:
+                raise ValueError('Seimas list seat limit exceeded')
+    if 'single_member_ballot' in row:
+        entry = row['single_member_ballot']
+        code = entry['district_code']
+        district = mixed.get('single_member_results', {}).get(code)
+        if not district:
+            raise ValueError('Unknown Seimas district')
+        for stage, source in [('first_round', 'source'), ('runoff', 'runoff_source')]:
+            if source not in entry:
+                continue
+            if entry[source] not in sources or stage not in district:
+                raise ValueError('Unknown round or unlisted evidence')
+            key = (eid, code, stage)
+            counts[key] += 1
+            counts[key, 'votes'] += entry[stage + '_votes']
+            if (counts[key] > district[stage]['candidates']
+                    or counts[key, 'votes'] > district[stage]['valid_ballots']):
+                raise ValueError('Seimas district round total exceeded')
+            if stage == 'runoff' and counts[key] == 2 and counts[key, 'votes'] != district[stage]['valid_ballots']:
+                raise ValueError('Incomplete Seimas runoff vote total')
+        if not on_list:
+            winners[eid, 'district', code] += 1
+            nomination = district.get('winning_nomination')
+            if (year, code) in {('2008', '61'), ('2012', '19')} and nomination:
+                nomination += ', išsikėlė pats'
+            if district.get('independent'):
+                nomination = 'Išsikėlė pats'
+                if year == '2004' and code in ('18', '58'):
+                    nomination = 'Išsikėlė pati'
+                elif year == '2008':
+                    nomination = 'išsikėlė pats'
+                elif (year, code) == ('2016', '23'):
+                    nomination = 'Lietuvos centro partija, išsikėlė pats'
+            if (district.get('annulled') or winners[eid, 'district', code] > 1
+                    or entry['nomination'] != nomination
+                    or ('runoff' in district) != ('runoff_votes' in entry)):
+                raise ValueError('Inconsistent Seimas district win')
+        if 'runoff_votes' in entry and not district.get('annulled'):
+            margin = 2 * entry['runoff_votes'] - district['runoff']['valid_ballots']
+            if (on_list and margin > 0) or (not on_list and margin < 0):
+                raise ValueError('Inconsistent Seimas runoff result')
+    winners[eid] += 1
+    if winners[eid] > election['seats']:
+        raise ValueError('Seimas seat limit exceeded')
 
 
 def validate(data, elections):
@@ -82,6 +174,9 @@ def validate(data, elections):
                 raise ValueError('Duplicate candidate list row')
             list_rows.add((eid, position))
             continue
+        if 'winning_tier' in row:
+            check_seimas_winner(row, election, sources, counts, winners)
+            continue
         code = row['district_code']
         council_code = row.get('council_code')
         local = election.get('municipal')
@@ -99,6 +194,14 @@ def validate(data, elections):
             district = election['districts'][code]
             seat_scope, seat_limit = (eid, code), district.get('elected_candidates')
         number_scope = council_code
+        if eid in FI_WORKBOOKS:
+            url, first, last = FI_WORKBOOKS[eid]
+            position = row['result_row']
+            if row['source'] != url or row['elected_source'] != url or not first <= position <= last:
+                raise ValueError('Invalid Finnish worksheet or result row')
+            if (eid, position) in list_rows:
+                raise ValueError('Duplicate Finnish result row')
+            list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023'):
             # Ballot numbers restart at 2 in each constituency without gaps.
@@ -111,6 +214,8 @@ def validate(data, elections):
             group = results.get('parties', {}).get(row['party_id'])
         elif 'alliance' in row:
             group = results.get('alliances')
+        elif 'combined_nominations' in row:
+            group = results.get('combined_nominations')
         elif 'other_list_name' in row:
             matches = [r for r in results.get('other_lists', []) if r['name'] == row['other_list_name']]
             if len(matches) > 1 and eid == 'fi:election:parliament:2019':

@@ -1,5 +1,6 @@
 /data/*
 !/data/ee.json
 !/data/fi.json
+!/data/lt.json
 !/data/lv.json
 __pycache__/

@@ -21,6 +21,10 @@ Where votes were cast for a list rather than for a named candidate, omit `votes`
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 
+In the Finnish results for 1995 and 1999, cite the [reviewed workbook](../README.md#checking-constituency-results) and its original worksheet row. Never convert a row number to a ballot number. Use the combined category only where the result supports that category.
+
+For [Lithuanian Seimas winners](../README.md#lithuania), check the candidate in each ballot contested. Preserve the original registration, preference order and district returns by round. Record the initial seat once using the official elected table. A list winner may also appear in the district runoff.
+
 For [municipal results](../README.md#initial-municipal-council-mandates), verify the election, council code, local district, candidate number, ballot name and nomination against the official list. Use the same candidacy ID when a verified result replaces a list entry. Check each council’s seat total and the election totals by group and mandate type. Use `alliance: true` for a local alliance nomination. Do not retain the alliance name or a candidate’s membership details.
 
 ## Review

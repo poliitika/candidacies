@@ -1,21 +1,24 @@
 # Election candidacies
 
-The dataset covers **40,144 candidacies in 27 direct public elections**. Of 10,521 initial wins, 8,279 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **41,388 candidacies in 35 direct public elections**. Of 11,765 initial wins, 8,576 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 6 | 1,200 | 828 | 1,200 |
+| [Finland](data/fi.json) | 8 | 1,600 | 852 | 1,600 |
 | [Latvia](data/lv.json) | 3 | 300 | 200 | 300 |
+| [Lithuania](data/lt.json) | 6 | 844 | 273 | 844 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
 ## Finland and Latvia
 
-These files cover all initial parliamentary winners in the nine elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
+These files cover all initial parliamentary winners in the eleven elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
 
 | Election | Constituencies | Candidates | Initial wins | Linked wins |
 | --- | ---: | ---: | ---: | ---: |
+| Eduskunta 1995 | 15 | 2,083 | 200 | 11 |
+| Eduskunta 1999 | 15 | 1,993 | 200 | 13 |
 | Eduskunta 2003 | 15 | 2,029 | 200 | 23 |
 | Eduskunta 2007 | 15 | 2,004 | 200 | 19 |
 | Eduskunta 2011 | 15 | 2,315 | 200 | 192 |
@@ -26,7 +29,26 @@ These files cover all initial parliamentary winners in the nine elections below.
 | Saeima 2018 | 5 | 1,461 | 100 | 73 |
 | Saeima 2022 | 5 | 1,829 | 100 | 100 |
 
-The [StatFin tables](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#finland) give 1,374,767 personal votes for the winners in 2003 and 1,353,275 in 2007. The [Finnish inspection files](https://github.com/poliitika/elections/blob/main/docs/FI.md#2011-initial-winners) supply 5,648,109 personal votes for the 800 winners in 2011–2023. In [Latvia](https://github.com/poliitika/people/blob/main/docs/LATVIA.md#the-2014-election) we kept original list positions and omitted ranking scores. In 2014 the results XML gives no usable winner flag. We calculated the winners from the CC0 file and district seat counts. The archive cited in `elected_source` confirms the outcome. See [how to check each entry](#checking-constituency-results).
+The [Statistics Finland workbooks](#checking-constituency-results) give 1,390,291 personal votes for the winners in 1995 and 1,347,001 in 1999. The [StatFin tables](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#finland) give 1,374,767 personal votes for the winners in 2003 and 1,353,275 in 2007. The [Finnish inspection files](https://github.com/poliitika/elections/blob/main/docs/FI.md#2011-initial-winners) supply 5,648,109 personal votes for the 800 winners in 2011–2023. In [Latvia](https://github.com/poliitika/people/blob/main/docs/LATVIA.md#the-2014-election) we kept original list positions and omitted ranking scores. In 2014 the results XML gives no usable winner flag. We calculated the winners from the CC0 file and district seat counts. The archive cited in `elected_source` confirms the outcome. See [how to check each entry](#checking-constituency-results).
+
+## Lithuania
+
+Each [Seimas winner](data/lt.json) has one candidacy. Of the 844 initial wins, 719 involved both ballots. The national lists filled 420 seats and the single-member districts filled 424. Two district results in 2012 were annulled. The two March 2013 repeat elections are separate.
+
+| Election | Winners on a list | Winners in a district contest | On both ballots | Initial wins | Linked wins |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2004 | 136 | 118 | 113 | 141 | 17 |
+| 2008 | 137 | 124 | 120 | 141 | 15 |
+| 2012 | 133 | 117 | 111 | 139 | 31 |
+| 2016 | 139 | 131 | 129 | 141 | 28 |
+| 2020 | 134 | 132 | 125 | 141 | 41 |
+| 2024 | 138 | 124 | 121 | 141 | 141 |
+
+Use `winning_tier` to count the actual seat. The first three numeric columns count the ballots contested by the eventual winners. For example, 23 list winners also reached a district runoff in 2024.
+
+- For `list_ballot`, look up `list_number` in the election’s `mixed_member.list_results`. Read `position` in the original register at `registration_source` and `final_rank` in the results at `source`. Preserve gaps in the original numbers. We record `preference_votes` from 2008 onwards. The 2004 ratings use different rules.
+- For `single_member_ballot`, look up `district_code` in `mixed_member.single_member_results`. The registered `nomination` can differ from the national list. Check `first_round_votes` against `source` and any `runoff_votes` against `runoff_source`. Omit the runoff pair for first-round winners and candidates who did not advance.
+- Use the top-level `source` to locate the entry and `elected_source` for the official initial win. Keep votes from each round and ballot separate. Check the [election totals](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) and [identity checks and discrepancies](https://github.com/poliitika/people/blob/main/docs/LITHUANIA.md#checking-the-winning-entries).
 
 ## Estonia
 
@@ -60,7 +82,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/7606406981c59723ac1981d5183a6b7b6f60320e). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/62fcc476044e603df5cb551a07a7d3d6cfedd7f6). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -106,10 +128,10 @@ Use the election ID, council code and ballot number together. The 2,951 winners 
 
 Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_code` and `candidacies`. Allocate each `<country_code>:candidacy:<uuid4>` once, separately from the person's ID. The current model allows one candidacy per person per election. A national compensation list does not create another candidacy. Check other electoral systems before applying these rules.
 
-**Readers that expect only results must check for `candidate_list_row` first.** Both forms have an `election_id` and a listed official HTTPS `source`.
+**Check for `candidate_list_row` first, then `winning_tier` for [Seimas winners](#lithuania).** All records have an `election_id` and a listed official HTTPS `source`.
 
 - A candidate list entry also has a required `person_id` and `candidate_list_row`. Count CSV data records after the header or XML `candidate` elements in document order, starting at one. Use the [report version and source checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#sources-and-identification). The row locates the entry in that report only. Keep the candidacy ID if a result is later verified and replaces the list entry.
-- A result has the fields below. A ballot label describes only that contest. Never infer party membership.
+- Other result records use the fields below. A ballot label describes only that contest. Never infer party membership.
 
 | Field | Meaning |
 | --- | --- |
@@ -118,7 +140,8 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `election_id`, `district_code` | Look up `elections[election_id].districts[district_code]` for national elections. For council results, use the local district under the council below. |
 | `council_code` | Required for municipal results. Preserve leading zeros. Check `municipal.councils[council_code].district_candidates[district_code]`. |
 | `ballot_number` | Candidate number as a string. Estonia uses election-wide numbering for national contests and requires a number per council for municipal results. In [Finland from 2003 through 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2003-initial-winners) each constituency starts at 2. In [Latvia from 2010 through 2026](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election) use the original position within the list and constituency. Never use a number to match people across elections. |
-| `party_id` **or** `other_list_name` **or** `alliance: true` **or** `independent: true` | Exactly one. Use `results` for national contests or `municipal.results` for local contests. Match the party ID, election-time list name, combined local alliances or combined independents. |
+| `party_id` **or** `other_list_name` **or** `alliance: true` **or** `independent: true` **or** `combined_nominations: true` | Exactly one. Use the last category only for the combined constituency associations in the two early Finnish workbooks. Use `results` for national contests or `municipal.results` for local contests. Match the party ID, election-time list name, combined local alliances or combined independents. |
+| `result_row` | In Finland in 1995 and 1999, one-based row of the cited results workbook, including headings and blank rows. Omit `ballot_number`. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
 | `elected`, `elected_source` | Optional pair. Use `true` for an initial win and `false` for an explicit negative result. Omit both when unverified. Cite the official outcome in `sources`, even when the result uses the same URL. |
@@ -127,11 +150,16 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 
 ### Checking constituency results
 
+The [1995](https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls) and [1999](https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls) workbooks each have one sheet. Check `result_row` against the cited file version. Column A gives the surname-first spelling with a leading star for winners, B the votes and C the comparison figure. The reports group constituency associations together. This includes the Åland seat in each election. See the [printed result checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#finland-in-1995-and-1999).
+
+| Workbook | Candidate row range | SHA-256 |
+| --- | --- | --- |
+| 1995 | 15–2,825 | `d29ec5b6f61c8a7f8ed5363638044abcf8aec95587dd5d6555c07b6c73666991` |
+| 1999 | 16–3,086 | `005aa1c175cf105faccfddb9619d074ef5a7c157e5510d6f3595bbccfcfec82f` |
+
 A Finnish ballot number needs its constituency. The [2015 nomination file](https://github.com/poliitika/elections/blob/main/docs/FI.md#2015-initial-winners) uses literal quotation marks in given names. Preserve them when reading the semicolon-delimited fields. Two joint lists shared a name in 2019. Check `district_candidates` to distinguish them. Use `district_seats` as the limit for winning entries from each group in that district.
 
 In Latvia, original positions and final ranks can differ. In [1993](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993), [1995](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-30-september-and-1-october-1995), [1998](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-1998-election), [2002](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-5-october-2002-election) and [2006](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-7-october-2006-election), the same person could stand in several constituencies. The current model cannot describe all those placements together. The 2010 and 2011 elected tables number winners separately from the ballot. For [2010](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election), the detailed returns give original positions under `Numurs sarakstā`. The [original list](https://www.vestnesis.lv/ta/id/217476) has 13 positions on list 13 in Kurzeme. [CVK Decision No. 52](https://www.vestnesis.lv/ta/id/217505) excluded position 9. Validation accepts positions 1–8 and 10–13 for the 12 registrations there. Use the [2011 published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) for original positions. In the 2014 XML use `NrSar` from `PamatTabulas/Kandidati`. The same field in the results gives the final rank. The 2022 CVK returns left gaps on list 9 at position 7 in Latgale and 14 in Kurzeme, and on list 17 at position 11 in Rīga. In 2011, 2014, 2018 and 2026 the positions run from one through the full count in each district list. Keep the election, district, exact list label and position together. Omit candidate scores, marks and list votes from `votes`.
-
-In Lithuania a single candidacy can have two ballot entries. The [aggregate results](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) separate the two ballots. The current candidacy schema cannot represent both entries together.
 
 ## 1919 Constituent Assembly sources
 
@@ -183,7 +211,7 @@ The press dates establish when the figures were published. The effective date an
 
 With Python 3.9+ and `jsonschema` 4.18+, run `python3 -B -m unittest discover -s tools`. Tests use synthetic records only. The optional sibling check uses aggregate election data, not candidate records.
 
-For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Without a verified person link, a ballot number is required. Preserve published candidacy UUIDs on refresh. Compare ballot numbers within the relevant election, council, constituency or district list and review changes before updating.
+For Estonia, see `../people/docs/ESTONIA.md` and `../people/docs/IMPACT.md` in the sibling `people` checkout for the legal and impact assessments. The sibling `people/tools/check_links.py` verifies every supplied `person_id` in both directions. Unlinked wins keep their exact name and the ballot number, verified worksheet row or Seimas ballot details needed to locate the entry. Preserve published candidacy UUIDs on refresh. Compare ballot numbers within the relevant election, council, constituency or district list and review changes before updating.
 
 Check the election snapshots with their own validator first. Then run the checks for each country with the sibling repositories present.
 
@@ -195,7 +223,7 @@ for file in data/*.json; do
 done
 ```
 
-For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. Both forms count towards that total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
+For list entries the check requires a reviewed source for the election and a unique position within its published candidate total. All record types count towards the election total. The check rejects reused person/candidacy UUIDs, repeated people in one election, and candidate counts above known election, district, list or list-within-district totals. A zero in `district_candidates` rules out a candidacy for that group in that district. Missing counts do not. Individual votes must fit the relevant national and district list totals. Partial snapshots are allowed. A passing check cannot prove identity or that a URL establishes candidacy.
 
 ## License
 
@@ -205,6 +233,8 @@ The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this rep
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
 
-We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) StatFin constituency tables for the 2003 and 2007 parliamentary elections, reformatted names and expanded list labels. The StatFin material remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 datasets under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
+We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) results workbooks for 1995 and 1999 and StatFin tables for 2003 and 2007, removed result marks and expanded list labels. We reordered names where the sources gave separate fields. These tables remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 datasets under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
+
+Lithuanian results cite the Central Electoral Commission (VRK). We checked both ballots and report the initial winners in our own format. This is an independent dataset. See the [Lithuanian source review](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#lithuania).
 
 These terms do not provide a legal basis for processing personal data.

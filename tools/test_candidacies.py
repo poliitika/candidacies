@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -86,6 +86,98 @@ class CandidacyTest(unittest.TestCase):
         for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
                 self.check_constituency_numbers(f'fi:election:parliament:{year}')
+
+    def test_finnish_workbook_row_is_a_source_locator(self):
+        group = dict(seats=1, votes=10, district_seats={'05': 1})
+        election = dict(seats=2, districts={'05': {}}, results={
+            'combined_nominations': group, 'other_lists': [dict(group, name='List')]})
+        for eid, (url, first, last) in FI_WORKBOOKS.items():
+            elections = dict(country_code='fi', elections={eid: election})
+            row = dict(election_id=eid, district_code='05', ballot_name='Example',
+                       source=url, result_row=first, combined_nominations=True,
+                       votes=7, elected=True, elected_source=url)
+            data = dict(snapshot(), country_code='fi', sources=[SOURCE, url],
+                        candidacies={f'fi:candidacy:{uuid4()}': row})
+            validate(data, elections)
+            for change in [dict(result_row=first-1), dict(result_row=last+1), dict(votes=11),
+                           dict(source=SOURCE), dict(elected_source=SOURCE),
+                           dict(ballot_number='2'), dict(elected=False), dict(independent=True)]:
+                with self.assertRaises(ValueError):
+                    validate(dict(data, candidacies={f'fi:candidacy:{uuid4()}': dict(row, **change)}), elections)
+            other = dict(row, other_list_name='List')
+            del other['combined_nominations']
+            data['candidacies'][f'fi:candidacy:{uuid4()}'] = other
+            with self.assertRaisesRegex(ValueError, 'Duplicate Finnish'):
+                validate(data, elections)
+            other['result_row'] = last
+            validate(data, elections)
+        with self.assertRaises(ValueError):
+            validate(snapshot(candidate(independent=True, result_row=15)), self.data)
+
+    def test_seimas_counts_each_contested_ballot_but_only_one_seat(self):
+        eid = 'lt:election:parliament:2024'
+        district = dict(winning_nomination='A', first_round=dict(candidates=4, valid_ballots=20),
+                        runoff=dict(candidates=2, valid_ballots=17))
+        group = dict(candidates=139, votes=30, seats=1)
+        election = dict(seats=2, candidates=4, mixed_member={
+            'list_results': {'3': group}, 'single_member_results': {'1': district}})
+        elections = dict(country_code='lt', elections={eid: election})
+        def check(*rows):
+            validate(dict(snapshot(), country_code='lt', candidacies={
+                f'lt:candidacy:{uuid4()}': row for row in rows}), elections)
+
+        listing = dict(list_number='3', position=140, final_rank=1, preference_votes=17,
+                       source=SOURCE, registration_source=SOURCE)
+        single = dict(district_code='1', nomination='A', first_round_votes=7, runoff_votes=10,
+                      source=SOURCE, runoff_source=SOURCE)
+        a = dict(election_id=eid, person_id=str(uuid4()), source=SOURCE, elected=True,
+                 elected_source=SOURCE, winning_tier='single_member', single_member_ballot=single)
+        b = dict(election_id=eid, ballot_name='Example', source=SOURCE, elected=True,
+                 elected_source=SOURCE, winning_tier='list', list_ballot=listing)
+        check(a, b)
+        dual = dict(a, list_ballot=listing)
+        second = dict(b, list_ballot=dict(listing, position=5, final_rank=2),
+                      single_member_ballot=dict(single, nomination='B', runoff_votes=7))
+        check(dual, second)
+        for change in [dict(winning_tier='list'), dict(elected=False), dict(ballot_name='Example'),
+                       dict(votes=10), dict(election_id=ELECTION)]:
+            with self.assertRaises(ValueError):
+                check(dict(a, **change))
+        for change in [dict(position=96), dict(position=141), dict(final_rank=140),
+                       dict(preference_votes=31), dict(list_number='4'), dict(source='https://example.org/no')]:
+            with self.assertRaises(ValueError):
+                check(dict(b, list_ballot=dict(listing, **change)))
+        for change in [dict(nomination='B'), dict(district_code='2'), dict(first_round_votes=21),
+                       dict(runoff_source='https://example.org/no'), dict(runoff_votes=-1)]:
+            with self.assertRaises(ValueError):
+                check(dict(a, single_member_ballot=dict(single, **change)))
+        for change in [dict(position=140), dict(final_rank=1)]:
+            with self.assertRaisesRegex(ValueError, 'duplicate Seimas'):
+                check(dual, dict(second, list_ballot=dict(second['list_ballot'], **change)))
+        with self.assertRaisesRegex(ValueError, 'round total'):
+            check(a, dict(second, single_member_ballot=dict(single, runoff_votes=8)))
+        with self.assertRaisesRegex(ValueError, 'Incomplete Seimas runoff'):
+            check(a, dict(second, single_member_ballot=dict(single, runoff_votes=6)))
+        with self.assertRaisesRegex(ValueError, 'runoff result'):
+            check(dict(a, single_member_ballot=dict(single, runoff_votes=7)))
+        with self.assertRaisesRegex(ValueError, 'runoff result'):
+            check(dict(second, single_member_ballot=single))
+        with self.assertRaisesRegex(ValueError, 'district win'):
+            check(a, dict(a, person_id=str(uuid4()), single_member_ballot=dict(single, runoff_votes=7)))
+        with self.assertRaisesRegex(ValueError, 'list seat'):
+            check(b, second)
+        early = {k: v for k, v in single.items() if not k.startswith('runoff')}
+        with self.assertRaises(ValueError):
+            check(dict(a, single_member_ballot=early))
+        del district['runoff']
+        with self.assertRaises(ValueError):
+            check(a)
+        check(dict(a, single_member_ballot=early))
+        del district['winning_nomination']
+        district['annulled'] = True
+        check(dict(b, single_member_ballot=early))
+        with self.assertRaises(ValueError):
+            check(dict(a, single_member_ballot=early))
 
     def check_constituency_numbers(self, eid):
         election = {'districts': {'01': {'candidates': 2}, '02': {'candidates': 1}},
