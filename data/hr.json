@@ -1,0 +1,142 @@
+{
+  "country_code": "hr",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json"
+  ],
+  "candidacies": {
+    "hr:candidacy:03fc79f0-5a29-4227-8c5c-b98d27650c1e": {
+      "person_id": "a2fdc90a-9460-4a1c-aa64-5d4bff080db4",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "DP",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 35303,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:4233afbb-ad6f-42f4-8b86-ac96bbb973c0": {
+      "person_id": "9082fa08-86cd-4e01-8f3b-0e4ee24f286d",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 101820,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:96199017-5abe-46f5-a985-514e9c38bb7d": {
+      "person_id": "9cc75291-78df-4ce9-967f-c116663ce787",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 8864,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:bbd5f2b6-33d8-43eb-9d5f-4d3e86e5aac8": {
+      "person_id": "35b489a3-02ec-4430-98cb-05d71cfe139a",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 25424,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:6cebba67-efa0-471a-9a31-3386669e9ee5": {
+      "person_id": "fbb127d7-db63-4aee-945c-089b749abf4a",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 6273,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:59118216-4dc3-4554-b6c0-9eb8f3e1adbf": {
+      "person_id": "1991a8b9-638f-42b2-bccc-ba1e88f37f3a",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 7734,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:a3d8d866-3da6-4f27-a6df-241903bf318f": {
+      "person_id": "160353d5-aa67-4a06-b8ae-e89960f2f41f",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 6707,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:f60a14d4-b3fb-436c-a370-14515fb7f527": {
+      "person_id": "c21550fe-ff7d-497e-9146-546cfa9fc741",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "MOŽEMO! - POLITIČKA PLATFORMA",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 11307,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b": {
+      "person_id": "04dc43ec-c8c9-44a3-9f1b-8ba89461f212",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SDP, \"DO i SIP\", CENTAR, HSS, GLAS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 83656,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:e7f61531-d46a-459a-a542-b92d040bb318": {
+      "person_id": "787909df-3055-49a8-a1e0-f2a6f4a61571",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SDP, \"DO i SIP\", CENTAR, HSS, GLAS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 17239,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:3c067607-a1c8-438b-b33c-f860ea1d1028": {
+      "person_id": "a93b288a-25c1-44c4-86e5-7236224cb234",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SDP, \"DO i SIP\", CENTAR, HSS, GLAS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 1005,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b": {
+      "person_id": "46d7b118-3b63-44fe-9711-438caa52dea4",
+      "election_id": "hr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "SDP, \"DO i SIP\", CENTAR, HSS, GLAS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 30099,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    }
+  }
+}

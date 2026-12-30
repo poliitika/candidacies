@@ -1,6 +1,14 @@
 /data/*
+!/data/at.json
+!/data/cz.json
+!/data/dk.json
 !/data/ee.json
 !/data/fi.json
+!/data/hr.json
 !/data/lt.json
 !/data/lv.json
+!/data/pt.json
+!/data/se.json
+!/data/si.json
+!/data/sk.json
 __pycache__/

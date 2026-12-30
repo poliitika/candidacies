@@ -1,0 +1,247 @@
+{
+  "country_code": "cz",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=21",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=23",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=26",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=3",
+    "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=9",
+    "https://www.volby.cz/pls/ep2024/vysledky"
+  ],
+  "candidacies": {
+    "cz:candidacy:ff423e8e-8aea-4e46-8ef8-24e5e6a3b02a": {
+      "person_id": "ab1eeae1-fb11-4921-81c3-b42bd9df3b3a",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SPD a Trikolora",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 30892,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=3"
+    },
+    "cz:candidacy:24b6d7a7-9f4a-4741-a3c6-b642fcc22bb1": {
+      "person_id": "80f4016d-fb66-4439-af3f-193c0488d8ed",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PŘÍSAHA a MOTORISTÉ",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 152196,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=9"
+    },
+    "cz:candidacy:03b00267-2cb2-422a-b869-9206c87efd9c": {
+      "person_id": "646135da-91c8-445b-ba6c-e45936ca019c",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PŘÍSAHA a MOTORISTÉ",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 21162,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=9"
+    },
+    "cz:candidacy:831cd208-f7bb-45d6-8e82-778588a97f1f": {
+      "person_id": "c85f0e68-8c47-4c19-bbac-68e3757f84a7",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 171142,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:843c4bd9-e43c-44e0-b650-cb0c2c649a7e": {
+      "person_id": "1efcc43e-e520-4e95-8044-d6e3f4f72eb4",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 31989,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:6eb7daca-4f9a-446c-b65d-809ad8bbfc90": {
+      "person_id": "8354bd50-6b60-4aee-984a-a2cd81cddab0",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 8565,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:c3f5add4-e13c-4b56-8f3b-6797bfdcd9d5": {
+      "person_id": "0bea3546-2ca9-4252-b94b-a6c1c1d84a41",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 10662,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:b5539fb2-14d0-49e8-8941-9abdeb4496a6": {
+      "person_id": "c33b25d2-d3cd-488d-86a0-d220c2134092",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 14448,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:0ada6bef-05bb-4211-b125-a0ebc167ae8c": {
+      "person_id": "ae8d7b51-092c-4f76-a423-0bfd80e38a0e",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 49683,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:d84a0f07-fe64-4fbb-9ce0-7cd11e60e217": {
+      "person_id": "bd4b8ace-5036-478e-a730-1e89d6245e6f",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "ANO 2011",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 4863,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=14"
+    },
+    "cz:candidacy:1454d4aa-c7a9-42c5-b0ff-8c0734418de0": {
+      "person_id": "96bac8cc-eb32-4f35-99cf-66fc18547e79",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 118492,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:a29b9409-5e53-46c9-9fec-ffd94041d308": {
+      "person_id": "e683c786-bdee-4e81-97b1-7ab6ec25d164",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 35310,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:8e524bfd-7928-4bb4-915d-89cfa4d87de0": {
+      "person_id": "b09de67f-d358-4b74-b000-8f4c96dba868",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 88631,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:6cd17d10-5fd0-4f76-b933-bbc76b13a019": {
+      "person_id": "35c43da0-3f81-4f7f-8efd-634c13cee612",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 66948,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:9feff522-9eb0-40bd-8b39-d65491edd66f": {
+      "person_id": "3453f4ff-366a-4b23-b118-e83fd38f5ee2",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 20504,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:a326563e-50a5-4531-a391-0316d0bda9ea": {
+      "person_id": "9fcfed15-9dc8-4157-ab15-1c86724ccfcb",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 31623,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=17"
+    },
+    "cz:candidacy:5144f015-b666-42bd-9617-7495aae98683": {
+      "person_id": "29f6dd8b-2abe-4387-bc10-5f92f47dcdfb",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Starostové a osobn. pro Evropu",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 59577,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=21"
+    },
+    "cz:candidacy:44ab86f2-d1c7-4682-97e0-cf0bca57e8cf": {
+      "person_id": "8158a86c-8ad5-4ce0-974f-6381ec07d69f",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Starostové a osobn. pro Evropu",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 44503,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=21"
+    },
+    "cz:candidacy:69931f3e-2c41-433c-b46f-8adeae124ac8": {
+      "person_id": "af851ace-99b4-4966-a0be-7b0c33751a9b",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Česká pirátská strana",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 23388,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=23"
+    },
+    "cz:candidacy:9064a556-b273-4be9-a529-8cfe84dc00bb": {
+      "person_id": "0a771bad-08b5-48e5-93c2-7e91a226f13e",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "STAČILO!, KSČM, SD-SN, ČSNS",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 115386,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=26"
+    },
+    "cz:candidacy:7696a786-dbf2-4755-804b-903c4483c09f": {
+      "person_id": "4e897972-cd6f-483c-b6c5-d004ed00fd64",
+      "election_id": "cz:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "STAČILO!, KSČM, SD-SN, ČSNS",
+      "source": "https://www.volby.cz/pls/ep2024/vysledky",
+      "preference_votes": 24403,
+      "elected": true,
+      "elected_source": "https://www.volby.cz/pls/ep2024/ep1511?xjazyk=CZ&xstrana=26"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "country_code": "pt",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf"
+  ],
+  "candidacies": {
+    "pt:candidacy:f806c348-a351-4644-be5f-ccd2d79fae55": {
+      "person_id": "9f5ef49d-56b2-4585-9938-4a4f92635b46",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:ac86ca97-3d66-4ffe-93ed-90ce25e711c3": {
+      "person_id": "29b50038-b5aa-47ec-8afb-ec6bb9ad05a6",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:3db0957e-d638-4c87-934b-b038bb3ec129": {
+      "person_id": "d1378c6e-da99-4d4d-962b-bc9add2d36ca",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:e70ac676-74cc-4860-ab55-d31069e59b03": {
+      "person_id": "4969fd88-6a48-4682-bc1c-d5be71f9d180",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:0fd296c9-baae-45a2-b395-a3f9c9b75600": {
+      "person_id": "25b05e2f-c68c-4027-b033-c82c6458b32e",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:5c649100-6e13-4ceb-8ba9-c572c4e1cba7": {
+      "person_id": "9cc4a57d-56a9-416d-92b1-9d24fcf5bffc",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:287820f9-01cc-4e44-8cb3-d75819f3bd09": {
+      "person_id": "97901be3-5483-4acc-9aa4-45fdced6a376",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:4044f51d-f98e-4c73-a481-c3788a4bd134": {
+      "person_id": "5a645d70-0b8c-44bb-8869-80a7aa3f5377",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:30b68a87-c796-4539-be01-77fc015be409": {
+      "person_id": "00acbf06-2b4b-4966-8f42-4c507d96010b",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:9c6c919f-1dfc-4acb-8bf3-a5ba9119bb92": {
+      "person_id": "882891fb-16d2-4bc1-abbe-5cb4f3a82cef",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:6f3be942-a00f-4ec9-93ad-3e9a2ba2c353": {
+      "person_id": "c4b6b7e3-c7cc-4885-a947-cfc03c114c09",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:d34b1b52-d165-43c3-b98a-b8359aa3102a": {
+      "person_id": "854f0600-1a99-407a-8676-2b54a2e4e221",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:933c8af2-fdad-489b-9396-16672475526b": {
+      "person_id": "7e1d1474-ac91-4868-9fb5-07f5b7c52998",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:b9c392e1-d8f8-4aeb-a1ed-ed7515628bf0": {
+      "person_id": "940b0be0-99aa-4b08-ac85-955afd368309",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:9fd52076-5cf7-4fda-bf72-737c7c072c10": {
+      "person_id": "030cb3fe-bf85-451f-8e1a-5ba06de6e47d",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "AD - ALIANÇA DEMOCRÁTICA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:33dd86d9-d46a-4a0c-ac19-47ab29e797cb": {
+      "person_id": "d7b3404e-3c0a-41d3-9d76-f34b2bde3ea3",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CHEGA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:d0a9c075-ce6b-437d-91bc-06aa04671faa": {
+      "person_id": "17f4ea19-9e0b-4c89-ab0f-baf64a7622a0",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CHEGA",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:7ee81fe2-63c9-415b-a10f-e4a512e72370": {
+      "person_id": "1303d29d-1f92-4566-b796-679ea5e6ac08",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Iniciativa Liberal",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:7f877a9b-1d17-41e9-b63a-b39a82c0c0b4": {
+      "person_id": "d14a2357-e10c-4653-ad3b-38d9cd381323",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Iniciativa Liberal",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:8257d63c-2af0-4a1a-a50f-c3bf0de7cb49": {
+      "person_id": "170beff3-1355-4b77-8fa7-cdc51db8e763",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Bloco de Esquerda",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:7b994b6a-557f-487d-88fd-43cbb74a8dac": {
+      "person_id": "f223a9b3-6346-4d33-82ec-6530d33a9adb",
+      "election_id": "pt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDU - Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    }
+  }
+}

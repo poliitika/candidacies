@@ -1,0 +1,109 @@
+{
+  "country_code": "si",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+  ],
+  "candidacies": {
+    "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00": {
+      "person_id": "4e587ced-c716-472e-acea-ba0f774597f9",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "GIBANJE SVOBODA",
+      "ballot_number": "1",
+      "preference_votes": 71205,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:749df73e-bb43-4278-9dc0-f5a5fb4f0d8b": {
+      "person_id": "62a8b39b-06f9-4149-ae30-cec7d2202f11",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "GIBANJE SVOBODA",
+      "ballot_number": "6",
+      "preference_votes": 14596,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:4ca4e121-a56e-4984-b6aa-f3df682daa4f": {
+      "person_id": "75cf867e-4408-49f8-8311-656537616f41",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "1",
+      "preference_votes": 73974,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:71b9e3d8-90e0-40a3-a5b3-69e59740d17b": {
+      "person_id": "2ad0f3be-dc37-45f4-8b82-b447bc66825d",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "9",
+      "preference_votes": 26934,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5": {
+      "person_id": "e78d5139-1335-4c86-b34c-ebb2ecbb81b6",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "2",
+      "preference_votes": 15963,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:897d4e77-a255-4d88-b912-749e2a33c827": {
+      "person_id": "4cd3893b-2be3-4a02-8d60-573312afb046",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "5",
+      "preference_votes": 12757,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:fb287b18-9c75-47ce-85f9-c812d136931f": {
+      "person_id": "50f6400b-e11f-4e48-bcb1-4176c78ae3d9",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "VESNA - ZELENA STRANKA",
+      "ballot_number": "1",
+      "preference_votes": 52541,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:0f213121-d6eb-4d76-8d7b-bbbac5d065ae": {
+      "person_id": "da071612-a65a-41f7-ba76-33b4e264e13a",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "NOVA SLOVENIJA - KRŠČANSKI DEMOKRATI",
+      "ballot_number": "1",
+      "preference_votes": 16799,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:5b9fa9c7-e97a-4e5f-8da6-8847020db250": {
+      "person_id": "c01de2d5-c3de-4aea-9ab2-3176437775f9",
+      "election_id": "si:election:european-parliament:2024",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI - SD",
+      "ballot_number": "1",
+      "preference_votes": 25784,
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    }
+  }
+}

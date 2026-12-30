@@ -17,7 +17,9 @@ Use official candidate lists and results. Voluntary participation in a public el
 
 For a candidate list entry, verify the exact row against the dated report and link the person in both directions. Check the file against the official total and register its URL for that election in `tools/validate.py`. Never use a row position to match a person across files. Keep unresolved identities outside the person index.
 
-Where votes were cast for a list rather than for a named candidate, omit `votes` for all of that list's candidacies. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` is not evidence that personal votes exist. The 2009 Estonian European election illustrates the distinction; the existing Riigikogu privacy assessment does not cover that election.
+For a list ballot, omit `votes` for every candidate on the list. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` leaves the ballot rules open. The 2009 Estonian European election used a closed list. The Riigikogu privacy assessment applies to its own election series.
+
+For the [2024 European Parliament list results](../README.md#european-parliament-list-ballots-in-2024), keep the original position within the list in `ballot_number`. Verify positions after any withdrawals. Record optional marks in `preference_votes` only when the return verifies the individual count. Check how many marks each voter could make and reconcile each list’s seats separately.
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 

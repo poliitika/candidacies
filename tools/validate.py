@@ -16,6 +16,23 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
+EP_PREFERENCES = {
+    'at:election:european-parliament:2024': 1,
+    'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:2024': 1,
+    'hr:election:european-parliament:2024': 1,
+    'pt:election:european-parliament:2024': 0,
+    'se:election:european-parliament:2024': 1,
+    'si:election:european-parliament:2024': 1,
+    'sk:election:european-parliament:2024': 2,
+}
+# Original positions survive withdrawals and ineligible entries.
+EP_GAPS = {
+    ('cz', 10): {6},
+    ('se', 'Sverigedemokraterna'): {12, 37},
+    ('se', 'Liberalerna (tidigare Folkpartiet)'): {42},
+    ('sk', 1): {15},
+}
 LV_EXCLUSIONS = {
     ('lv:election:parliament:2010', 13, '4'): 9,
     ('lv:election:parliament:2022', 9, '3'): 7,
@@ -242,6 +259,24 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
+        if eid in EP_PREFERENCES:
+            if election.get('list_vote_target') != 'list' or 'other_list_name' not in row:
+                raise ValueError('Expected a European Parliament list ballot')
+            number_scope = row['other_list_name']
+            gaps = EP_GAPS.get((data['country_code'], group.get('list_number', number_scope)), ())
+            ballot = row.get('ballot_number', '0')
+            if (ballot.startswith('0') or int(ballot) in gaps
+                    or int(ballot) > group.get('candidates', 0) + len(gaps)):
+                raise ValueError('Invalid European Parliament list position')
+            if 'preference_votes' in row:
+                votes = row['preference_votes']
+                bucket = (eid, number_scope, 'preferences')
+                counts[bucket] += votes
+                limit = EP_PREFERENCES[eid]
+                if not limit or votes > group['votes'] or counts[bucket] > limit * group['votes']:
+                    raise ValueError('Excess preference votes')
+        elif 'preference_votes' in row:
+            raise ValueError('Unexpected preference votes')
         if eid in ('lv:election:parliament:2010', 'lv:election:parliament:2011', 'lv:election:parliament:2014',
                    'lv:election:parliament:2018', 'lv:election:parliament:2022', 'lv:election:parliament:2026'):
             # CVK kept the original positions after exclusions.

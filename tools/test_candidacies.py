@@ -246,6 +246,48 @@ class CandidacyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'ambiguous'):
             validate(data, elections)
 
+    def test_european_list_positions_and_preference_limits(self):
+        for cc in ('at', 'cz', 'dk', 'hr', 'pt', 'se', 'si', 'sk'):
+            eid = f'{cc}:election:european-parliament:2024'
+            lists = [dict(name=name, candidates=3, votes=10) for name in ('A', 'B')]
+            election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': lists})
+            elections = dict(country_code=cc, elections={eid: election})
+
+            def check(*rows):
+                data = dict(snapshot(), country_code=cc, candidacies={
+                    f'{cc}:candidacy:{uuid4()}': row for row in rows})
+                validate(data, elections)
+
+            a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
+                         election_id=eid, district_code='1') for name in ('A', 'B')]
+            check(a, b)
+            if cc == 'pt':
+                with self.assertRaisesRegex(ValueError, 'preference votes'):
+                    check(dict(a, preference_votes=0))
+                continue
+            a['preference_votes'] = b['preference_votes'] = 10
+            check(a, b)
+            for change in (dict(ballot_number='0'), dict(ballot_number='01'), dict(ballot_number='4'),
+                           dict(preference_votes=11), dict(preference_votes=-1), dict(votes=1)):
+                with self.assertRaises(ValueError):
+                    check(dict(a, **change))
+            with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+                check(a, dict(b, other_list_name='A', preference_votes=0))
+            second = dict(b, ballot_number='2', other_list_name='A')
+            third = dict(second, ballot_number='3', person_id=str(uuid4()), preference_votes=1)
+            if cc in ('cz', 'sk'):
+                check(a, second)
+                with self.assertRaisesRegex(ValueError, 'preference votes'):
+                    check(a, second, third)
+            else:
+                with self.assertRaisesRegex(ValueError, 'preference votes'):
+                    check(a, third)
+            if cc == 'cz':
+                lists[0].update(list_number=10, candidates=6)
+                check(dict(a, ballot_number='7'))
+                with self.assertRaisesRegex(ValueError, 'list position'):
+                    check(dict(a, ballot_number='6'))
+
     def test_latvian_positions_and_seats_are_local_to_a_list_and_district(self):
         eid = 'lv:election:parliament:2022'
         lists = [dict(name=name, seats=2, district_seats={'1': 1, '2': 1},

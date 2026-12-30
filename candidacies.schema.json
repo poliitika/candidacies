@@ -103,7 +103,13 @@
         "elected": ["elected_source"], "elected_source": ["elected"],
         "council_code": ["ballot_number"], "alliance": ["council_code"]
       },
-      "dependentSchemas": {"mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}}},
+      "dependentSchemas": {
+        "mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}},
+        "preference_votes": {
+          "required": ["other_list_name", "ballot_number"],
+          "properties": {"election_id": {"pattern": "^[a-z]{2}:election:european-parliament:"}, "votes": false}
+        }
+      },
       "if": {"required": ["person_id"]},
       "then": {"properties": {"ballot_name": false}},
       "else": {"required": ["ballot_name"], "oneOf": [{"required": ["ballot_number"]}, {"required": ["result_row"]}]},
@@ -129,7 +135,7 @@
         "district_code": {"type": "string", "pattern": "\\S"},
         "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
-        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number. Check whether numbering restarts by council, constituency or district list. Never a person ID."},
+        "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number or original position on a list. Check whether numbering restarts by council, constituency or list. Never a person ID."},
         "result_row": {"type": "integer", "minimum": 1, "description": "One-based worksheet row in the cited Statistics Finland results workbook, counting headings and blanks."},
         "combined_nominations": {"const": true, "description": "Only the combined constituency association category is verified."},
         "source": {"$ref": "#/$defs/source"},
@@ -138,6 +144,7 @@
         "alliance": {"const": true, "description": "Local electoral alliance nomination. No organization or membership information."},
         "independent": {"const": true},
         "votes": {"type": "integer", "minimum": 0},
+        "preference_votes": {"type": "integer", "minimum": 0, "description": "Optional marks for this candidate on a list ballot. A voter may have more than one preference."},
         "elected": {"type": "boolean", "description": "Initial election result only. Omit when unverified."},
         "elected_source": {"$ref": "#/$defs/source"},
         "mandate_type": {"enum": ["personal", "district", "compensation"]},
@@ -150,7 +157,7 @@
             "additionalProperties": false,
             "required": ["checked_on", "comment", "source"],
             "properties": {
-              "field": {"enum": ["person_id", "election_id", "district_code", "council_code", "ballot_name", "ballot_number", "result_row", "combined_nominations", "party_id", "other_list_name", "alliance", "independent", "votes", "elected", "elected_source", "mandate_type", "winning_tier", "list_ballot", "single_member_ballot", "source"]},
+              "field": {"enum": ["person_id", "election_id", "district_code", "council_code", "ballot_name", "ballot_number", "result_row", "combined_nominations", "party_id", "other_list_name", "alliance", "independent", "votes", "preference_votes", "elected", "elected_source", "mandate_type", "winning_tier", "list_ballot", "single_member_ballot", "source"]},
               "checked_on": {"type": "string", "format": "date"},
               "comment": {"type": "string", "pattern": "\\S"},
               "source": {"$ref": "#/$defs/source"}

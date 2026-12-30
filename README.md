@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **41,966 candidacies in 40 direct public elections**. Of 12,343 initial wins, 8,731 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **42,100 candidacies in 48 direct public elections**. Of 12,477 initial wins, 8,865 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -8,8 +8,26 @@ The dataset covers **41,966 candidacies in 40 direct public elections**. Of 12,3
 | [Finland](data/fi.json) | 8 | 1,600 | 869 | 1,600 |
 | [Latvia](data/lv.json) | 6 | 600 | 311 | 600 |
 | [Lithuania](data/lt.json) | 8 | 1,122 | 300 | 1,122 |
+| [Austria](data/at.json) | 1 | 20 | 20 | 20 |
+| [Croatia](data/hr.json) | 1 | 12 | 12 | 12 |
+| [Czechia](data/cz.json) | 1 | 21 | 21 | 21 |
+| [Denmark](data/dk.json) | 1 | 15 | 15 | 15 |
+| [Portugal](data/pt.json) | 1 | 21 | 21 | 21 |
+| [Slovakia](data/sk.json) | 1 | 15 | 15 | 15 |
+| [Slovenia](data/si.json) | 1 | 9 | 9 | 9 |
+| [Sweden](data/se.json) | 1 | 21 | 21 | 21 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
+
+## European Parliament list ballots in 2024
+
+The eight files below cover all 134 initial winners in their respective countries. Each country elected its members in one national constituency. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
+
+[Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
+
+Use `election_id`, `other_list_name` and `ballot_number` together. The number gives the original one-based position on that list. Denmark uses the printed order. Sweden has one printed list for each winning party. Ineligible positions keep their numbers. Portugal used closed lists.
+
+Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia one voter could mark two names, so the sum of preferences can exceed the list vote. Austria, Croatia, Denmark, Slovenia and Sweden allowed one mark. We could not verify the Danish preference counts. For Estonia, see the [separate results](#european-parliament-2024).
 
 ## Finland and Latvia
 
@@ -87,7 +105,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/62fcc476044e603df5cb551a07a7d3d6cfedd7f6). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/e877af6c471ec4afa3565179e726ff7c9e2ad571). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -149,6 +167,7 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `result_row` | In Finland in 1995 and 1999, one-based row of the cited results workbook, including headings and blank rows. Omit `ballot_number`. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list_vote_target: "list"`, only independents can have individual votes. |
+| `preference_votes` | Marks for this candidate on a [European Parliament list ballot](#european-parliament-list-ballots-in-2024). Omit when unknown or unavailable. |
 | `elected`, `elected_source` | Optional pair. Use `true` for an initial win and `false` for an explicit negative result. Omit both when unverified. Cite the official outcome in `sources`, even when the result uses the same URL. |
 | `mandate_type` | For winners in elections with `mandates_by_type`, record `personal`, `district` or `compensation`. |
 | `flags` | Optional sourced questions about an otherwise verified record. |
@@ -241,5 +260,9 @@ We selected and reformatted data from the Estonian State Electoral Office’s [e
 We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) results workbooks for 1995 and 1999 and StatFin tables for 2003 and 2007, removed result marks and expanded list labels. We reordered names where the sources gave separate fields. These tables remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its election files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). We independently compiled winning entries from the CVK returns for 2010, 2011 and 2026. We could not verify an open licence for the archive tables. See the [source notices and calculations](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md).
 
 Lithuanian results cite the Central Electoral Commission (VRK). We checked both ballots and report the initial winners in our own format. This is an independent dataset. See the [Lithuanian source review](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#lithuania).
+
+For the 2024 European Parliament results we used the Austrian Federal Electoral Authority, Croatia’s DIP, Český statistický úřad (ČSÚ), Denmark’s Ministry of the Interior and Health, Portugal’s Comissão Nacional de Eleições, Slovakia’s State Commission and Ministry of the Interior, Slovenia’s Državna volilna komisija and Sweden’s Valmyndigheten. We selected and reformatted election facts. See the [country notes and terms](https://github.com/poliitika/elections#european-parliament-in-2024) and [ČSÚ terms](https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the statistical information covered there).
+
+Državno izborno povjerenstvo Republike Hrvatske (DIP) published the [Croatian results](https://www.izbori.hr/site/UserDocsImages/481). We selected the original winners, reformatted the data and verified the results against the registration lists. Sadrži informacije tijela javne vlasti u skladu s [Otvorenom dozvolom](https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_67_1577.html). See the [attribution and source files](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md).
 
 These terms do not provide a legal basis for processing personal data.

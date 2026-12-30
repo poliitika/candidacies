@@ -1,0 +1,160 @@
+{
+  "country_code": "dk",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+    "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+  ],
+  "candidacies": {
+    "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
+      "person_id": "5bec3086-f8a7-49ea-82a7-283a9afd880f",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:1b515b35-4491-4e92-9eed-05106f13e7f9": {
+      "person_id": "9a862266-d460-4892-96a5-a3f1b7649c94",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:373867c8-ac3c-4887-a4c2-2c601291ec9a": {
+      "person_id": "04454814-907f-4875-a3c2-1f96d66a06d7",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:d36b46f6-4eb7-432f-a186-e2d93ef355b3": {
+      "person_id": "29140f53-3b73-4804-acf9-263a8b868f1e",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Radikale Venstre",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:335232a8-95fc-49e0-b8ca-54e044828d3e": {
+      "person_id": "0baaedf6-c84c-4569-9350-22de83827e07",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:9f720121-0d89-4aa6-8f64-877b5ec9617f": {
+      "person_id": "585dac95-249b-4223-8d99-78385262d7cd",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:d03d1d1e-3469-4d89-a956-a5265e7b3147": {
+      "person_id": "532534db-8793-4d31-b7e8-95b0f5a58049",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:ab209a48-aa43-4e4d-bf15-b053b68c181a": {
+      "person_id": "c6ea59ee-720a-4fff-9017-ac6142bdc7fc",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:e0356d66-6c44-4329-870c-6fddc1cce6e0": {
+      "person_id": "e4ba70f1-1749-4334-816d-af871357674a",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Liberal Alliance",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:cd0f8aa7-f3fb-4de4-9606-a63b447cfe2c": {
+      "person_id": "ff5b1ab8-32eb-4eef-a544-c9139562e625",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Moderaterne",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:18552a68-6d1c-4fad-8db4-753f4e36daf1": {
+      "person_id": "da9270be-2278-436a-8512-7b131ec83586",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:988ff5bc-9372-4323-8196-1be1589e74c3": {
+      "person_id": "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:f0f2d3c0-beaa-4751-9f7e-d625df44bb64": {
+      "person_id": "6c19e4e2-5cd2-45c7-bf48-97aeb9f54311",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:345bc2e6-9e02-4c2f-bdd0-329853700427": {
+      "person_id": "ddcd2908-b46e-4508-ba0e-ecd0cb2b5bd4",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Danmarksdemokraterne - Inger Støjberg",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:9bfd3939-3550-4604-990d-19d55a58f6a5": {
+      "person_id": "05e87817-ba4f-40e9-a8e9-abb182bfc727",
+      "election_id": "dk:election:european-parliament:2024",
+      "district_code": "DK",
+      "other_list_name": "Enhedslisten - De Rød-Grønne",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+      "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig"
+    }
+  }
+}

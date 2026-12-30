@@ -1,0 +1,230 @@
+{
+  "country_code": "at",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+  ],
+  "candidacies": {
+    "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
+      "person_id": "a72e21fe-b56c-4606-b29a-8f720daccdcb",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 58013,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:cf19accf-36ce-420d-9e59-8f31d68c2a11": {
+      "person_id": "abcff02b-f503-4d0e-82ba-61cc53f82bcd",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 44641,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:7e5de06e-8219-4968-9abb-9e2dba2ceea9": {
+      "person_id": "c76e781a-e907-4e12-96bb-ce4f1e3530db",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 38426,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:f1b554bd-4bf3-4ed4-a22b-a540bf3be8a2": {
+      "person_id": "0248c7d0-0a71-46f7-98a7-8dcb938e7923",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 23411,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:087a2cd8-97c0-42cb-9236-a75065ac9989": {
+      "person_id": "87b79907-fe22-4594-8f28-aad8756a94e9",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 17329,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:546fe295-8ea4-45e8-958e-e82068236b65": {
+      "person_id": "2968eadc-1fa2-4f59-9d9d-3e960f019fd9",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 61982,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:3a1e1967-5cf6-4a41-9ec9-97e1489e8903": {
+      "person_id": "1a267f8a-4047-408b-91c5-0429bd068169",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 17448,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:6c8df726-c26c-4059-a12c-965acc1ebabf": {
+      "person_id": "43dec9b5-d182-4cab-8f3e-790ef0aa0136",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 10723,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:dba27a72-20b5-4448-951e-21efece947bc": {
+      "person_id": "6f5d6cb1-c1e4-4838-b1ec-5241753c679a",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 4985,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:dde9eedc-6974-45c1-93ad-82be2e57ba75": {
+      "person_id": "4c338fcf-fb5a-49fe-b3a1-2023ae0fb890",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 6790,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:1542f62a-9171-43ad-899d-3f57efcf98d7": {
+      "person_id": "15d00a7b-8833-44a0-bfe3-89cd1306f196",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 83576,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:0d1a4849-c09a-4724-b863-4520cafaa6a3": {
+      "person_id": "08e6d07d-b4fd-4ea3-b0e7-53a3861a97b6",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 9323,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:692d2f36-39ce-4684-b5d2-b8a68c2083d3": {
+      "person_id": "92aa4bb9-ac01-48ef-8641-7b70bd2512db",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 2415,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:9ba9fc0b-096f-4544-b54c-f93d062cdf41": {
+      "person_id": "70ae2190-7da2-45a2-9201-820b942b7681",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 6312,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:a8c4ad52-4699-448d-ba67-9702a3372e46": {
+      "person_id": "180517df-d5da-4dd5-9f55-d139683795af",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 13681,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:bee9263e-9d7c-477b-90c2-5e9b58756da1": {
+      "person_id": "80a8cf91-d51c-4984-a887-d5ff2a72fb2e",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+      "preference_votes": 1661,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:7d779177-56a9-4b89-994f-fe27cf3a66b6": {
+      "person_id": "13598d08-bc0a-4f98-a507-a6cbcf99a8b8",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 75018,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:1db5b1cc-932a-4589-b651-d283818b7e39": {
+      "person_id": "ade4eb44-1b8d-4f66-a1db-214cc6ab72c2",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 45732,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:bc31b4fe-d628-4ed0-a71c-80e5a02f8ecf": {
+      "person_id": "6b332386-6fa4-4201-96b7-2981dc251edb",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "NEOS - Das Neue Europa",
+      "preference_votes": 49444,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:f8fa57b9-af5e-40c6-be0d-aa1adb9217c8": {
+      "person_id": "b82720c1-5ec9-4c56-9658-de05ef3e6937",
+      "election_id": "at:election:european-parliament:2024",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "NEOS - Das Neue Europa",
+      "preference_votes": 7752,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "country_code": "se",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+  ],
+  "candidacies": {
+    "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014": {
+      "person_id": "8ef2c04f-42d2-41e4-854a-acd9112e34df",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 112778,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:dd219dcb-b504-4502-ac99-ace48f856edb": {
+      "person_id": "9144b13c-9d72-4ab0-b6a9-798f95cc1feb",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 50972,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+          "comment": "The elected name in annexes 3 and 7 differs from the printed ballot name. The nomination file and annex 5 agree on the ballot position and spelling. Preference votes and list order reproduce this seat."
+        }
+      ]
+    },
+    "se:candidacy:500e2ea7-06d6-44b9-8fd0-a126d5cbe65a": {
+      "person_id": "f5075b20-b18d-4d57-aebb-beb19bfb2580",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 15438,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:ad4f261d-0912-4c0b-84d2-39b783f48664": {
+      "person_id": "af3625b3-f3a0-43e6-9105-d37c51bae470",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "4",
+      "preference_votes": 15082,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:1a20a0f6-74ee-479a-a105-8fb83bc58709": {
+      "person_id": "b66f66f5-0e60-4ce3-89c8-3ba145dc1fc1",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "5",
+      "preference_votes": 20780,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:02503182-3043-47f9-97b3-5e046601510d": {
+      "person_id": "e743d06e-5e6c-4f45-8038-97b710ce0bc1",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "1",
+      "preference_votes": 173223,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:7665d790-f700-462e-82d7-cd9147d24cb5": {
+      "person_id": "9f4481d1-478e-40ad-a3f0-95bb56c7139c",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "2",
+      "preference_votes": 16160,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:735103d9-5bc9-4a3c-9bc7-d407ddbc7593": {
+      "person_id": "aea4301c-a7b0-496d-b9ce-48183e85c4a7",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "3",
+      "preference_votes": 12072,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:244e63fd-a4ab-48b3-ade4-a3b6e99a2836": {
+      "person_id": "4b62b4e0-c7fc-4a6c-aa06-35d4001989bc",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "4",
+      "preference_votes": 6750,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:262abbd0-cb28-46cf-a4c2-6dd9a320bf21": {
+      "person_id": "3d3c3020-838f-46f7-890c-991ec2ef48de",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "1",
+      "preference_votes": 220162,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+          "comment": "The elected name in annexes 3 and 7 differs from the printed ballot name. The nomination file and annex 5 agree on the ballot position and spelling. Preference votes and list order reproduce this seat."
+        }
+      ]
+    },
+    "se:candidacy:99de35c8-78e8-41d1-aaf1-57616e719969": {
+      "person_id": "11d52a9d-ee52-44e5-bc53-e6e34122922e",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "2",
+      "preference_votes": 42559,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:d9f77261-e03a-48af-9147-6d5663765ba3": {
+      "person_id": "ccc4cbb7-022e-4cb4-9285-5ceb1a625426",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "3",
+      "preference_votes": 41737,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:a548b967-35a8-4c13-84c1-f1104086d7a2": {
+      "person_id": "4650ebfb-24f7-462c-973f-a86d429ef421",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 143315,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+          "comment": "The elected name in annexes 3 and 7 differs from the printed ballot name. The nomination file and annex 5 agree on the ballot position and spelling. Preference votes and list order reproduce this seat."
+        }
+      ]
+    },
+    "se:candidacy:30dc55a0-825b-4342-8f10-7785f22f00a5": {
+      "person_id": "f1a04b75-2456-4528-b612-34f1be6b56d5",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 11751,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+          "comment": "The elected name in annexes 3 and 7 differs from the printed ballot name. The nomination file and annex 5 agree on the ballot position and spelling. Preference votes and list order reproduce this seat."
+        }
+      ]
+    },
+    "se:candidacy:da3cc17b-29ad-4539-9651-6b5ae6377d69": {
+      "person_id": "70383181-a187-40b4-81ec-5a53732639cf",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 16374,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:8204ddb6-6b44-44c2-920c-b3d877caad50": {
+      "person_id": "edf8342c-3923-4844-842c-e2cf0aa1e0e2",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 260093,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:32f98f76-058f-40f1-8921-51cc3a1e0dbd": {
+      "person_id": "4c4c50cd-dda1-43b6-aee7-c90967c66c30",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "2",
+      "preference_votes": 10098,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:b242b075-e9c7-42c8-8d34-94db02da2365": {
+      "person_id": "e05c751d-6958-45be-a4f0-58dc3fef195d",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "1",
+      "preference_votes": 72995,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:a82e0679-0863-4584-a6c9-1b4dbaa9cc3f": {
+      "person_id": "7946cec7-f121-422f-a47f-7223c3f95b38",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "2",
+      "preference_votes": 10659,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:a06e16a4-7694-4490-96b1-2ac23733fb6e": {
+      "person_id": "1308877b-83da-4a00-895c-7334b486d748",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 91999,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:767f3dca-6cda-4c16-a6e0-0964f8f82ead": {
+      "person_id": "7de79b39-a1ca-4170-b32f-6ed584f37c2d",
+      "election_id": "se:election:european-parliament:2024",
+      "district_code": "00",
+      "other_list_name": "Liberalerna (tidigare Folkpartiet)",
+      "ballot_number": "1",
+      "preference_votes": 28145,
+      "elected": true,
+      "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+      "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    }
+  }
+}
