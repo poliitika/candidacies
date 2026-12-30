@@ -3,7 +3,9 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf",
-    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json"
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
   ],
   "candidacies": {
     "hr:candidacy:03fc79f0-5a29-4227-8c5c-b98d27650c1e": {
@@ -137,6 +139,127 @@
       "preference_votes": 30099,
       "elected": true,
       "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:9339af06-29ab-41d3-9812-15b7c3e3ba5b": {
+      "person_id": "d00d73c4-6a6f-4183-9dfe-62183319aef3",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "HRAST - POKRET ZA USPJEŠNU HRVATSKU, HKS, HSP AS, UHD",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 69989,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:999220b4-2f0f-489b-afdd-85df5b14c4d3": {
+      "ballot_name": "KARLO RESSLER",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 52859,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:15651d9d-d02d-41e8-94b6-ab16d6aa22ab": {
+      "ballot_name": "DUBRAVKA ŠUICA",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 31791,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:f146f1db-3d81-40ae-b1f0-0c3fe4e0040a": {
+      "person_id": "f4853e01-36af-40f6-98d4-049ba71d64b7",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 4573,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:b12f2102-3662-4232-8f00-9158f955b6fe": {
+      "ballot_name": "ŽELJANA ZOVKO",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "HDZ",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 9861,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:2f351d12-187d-4ac1-b2a4-b76e20941e0c": {
+      "person_id": "3f3df8de-2a58-48d3-9889-f205d8765bea",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "HSS, GLAS, IDS, HSU, PGS, DEMOKRATI, LABURISTI",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 21228,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:6f0235e1-b7f8-4de2-8f03-0b3f950a892a": {
+      "person_id": "227c0ee1-0226-4594-ab95-591b66116bc1",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Kandidacijska lista grupe birača -  KOLAKUŠIĆ MISLAV",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 68883,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23": {
+      "ballot_name": "BILJANA BORZAN",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SDP",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 64736,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906": {
+      "ballot_name": "TONINO PICULA",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SDP",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 50921,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:dfce53cb-1d9a-4cf8-9728-d7d393eee4d1": {
+      "ballot_name": "PREDRAG FRED MATIĆ",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SDP",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 13371,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:05b30b9c-ea12-40c0-93a5-1feca1c9d814": {
+      "person_id": "86a7cf0f-a990-40f0-a80a-56c12b19e2cf",
+      "election_id": "hr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "ŽIVI ZID",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+      "preference_votes": 18314,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
     }
   }
 }

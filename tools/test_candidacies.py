@@ -250,7 +250,8 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
-        contests = [(cc, 2024) for cc in countries] + [(cc, 2019) for cc in ('cz', 'lt', 'pt', 'si')]
+        contests = [(cc, 2024) for cc in countries]
+        contests += [(cc, 2019) for cc in ('at', 'cz', 'es', 'fr', 'hr', 'lt', 'pt', 'si')]
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]

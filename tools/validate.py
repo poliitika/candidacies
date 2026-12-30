@@ -18,15 +18,19 @@ FI_WORKBOOKS = {
 }
 ITALIAN_DECLARATION = 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf'
 EP_PREFERENCES = {
+    'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2024': 1,
     'cy:election:european-parliament:2024': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
     'gr:election:european-parliament:2024': 4,
+    'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2019': 5,

@@ -3,7 +3,9 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
-    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
   ],
   "candidacies": {
     "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
@@ -225,6 +227,204 @@
       "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
       "elected": true,
       "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf"
+    },
+    "at:candidacy:b347d99b-eacc-43c8-becc-80c4c027541d": {
+      "person_id": "cc1a4721-d85a-46db-bb04-0759447b9dd4",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 115906,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:32dc516d-3e3f-46f2-a2a2-413cf3ec46b6": {
+      "person_id": "933a35c7-5c06-445b-9fbc-fd9ab617f22a",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 103035,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:ec48e70b-c57c-4972-82cd-4cc9ba09041d": {
+      "person_id": "c76e781a-e907-4e12-96bb-ce4f1e3530db",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 85031,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:bdd97e90-5988-4f6b-a9db-6eca6bf309e0": {
+      "person_id": "c866c11c-e764-4ea3-9099-aa476836e888",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 64240,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:33c9611d-4068-4d44-97de-bd1afd81047a": {
+      "person_id": "87b79907-fe22-4594-8f28-aad8756a94e9",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 38605,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:d6c93bac-0d77-41e6-b7a3-d40b6ed983a1": {
+      "person_id": "2b5dcd57-f311-48df-8940-54a07307626c",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "8",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 38285,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:86d7d7f7-ea49-4956-bcaa-5fbe7d407b82": {
+      "person_id": "abcff02b-f503-4d0e-82ba-61cc53f82bcd",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "11",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 30338,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:8702ab4f-50ab-4a2f-ae15-a1377fd9318b": {
+      "person_id": "2968eadc-1fa2-4f59-9d9d-3e960f019fd9",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 72863,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:97d6d29e-851c-4930-a1a1-75a5c1602b8d": {
+      "person_id": "1a267f8a-4047-408b-91c5-0429bd068169",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 12089,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:13e8f95d-5915-429e-ab81-5ee372bde46d": {
+      "person_id": "43dec9b5-d182-4cab-8f3e-790ef0aa0136",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 8421,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:664d8082-bdc2-49f2-ae16-e2a0a7d3b043": {
+      "person_id": "cec07b36-ba79-4610-bd86-ed26f772ca27",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 7738,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:520eddb7-9302-4427-8d39-a422a82756a2": {
+      "person_id": "4c338fcf-fb5a-49fe-b3a1-2023ae0fb890",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 12455,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:291a2f70-a818-4c3d-ba9e-a9240bcc17b6": {
+      "person_id": "15d00a7b-8833-44a0-bfe3-89cd1306f196",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) ‒ Die Freiheitlichen",
+      "preference_votes": 64525,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:8e523c80-9e22-407c-8dc9-118109069cd1": {
+      "person_id": "bb008d71-a5af-461d-859c-0ab41cb4a306",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "42",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) ‒ Die Freiheitlichen",
+      "preference_votes": 44751,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:85a0b894-28cc-40c1-b525-ed26d700b688": {
+      "person_id": "92aa4bb9-ac01-48ef-8641-7b70bd2512db",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Freiheitliche Partei Österreichs (FPÖ) ‒ Die Freiheitlichen",
+      "preference_votes": 2514,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:e41c999b-b14f-473c-b8a0-cd9aea4eaf45": {
+      "person_id": "d7c1e746-25b7-48f4-817f-02b1c46b997c",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen ‒ Grüne Alternative",
+      "preference_votes": 70821,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:0f040164-1ecd-49eb-b000-7031e9b3f578": {
+      "person_id": "f70b5df1-963e-436d-8a77-0e55cd2fc26b",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Die Grünen ‒ Grüne Alternative",
+      "preference_votes": 35741,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    },
+    "at:candidacy:10f0cb66-67b5-4556-8f7c-55c41ca3e817": {
+      "person_id": "76ce34d5-03ea-4270-9971-47d3ddeadf89",
+      "election_id": "at:election:european-parliament:2019",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "NEOS ‒ Das Neue Europa",
+      "preference_votes": 64350,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
     }
   }
 }

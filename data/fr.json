@@ -3,7 +3,9 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992",
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -815,6 +817,746 @@
       "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:849b5b8a-6049-4a15-9edf-6786e398873a": {
+      "person_id": "88d00fbc-457f-4e24-8eb7-78bfd4662f92",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:118640a1-9067-4a68-9cfc-016d79706912": {
+      "person_id": "65379348-25f2-4fd2-91d7-05e50d4a9124",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:8c7b06d6-e00b-4526-a72d-593eab555739": {
+      "person_id": "ff41582c-ba65-4a4f-97c1-7dfe463d6855",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:c5da839e-0395-4297-ae5b-a7ef7e1ddaa9": {
+      "person_id": "b41607e0-8230-41be-aebc-29b30a085eb2",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:b5e1d265-5f23-4d6f-aa66-346a02c539e2": {
+      "ballot_name": "Anne-Sophie PELLETIER",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:746e392a-36bf-4f3b-b913-960643857a37": {
+      "person_id": "206f1d94-7bce-41f9-aa86-33d5ed78585e",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LA FRANCE INSOUMISE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:88a2684c-fadb-420a-b396-bfa305421994": {
+      "person_id": "2d4020bb-e32f-44c8-8dcb-27a3afad80d6",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:1006f76e-a749-428f-84f4-924b86c19c0f": {
+      "person_id": "23886d30-97ad-411e-abc7-5196a8f772b3",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:6d2f401b-3889-4cbb-a463-150c8e63feb3": {
+      "person_id": "1cdf2284-4ae7-4e1c-b81a-bf60ef341192",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:bd31a28e-96ce-4442-b8dd-1f6af8217a89": {
+      "person_id": "337d6f36-ec8f-4dcb-accc-d119b7bd7b6a",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:f0fb4f8f-0023-4bbc-9cb8-c588031907ed": {
+      "person_id": "20f380bb-0044-4b2a-9dda-8fb9567cfe65",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:57ab2a56-836a-47c0-bd98-adfda5774050": {
+      "person_id": "a38987d7-1761-42ad-b84f-9fdeda484500",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e6695087-d5d6-4171-a29b-19507fb9ffa9": {
+      "person_id": "519f9117-6a57-46cf-8561-88248158fae2",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:73f66fc3-4465-41c2-9034-6350e0c8e90b": {
+      "person_id": "5cbf0498-8bc7-43f7-8877-4cca78c1f845",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:6909fa5a-f1ca-42ea-9bd6-c971b4d7fe2f": {
+      "person_id": "0bac6558-1d9f-40f4-bed3-fa82754eae5b",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:ef6f8b2c-8af1-45e6-b6e1-3b2f4812447a": {
+      "person_id": "f4b74f7c-9c0d-477a-90e6-1b687e188b51",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:0c2c0c29-7f56-46b7-836d-4b53b0787bb3": {
+      "person_id": "e16e116a-887b-48ac-9e88-a69902ea2fb1",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:5ed742fd-bb7c-453a-ab0f-22914e75a76e": {
+      "person_id": "e1d0591e-bf3c-430b-8c4b-b273b5858c96",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:d7d34235-b145-4f2c-a486-1af89cf568ec": {
+      "person_id": "7eee1389-e20a-4a25-aaf8-efc8383ec2df",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:cd45d78a-55ac-49cc-8da7-4ab3340e131d": {
+      "person_id": "94fe94fc-d8b4-4935-89cf-d5242e23a253",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:b54ce8af-d491-41b6-80f8-6869f51bc216": {
+      "person_id": "02d574e6-df72-4bb2-b9b2-c41181456e85",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:791cae62-78c4-47ac-a6d4-aa4c19d84942": {
+      "person_id": "a3412d7b-9286-4ec3-94ea-f384ef66d992",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "16",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:edc8a1f1-cba8-4de0-9006-4bc27cfd7dbf": {
+      "person_id": "47d48bb8-1263-4076-9526-56c29ae5285f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "17",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e492d1fd-63ca-4d77-8868-d9f78919cc25": {
+      "person_id": "055d0da2-7b9e-437f-857b-7afa6397cea4",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "18",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:709241ca-3df0-450e-80b6-1cc3a2c7af49": {
+      "person_id": "3e34a03b-956a-4995-ad5d-217a77b38abe",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "19",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:8c036da0-359b-4547-a91b-869300d532f7": {
+      "person_id": "600d99b5-a468-4161-bc6e-5260fa0a35ac",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "20",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:721d24d8-42fc-4e89-a541-6b3d5909c0d3": {
+      "person_id": "306dbb3f-f729-4d29-ba8c-9a0b0ac477fe",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "21",
+      "other_list_name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:30e51e2c-1e92-453b-b862-c497b0a7b711": {
+      "person_id": "415c1c67-7c3b-4a15-8b63-b510d6bd09a0",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:fe5cb82b-a77e-451f-a8cd-9f5c16041a4d": {
+      "person_id": "ac4e06db-9a04-495e-a986-ea192f4400b9",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:feb982f7-76c0-4e48-ae4d-8ee31729e5ad": {
+      "person_id": "086356e1-cc60-4656-b18e-ce78fbb6558c",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:490978a8-f8b7-4a2a-8305-085fea0766a0": {
+      "person_id": "e1a5d05b-63c1-4e2e-a794-59c6aadcf77f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:369c9337-bdd5-4b86-94c1-dc60d5423f05": {
+      "person_id": "f50a45ad-67fe-4bfe-9858-3fb019767c0f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:5835f2d4-bf79-4dc0-9746-0746195fd29d": {
+      "person_id": "0c37c6ea-53e5-464e-ac4f-9a45d9097291",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:55fb6e9d-9089-412a-ad0f-eb6611be9c7e": {
+      "person_id": "550eb116-9eb7-433c-9dd9-efdde070e9fd",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:771c86cf-3680-49d2-95e9-9d2fac496a1d": {
+      "person_id": "dc12789c-7918-411f-99d5-fbfe034bf3a3",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:49928b11-7df8-4b68-bc1c-536a13c3f79d": {
+      "person_id": "71327f74-3ecd-4357-b9b5-cd95abae489f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:a4156d09-2d22-494e-8e12-267ec9efc403": {
+      "person_id": "03f075a8-2947-4e07-99ef-b28735e10a22",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e69c1c1d-3112-459e-8d47-10e8a59709d5": {
+      "person_id": "b6a8ff85-799c-4648-896c-0f0544a19ed2",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:3c4505b2-ae6f-458f-a55e-fb7621df83e4": {
+      "person_id": "b77cb8f4-7b95-4e33-a494-90c9750d7c68",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:460ce742-187c-41e5-b8dc-9bbb222a1bcc": {
+      "person_id": "fe129689-ba9a-4109-b5a8-d99577c44833",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:ceefc552-37ac-4383-a124-e207c6c429d3": {
+      "person_id": "3c08baf5-0032-40a1-917f-9c30d5ad7ddf",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:f303fd48-465e-407a-8215-a3bdc6b58ca8": {
+      "person_id": "3306fe58-038e-4cb5-ad60-d967c98c4a0f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:72288e51-836f-4b2a-b5d0-cef06e0efebd": {
+      "person_id": "68789101-3747-43ac-9017-85331a9236a9",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:0de55033-b003-4b37-a311-a2c90015727c": {
+      "person_id": "bf29322d-c180-4b8a-8a7c-71d83c5e36d0",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:8ff400cb-5abf-4994-9ec6-ad2bfcd2b4f1": {
+      "person_id": "756f7775-882d-4d49-ae57-8bdafc3d4c5a",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:8b572a0c-3120-4ccb-bca6-5a83b69bab59": {
+      "person_id": "1463092f-76ca-45fd-9638-a9f6a0692c46",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:6b13a1ce-e558-4ecd-8791-91e192ac7a96": {
+      "person_id": "efca85f8-1e32-42ac-b365-f920f541d751",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:b328c4c3-15a0-43d7-ad31-d215c89d8408": {
+      "ballot_name": "Julie LECHANTEUX",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "16",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:7ff9d219-a20d-4a49-9455-e701c08d575e": {
+      "person_id": "d80b6f6d-ca8d-4027-b4bd-4d699bd93101",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "17",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e6839994-a7ca-4f62-97b4-78d963326a86": {
+      "person_id": "311b5c58-319d-468d-ad06-76f8330826c7",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "18",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:f19bd2b3-1878-4279-8693-a418d9eb65a7": {
+      "person_id": "ba1a34ed-577e-48cd-aca2-6a4bcd62ab46",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "19",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:d87f39a1-fa9c-44a3-b54c-a0b2bb7ca65c": {
+      "person_id": "ad448452-a4cb-4071-9e82-9dc520c4e425",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "20",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:504bc2dd-9fd8-4708-a9ef-287717e073ac": {
+      "person_id": "32615729-ea0f-46b4-8f37-8ef2fb5fdf85",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "21",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:fe3f8f70-2dc5-4f8b-9009-b56811fe1f24": {
+      "person_id": "6cdccc61-eeae-4f75-b989-685639f1ed75",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "22",
+      "other_list_name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:474fce02-9d52-4131-933a-351e810ec00b": {
+      "person_id": "b138c643-7f9d-4d1a-8de9-07e315af8933",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:3a9693cf-4cc5-47cd-bd82-5f0eb0b7452b": {
+      "person_id": "ba6773ae-7a54-4a1e-a77c-6f8d8c9c1ad1",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e922561a-d1b1-4682-b82a-f15687bd9ac9": {
+      "person_id": "824c0c9d-e2b7-46f5-9ed8-d5b60220d8ff",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:ae2de52a-98cd-45ff-978a-f5cc1ffa4909": {
+      "person_id": "19991048-3090-4932-bab2-25268254f597",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:86755f39-91dc-412a-803d-842bb19dd8ca": {
+      "person_id": "83b6b887-210e-4ba5-9949-1d8b6985e491",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:5f6f4d40-a46e-4552-9276-c29f5f85787b": {
+      "person_id": "51647a61-188b-4550-892e-47bfd81d1e3b",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:80f9c23c-ae8b-4cc2-90ec-6c4f52b5931c": {
+      "person_id": "ebf00597-9c28-4a4f-9ba8-ab3a7cb3727d",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:e82912bd-cb1d-4b9c-9b0b-9f5260601fe7": {
+      "person_id": "1396934f-125b-4d75-989a-b8ffc82e73aa",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "UNION DE LA DROITE ET DU CENTRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:9942b18f-3b66-4d77-afbc-4533e72e4564": {
+      "person_id": "ac4140c2-554a-4ca3-9360-c667725e676f",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:feac681e-d91a-4ed5-9687-55155461d8dc": {
+      "person_id": "551e54df-9ad2-4843-881f-af9b802998ff",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:52469abe-40ef-43c4-97fc-c2521c8801de": {
+      "person_id": "1ed71246-02c5-4d83-914e-84742c932642",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:5eaeaebc-5711-409c-a88e-d988ba7fe047": {
+      "person_id": "7433f36a-fea1-4468-95d0-0d5782d06d59",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:2325eb8c-5e9d-4e85-9bcc-702e796ff9a1": {
+      "person_id": "524b7020-e399-4da9-bc22-436daaa53119",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:6ff74b66-56ea-42ad-ae65-5e7ebbd46372": {
+      "person_id": "15df2ef3-bbbc-4e60-ba2b-b85045b4a2c9",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:8d4ce0ed-8955-4bc0-b09d-73aa4ea92050": {
+      "person_id": "82ea09c7-4a52-47e6-9147-070f46b8e231",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:2e179d4c-8361-4c6a-a7b8-2fbff5fc8cb7": {
+      "person_id": "5c4bf8a0-8e3a-4e75-a790-8981f9568260",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:c4795015-ab87-4760-a54c-cf52ee538473": {
+      "ballot_name": "François ALFONSI",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:d1152ef8-da68-4517-a499-693dba23f473": {
+      "person_id": "7ce29ee1-8886-492c-a0d8-a5c4528e71ac",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:aa20e498-ed01-4bc6-8915-077bbc023b1d": {
+      "person_id": "243e2f22-46e9-48d4-8153-a60c61203d37",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+    },
+    "fr:candidacy:346319fd-da99-46a3-8018-51746171d546": {
+      "person_id": "6651a905-4df2-4974-adda-200e24887c10",
+      "election_id": "fr:election:european-parliament:2019",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
     }
   }
 }

@@ -3,7 +3,10 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13093",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -650,6 +653,595 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13093"
+    },
+    "es:candidacy:75f345ff-1176-42f6-9e76-92e32665e916": {
+      "person_id": "58fcffe5-e69d-4b88-aedd-a1db1e128cc0",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:a8c3318b-48d9-4b86-bc8f-afe4033dfa09": {
+      "ballot_name": "Dolors Montserrat Montserrat",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:f549c59e-a6e8-4356-84c5-ae05d364c2c9": {
+      "ballot_name": "Iratxe García Pérez",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:5e944934-b961-4a52-ac4a-2057ef7c0828": {
+      "person_id": "bc11b279-33a4-46d8-806c-c04dab773824",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:83a22a94-058a-469f-b88c-e178132597bb": {
+      "ballot_name": "Lina Gálvez Muñoz",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:e2209add-98d4-470b-9c81-aab36009acea": {
+      "ballot_name": "Esteban González Pons",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:944ca341-48c8-40d6-8a4b-2ef0309b09ea": {
+      "person_id": "6f25437b-c4e8-454b-91c9-d8b06391d731",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "A diacritic differs between the nomination and the proclamation. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:e7daaef7-af6a-43f6-a31f-48ddbedbe254": {
+      "ballot_name": "Javi López Fernández",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "The proclamation uses a longer given name. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:117bb71c-c103-4482-928e-b3c62693dcb0": {
+      "ballot_name": "Antonio Javier López-Istúriz White",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:c3049fa6-ce4b-4646-81fe-51d1b2ab552f": {
+      "person_id": "9d985111-6504-4fd7-978c-93b1a487970e",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:062b75b0-f231-49fd-b509-5c5571e799dd": {
+      "ballot_name": "Jorge Buxadé Villalba",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "VOX",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:3d0c0109-0329-48ae-8c14-70ec22a35eb4": {
+      "person_id": "218bdef4-07ff-44af-ab55-fe22a60867a4",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "Punctuation differs between the nomination and the proclamation. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:142cc3a1-be7c-4116-b2cc-e7ec594e104a": {
+      "person_id": "14d21d06-6ecc-4846-b476-03459b81aad3",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "AHORA REPÚBLICAS",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:ff8d4a13-fc2e-4578-beec-3c4097ea1721": {
+      "person_id": "a3b7663b-41bf-47ab-8127-dc4368581048",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "Capitalisation differs between the nomination and the proclamation. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:d4d66ccb-c6b1-46a5-b970-c4779937bbf4": {
+      "ballot_name": "Juan Ignacio Zoido Álvarez",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:ac495391-90c2-4164-92c0-3d176e15275c": {
+      "person_id": "49fa7ab5-50a7-49eb-8066-d6c22a6c4283",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:1907a652-cfe9-4890-96b3-be483945e6f4": {
+      "person_id": "53b3e57c-ecbf-43c0-858e-6658b21e8be6",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:705806a7-fe5a-4024-af0f-1ac22b8927b1": {
+      "person_id": "14c0ecfa-9bc7-4419-b01a-561a68213003",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "LLIURES PER EUROPA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:c9acccfe-1ceb-4613-9772-33f878a6259f": {
+      "ballot_name": "Nicolás González Casares",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:3eafcb63-b7f9-48b2-a709-09687841f042": {
+      "person_id": "c4f35204-131b-4057-9992-2111c2bbcb80",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "Punctuation differs between the nomination and the proclamation. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:e86b8ab4-107d-411f-95f3-a6358add9039": {
+      "ballot_name": "Pilar del Castillo Vera",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:8da2aafa-9110-4e97-b132-e5cdb96ac371": {
+      "ballot_name": "Cristina Maestre Martín de Almagro",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:9c3a42f0-fabc-4415-8b87-a4bcaea0320a": {
+      "ballot_name": "Francisco Javier Zarzalejos Nieto",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:9fb99d29-1c4a-41e0-bd12-c77e6e4fa533": {
+      "person_id": "ffb4e50c-37c2-4d2d-8e82-681230ca9739",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:53eeaf07-ab2c-44a9-9346-182aaaedfc00": {
+      "ballot_name": "César Luena López",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:8810c020-9b7a-4fea-8de5-dd3a14f9fdc2": {
+      "person_id": "87712b1f-fe0e-41a8-b085-b4bbd0b473dd",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "VOX",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:7a15ad3b-2543-4086-875a-8569aa01407a": {
+      "person_id": "3c2c253d-78c4-4fb1-8399-f5777c5bde06",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:8e0b750b-f27e-4701-88e1-8a25e317241b": {
+      "person_id": "5615ecc6-5413-41c8-b6da-47c5e7c4be81",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:3e04b875-278a-47fe-9663-af8e8a08756d": {
+      "person_id": "94b39450-70b3-49ec-8b15-9a5fa3532eac",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:00a3e037-41dd-4af8-86e1-d65d81622249": {
+      "person_id": "db7ad401-9f12-4ec7-8d8e-7a480684703e",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN POR UNA EUROPA SOLIDARIA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:1809fdf6-6b9d-42e7-847d-7b3f2c0bbd8b": {
+      "ballot_name": "Pernando Barrena Arza",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "AHORA REPÚBLICAS",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:801fa8eb-5bb4-4b5c-9b91-660be5b160d2": {
+      "ballot_name": "Ignacio Sánchez Amor",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:1227fd16-f8b0-4890-8164-38c7d856041d": {
+      "person_id": "ec46e3cf-fb23-4a71-9a8a-8224e3725776",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:ade1da9f-255b-438d-9e38-1dbe6e68d07c": {
+      "ballot_name": "Francisco José Ricardo Millán Mon",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:05bade2c-6c9f-4c5a-8b03-875f129e18b3": {
+      "person_id": "fad6d758-d851-4950-9b42-074ba981e35e",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:308153d4-91da-461f-a72e-da47d90686b5": {
+      "person_id": "bca02a00-78c4-4a51-a64a-67473fa8660f",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "A diacritic differs between the nomination and the proclamation. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0": {
+      "ballot_name": "Juan Fernando López Aguilar",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:154988e5-3e72-47d7-bb2e-0870dec0b6a4": {
+      "ballot_name": "Antoni Comín Oliveres",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "LLIURES PER EUROPA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:5da42b18-69ef-4179-87bb-dbb41af9b2fc": {
+      "ballot_name": "María Rosa Estarás Ferragut",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:200686bd-67a7-44e9-b10f-81c97405e350": {
+      "person_id": "e4ae3c2b-1e13-4e6e-abd2-10eac03c7b6c",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:0b298aef-59e0-4022-b897-74c01572262c": {
+      "ballot_name": "Hermann Leopold Tertsch del Valle-Lersundi",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "VOX",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:13906cf2-245e-4d0a-bf06-b4e5d25e38b5": {
+      "ballot_name": "Jonás Fernández Álvarez",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:d2f36db7-e37d-4701-8a88-53396e686ae6": {
+      "person_id": "cbafbdf5-fcc2-4eb9-b20b-1ee3d0c12519",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:00234191-d69a-4a5d-83e0-dd0e22ceaf8a": {
+      "ballot_name": "Isabel Benjumea Benjumea",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:df9d7075-91be-4f15-856d-b46620f6a288": {
+      "person_id": "038eaf6a-c8fa-476a-af45-7b4695bd572e",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:e80a0690-a275-4d58-9df7-21600cca33d6": {
+      "person_id": "062b5f4b-3c8f-46c8-aef1-d8127cacf733",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:2f7f82dc-af23-499e-8e10-7081679968d0": {
+      "ballot_name": "Diana Riba i Giner",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "AHORA REPÚBLICAS",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:32a547a8-5186-4384-ad58-b9bd7d39bb7a": {
+      "ballot_name": "Pablo Arias Echeverría",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:038c570c-4050-4323-ae66-96d4c70315d8": {
+      "ballot_name": "Javier Moreno Sánchez",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:37085294-3839-4fd6-b755-318edadc24e4": {
+      "ballot_name": "Susana Solis Pérez",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:338d806f-e245-46c6-8cba-5e341c6ab6aa": {
+      "person_id": "be69dec3-a036-411b-bef6-bbfc6c17e5f0",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:2db3b8ea-c4b4-4573-9b05-f42e8276fa49": {
+      "person_id": "8cf5689c-b4c1-4f78-9902-de00b266ba24",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:b85a9281-9a1d-4351-9915-9c5f871074f8": {
+      "person_id": "86cb3561-57f1-446f-8fd6-170f3dfca5af",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "UNIDAS PODEMOS CAMBIAR EUROPA",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+          "comment": "The proclamation uses a longer given name. The list, position and final two name words agree after normalisation. We retained the nomination spelling."
+        }
+      ]
+    },
+    "es:candidacy:5f014395-bf0d-44dd-a176-18f1b4858442": {
+      "person_id": "db8aed40-2498-402d-b98b-89a1c4de254a",
+      "election_id": "es:election:european-parliament:2019",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
     }
   }
 }
