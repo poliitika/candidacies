@@ -5,7 +5,9 @@
     "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
     "https://valletta.europarl.europa.eu/home/meps.html",
     "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
-    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -234,6 +236,120 @@
           "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked.",
           "checked_on": "2026-12-30",
           "source": "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx"
+        }
+      ]
+    },
+    "mt:candidacy:928697e7-21fa-4a7b-a791-740e6c7c8fe4": {
+      "person_id": "9ddcc8c7-5d2c-47eb-86c4-3b918edb1e59",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "5",
+      "other_list_name": "Partit Laburista",
+      "votes": 23479,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:b1f8f119-ba3d-4003-9797-2e2b6eb18159": {
+      "person_id": "a6e68c72-c4cb-49f5-8e1e-24f1bd363088",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "9",
+      "other_list_name": "Partit Laburista",
+      "votes": 14057,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:5f28b19b-4bad-413f-a261-b1511c112c4c": {
+      "person_id": "9d692331-95a6-46fd-b9e7-7bbc4c70302f",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "10",
+      "other_list_name": "Partit Laburista",
+      "votes": 48739,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883": {
+      "person_id": "f7219606-975a-49e4-8313-969ffec71aa4",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "2",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 19582,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:db706301-517f-45de-bc17-8dba7fba7211": {
+      "person_id": "143a2634-783f-4578-8ce2-2301c75b9d48",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "3",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 7859,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:0d408874-c30f-4d6c-ae8c-725cec2d0547": {
+      "person_id": "067f17b7-e317-4646-a14e-2540df99805a",
+      "election_id": "mt:election:european-parliament:2014",
+      "district_code": "MT",
+      "ballot_number": "7",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 32360,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+          "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked."
         }
       ]
     }

@@ -251,7 +251,7 @@ class CandidacyTest(unittest.TestCase):
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
-        contests.extend((cc, 2014) for cc in ('at', 'cz', 'es', 'pt', 'si', 'sk'))
+        contests.extend((cc, 2014) for cc in ('at', 'cz', 'es', 'hr', 'pt', 'se', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -293,7 +293,7 @@ class CandidacyTest(unittest.TestCase):
             check(*full)
             with self.assertRaisesRegex(ValueError, 'preference votes'):
                 check(*full, dict(b, other_list_name='A', ballot_number=str(limit + 1), preference_votes=1))
-            if cc == 'se':
+            if cc == 'se' and year in (2019, 2024):
                 lists[0].update(name='Sverigedemokraterna', candidates=28)
                 entry = dict(a, other_list_name=lists[0]['name'])
                 check(dict(entry, ballot_number='29'))
@@ -394,7 +394,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, year, target in [('lv', 2014, 'list'), ('lv', 2019, 'list'), ('lv', 2024, 'list'),
-                                 ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
+                                 ('mt', 2014, 'candidate'), ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
                                  ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2014, 'candidate'), ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2014, 'list_or_candidates'),
@@ -446,7 +446,7 @@ class CandidacyTest(unittest.TestCase):
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
 
     def test_college_preferences_constituency_order_and_independent_options(self):
-        for cc, year in [('be', 2019), ('be', 2024), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
+        for cc, year in [('be', 2019), ('be', 2024), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
                          district_votes={'1': 10, '2': 20})

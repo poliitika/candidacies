@@ -5,7 +5,9 @@
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf",
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
-    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
   ],
   "candidacies": {
     "hr:candidacy:03fc79f0-5a29-4227-8c5c-b98d27650c1e": {
@@ -260,6 +262,127 @@
       "preference_votes": 18314,
       "elected": true,
       "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:4f32e62a-f56f-49da-9c6a-87c56fbccc0e": {
+      "person_id": "d00d73c4-6a6f-4183-9dfe-62183319aef3",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 107206,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:1606cdd1-6934-43f6-8ae9-daa48840b5ce": {
+      "ballot_name": "ANDREJ PLENKOVIĆ",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 71072,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:9da0ec6b-b925-4c48-a75c-4b8ca18fc3b9": {
+      "person_id": "5e79ae64-1aff-4d23-8447-9425a186baa5",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 42683,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:c570cb31-b8be-441b-8a5b-3d4ffc3ef947": {
+      "ballot_name": "DUBRAVKA ŠUICA",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 15776,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:3ea7df07-e62e-41ae-9e7a-6292066f7e98": {
+      "person_id": "378fc8fd-9fa1-485d-a380-a7e61737d578",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 9650,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:43a4c056-d68c-4d69-b9f7-9d5afa0f7615": {
+      "person_id": "35b489a3-02ec-4430-98cb-05d71cfe139a",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 26432,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:288de1da-f37f-48ac-a5f2-f90e076fe912": {
+      "person_id": "46d7b118-3b63-44fe-9711-438caa52dea4",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, ISTARSKI DEMOKRATSKI SABOR - IDS, HRVATSKA STRANKA UMIROVLJENIKA - HSU",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 132792,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:f8262abb-c81e-4587-9d3d-791af6e2c1a3": {
+      "person_id": "ac88a973-8c3d-4879-9e5e-6e3bb6e7a743",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, ISTARSKI DEMOKRATSKI SABOR - IDS, HRVATSKA STRANKA UMIROVLJENIKA - HSU",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 22450,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:242abaee-1696-4652-a5b7-03bc704a9fca": {
+      "person_id": "04dc43ec-c8c9-44a3-9f1b-8ba89461f212",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, ISTARSKI DEMOKRATSKI SABOR - IDS, HRVATSKA STRANKA UMIROVLJENIKA - HSU",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 8352,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:a5d0f985-51a2-47cd-9c05-6dfee1ed89ce": {
+      "person_id": "4a786c8b-6320-4c3b-ba51-d3421df487dc",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, ISTARSKI DEMOKRATSKI SABOR - IDS, HRVATSKA STRANKA UMIROVLJENIKA - HSU",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 15478,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
+    },
+    "hr:candidacy:1c523eda-2b1e-4840-962f-0e597fad86b8": {
+      "person_id": "fe429fed-956d-42ce-a32b-e40cf9a614c4",
+      "election_id": "hr:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ODRŽIVI RAZVOJ HRVATSKE - ORAH",
+      "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+      "preference_votes": 52375,
+      "elected": true,
+      "elected_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf"
     }
   }
 }

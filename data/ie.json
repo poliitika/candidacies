@@ -8,6 +8,8 @@
     "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019",
     "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
     "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+    "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf",
+    "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
     "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
   ],
   "retrieved_on": "2026-12-30",
@@ -286,6 +288,127 @@
       "source": "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
       "elected": true,
       "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+    },
+    "ie:candidacy:7c1e93b2-8bba-4a6b-8ea4-6ff12583b3e5": {
+      "person_id": "73e018b5-2888-41c6-b8cf-660cce8fd0cd",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Sinn Féin",
+      "votes": 83264,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:c92a9ae1-335d-4d92-bb27-5a48794054e8": {
+      "person_id": "76ee393d-d19c-462e-b692-e32b4796382e",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "independent": true,
+      "votes": 35939,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:b4a69ba4-bb47-4d08-8f73-5905701cde2d": {
+      "person_id": "322b46fb-a0b6-476c-9588-2636415a7dc1",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Fine Gael",
+      "votes": 54676,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:361d30a9-9403-4f93-9b26-b9fa4486b189": {
+      "person_id": "6a6b1f89-9836-4cfa-afbc-a9a3db6777b7",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Sinn Féin",
+      "votes": 114727,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:db1daacf-bd8d-411f-9aab-12b587e7bdde": {
+      "person_id": "23f5716e-dc8c-4c42-b883-f1a2199772fe",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "6",
+      "independent": true,
+      "votes": 124063,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:cb789610-a0b4-49a3-b4b6-0c160802c3fd": {
+      "person_id": "511e8fb5-b77c-486a-b58c-9957db1cdb8a",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "9",
+      "independent": true,
+      "votes": 68986,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:ab7b3056-b1c7-4707-9cfa-fa8ca0cdfe0c": {
+      "person_id": "7e50c4d5-d2c7-45bb-ac11-0ea9bf35739a",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "2",
+      "ballot_number": "12",
+      "other_list_name": "Fine Gael",
+      "votes": 92080,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:be10c45a-b1b6-40cb-90ea-3eac4982fe33": {
+      "person_id": "2155b5d3-406b-4acc-949d-e8b2ca26d395",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Fine Gael",
+      "votes": 47453,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:676f3ec1-9946-40c3-af89-caa468c97fbb": {
+      "person_id": "70a8294d-06d0-4771-b921-376779763721",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "Fianna Fáil",
+      "votes": 180329,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:02fc4123-5e04-4d87-bc58-bf4b78f55ca5": {
+      "person_id": "cb542a18-9060-4bba-af7b-43d4fcb91c6b",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "8",
+      "other_list_name": "Fine Gael",
+      "votes": 83520,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:f41b874d-4f69-4e6b-969f-f5f32aed8c23": {
+      "person_id": "33f09170-711c-44d6-8417-0b70b8e9bdbd",
+      "election_id": "ie:election:european-parliament:2014",
+      "district_code": "3",
+      "ballot_number": "9",
+      "other_list_name": "Sinn Féin",
+      "votes": 125309,
+      "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
     }
   }
 }

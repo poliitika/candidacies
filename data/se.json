@@ -2,7 +2,9 @@
   "country_code": "se",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
     "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+    "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip",
     "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
   ],
   "candidacies": {
@@ -484,6 +486,226 @@
       "elected": true,
       "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
       "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:cd97dbe3-6d02-4397-b0a4-bcaaf20e7820": {
+      "person_id": "72664707-c13f-4b78-9ccf-f3c292ca319d",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "3",
+      "preference_votes": 83068,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:0f77adc9-2527-480c-9e3a-dfa9a442da72": {
+      "person_id": "b4210a08-9c62-443b-b6b0-f2912b105724",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "1",
+      "preference_votes": 61285,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:2505f99d-f702-4b68-ba59-e0b8d925561b": {
+      "person_id": "f1599abf-8dc9-41f5-ad77-a63998594798",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "2",
+      "preference_votes": 39816,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:5d972857-236d-4272-8570-c8ba32de0c1b": {
+      "person_id": "9e23dc21-e5dd-496c-adae-596177a9a4d7",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "3",
+      "preference_votes": 32844,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:1214de5e-345e-4943-8aaa-255eeb549d9a": {
+      "person_id": "0f4c9602-654b-42d1-b9c6-50fb728c8d57",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet liberalerna",
+      "ballot_number": "1",
+      "preference_votes": 144364,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:b2823eb8-7e31-405a-a6fa-6c7a3b576005": {
+      "person_id": "995e448e-0ed1-484b-8a5b-d66a93defdb7",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet liberalerna",
+      "ballot_number": "2",
+      "preference_votes": 41328,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:e4c21c51-4c19-475d-b908-9eb9424f38ef": {
+      "person_id": "19689170-ba7e-4303-80f3-9620610d8edc",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 107897,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:88d5ae16-b01b-42f4-b5d6-0a0e90ecd6f4": {
+      "person_id": "665326a5-5289-477f-9f3e-14f38e63b00d",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 176721,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:0d1470b5-fd59-4713-aa3c-60109997434b": {
+      "person_id": "a8448441-e094-41dc-b998-0b9271d04eaf",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 38705,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:90dfa2f0-0116-47fe-b9fd-f377604731e0": {
+      "person_id": "888c4907-842a-4860-927b-2264dc5ec47e",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 38970,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:aa95e34c-cf31-457a-885d-777eb72d7f4b": {
+      "person_id": "2c3e9580-8879-45ed-b1a2-1e73a91ef06c",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "4",
+      "preference_votes": 19887,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:c2110a1d-e92c-4afa-ac07-45055b91a0c9": {
+      "person_id": "7456e9b5-1078-4500-a842-fb3ab69c866a",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "5",
+      "preference_votes": 16664,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:8fa641e6-78c6-4ccb-8a22-81ad40fe9fdd": {
+      "person_id": "d8657f6f-504d-4dab-916c-eea3cdb409b6",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 39942,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:6c1f3041-7705-404e-bd9a-b81284f5e3e7": {
+      "person_id": "ccc4cbb7-022e-4cb4-9285-5ceb1a625426",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "1",
+      "preference_votes": 133765,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:fe722e35-a30e-4c63-9046-09ac05e19501": {
+      "person_id": "75a92837-89cf-4f53-9a5c-9ef98d68b3f5",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "2",
+      "preference_votes": 58623,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:560ca9da-ba67-43bc-b08b-604da4360ef8": {
+      "person_id": "012273ef-135f-44d9-807a-8e3f60a12c4d",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "3",
+      "preference_votes": 8961,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:d42aa16f-cf0a-49c0-ae1e-4c7c9931af16": {
+      "person_id": "73956a43-e116-4274-8894-06b61e56868e",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "4",
+      "preference_votes": 6822,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:613ef576-5761-4683-b98b-26bba3412697": {
+      "person_id": "5a527cc3-3302-4fbe-b90b-e9d74f471b2c",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 43643,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:449fbe64-15a9-403c-a801-c9b40188e7bf": {
+      "person_id": "31d3a587-7e3b-4e80-a95d-e178cc02cbe9",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 27628,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
+    },
+    "se:candidacy:604ab7b8-90c7-439a-b1ba-117bfaee7110": {
+      "person_id": "b3fffefe-f622-4cb2-aaa7-fbfd22c7cca4",
+      "election_id": "se:election:european-parliament:2014",
+      "district_code": "00",
+      "other_list_name": "Feministiskt initiativ",
+      "ballot_number": "1",
+      "preference_votes": 76211,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
+      "elected_source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip"
     }
   }
 }

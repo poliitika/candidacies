@@ -40,6 +40,7 @@ EP_PREFERENCES = {
     'fr:election:european-parliament:2024': 0,
     'gr:election:european-parliament:2019': 4,
     'gr:election:european-parliament:2024': 4,
+    'hr:election:european-parliament:2014': 1,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
     'hu:election:european-parliament:2019': 0,
@@ -51,6 +52,7 @@ EP_PREFERENCES = {
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
+    'se:election:european-parliament:2014': 1,
     'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2014': 1,
@@ -70,6 +72,7 @@ EP_TARGETS = {
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
+    'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
@@ -365,7 +368,8 @@ def validate(data, elections):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
-        if eid in ('ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
+        if eid in ('ie:election:european-parliament:2014', 'ie:election:european-parliament:2019',
+                   'ie:election:european-parliament:2024'):
             number_scope = code
             ballot = row.get('ballot_number', '0')
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
