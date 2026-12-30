@@ -1,0 +1,166 @@
+{
+  "country_code": "ie",
+  "sources": [
+    "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
+    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "ie:candidacy:76ed65e8-6936-4c04-8096-5602c15b3783": {
+      "person_id": "c1cf738d-60a1-452d-a574-5805f383c71c",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Fianna Fáil",
+      "votes": 62147,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024"
+    },
+    "ie:candidacy:4e03f0d3-6342-4b12-a354-bfd2b7a804c0": {
+      "person_id": "73e018b5-2888-41c6-b8cf-660cce8fd0cd",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Sinn Féin",
+      "votes": 35431,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024"
+    },
+    "ie:candidacy:33e21a40-e0ae-46db-bf2a-eda1034af4ce": {
+      "person_id": "58d1cf23-a512-49ab-aba0-5af4bbd5015a",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "Fine Gael",
+      "votes": 61344,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024"
+    },
+    "ie:candidacy:d03c7a10-0ce7-4fb7-a5a8-014c767dc547": {
+      "person_id": "ebf34afd-0804-40b5-82f8-622bbbec72e1",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "19",
+      "other_list_name": "The Labour Party",
+      "votes": 30733,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024"
+    },
+    "ie:candidacy:042a293c-de22-403c-9796-5c3d1219bf6c": {
+      "person_id": "5708031f-24ee-46b1-aa86-040014d3f884",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "2",
+      "ballot_number": "4",
+      "other_list_name": "Fine Gael",
+      "votes": 73888,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west"
+    },
+    "ie:candidacy:43e407f1-ef7e-4360-859d-d50c2930ecd3": {
+      "person_id": "ab1be9a9-e1a8-474f-96e8-14e570a9ffe0",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "2",
+      "ballot_number": "7",
+      "other_list_name": "Fianna Fáil",
+      "votes": 73908,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west"
+    },
+    "ie:candidacy:60826e82-4f3b-42aa-84a4-b532d32a41cc": {
+      "person_id": "23f5716e-dc8c-4c42-b883-f1a2199772fe",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "2",
+      "ballot_number": "8",
+      "independent": true,
+      "votes": 78214,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west"
+    },
+    "ie:candidacy:9ff73db5-6292-4a28-bd72-2ff4692c005c": {
+      "person_id": "438c6ac0-5944-4a19-9c0f-fb3f3481e1de",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "2",
+      "ballot_number": "18",
+      "other_list_name": "Independent Ireland",
+      "votes": 57297,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west"
+    },
+    "ie:candidacy:04ce49d3-864c-4593-a12a-265b222b9917": {
+      "person_id": "c1b91406-6510-4d3f-9ae0-88ba0ef381df",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "2",
+      "ballot_number": "25",
+      "other_list_name": "Fine Gael",
+      "votes": 71476,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west"
+    },
+    "ie:candidacy:b495c42b-b5e6-4cf5-899f-4608b0bcf2cb": {
+      "person_id": "2d4db1d7-e863-4e6a-ae5f-d97ab00bea78",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "3",
+      "ballot_number": "7",
+      "other_list_name": "Sinn Féin",
+      "votes": 50580,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    },
+    "ie:candidacy:6dfb665a-9314-479a-aef8-c376c17606f9": {
+      "person_id": "a2b27df6-0977-4ce5-96dc-47a6b429fb65",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "3",
+      "ballot_number": "10",
+      "other_list_name": "Fianna Fáil",
+      "votes": 91074,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    },
+    "ie:candidacy:f39cd2e9-aa90-4cc4-9d5c-323c36c4c3d5": {
+      "person_id": "cb542a18-9060-4bba-af7b-43d4fcb91c6b",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "3",
+      "ballot_number": "11",
+      "other_list_name": "Fine Gael",
+      "votes": 122777,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    },
+    "ie:candidacy:e767d91b-28f6-4df0-9e99-fda12204d0ee": {
+      "person_id": "938b9123-3e64-4aa3-bbfa-d4c22037858b",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "3",
+      "ballot_number": "15",
+      "independent": true,
+      "votes": 56339,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    },
+    "ie:candidacy:4149053c-011b-434c-830b-8db80443cc5c": {
+      "person_id": "2d9083e8-fe2f-4060-bafa-c5de673f4c6c",
+      "election_id": "ie:election:european-parliament:2024",
+      "district_code": "3",
+      "ballot_number": "18",
+      "other_list_name": "Fianna Fáil",
+      "votes": 55209,
+      "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+      "elected": true,
+      "elected_source": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city"
+    }
+  }
+}

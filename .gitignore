@@ -1,5 +1,6 @@
 /data/*
 !/data/at.json
+!/data/be.json
 !/data/bg.json
 !/data/cz.json
 !/data/dk.json
@@ -10,12 +11,15 @@
 !/data/gr.json
 !/data/hr.json
 !/data/hu.json
+!/data/ie.json
 !/data/lt.json
 !/data/lu.json
 !/data/lv.json
+!/data/mt.json
 !/data/nl.json
 !/data/pl.json
 !/data/pt.json
+!/data/ro.json
 !/data/se.json
 !/data/si.json
 !/data/sk.json

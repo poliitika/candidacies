@@ -1,0 +1,254 @@
+{
+  "country_code": "be",
+  "sources": [
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf",
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L63023_2024.xlsx",
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "be:candidacy:e914865e-a473-49ff-a1f5-b483f696c7ef": {
+      "person_id": "357937e4-1466-4af6-b615-3c28535738fd",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "1",
+      "preference_votes": 318151,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:565b9c6d-a7ca-4546-b0fb-2c76b5a2edfd": {
+      "person_id": "38cabcb7-845d-47b7-9728-db88bd58f334",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "2",
+      "preference_votes": 69077,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:e7efce19-ad3e-413c-befd-71f4d1d5e0d7": {
+      "person_id": "7a00f291-f761-403f-b546-128cd4d6e847",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "3",
+      "preference_votes": 71726,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:738300e7-d0d5-49e7-a713-ebd7e9e24314": {
+      "person_id": "034d4c1f-0411-4d27-89a7-b8014a03147d",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "Open Vld Renew EU",
+      "ballot_number": "1",
+      "preference_votes": 71557,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:09d7e642-b8ad-4192-9508-b3551868ddff": {
+      "person_id": "424b4b01-2f4a-48fe-90fb-b7fc9b02a665",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "PVDA",
+      "ballot_number": "1",
+      "preference_votes": 72434,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:afdbd2a9-050b-4164-84b4-4805f238befc": {
+      "person_id": "52fcda59-37c5-4c87-8e66-65d662c97e36",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "Vooruit",
+      "ballot_number": "1",
+      "preference_votes": 109294,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:1c047bf4-2c6e-4929-8e78-3dc685e80cb5": {
+      "person_id": "1d25f936-63ea-4b02-a1a8-6a948af4b907",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "Vooruit",
+      "ballot_number": "2",
+      "preference_votes": 105972,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:7b86720f-c929-490e-a56c-e1259706dfca": {
+      "person_id": "6ba54c92-a877-4607-b8a2-5bf816d784a5",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "1",
+      "preference_votes": 213609,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:d06ed153-d7e3-47df-8e1c-32c687c316ec": {
+      "person_id": "e1e044d2-9610-4ded-a718-747fd125ee2e",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "2",
+      "preference_votes": 76943,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:9791bb6f-448f-4ffc-8f63-0bdbee92d2fa": {
+      "person_id": "f3a3bb91-b42a-4205-8478-87208dfadd8a",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "3",
+      "preference_votes": 58093,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:b1dfa6e7-1836-493a-888c-93bf08c31014": {
+      "person_id": "cc30a4d5-f42c-464b-823d-bebd094a8bb6",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "GROEN",
+      "ballot_number": "1",
+      "preference_votes": 88757,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:784cf19b-229c-4d70-bf9a-c5fb4797905e": {
+      "person_id": "bd67c317-8ee8-4920-a143-69e29342a16b",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "cd&v",
+      "ballot_number": "1",
+      "preference_votes": 146745,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:3ed9a5d1-424d-452e-9f6f-6b76c6ccedcd": {
+      "person_id": "9382b149-e33b-4c14-bff0-bf4ce9905101",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L12025",
+      "other_list_name": "cd&v",
+      "ballot_number": "2",
+      "preference_votes": 48512,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:20552b45-2218-4ceb-b096-1d982c257733": {
+      "person_id": "913255f9-4565-42fc-970a-ef7db365e8ec",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L63023",
+      "other_list_name": "CSP",
+      "ballot_number": "1",
+      "preference_votes": 11035,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L63023_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:a0d92b0f-ad12-45d8-b0ef-85336140f3ed": {
+      "person_id": "da223a2a-4691-443c-b501-1986308cbc97",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "1",
+      "preference_votes": 543821,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:b5674d1d-9b24-42e3-8f72-6777a0e4b9fe": {
+      "person_id": "4aca299f-3e04-4676-ad31-1a966afe0533",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "2",
+      "preference_votes": 72761,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:eba709de-8bbf-460d-9e16-56fb2f1ae6fe": {
+      "person_id": "5a5be888-6dd8-4911-8dfb-83b344a935a1",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "3",
+      "preference_votes": 48365,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:f4c2b33b-d28c-4cb7-9457-8e5867e56288": {
+      "person_id": "f706d073-dd01-4766-9ab8-0149b029f245",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "1",
+      "preference_votes": 181797,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:3ac2e438-7eb8-4093-aa7b-6544237a7ec4": {
+      "person_id": "d8e05c05-1c40-4507-9d34-2e9daf51cf55",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "2",
+      "preference_votes": 45260,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:cbb7759e-cde7-45b3-8888-af9c9905e160": {
+      "person_id": "fd8d514d-a9f5-4b0c-8615-cfbf44a0ab0d",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "LES ENGAGÉS",
+      "ballot_number": "1",
+      "preference_votes": 63530,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:342acf92-643b-4191-93a7-6ebc27293732": {
+      "person_id": "92c39494-ac13-41f8-8dad-84c916ce5afe",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "PTB",
+      "ballot_number": "1",
+      "preference_votes": 87263,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    },
+    "be:candidacy:09fe20a4-73bf-46c2-bc88-2ec4dd4d467b": {
+      "person_id": "0e4c6dda-5576-492f-b4be-c25a59fe8ed2",
+      "election_id": "be:election:european-parliament:2024",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "ballot_number": "1",
+      "preference_votes": 53192,
+      "elected": true,
+      "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+      "elected_source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf"
+    }
+  }
+}

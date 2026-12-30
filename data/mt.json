@@ -1,0 +1,125 @@
+{
+  "country_code": "mt",
+  "sources": [
+    "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+    "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+    "https://valletta.europarl.europa.eu/home/meps.html"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "mt:candidacy:84fe909c-7cb3-4a2a-960d-11b78b9c9765": {
+      "person_id": "9f2d267e-5541-4f02-844a-b65660b6bfcc",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "2",
+      "other_list_name": "Partit Laburista",
+      "votes": 63899,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:8f484b33-2784-484b-a724-855792c474fe": {
+      "person_id": "9ea5026a-5c1f-4b19-afe9-f4fee4930ba2",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "3",
+      "other_list_name": "Partit Laburista",
+      "votes": 11703,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:741c7e77-2974-40e7-b3d6-a4e897fc0cdb": {
+      "person_id": "e4903908-1ffb-46a2-ac30-6400e42ae573",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "5",
+      "other_list_name": "Partit Laburista",
+      "votes": 10792,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:7529b615-319b-464a-8203-890dfdf560d7": {
+      "person_id": "5e229a6c-5706-45b7-af93-9499db33876d",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "2",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 9418,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a": {
+      "person_id": "f7219606-975a-49e4-8313-969ffec71aa4",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "6",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 3683,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886": {
+      "person_id": "067f17b7-e317-4646-a14e-2540df99805a",
+      "election_id": "mt:election:european-parliament:2024",
+      "district_code": "MT",
+      "ballot_number": "7",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 87473,
+      "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+      "elected": true,
+      "elected_source": "https://valletta.europarl.europa.eu/home/meps.html",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-30",
+          "source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+          "comment": "One-based alphabetical position within the party, checked against the first count and the statutory order. The original printed ballot remains unchecked."
+        }
+      ]
+    }
+  }
+}

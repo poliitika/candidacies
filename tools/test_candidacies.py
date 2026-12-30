@@ -248,7 +248,7 @@ class CandidacyTest(unittest.TestCase):
             validate(data, elections)
 
     def test_european_list_positions_and_preference_limits(self):
-        for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'):
+        for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk'):
             eid = f'{cc}:election:european-parliament:2024'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
             election = dict(districts={'1': {}}, list_vote_target='list', seats=2, results={'other_lists': lists})
@@ -262,7 +262,7 @@ class CandidacyTest(unittest.TestCase):
             a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
                          election_id=eid, district_code='1') for name in ('A', 'B')]
             check(a, b)
-            if cc in ('es', 'fr', 'hu', 'pt'):
+            if cc in ('es', 'fr', 'hu', 'pt', 'ro'):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=0))
                 winner = dict(a, elected=True, elected_source=SOURCE)
@@ -294,7 +294,8 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(a, ballot_number=str(gap)))
 
     def test_european_positions_and_types_of_personal_votes(self):
-        for cc, target in [('lv', 'list'), ('nl', 'candidate'), ('pl', 'candidate'), ('lu', 'list_or_candidates')]:
+        for cc, target in [('lv', 'list'), ('mt', 'candidate'), ('nl', 'candidate'),
+                           ('pl', 'candidate'), ('lu', 'list_or_candidates')]:
             eid = f'{cc}:election:european-parliament:2024'
             lists = [dict(name=name, list_number=n, candidates=10, votes=10)
                      for n, name in [(8, 'A'), (9, 'B')]]
@@ -339,6 +340,46 @@ class CandidacyTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'preference votes'):
                 check(*marks[:2], dict(b, preference_votes=4),
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
+
+    def test_college_preferences_constituency_order_and_independent_options(self):
+        for cc in ('be', 'ie', 'ro'):
+            eid = f'{cc}:election:european-parliament:2024'
+            group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
+                         district_votes={'1': 10, '2': 20})
+            election = dict(districts={'1': {'candidates': 3}, '2': {'candidates': 4}}, seats=1,
+                            list_vote_target='candidate' if cc == 'ie' else 'list',
+                            results={'other_lists': [group], 'independents': dict(votes=10, seats=1)})
+            elections = dict(country_code=cc, elections={eid: election})
+
+            def check(*rows):
+                data = dict(snapshot(), country_code=cc, candidacies={
+                    f'{cc}:candidacy:{uuid4()}': row for row in rows})
+                validate(data, elections)
+
+            a = dict(candidate(other_list_name='A', ballot_number='1'), election_id=eid, district_code='1')
+            b = dict(candidate(independent=True, ballot_number='1'), election_id=eid, district_code='1')
+            if cc == 'be':
+                first = dict(a, preference_votes=10)
+                check(first, dict(first, ballot_number='2', person_id=str(uuid4())),
+                      dict(first, district_code='2', person_id=str(uuid4()), preference_votes=20))
+                with self.assertRaisesRegex(ValueError, 'preference votes'):
+                    check(dict(a, preference_votes=11))
+                with self.assertRaisesRegex(ValueError, 'list position'):
+                    check(dict(a, ballot_number='3'))
+            elif cc == 'ie':
+                check(a, dict(b, district_code='2', votes=10))
+                with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+                    check(a, b)
+                for pos in ('01', '0', '4'):
+                    with self.assertRaisesRegex(ValueError, 'Irish'):
+                        check(dict(b, ballot_number=pos))
+            else:
+                win = dict(b, ballot_number='15', votes=10, elected=True, elected_source=SOURCE)
+                check(win)
+                check(dict(win, ballot_number='16', elected=False))
+                for pos in ('12', '13', '17', '015'):
+                    with self.assertRaisesRegex(ValueError, 'Romanian'):
+                        check(dict(win, ballot_number=pos))
 
     def test_latvian_positions_and_seats_are_local_to_a_list_and_district(self):
         eid = 'lv:election:parliament:2022'

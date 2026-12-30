@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **42,426 candidacies in 59 direct public elections**. Of 12,803 initial wins, 9,164 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **42,501 candidacies in 63 direct public elections**. Of 12,878 initial wins, 9,239 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -9,6 +9,7 @@ The dataset covers **42,426 candidacies in 59 direct public elections**. Of 12,8
 | [Latvia](data/lv.json) | 7 | 609 | 318 | 609 |
 | [Lithuania](data/lt.json) | 9 | 1,133 | 301 | 1,133 |
 | [Austria](data/at.json) | 1 | 20 | 20 | 20 |
+| [Belgium](data/be.json) | 1 | 22 | 22 | 22 |
 | [Bulgaria](data/bg.json) | 1 | 17 | 17 | 17 |
 | [Croatia](data/hr.json) | 1 | 12 | 12 | 12 |
 | [Czechia](data/cz.json) | 1 | 21 | 21 | 21 |
@@ -16,10 +17,13 @@ The dataset covers **42,426 candidacies in 59 direct public elections**. Of 12,8
 | [France](data/fr.json) | 1 | 81 | 81 | 81 |
 | [Greece](data/gr.json) | 1 | 21 | 21 | 21 |
 | [Hungary](data/hu.json) | 1 | 21 | 21 | 21 |
+| [Ireland](data/ie.json) | 1 | 14 | 14 | 14 |
 | [Luxembourg](data/lu.json) | 1 | 6 | 6 | 6 |
+| [Malta](data/mt.json) | 1 | 6 | 6 | 6 |
 | [Netherlands](data/nl.json) | 1 | 31 | 31 | 31 |
 | [Poland](data/pl.json) | 1 | 53 | 53 | 53 |
 | [Portugal](data/pt.json) | 1 | 21 | 21 | 21 |
+| [Romania](data/ro.json) | 1 | 33 | 33 | 33 |
 | [Slovakia](data/sk.json) | 1 | 15 | 15 | 15 |
 | [Slovenia](data/si.json) | 1 | 9 | 9 | 9 |
 | [Spain](data/es.json) | 1 | 61 | 61 | 61 |
@@ -29,13 +33,17 @@ Use the [person index and lookup example](https://github.com/poliitika/people#na
 
 ## European Parliament list ballots in 2024
 
-Outside Estonia, the files cover all 460 initial winners in 19 countries. Of these, 433 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
+Outside Estonia, the files cover all 535 initial winners in 23 countries. Of these, 508 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
 
-[Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md) · [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) · [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) · [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) · [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2024.md) · [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2024.md) · [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) · [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) · [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
+[Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2024.md) · [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md) · [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) · [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) · [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) · [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2024.md) · [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2024.md) · [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2024.md) · [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) · [Malta](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2024.md) · [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) · [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Romania](https://github.com/poliitika/elections/blob/main/docs/RO-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
 
 Use `election_id`, `district_code`, `other_list_name` and `ballot_number` together. Finland numbered candidates 2–233 nationally. The Netherlands and Poland numbered candidates within lists, starting again in each Polish district. All three required a personal vote, recorded in `votes`. List 8 in Poland’s district 3 skips position 7.
 
-On the other lists, the number gives the original one-based position. Denmark uses the printed order. Sweden has one printed list for each winning party. Ineligible positions keep their numbers. France, Hungary, Portugal and Spain used closed lists. We checked the winning positions against the seats won by each list.
+In Ireland and Malta `votes` holds first preferences. Read `elected` from the outcome after transfers. Ireland’s `ballot_number` gives the position across a constituency, including independents. For Malta we reconstructed each position within the party from the alphabetical order and marked the missing ballot check in `flags`.
+
+For Belgium the original position belongs to the list within an electoral college. A voter could mark several candidates on the same list. We record personal marks before the distribution of list votes. In Romania the independent winner’s number is option 15 on the national ballot.
+
+On the other lists, the number gives the original one-based position. Denmark uses the printed order. Sweden has one printed list for each winning party. Ineligible positions keep their numbers. France, Hungary, Portugal, Romania and Spain used closed lists. We checked the winning positions against the seats won by each list.
 
 Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia one voter could mark two names, so the sum of preferences can exceed the list vote. Greece allowed four marks and Lithuania five. Austria, Bulgaria, Croatia, Denmark, Slovenia and Sweden allowed one mark. We could not verify the Danish preference counts. Latvia allowed plus marks and deletions. The resulting scores stay separate from vote counts. In Luxembourg `preference_votes` counts individual marks only. Voters could distribute six votes across lists and give a candidate up to two. For Estonia, see the [separate results](#european-parliament-2024).
 
@@ -115,7 +123,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/9bdd7b0958bf04ef179f49767e1c2f1a1429a208). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/6cfc1e5f16580dff9ebb6c2447574c2b5ba44683). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -274,6 +282,10 @@ Lithuanian results cite the Central Electoral Commission (VRK). We checked both 
 For the 2024 European Parliament results we used the Austrian Federal Electoral Authority, Croatia’s DIP, Český statistický úřad (ČSÚ), Denmark’s Ministry of the Interior and Health, Portugal’s Comissão Nacional de Eleições, Slovakia’s State Commission and Ministry of the Interior, Slovenia’s Državna volilna komisija and Sweden’s Valmyndigheten. We selected and reformatted election facts. See the [country notes and terms](https://github.com/poliitika/elections#european-parliament-in-2024) and [ČSÚ terms](https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the statistical information covered there).
 
 For the 2024 European Parliament election we also used the Bulgarian Central Election Commission, the Finnish Ministry of Justice, the Greek Ministry of the Interior and Supreme Court, Latvia’s CVK, Lithuania’s VRK, the Luxembourg government, the Dutch Kiesraad and Poland’s Państwowa Komisja Wyborcza. We matched initial winners to original nominations and reformatted the electoral facts. The [country notes](https://github.com/poliitika/elections#european-parliament-in-2024) give sources and terms.
+
+We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+
+For Belgium we used the Service public fédéral Intérieur / Federale Overheidsdienst Binnenlandse Zaken college returns. For Romania we used the Central Electoral Bureau’s ballot and declaration. In Malta we checked the first counts reported by the Times of Malta, the TVM declaration report and the European Parliament’s [election confirmation](https://valletta.europarl.europa.eu/home/meps.html).
 
 For France we used the Ministère de l’intérieur’s [candidate lists](https://www.data.gouv.fr/datasets/elections-europeennes-du-9-juin-2024-candidatures-enregistrees), updated 28 May 2024, and [results](https://www.data.gouv.fr/datasets/resultats-des-elections-europeennes-du-9-juin-2024), updated 13 June 2024, under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf). The [Journal officiel archive](https://www.data.gouv.fr/datasets/jorf-les-donnees-de-l-edition-lois-et-decrets-du-journal-officiel) from the Premier ministre and DILA, updated 9 November 2026, provides the [proclamation and corrections](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md#official-notices). Hungary’s [Nemzeti Választási Iroda](https://vtr.valasztas.hu/ep2024/) published the [register and national return](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md). We retained the original electoral facts and checked mandate positions.
 

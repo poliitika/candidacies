@@ -1,0 +1,341 @@
+{
+  "country_code": "ro",
+  "sources": [
+    "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+    "https://www.ilegis.ro/oficiale/index/act/284123"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "ro:candidacy:5c768cd6-f13c-48a8-a2d3-344731bb8c0d": {
+      "person_id": "52285c1e-bf7e-4698-9741-e3d462ff873f",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:678ef267-5927-459a-88f1-9643936c792f": {
+      "person_id": "0548b1ed-2b9c-4191-8074-dc965be5009e",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:35730cc1-dd31-4744-a3e5-8ebbdf787afd": {
+      "person_id": "3d50caac-140b-46b4-b1db-bbc5a0959b00",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:e5ebb576-ba77-414c-88b4-1eea3741af88": {
+      "person_id": "d7946e4d-04bb-4351-a3d6-8a93469a598b",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:cdaf8684-cce3-4cde-98ff-6d33cdae435d": {
+      "person_id": "e95e7077-836a-4007-8bf3-d230b0261497",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:a55ca3ac-decb-4bce-aed8-82717599b3dd": {
+      "person_id": "b5ef6f77-7cc1-4e70-a627-0921cbee2b8e",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:e3b1e365-25fa-489a-a63e-4fe84db9f5f4": {
+      "person_id": "b60f0bd3-cf07-4547-b3b5-7841deff4ea8",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:f663c8c4-bff0-415f-b57f-e6dc72a93cfc": {
+      "person_id": "20efe3b2-df67-41b3-9ddf-a2bd128ace2f",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:daa3b366-833f-45ac-b34d-ba50a9db79fa": {
+      "person_id": "c3319147-a278-4e64-8b78-6a296e62a11b",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:cc38a654-9ace-4aa7-a9a2-9bbe0e178795": {
+      "person_id": "cf254496-f95f-45e1-b930-065b276d3521",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:b439e7ee-c8f6-40da-8542-54b722681ecd": {
+      "person_id": "22c180c8-e877-41f8-bbfe-4049720dc600",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:d15f2b38-ccab-46f2-901a-068510650609": {
+      "person_id": "cfa3abcc-ff63-4b6c-a8a0-e244890fcc5f",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:80b4176a-fed6-46e1-a03e-395fa422e628": {
+      "person_id": "9144f9f4-fdc8-41a3-9ba1-f3ac1197a1c9",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:541f4afc-d1d9-4e12-abf1-e2ce2e518399": {
+      "person_id": "e01a40a1-0d38-4277-b777-5c826bcc0750",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:238659f6-e21a-4524-bbd2-f67b6a249d3b": {
+      "person_id": "41a68000-8ae7-4543-adba-34c4d7fd95b8",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "13",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:7a4a3667-1830-477e-9c82-22bc2517d762": {
+      "person_id": "7c4066c2-6d7e-4d35-ad9c-ab71d3f7b70b",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "14",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:dd0f3561-a0e5-4743-a516-4bf979cdfae9": {
+      "person_id": "f6f43240-082a-45b6-8cce-b1ce84ddd1fe",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "15",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:48a87171-5e3b-4a07-b104-d80d1ba48530": {
+      "person_id": "176899bb-fc74-434d-a302-6ee529cdbe3e",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:9c46c2f3-81a9-4d38-bea1-f059e1e6f9f9": {
+      "person_id": "ba985510-c946-4256-a5e5-89746a06a9fd",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "17",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:dd3ca16c-1571-43d8-9187-4c28da99c3b1": {
+      "person_id": "ef6c1fae-9261-48b3-9601-007a509ffb29",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "18",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:81d498dd-0c65-4ed2-a26d-1ed0812dcd31": {
+      "person_id": "e2f7ca31-ebe6-4c24-85af-ce5988ae4240",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "19",
+      "other_list_name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:0837ab03-7b68-404b-a13c-04264d52ce5e": {
+      "person_id": "2d6256a0-d7dd-44a8-ac8a-ad8e9c2895dc",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:55b126c1-8c8e-4644-9765-57d2eedf7d2f": {
+      "person_id": "7abeabb6-7851-4720-b9d6-b9d3ff71ae99",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:7ca026c4-4485-4666-8168-3c00d5ff5a68": {
+      "person_id": "828318de-6fd9-4be2-93d2-d53ad9341b69",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:32dff82d-e895-4d55-8156-6a146bc46414": {
+      "person_id": "9608b240-ba06-4564-a265-f61332d6a79a",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:7326b5fc-491f-4950-9be1-9e37bb670585": {
+      "person_id": "601773d2-233d-4b75-9916-3cc362da0fde",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:8655ccdc-c526-4f65-9e0d-4b47f3e4ad1d": {
+      "person_id": "c505b819-257a-4f32-b0a6-b823a2ea83af",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ALIANȚA AUR",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:c58ff37c-9619-4c60-9928-be9891166f73": {
+      "person_id": "bf89dcc4-91c4-4c64-a610-dd3827cf80ff",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ALIANȚA DREAPTA UNITĂ USR - PMP - FORȚA DREPTEI",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:1fcbdd2d-7153-4d41-b33d-f9d6ced5eb0c": {
+      "person_id": "52e4a30a-39d4-488a-9456-5b330cf086b5",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ALIANȚA DREAPTA UNITĂ USR - PMP - FORȚA DREPTEI",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:59e9971c-a9c7-4217-b4d2-dd86266571ca": {
+      "person_id": "ba75db1a-9aeb-48df-b076-5bf64146c739",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ALIANȚA DREAPTA UNITĂ USR - PMP - FORȚA DREPTEI",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:be413593-96bb-413a-82d9-2b31b357d6dd": {
+      "person_id": "a3d3102e-a335-47ca-832c-6b0fad8dcbdc",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PARTIDUL S.O.S. ROMÂNIA",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:775536ac-9365-469c-8658-d8e0f735fa15": {
+      "person_id": "2e5760b0-1c2e-482d-84cf-1626330122c3",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PARTIDUL S.O.S. ROMÂNIA",
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    },
+    "ro:candidacy:7659dd6f-a4c9-43a5-9885-29c52520feb0": {
+      "person_id": "c6425523-d4c1-4ffd-85b7-01965100d332",
+      "election_id": "ro:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "15",
+      "independent": true,
+      "votes": 275796,
+      "source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/284123"
+    }
+  }
+}

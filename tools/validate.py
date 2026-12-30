@@ -28,14 +28,17 @@ EP_PREFERENCES = {
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2024': 5,
     'pt:election:european-parliament:2024': 0,
+    'ro:election:european-parliament:2024': 0,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2024': 1,
     'sk:election:european-parliament:2024': 2,
 }
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
+    'be:election:european-parliament:2024': 'list',
     'lu:election:european-parliament:2024': 'list_or_candidates',
     'lv:election:european-parliament:2024': 'list',
+    'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
     'pl:election:european-parliament:2024': 'candidate',
 }
@@ -275,18 +278,27 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in EP_PREFERENCES or eid in EP_TARGETS:
+        if eid == 'ie:election:european-parliament:2024':
+            number_scope = code
+            ballot = row.get('ballot_number', '0')
+            if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
+                    or int(ballot) > district['candidates']):
+                raise ValueError('Invalid Irish constituency ballot position')
+        if eid == 'ro:election:european-parliament:2024' and row.get('independent'):
+            ballot = row.get('ballot_number')
+            if (election.get('list_vote_target') != 'list' or ballot not in ('13', '14', '15', '16')
+                    or ('elected' in row and row['elected'] != (ballot == '15'))):
+                raise ValueError('Invalid Romanian independent ballot option or outcome')
+        elif eid in EP_PREFERENCES or eid in EP_TARGETS:
             target = EP_TARGETS.get(eid, 'list')
             if election.get('list_vote_target') != target or 'other_list_name' not in row:
                 raise ValueError('Expected a European Parliament list ballot')
             number_scope = (code, row['other_list_name'])
             list_id = group.get('list_number', row['other_list_name'])
             gaps = EP_GAPS.get((data['country_code'], list_id), ())
-            size = group.get('candidates', 0)
-            if eid == 'pl:election:european-parliament:2024':
-                size = group['district_candidates'][code]
-                if (code, list_id) == ('3', 8):
-                    gaps = {7}
+            size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
+            if eid == 'pl:election:european-parliament:2024' and (code, list_id) == ('3', 8):
+                gaps = {7}
             ballot = row.get('ballot_number', '0')
             if ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps):
                 raise ValueError('Invalid European Parliament list position')
@@ -297,12 +309,16 @@ def validate(data, elections):
                 votes = row['preference_votes']
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
+                total = group['votes']
+                if eid == 'be:election:european-parliament:2024':
+                    # A voter can mark every principal candidate once on the selected college list.
+                    limit, total = size, group['district_votes'][code]
                 if target == 'list_or_candidates':
                     counts[eid, 'marks'] += votes
                     if votes > 2 * election['valid_ballots'] or counts[eid, 'marks'] > 6 * election['valid_ballots']:
                         raise ValueError('Excess Luxembourg preference votes')
                     limit = 1  # The list total already includes every individual mark.
-                if not limit or votes > group['votes'] or counts[bucket] > limit * group['votes']:
+                if not limit or votes > total or counts[bucket] > limit * total:
                     raise ValueError('Excess preference votes')
         elif 'preference_votes' in row:
             raise ValueError('Unexpected preference votes')
