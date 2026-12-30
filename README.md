@@ -1,13 +1,13 @@
 # Election candidacies
 
-The dataset covers **41,388 candidacies in 35 direct public elections**. Of 11,765 initial wins, 8,576 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **41,666 candidacies in 37 direct public elections**. Of 12,043 initial wins, 8,603 link to a person. Each record cites an official election report. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
 | [Finland](data/fi.json) | 8 | 1,600 | 852 | 1,600 |
 | [Latvia](data/lv.json) | 3 | 300 | 200 | 300 |
-| [Lithuania](data/lt.json) | 6 | 844 | 273 | 844 |
+| [Lithuania](data/lt.json) | 8 | 1,122 | 300 | 1,122 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
@@ -33,10 +33,12 @@ The [Statistics Finland workbooks](#checking-constituency-results) give 1,390,29
 
 ## Lithuania
 
-Each [Seimas winner](data/lt.json) has one candidacy. Of the 844 initial wins, 719 involved both ballots. The national lists filled 420 seats and the single-member districts filled 424. Two district results in 2012 were annulled. The two March 2013 repeat elections are separate.
+Each [Seimas winner](data/lt.json) has one candidacy. Of the 1,122 initial wins, 948 involved both ballots. The national lists filled 560 seats and the single-member districts filled 562. Four districts missed the turnout threshold in 1996 and two results were annulled in 2012. The 1997 and 2013 repeat elections are separate.
 
 | Election | Winners on a list | Winners in a district contest | On both ballots | Initial wins | Linked wins |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| 1996 | 132 | 120 | 115 | 137 | 8 |
+| 2000 | 138 | 117 | 114 | 141 | 19 |
 | 2004 | 136 | 118 | 113 | 141 | 17 |
 | 2008 | 137 | 124 | 120 | 141 | 15 |
 | 2012 | 133 | 117 | 111 | 139 | 31 |
@@ -46,7 +48,7 @@ Each [Seimas winner](data/lt.json) has one candidacy. Of the 844 initial wins, 7
 
 Use `winning_tier` to count the actual seat. The first three numeric columns count the ballots contested by the eventual winners. For example, 23 list winners also reached a district runoff in 2024.
 
-- For `list_ballot`, look up `list_number` in the election’s `mixed_member.list_results`. Read `position` in the original register at `registration_source` and `final_rank` in the results at `source`. Preserve gaps in the original numbers. We record `preference_votes` from 2008 onwards. The 2004 ratings use different rules.
+- For `list_ballot`, look up `list_number` (in 1996, `list_source_order`) in the election’s `mixed_member.list_results`. Read `position` in the original register at `registration_source` and `final_rank` in the results at `source`. Preserve gaps in the original numbers. We record `preference_votes` from 2008 onwards. Earlier ratings use different rules. In [1996](https://github.com/poliitika/people/blob/main/docs/LITHUANIA.md#the-1996-election-and-repeat-elections) list keys are one-based source indices. We derived ranks from the published order and omitted them for the two winners on unranked lists.
 - For `single_member_ballot`, look up `district_code` in `mixed_member.single_member_results`. The registered `nomination` can differ from the national list. Check `first_round_votes` against `source` and any `runoff_votes` against `runoff_source`. Omit the runoff pair for first-round winners and candidates who did not advance.
 - Use the top-level `source` to locate the entry and `elected_source` for the official initial win. Keep votes from each round and ballot separate. Check the [election totals](https://github.com/poliitika/elections/blob/main/docs/LT.md#definitions-and-ballot-coverage) and [identity checks and discrepancies](https://github.com/poliitika/people/blob/main/docs/LITHUANIA.md#checking-the-winning-entries).
 

@@ -24,6 +24,8 @@ LV_EXCLUSIONS = {
 }
 # Original VRK positions skipped in the published registers. Final ranks are consecutive.
 LT_GAPS = {
+    '1996': {'17': {76}},
+    '2000': {'1': {30}},
     '2004': {'3': {89}, '4': {27}, '5': {77}, '7': {67}, '8': {82, 118}, '9': {19},
              '10': {27}, '15': {63, 70}},
     '2008': {'4': {35, 40}, '7': {30}, '9': {14}, '10': {67}, '13': {132}, '16': {12}},
@@ -36,6 +38,12 @@ LT_GAPS = {
              '14': {94}, '15': {17, 27, 87, 98, 101}, '16': {79}, '17': {91, 94}},
     '2024': {'1': {55, 98, 102}, '3': {96}, '5': {22, 36}, '6': {4, 124}, '9': {2, 5},
              '10': {14}, '11': {132}, '12': {8}, '16': {106}, '17': {88}},
+}
+# Sums of individual votes minus the printed valid totals in the 1996 VRK returns.
+LT_1996_DIFFERENCES = {
+    'first_round': {'3': -5, '34': -13, '51': -9},
+    'runoff': {'7': 2, '8': 1, '31': 6, '39': 1, '41': -473, '48': 4, '49': 13,
+               '50': 3, '51': 4, '55': 7, '61': 3, '63': 9, '71': 3},
 }
 CANDIDATE_LISTS = {
     'ee:election:municipal:2013': 'https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv',
@@ -62,12 +70,19 @@ def check_seimas_winner(row, election, sources, counts, winners):
     on_list = row['winning_tier'] == 'list'
     if 'list_ballot' in row:
         entry = row['list_ballot']
-        number = entry['list_number']
+        number = entry.get('list_number', entry.get('list_source_order'))
+        if ('list_source_order' in entry) != (mixed.get('list_number_basis') == 'source_order'):
+            raise ValueError('Wrong Seimas list reference')
         group = mixed.get('list_results', {}).get(number)
         if not group or not {entry['source'], entry['registration_source']} <= sources:
             raise ValueError('Unknown Seimas list or unlisted evidence')
         gaps = LT_GAPS[year].get(number, set())
+        unranked = year == '1996' and number in ('2', '10', '14', '16', '22')
+        if unranked == ('final_rank' in entry):
+            raise ValueError('Unexpected or missing Seimas final rank')
         for field in ('position', 'final_rank'):
+            if field not in entry:
+                continue
             value = entry[field]
             skipped = gaps if field == 'position' else set()
             counts[eid, number, field, value] += 1
@@ -97,11 +112,17 @@ def check_seimas_winner(row, election, sources, counts, winners):
             key = (eid, code, stage)
             counts[key] += 1
             counts[key, 'votes'] += entry[stage + '_votes']
-            if (counts[key] > district[stage]['candidates']
-                    or counts[key, 'votes'] > district[stage]['valid_ballots']):
+            total = district[stage]['valid_ballots']
+            if year == '1996':
+                total += LT_1996_DIFFERENCES[stage].get(code, 0)
+            if counts[key] > district[stage]['candidates'] or counts[key, 'votes'] > total:
                 raise ValueError('Seimas district round total exceeded')
-            if stage == 'runoff' and counts[key] == 2 and counts[key, 'votes'] != district[stage]['valid_ballots']:
-                raise ValueError('Incomplete Seimas runoff vote total')
+            if stage == 'runoff':
+                if counts[key] == 2 and counts[key, 'votes'] != total:
+                    raise ValueError('Incomplete Seimas runoff vote total')
+                margin = 2 * entry['runoff_votes'] - total
+                if not district.get('annulled') and ((on_list and margin > 0) or (not on_list and margin < 0)):
+                    raise ValueError('Inconsistent Seimas district win or runoff result')
         if not on_list:
             winners[eid, 'district', code] += 1
             nomination = district.get('winning_nomination')
@@ -115,14 +136,10 @@ def check_seimas_winner(row, election, sources, counts, winners):
                     nomination = 'išsikėlė pats'
                 elif (year, code) == ('2016', '23'):
                     nomination = 'Lietuvos centro partija, išsikėlė pats'
-            if (district.get('annulled') or winners[eid, 'district', code] > 1
+            if (district.get('annulled') or district.get('failed') or winners[eid, 'district', code] > 1
                     or entry['nomination'] != nomination
                     or ('runoff' in district) != ('runoff_votes' in entry)):
                 raise ValueError('Inconsistent Seimas district win')
-        if 'runoff_votes' in entry and not district.get('annulled'):
-            margin = 2 * entry['runoff_votes'] - district['runoff']['valid_ballots']
-            if (on_list and margin > 0) or (not on_list and margin < 0):
-                raise ValueError('Inconsistent Seimas runoff result')
     winners[eid] += 1
     if winners[eid] > election['seats']:
         raise ValueError('Seimas seat limit exceeded')

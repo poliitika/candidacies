@@ -44,15 +44,22 @@
       "if": {"properties": {"winning_tier": {"const": "list"}}},
       "then": {"required": ["list_ballot"]},
       "else": {"required": ["single_member_ballot"]},
-      "allOf": [{
-        "if": {"properties": {"election_id": {"const": "lt:election:parliament:2004"}}},
-        "then": {"properties": {"list_ballot": {"properties": {"preference_votes": false}}}},
-        "else": {"properties": {"list_ballot": {"required": ["preference_votes"]}}}
-      }],
+      "allOf": [
+        {
+          "if": {"properties": {"election_id": {"const": "lt:election:parliament:1996"}}},
+          "then": {"properties": {"list_ballot": {"required": ["list_source_order"], "properties": {"list_number": false}}}},
+          "else": {"properties": {"list_ballot": {"required": ["list_number", "final_rank"], "properties": {"list_source_order": false}}}}
+        },
+        {
+          "if": {"properties": {"election_id": {"pattern": ":(1996|2000|2004)$"}}},
+          "then": {"properties": {"list_ballot": {"properties": {"preference_votes": false}}}},
+          "else": {"properties": {"list_ballot": {"required": ["preference_votes"]}}}
+        }
+      ],
       "properties": {
         "person_id": {"$ref": "#/$defs/candidacy/properties/person_id"},
         "ballot_name": {"$ref": "#/$defs/candidacy/properties/ballot_name"},
-        "election_id": {"type": "string", "pattern": "^lt:election:parliament:(2004|2008|2012|2016|2020|2024)$"},
+        "election_id": {"type": "string", "pattern": "^lt:election:parliament:(1996|2000|2004|2008|2012|2016|2020|2024)$"},
         "source": {"$ref": "#/$defs/source"},
         "elected": {"const": true},
         "elected_source": {"$ref": "#/$defs/source"},
@@ -61,9 +68,10 @@
         "list_ballot": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["list_number", "position", "final_rank", "registration_source", "source"],
+          "required": ["position", "registration_source", "source"],
           "properties": {
             "list_number": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+            "list_source_order": {"type": "string", "pattern": "^[1-9][0-9]*$", "description": "One-based index in the 1996 VRK list directory, not a ballot number."},
             "position": {"type": "integer", "minimum": 1},
             "final_rank": {"type": "integer", "minimum": 1},
             "preference_votes": {"$ref": "#/$defs/candidacy/properties/votes"},

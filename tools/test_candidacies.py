@@ -179,6 +179,36 @@ class CandidacyTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check(dict(a, single_member_ballot=early))
 
+    def test_seimas_1996_source_order_and_candidate_vote_totals(self):
+        district = dict(winning_nomination='A', first_round=dict(candidates=3, valid_ballots=10),
+                        runoff=dict(candidates=2, valid_ballots=9))
+        group = dict(candidates=94, seats=1)
+        mixed = dict(list_number_basis='source_order', list_results={'2': dict(group, seats=0), '17': group},
+                     single_member_results={'7': district})
+        eid = 'lt:election:parliament:1996'
+        elections = dict(country_code='lt', elections={eid: dict(seats=2, mixed_member=mixed)})
+        first = dict(district_code='7', nomination='A', first_round_votes=5,
+                     runoff_votes=6, source=SOURCE, runoff_source=SOURCE)
+        listing = dict(list_source_order='2', position=1, source=SOURCE, registration_source=SOURCE)
+        winner = dict(election_id=eid, ballot_name='Example', source=SOURCE, elected=True,
+                      elected_source=SOURCE, winning_tier='single_member', single_member_ballot=first)
+        second = dict(winner, ballot_name='Second', winning_tier='list',
+                      single_member_ballot=dict(first, nomination='B', first_round_votes=4, runoff_votes=5),
+                      list_ballot=dict(listing, list_source_order='17', position=95, final_rank=1))
+
+        def check(entry):
+            validate(dict(snapshot(), country_code='lt', candidacies={
+                f'lt:candidacy:{uuid4()}': row for row in (dict(winner, list_ballot=entry), second)}), elections)
+
+        check(listing)
+        for change in [dict(list_number='2'), dict(final_rank=1), dict(preference_votes=1),
+                       dict(list_source_order='17'), dict(list_source_order='17', position=76, final_rank=2)]:
+            with self.assertRaises(ValueError):
+                check(dict(listing, **change))
+        district['failed'] = True
+        with self.assertRaisesRegex(ValueError, 'district win'):
+            check(listing)
+
     def check_constituency_numbers(self, eid):
         election = {'districts': {'01': {'candidates': 2}, '02': {'candidates': 1}},
                     'results': {'independents': {'votes': 10}}}
