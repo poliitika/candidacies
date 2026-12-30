@@ -21,6 +21,7 @@ EP_PREFERENCES = {
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2024': 1,
     'cy:election:european-parliament:2024': 2,
+    'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2024': 1,
     'es:election:european-parliament:2024': 0,
@@ -30,9 +31,11 @@ EP_PREFERENCES = {
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
+    'pt:election:european-parliament:2019': 0,
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2024': 0,
     'se:election:european-parliament:2024': 1,
+    'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
     'sk:election:european-parliament:2024': 2,
 }
@@ -51,6 +54,8 @@ EP_TARGETS = {
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
     ('bg:election:european-parliament:2024', 29): {12},
+    ('cz:election:european-parliament:2019', 13): {3, 8},
+    ('cz:election:european-parliament:2019', 18): {2},
     ('cz:election:european-parliament:2024', 10): {6},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},

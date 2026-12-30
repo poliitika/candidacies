@@ -249,8 +249,10 @@ class CandidacyTest(unittest.TestCase):
             validate(data, elections)
 
     def test_european_list_positions_and_preference_limits(self):
-        for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk'):
-            eid = f'{cc}:election:european-parliament:2024'
+        countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
+        contests = [(cc, 2024) for cc in countries] + [(cc, 2019) for cc in ('cz', 'lt', 'pt', 'si')]
+        for cc, year in contests:
+            eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
             election = dict(districts={'1': {}}, list_vote_target='list', seats=2, results={'other_lists': lists})
             elections = dict(country_code=cc, elections={eid: election})
@@ -289,28 +291,37 @@ class CandidacyTest(unittest.TestCase):
             check(*full)
             with self.assertRaisesRegex(ValueError, 'preference votes'):
                 check(*full, dict(b, other_list_name='A', ballot_number=str(limit + 1), preference_votes=1))
-            if cc in ('bg', 'cz', 'lt'):
+            if year == 2024 and cc in ('bg', 'cz', 'lt'):
                 number, gap = {'bg': (29, 12), 'cz': (10, 6), 'lt': (11, 15)}[cc]
                 lists[0].update(list_number=number, candidates=gap)
                 check(dict(a, ballot_number=str(gap + 1)))
                 with self.assertRaisesRegex(ValueError, 'list position'):
                     check(dict(a, ballot_number=str(gap)))
 
-    def test_lithuanian_european_list_gaps_apply_only_to_their_election(self):
-        for year, number, gap, valid in [(2019, 14, 9, 11), (2024, 11, 15, 14)]:
-            eid = f'lt:election:european-parliament:{year}'
+    def test_european_list_gaps_apply_only_to_their_list_and_election(self):
+        for cc, year, number, gaps, valid in [
+                ('lt', 2019, 14, [9], 11), ('lt', 2024, 11, [15], 14),
+                ('cz', 2019, 13, [3, 8], 18), ('cz', 2019, 18, [2], 13),
+                ('cz', 2024, 10, [6], 13)]:
+            eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', list_number=number, candidates=20, votes=10)
             election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': [group]})
-            elections = dict(country_code='lt', elections={eid: election})
-            row = dict(candidate(other_list_name='A', ballot_number=str(gap), preference_votes=10),
+            elections = dict(country_code=cc, elections={eid: election})
+            row = dict(candidate(other_list_name='A', preference_votes=10),
                        election_id=eid, district_code='1')
-            data = dict(snapshot(), country_code='lt', candidacies={f'lt:candidacy:{uuid4()}': row})
-            with self.assertRaisesRegex(ValueError, 'list position'):
+            data = dict(snapshot(), country_code=cc, candidacies={f'{cc}:candidacy:{uuid4()}': row})
+            for gap in gaps:
+                row['ballot_number'] = str(gap)
+                with self.assertRaisesRegex(ValueError, 'list position'):
+                    validate(data, elections)
+                group['list_number'] = valid
                 validate(data, elections)
-            row['ballot_number'] = '21'
+                group['list_number'] = number
+            row['ballot_number'] = str(20 + len(gaps))
             validate(data, elections)
-            group['list_number'] = valid
-            row['ballot_number'] = '15' if year == 2019 else '9'
+            row['ballot_number'] = str(gaps[0])
+            row['election_id'] = eid[:-4] + ('2024' if year == 2019 else '2019')
+            elections['elections'] = {row['election_id']: election}
             validate(data, elections)
 
     def test_cypriot_preferences_and_independent_votes_without_positions(self):

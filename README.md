@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **42,642 candidacies in 71 direct public elections**. Of 13,019 initial wins, 9,592 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **42,692 candidacies in 74 direct public elections**. Of 13,069 initial wins, 9,637 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The dataset covers **42,642 candidacies in 71 direct public elections**. Of 13,0
 | [Bulgaria](data/bg.json) | 1 | 17 | 17 | 17 |
 | [Croatia](data/hr.json) | 1 | 12 | 12 | 12 |
 | [Cyprus](data/cy.json) | 1 | 6 | 6 | 6 |
-| [Czechia](data/cz.json) | 1 | 21 | 21 | 21 |
+| [Czechia](data/cz.json) | 2 | 42 | 41 | 42 |
 | [Denmark](data/dk.json) | 1 | 15 | 15 | 15 |
 | [France](data/fr.json) | 1 | 81 | 81 | 81 |
 | [Greece](data/gr.json) | 1 | 21 | 21 | 21 |
@@ -24,10 +24,10 @@ The dataset covers **42,642 candidacies in 71 direct public elections**. Of 13,0
 | [Malta](data/mt.json) | 1 | 6 | 6 | 6 |
 | [Netherlands](data/nl.json) | 1 | 31 | 31 | 31 |
 | [Poland](data/pl.json) | 1 | 53 | 53 | 53 |
-| [Portugal](data/pt.json) | 1 | 21 | 21 | 21 |
+| [Portugal](data/pt.json) | 2 | 42 | 42 | 42 |
 | [Romania](data/ro.json) | 1 | 33 | 33 | 33 |
 | [Slovakia](data/sk.json) | 1 | 15 | 15 | 15 |
-| [Slovenia](data/si.json) | 1 | 9 | 9 | 9 |
+| [Slovenia](data/si.json) | 2 | 17 | 13 | 17 |
 | [Spain](data/es.json) | 1 | 61 | 61 | 61 |
 | [Sweden](data/se.json) | 1 | 21 | 21 | 21 |
 
@@ -55,12 +55,15 @@ Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia
 
 ## European Parliament in 2019
 
-The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 44 initial wins. The six [Estonian winners](#european-parliament-20042019) and 20 of the 38 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional Estonian and Finnish seats separately from 1 February 2020.
+The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 94 initial wins. The six [Estonian winners](#european-parliament-20042019) and 65 of the 88 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional Estonian and Finnish seats separately from 1 February 2020.
 
+* [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2019.md) allowed up to two preferences. Three invalid nominations leave gaps at positions 3 and 8 on list 13 and position 2 on list 18. The 21 winners received 564,090 marks.
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) numbered candidates 2–270 nationwide. The Ministry of Justice returns give personal votes for all candidates. The 13 winners received 954,368 votes.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2019.md) numbered candidates within each list. The CVK open data under CC0 give original positions without gaps. Adding positive marks and subtracting strikes from the list total reproduces each score. We retained the original positions.
 * [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2019.md) allowed up to five preference marks. The VRK registers give the original positions. List 14 skips position 9. Preference counts determine the final order, which can differ from registration order.
 * [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2019.md) allowed up to six marks across lists, with at most two per candidate. We calculated personal marks from the government XML by removing the votes received from list boxes. The proclamation confirms all six counts.
+* [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2019.md) used closed lists. We took initial winners in registration order and checked the 21 entries against the official map. It gives a longer spelling for one winner.
+* [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2019.md) allowed one preference. All eight winners qualified for priority. We used the original positions on the approved lists and retained the spellings in the DVK results.
 
 ## European Parliament in 2014
 
@@ -145,7 +148,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/9ca44d9961a53dc99044b4a15195382fd624b66c). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/1be3d685e62835c09f2786bfccf6a0828280870c). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 

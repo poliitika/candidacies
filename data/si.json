@@ -2,6 +2,8 @@
   "country_code": "si",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+    "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
   ],
@@ -104,6 +106,94 @@
       "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
       "elected": true,
       "elected_source": "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv"
+    },
+    "si:candidacy:3e58cdcd-5c3a-4d18-a218-fc5ef5943f9a": {
+      "ballot_name": "IRENA JOVEVA",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "LISTA MARJANA ŠARCA",
+      "ballot_number": "1",
+      "preference_votes": 42190,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:0fff65db-71fc-4c2d-a80e-49cba4df8389": {
+      "person_id": "c67b47c3-9228-41fd-ba5b-32c79e2d7682",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "LISTA MARJANA ŠARCA",
+      "ballot_number": "2",
+      "preference_votes": 6494,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:3500c084-32a0-48a5-9e82-c0e0a31d27cd": {
+      "person_id": "dd64b56e-78e7-4dae-9cc4-353566e08c0e",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "NOVA SLOVENIJA - KRŠČANSKI DEMOKRATI",
+      "ballot_number": "1",
+      "preference_votes": 19558,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": {
+      "ballot_name": "MILAN ZVER",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS in SLS - SLOVENSKA LJUDSKA STRANKA",
+      "ballot_number": "1",
+      "preference_votes": 26674,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:6e355d81-6b51-474a-b966-3be92d161494": {
+      "ballot_name": "ROMANA TOMC",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS in SLS - SLOVENSKA LJUDSKA STRANKA",
+      "ballot_number": "2",
+      "preference_votes": 40668,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:57f58565-3184-48ab-bf7e-38bbc57529ff": {
+      "person_id": "20614dac-8cf1-4764-b7d7-12e23d1f5899",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS in SLS - SLOVENSKA LJUDSKA STRANKA",
+      "ballot_number": "4",
+      "preference_votes": 13743,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:7baf945b-b6ca-4643-9928-acfd0a3d7515": {
+      "person_id": "cadde21f-66f4-463a-a3e8-f81f67e3d2c7",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI - SD",
+      "ballot_number": "1",
+      "preference_votes": 54651,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+    },
+    "si:candidacy:e243634d-cd41-42d4-94f7-ff6858bc2331": {
+      "ballot_name": "MILAN BRGLEZ",
+      "election_id": "si:election:european-parliament:2019",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI - SD",
+      "ballot_number": "4",
+      "preference_votes": 7152,
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
+      "elected": true,
+      "elected_source": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
     }
   }
 }

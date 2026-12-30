@@ -2,8 +2,10 @@
   "country_code": "pt",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf",
     "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
-    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf"
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+    "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html"
   ],
   "candidacies": {
     "pt:candidacy:f806c348-a351-4644-be5f-ccd2d79fae55": {
@@ -215,6 +217,216 @@
       "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
       "elected": true,
       "elected_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+    },
+    "pt:candidacy:4e0d9442-7f6a-4dda-8f52-7021fc07ad7d": {
+      "person_id": "fb784415-09de-40ef-84be-9305fd42ceb9",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PESSOAS-ANIMAIS-NATUREZA",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:ca9238f2-aea0-4e32-820e-fbf488797e5f": {
+      "person_id": "d99aa6be-8e81-4253-a36d-103179b3690d",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:a887d4e3-b591-40df-992a-9a554f41c070": {
+      "person_id": "dc1a9666-d4ca-4b83-8966-1b80e7c7cf57",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:55b89987-51f0-411a-8a6a-75c9289a9edd": {
+      "person_id": "db3e3b32-a8c8-4601-99e7-53cee544dba5",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:51f8455d-e064-4ef3-b833-9ccefa41d6ce": {
+      "person_id": "1ed49969-548b-4c22-8dfc-b44490d01f61",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:cbf33d74-89a4-4bf1-a821-46a0a9343c32": {
+      "person_id": "89843f02-311f-4a5e-9277-7019872f5e59",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:9b7d4e52-269f-400a-ade6-fb47680208ff": {
+      "person_id": "ae6aeb9e-7373-486b-855b-c4148d1517d5",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:c6471413-7ee2-4aed-8a74-cc8cbf8955b3": {
+      "person_id": "e63643a1-31d8-4a83-8643-9f1d26715888",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:d1dd1638-66b3-41c2-879a-02ab3587c39b": {
+      "person_id": "5d3109d7-d279-4389-b8a9-853079ca6c1d",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:c1be8cc8-b8d5-4c83-b5b5-476eb36d41dc": {
+      "person_id": "05f5bd4a-ef54-4b42-825b-a4e7f2a3304f",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:16bbc7d3-859d-412a-bfd0-fd68a6696b30": {
+      "person_id": "2db1fa2e-23ed-40fd-8223-afdef70d43e1",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:db77b9b2-58f1-4e63-86de-aa47037cd42b": {
+      "person_id": "7e1d1474-ac91-4868-9fb5-07f5b7c52998",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:5a91c8cd-ee48-43a2-a17b-d887efef04e0": {
+      "person_id": "cbf60071-a80e-4e48-9e07-ac83c4a1111b",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:5fb131a4-9b17-4d59-aa30-abf109c742a5": {
+      "person_id": "a92dab55-7e6a-4fb9-bb6b-e54d52f6d120",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:a62e5e47-4e26-4552-a698-ee493d6d03c9": {
+      "person_id": "e00fac87-915b-4afe-a0a1-391017d1cb7d",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:ce5345ef-fc7d-4029-b196-8e27eaaf5f6f": {
+      "person_id": "d36e4e58-0ffb-4993-b691-34e75bc2de35",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Partido Social Democrata",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:fcede976-9524-440a-be35-a845b756d9d9": {
+      "person_id": "480c2e85-86bd-4ea7-bb4d-d7f4dc1f8736",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Bloco de Esquerda",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:1d26b4fa-9feb-4a78-9366-63f69c0cbafa": {
+      "person_id": "3db05475-6cae-41f6-903a-596789f94ff0",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Bloco de Esquerda",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:2bc25d54-51a4-48f7-914c-fa849597b086": {
+      "person_id": "72778f8a-79a3-41bf-8e50-46079a440531",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDS - Partido Popular",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:739fa92a-6921-40f3-93ff-6ce32a5d4847": {
+      "person_id": "ae1ffa0f-c4af-4cf7-a179-e40a7347ed0b",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDU - Coligação Democrática Unitária",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+    },
+    "pt:candidacy:89680a4a-6d1c-4675-bceb-a9298b0eaaed": {
+      "person_id": "5226f45e-389d-4b08-a7ee-9b3b9345563b",
+      "election_id": "pt:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDU - Coligação Democrática Unitária",
+      "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
     }
   }
 }
