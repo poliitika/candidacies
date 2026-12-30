@@ -5,7 +5,14 @@
     "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
     "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
     "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
-    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_11.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_13.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_14.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_18.html",
+    "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
   ],
   "candidacies": {
     "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": {
@@ -427,6 +434,216 @@
       "source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
       "elected": true,
       "elected_source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:1f3208d3-a631-4817-8232-dbf324716f9d": {
+      "person_id": "f5a48584-045e-4ef3-943d-291a57a8683b",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_11.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:ad9f6691-85f6-4323-b6bd-d0b4cc217de8": {
+      "person_id": "22b6c5dc-00ad-4038-86fb-0d828ac4548b",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_11.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:af0c7aec-b730-4bfe-8bf2-152f5d9d402e": {
+      "person_id": "10a03f23-4e7a-4a4b-84ce-1118b00b5ee8",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:99399f61-f806-4a96-8a30-76ec87b3f7b7": {
+      "person_id": "821f5163-78a2-4d06-81a2-78834799e205",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:100f2cfe-f908-4387-9fea-b3b958780225": {
+      "person_id": "805d2c66-17d7-41d6-abbb-ca1b4824b598",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:bae84da3-b155-4f72-a497-5d02f0369827": {
+      "person_id": "b7167f12-00bd-4f05-9b22-d3272da8dbf7",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:6fbbbac7-b07b-4235-8943-cf68c3e2506b": {
+      "person_id": "a2ee19c5-bb84-41ce-9c4b-f883731e6e78",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:3fcdbffe-849b-47a5-a2bd-8d57bd08f1c3": {
+      "person_id": "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:c86fb3d6-1767-43ff-bd2f-41ad5777964a": {
+      "person_id": "f8bd9404-5303-48fa-b665-bfc00dd7bbfd",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:2553bea3-fad6-4713-a322-bbd878af1c4e": {
+      "person_id": "29f728f5-7631-4bfa-b6f2-58f31303a587",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:9640801d-4372-4294-8eb6-a4b064b1b264": {
+      "person_id": "a1a7f120-5245-4fa7-b95d-beac1fa4d587",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:dfd5e778-b292-4d27-85f5-02f1350de5d9": {
+      "person_id": "454ca363-7eec-4bcd-85b5-35c61104e1f2",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:53914749-c7bf-4e93-9000-2e32301ff052": {
+      "person_id": "2ec3f980-1bef-4cf0-8c70-87d70330eb14",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:9d5b2986-daf0-4fea-b053-d87c399c702f": {
+      "person_id": "6f2b240e-931a-4c44-bbae-ffa457081b77",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:c60ebf37-7710-4518-af59-0db5a9753394": {
+      "person_id": "ca3eef4a-ab42-4585-b283-6b75b2fecff7",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_13.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:dfb1e002-de05-4ab5-8f73-72eee24f0800": {
+      "person_id": "1c61c3fe-a2a6-47a6-af9f-1016055a26ad",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_13.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:f33b477f-0640-4b65-b862-0140ab8e9f80": {
+      "person_id": "b4dd8d2d-540a-4460-8569-3ba306cd474b",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_13.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:4c0795ac-71c8-4e7e-bf28-7b2e722af15c": {
+      "person_id": "5422361e-0d04-4f8d-8722-8d5045b1c048",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LMP",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_18.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:c09d22e4-628b-463f-87af-b7cb5572e951": {
+      "person_id": "c6fbcbbd-3f42-48dc-990a-1d3c0d886252",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "EGYÜTT-PM",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_14.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:09b58eb3-7916-465d-abff-65c39c4b4b16": {
+      "person_id": "e982757d-a1bb-41ea-9c9f-a1948d1ebe37",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DEMOKRATIKUS KOALÍCIÓ",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:868f391c-0c9b-410f-80f6-67a78987c70b": {
+      "person_id": "19595772-63eb-4c44-88ce-b526ccf53a86",
+      "election_id": "hu:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "DEMOKRATIKUS KOALÍCIÓ",
+      "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
     }
   }
 }

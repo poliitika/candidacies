@@ -3,6 +3,8 @@
   "sources": [
     "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
     "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+    "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+    "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014",
     "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
     "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
   ],
@@ -634,6 +636,300 @@
       "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
       "elected": true,
       "elected_source": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+    },
+    "nl:candidacy:795bacc2-ce1f-4279-a936-565e4ef59240": {
+      "person_id": "526dbd85-b3bb-447e-ada3-b810e579cc24",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 415011,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:e694f1de-c20b-4da6-b40b-7ba4d0b9085c": {
+      "person_id": "755e9d61-692d-4b2c-bed8-f3ffb493da59",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "25",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 113123,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:b84f529a-0367-4abc-8b73-fd2709b798a7": {
+      "person_id": "d06c3331-639f-47ad-809b-ad1d5d49dd8a",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 37715,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:2e347209-8f8b-4d99-89e2-3b2c5ac94894": {
+      "person_id": "f0fda155-a577-455c-a99d-32f7339ac27b",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 36428,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:eed02c1d-4d37-4f5a-888b-73d5ba062fa0": {
+      "person_id": "6f73ec09-6fd5-413a-9081-c573a3a29cb7",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 32970,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:4efa9e97-4caf-44cb-94e7-fb31fb692cbf": {
+      "ballot_name": "Wilders, G. (Geert)",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 290239,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014",
+      "flags": [
+        {
+          "field": "ballot_name",
+          "checked_on": "2026-12-30",
+          "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+          "comment": "The same ballot spelling appears at the end of the same list in 2014, 2019 and 2024. The 2014 and 2024 awards are verified. We lack independent evidence connecting the two wins to one person."
+        }
+      ]
+    },
+    "nl:candidacy:39474894-9d67-4977-9934-f96df4bb097a": {
+      "person_id": "5ae6d02d-ab94-4de3-a18e-787ab650d496",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 276680,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:015107be-f9ec-41fd-933d-5faf6f88f0ce": {
+      "person_id": "2e2a3fa5-3b5d-47e8-8f0a-c140dba9fae1",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 26491,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:f7b2b16f-eb3c-4485-ab1f-71ab37a6ef2d": {
+      "person_id": "83f0be1f-be94-463a-b395-b1c457f575a8",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 4021,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:ba92f882-5911-4f77-a1ef-fbef75571167": {
+      "person_id": "89015346-3e17-4efb-811c-b75099bacf10",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 183296,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:162047e3-8a70-4a9c-921c-4811153be88d": {
+      "person_id": "5f33801c-6536-4028-a565-6b8aa9a70a73",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 170119,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:bbe984e7-8d1e-44d4-a91c-9f59a5d1d0f4": {
+      "person_id": "83bffe49-9f71-42b5-990d-bfc3e583f5d2",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 10351,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:3adccaea-248d-49fb-83f2-33309d700592": {
+      "person_id": "36b8ca60-e425-45b5-839a-3e7660bfc2e6",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD",
+      "votes": 358029,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:39e0a955-f5dd-43a4-98f9-97edd09d194a": {
+      "person_id": "06718923-9592-446c-983b-62434e8d5b49",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD",
+      "votes": 86237,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:d8de2728-22c4-44cf-8341-21f40a7bfed7": {
+      "person_id": "28ad8da6-0ca0-43a8-989f-cb4e7a3cdc39",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "VVD",
+      "votes": 26031,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:30c57018-9ce0-4b15-8d92-674388b7c846": {
+      "person_id": "6505e50f-9da2-4c52-a33f-9a4244dbcc01",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Democraten 66 (D66) - ALDE",
+      "votes": 568185,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:a85d18d6-2a40-40d0-a78b-f0a1b1514fc7": {
+      "person_id": "5bdeeecb-fdc8-4225-ad6f-4c1e651f022c",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Democraten 66 (D66) - ALDE",
+      "votes": 41236,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:9b445881-7bc2-453a-9ab2-c244e49405ad": {
+      "person_id": "e8144efe-3d90-4acc-80ca-74fe4646b265",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Democraten 66 (D66) - ALDE",
+      "votes": 31326,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:9e3b71bd-318c-471b-90cd-6cb935f5b2be": {
+      "person_id": "fc73e1f0-ad48-4ecb-a8e6-1ec622f45847",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Democraten 66 (D66) - ALDE",
+      "votes": 16698,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:c2d4915a-eaa4-4c65-8b5c-f159ce399406": {
+      "person_id": "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "votes": 184154,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:10e0d4aa-5965-4c51-bf80-cfafc5b7f71d": {
+      "person_id": "d62dfb9c-b91e-4d0e-8837-884594bdd0ef",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS",
+      "votes": 91745,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:b1b0f412-d7e0-46d0-af99-db1d2b0b6d92": {
+      "person_id": "a77b8f35-301f-4aa9-b5dd-b45e9434b1d5",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 300782,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:8cf366d2-0f77-4cc9-a52f-1ccb855cd4e1": {
+      "person_id": "54ef55f2-9c70-483a-8149-d6da3417bfa8",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 52187,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:23c71522-d4ca-44c4-83c1-138c9806968c": {
+      "person_id": "33ef1cbb-e1bd-4a21-a1b5-384fd2cbc412",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 253620,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:a1bbf908-8598-4ae5-bce7-b93b052fc526": {
+      "person_id": "885fb148-39c9-4c60-9c9d-0781fc2fe950",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 53995,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:14cb4040-c48e-4c53-978b-b6c2e096009b": {
+      "person_id": "9ebe6b00-1273-48b0-80db-0ba38099184b",
+      "election_id": "nl:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partij voor de Dieren",
+      "votes": 131093,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
     }
   }
 }

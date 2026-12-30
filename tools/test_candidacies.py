@@ -251,7 +251,7 @@ class CandidacyTest(unittest.TestCase):
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
-        contests.extend((cc, 2014) for cc in ('at', 'cz', 'es', 'hr', 'pt', 'se', 'si', 'sk'))
+        contests.extend((cc, 2014) for cc in ('at', 'cz', 'dk', 'es', 'hr', 'hu', 'pt', 'se', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -371,7 +371,6 @@ class CandidacyTest(unittest.TestCase):
                     validate(data, elections)
 
     def test_cypriot_preferences_and_independent_votes_without_positions(self):
-        eid = 'cy:election:european-parliament:2024'
         election = dict(districts={'0': {}}, list_vote_target='list', results={
             'other_lists': [dict(name='A', candidates=3, votes=10)], 'independents': dict(votes=5)})
 
@@ -383,19 +382,21 @@ class CandidacyTest(unittest.TestCase):
 
         marks = dict(other_list_name='A', preference_votes=10)
         independent = dict(independent=True, votes=5)
-        check(marks, marks, independent)
-        for row in (dict(marks, preference_votes=11), dict(marks, ballot_number='1'),
-                    dict(independent, votes=6), dict(independent, ballot_number='13'),
-                    dict(independent=True), dict(independent=True, preference_votes=1)):
-            with self.assertRaises(ValueError):
-                check(row)
-        with self.assertRaisesRegex(ValueError, 'preference votes'):
-            check(marks, marks, dict(marks, preference_votes=1))
+        for year in (2014, 2024):
+            eid = f'cy:election:european-parliament:{year}'
+            check(marks, marks, independent)
+            for row in (dict(marks, preference_votes=11), dict(marks, ballot_number='1'),
+                        dict(independent, votes=6), dict(independent, ballot_number='13'),
+                        dict(independent=True), dict(independent=True, preference_votes=1)):
+                with self.assertRaises(ValueError):
+                    check(row)
+            with self.assertRaisesRegex(ValueError, 'preference votes'):
+                check(marks, marks, dict(marks, preference_votes=1))
 
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, year, target in [('lv', 2014, 'list'), ('lv', 2019, 'list'), ('lv', 2024, 'list'),
                                  ('mt', 2014, 'candidate'), ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
-                                 ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
+                                 ('nl', 2014, 'candidate'), ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2014, 'candidate'), ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2014, 'list_or_candidates'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:

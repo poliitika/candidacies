@@ -5,7 +5,9 @@
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
     "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
-    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+    "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+    "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -287,6 +289,149 @@
       "elected": true,
       "source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
       "elected_source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    },
+    "dk:candidacy:ca6e59c3-79e4-4dd7-976a-a1b5507bff39": {
+      "person_id": "36e28e3c-7ee8-4a81-8820-1dac28d6b057",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "1",
+      "preference_votes": 170739,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:86b42b2b-3dbe-48d4-82ed-667ae74af6fb": {
+      "person_id": "5e765428-61aa-411d-a755-f40a49e9354c",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "2",
+      "preference_votes": 26855,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:cbc09bac-c5d8-4a83-939a-9c18422a9dd0": {
+      "person_id": "5bec3086-f8a7-49ea-82a7-283a9afd880f",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "ballot_number": "3",
+      "preference_votes": 64495,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:2b6d3a71-749a-49f9-9fd9-aa7acf665649": {
+      "person_id": "ea9fa7b2-4d84-4e5f-a8ce-39f00ff0aa1c",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Radikale Venstre",
+      "ballot_number": "1",
+      "preference_votes": 76390,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:80194535-6b67-4a18-bd9f-075b5697a219": {
+      "person_id": "fc0ba0a3-6a38-4dbe-9eff-c97b46229924",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "ballot_number": "1",
+      "preference_votes": 151274,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:2c746b33-268f-4ea3-9c5c-7d6dbc863f70": {
+      "person_id": "0e089551-2db3-4e82-97dc-4cd5203be3fc",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "ballot_number": "1",
+      "preference_votes": 153072,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:1bcf760e-d255-46e2-bfac-997edcce70a7": {
+      "person_id": "6adbe15c-2cfb-4491-8c8d-46127034f4e7",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EU",
+      "ballot_number": "1",
+      "preference_votes": 63673,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:f466d33b-6adf-4410-8b79-7fb176dbab86": {
+      "person_id": "ce1c5fec-d84e-469d-8727-688c694b03ef",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "1",
+      "preference_votes": 465758,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:3efdaa9a-fed7-48f4-894e-65834e1c8535": {
+      "person_id": "da9270be-2278-436a-8512-7b131ec83586",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "2",
+      "preference_votes": 8315,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:12a97272-c513-4ce6-b8e2-7ddc1c9a2540": {
+      "person_id": "05a4b0c6-3606-4d8f-ae6d-a365c2338fde",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "3",
+      "preference_votes": 9205,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:1cc6ef67-dd62-49c9-adab-d0df018fafda": {
+      "person_id": "093c3af0-75df-4297-b021-f4e657cb842e",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "ballot_number": "6",
+      "preference_votes": 6439,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:7800dff4-19d8-49f6-82ce-c24eaf0c642d": {
+      "person_id": "0d7acd43-919d-4d70-a16a-6e7ecee40969",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "1",
+      "preference_votes": 136388,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:fb32243c-25b1-4d1e-951e-07825fef807a": {
+      "person_id": "5274c9fe-62e0-4f3e-befd-c5c1b26b0ed5",
+      "election_id": "dk:election:european-parliament:2014",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "ballot_number": "13",
+      "preference_votes": 48911,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
     }
   }
 }

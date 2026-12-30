@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **43,493 candidacies in 105 direct public elections**. Of 13,870 initial wins, 10,450 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **43,559 candidacies in 109 direct public elections**. Of 13,936 initial wins, 10,515 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,17 +12,17 @@ The dataset covers **43,493 candidacies in 105 direct public elections**. Of 13,
 | [Belgium](data/be.json) | 2 | 43 | 43 | 43 |
 | [Bulgaria](data/bg.json) | 2 | 34 | 34 | 34 |
 | [Croatia](data/hr.json) | 3 | 34 | 31 | 34 |
-| [Cyprus](data/cy.json) | 2 | 12 | 12 | 12 |
+| [Cyprus](data/cy.json) | 3 | 18 | 18 | 18 |
 | [Czechia](data/cz.json) | 3 | 63 | 63 | 63 |
-| [Denmark](data/dk.json) | 2 | 28 | 28 | 28 |
+| [Denmark](data/dk.json) | 3 | 41 | 41 | 41 |
 | [France](data/fr.json) | 2 | 155 | 155 | 155 |
 | [Greece](data/gr.json) | 2 | 42 | 42 | 42 |
-| [Hungary](data/hu.json) | 2 | 42 | 42 | 42 |
+| [Hungary](data/hu.json) | 3 | 63 | 63 | 63 |
 | [Ireland](data/ie.json) | 3 | 36 | 36 | 36 |
 | [Italy](data/it.json) | 2 | 149 | 149 | 149 |
 | [Luxembourg](data/lu.json) | 3 | 18 | 18 | 18 |
 | [Malta](data/mt.json) | 3 | 18 | 18 | 18 |
-| [Netherlands](data/nl.json) | 2 | 57 | 57 | 57 |
+| [Netherlands](data/nl.json) | 3 | 83 | 82 | 83 |
 | [Poland](data/pl.json) | 3 | 155 | 155 | 155 |
 | [Portugal](data/pt.json) | 3 | 63 | 63 | 63 |
 | [Romania](data/ro.json) | 2 | 65 | 65 | 65 |
@@ -62,7 +62,7 @@ The [national totals](https://github.com/poliitika/elections#european-parliament
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2019.md) elected 21 principal candidates in three colleges. The winners received 2,779,551 personal marks before transfers. Positions restart on each college list. We excluded substitute positions.
 * [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2019.md) allowed one preference. The 17 winners in the declaration received 365,823 preferences. We kept the registered positions, including 3, 4 and 5 on list 20. The published preference codes add 100 to the position.
 * [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2019.md) allowed one preference. Eight winners reached 10% of list votes. We kept the original list positions and 406,526 preferences of the eleven initial winners. List 28’s fourth award was deferred.
-* [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2019.md) allowed two preferences on one list. The six winners received 167,830 marks. We used the Ministry’s candidate numbers within each list. The 2024 return lacks comparable positions.
+* [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2019.md) allowed two preferences on one list. The six winners received 167,830 marks. We used the Ministry’s candidate numbers within each list. The 2014 and 2024 returns lack comparable positions.
 * [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2019.md) allowed up to two preferences. Three invalid nominations leave gaps at positions 3 and 8 on list 13 and position 2 on list 18. The 21 winners received 564,090 marks.
 * [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2019.md) allowed one preference. The register and actual ballot agree on all 135 positions. We included 13 initial winners from the Ministry’s count and excluded the fourth seat for Venstre. Personal vote totals remain unverified.
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) numbered candidates 2–270 nationwide. The Ministry of Justice returns give personal votes for all candidates. The 13 winners received 954,368 votes.
@@ -87,16 +87,20 @@ The [national totals](https://github.com/poliitika/elections#european-parliament
 
 ## European Parliament in 2014
 
-We verified [267 initial wins](https://github.com/poliitika/elections#european-parliament-in-2014). The six [Estonian winners](#european-parliament-20042019) and 254 of the other 261 have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2014).
+We verified [333 initial wins](https://github.com/poliitika/elections#european-parliament-in-2014). The six [Estonian winners](#european-parliament-20042019) and 319 of the other 327 have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2014).
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2014.md) elected 18 candidates from nine lists. List number 3 was blank. The winners received 338,141 of 452,894 preferences.
 * [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2014.md) allowed one preference. Five of the eleven winners reached the 10% threshold. The winners received 504,266 preference marks.
+* [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2014.md) allowed two preferences on one list. The six winners received 176,877 marks. The published returns do not establish original ballot positions.
 * [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2014.md) had 849 valid candidates on 38 lists. We kept the original positions after ten exclusions. The 21 winners received 444,059 preferences.
+* [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2014.md) elected 13 candidates by personal votes after two stages of seat allocation. The winners received 1,381,514 of the 1,716,651 preference votes.
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2014.md) numbered candidates 2–252 nationally. The Ministry of Justice returns give the 13 winners a total of 760,248 personal votes.
+* [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2014.md) used eight closed lists. We verified all 21 winning positions. The draw number for the final column in the printed allocation table differs from the register and electronic return.
 * [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2014.md) used the single transferable vote in three constituencies. We verified all 27 counts. The eleven winners received 1,010,346 first preferences.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2014.md) numbered candidates within each list. We verified the eight winners against CVK Decision 50 and retained the original positions on the nominations. The individual marks and final ranking scores remain unknown.
 * [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2014.md) used a national ballot with up to six votes. We record personal marks from the final return, separate from list-box votes.
 * [Malta](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2014.md) used the single transferable vote. The six winners received 146,076 first preferences. Their positions follow the count order within each group. We have yet to verify the printed ballot.
+* [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2014.md) elected 23 candidates by preference and three in list order. We checked all 26 original positions. The winners received 3,791,762 votes.
 * [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2014.md) elected 51 candidates on 130 district lists. The winners received 3,521,516 votes. We preserved gaps in the original numbering.
 * [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2014.md) used 16 closed lists. We checked all 21 winning positions against the corrected return.
 * [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2014.md) had 332 candidates after one revocation. We preserved the original positions on list 11. The 13 winners received 351,085 preference marks.
@@ -180,7 +184,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/a2c2d06041380b8731e27a48a04315aebb4b3525). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/5a795755a7c0f954947416bb092ed0095cd2b09d). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 

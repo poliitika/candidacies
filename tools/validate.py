@@ -26,11 +26,13 @@ EP_PREFERENCES = {
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
+    'cy:election:european-parliament:2014': 2,
     'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
     'es:election:european-parliament:2014': 0,
@@ -43,6 +45,7 @@ EP_PREFERENCES = {
     'hr:election:european-parliament:2014': 1,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
+    'hu:election:european-parliament:2014': 0,
     'hu:election:european-parliament:2019': 0,
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2019': 5,
@@ -75,6 +78,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:2014': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
     'pl:election:european-parliament:2014': 'candidate',
@@ -375,7 +379,7 @@ def validate(data, elections):
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
                     or int(ballot) > district['candidates']):
                 raise ValueError('Invalid Irish constituency ballot position')
-        cyprus = eid == 'cy:election:european-parliament:2024'
+        cyprus = eid in ('cy:election:european-parliament:2014', 'cy:election:european-parliament:2024')
         if cyprus and 'ballot_number' in row:
             raise ValueError('Cypriot return serials do not establish ballot positions')
         if cyprus and row.get('independent'):
