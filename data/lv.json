@@ -1,7 +1,26 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+    "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/",
+    "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+    "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+    "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+    "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+    "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
     "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/",
+    "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
     "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
     "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
     "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/52ba836a-1113-409b-917c-e65c28a87a09/download/candidate-list-results-nr-15.json",
@@ -2033,10 +2052,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:8f613161-0533-43cf-bb28-cba3fa3a352d": {
+      "person_id": "d43cebab-4bae-4b29-b3cf-583d784cffd7",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "1",
-      "ballot_name": "Mārtiņš Šics",
       "other_list_name": "Latvijas Reģionu Apvienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2273,20 +2292,20 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:76d73102-b11d-4139-be68-5db9bfe5205d": {
+      "person_id": "c1eb447f-2b16-4bc1-8871-d7a91865eb34",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "1",
-      "ballot_name": "Inguna Sudraba",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:526708e4-f51b-4571-9b3a-28e53281078e": {
+      "person_id": "41416150-837d-4c05-8c7d-5ebf18863968",
       "election_id": "lv:election:parliament:2014",
       "district_code": "1",
       "ballot_number": "3",
-      "ballot_name": "Romāns Mežeckis",
       "other_list_name": "No sirds Latvijai",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2353,10 +2372,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:acd8b65c-86d0-4dae-a139-733917c5a564": {
+      "person_id": "07a1130c-a70f-431e-b837-dabf6c313b8e",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "5",
-      "ballot_name": "Jānis Ruks",
       "other_list_name": "Latvijas Reģionu Apvienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2493,30 +2512,30 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:400e7fec-aa9f-428d-b912-ffed62657d14": {
+      "person_id": "608dd9bb-0fdb-44a5-88b6-c5bd74ad8895",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "3",
-      "ballot_name": "Andris Siliņš",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:e12fbdce-58bc-491f-b013-5cbc01da0223": {
+      "person_id": "d7bf063f-b588-4538-992a-db3f3bd2c601",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "8",
-      "ballot_name": "Artis Rasmanis",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:a7c2972e-accd-429d-8cb4-c1c22d3939e9": {
+      "person_id": "4e660bf4-36d7-41fa-9f86-dd797f35f044",
       "election_id": "lv:election:parliament:2014",
       "district_code": "2",
       "ballot_number": "6",
-      "ballot_name": "Ainārs Mežulis",
       "other_list_name": "Zaļo un Zemnieku savienība",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -2933,10 +2952,10 @@
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
     },
     "lv:candidacy:e270df5d-79c9-4098-9b73-353e2418d4b2": {
+      "person_id": "4b4e565d-84ed-46be-8921-6432af2407ce",
       "election_id": "lv:election:parliament:2014",
       "district_code": "5",
       "ballot_number": "2",
-      "ballot_name": "Juris Šulcs",
       "other_list_name": "Partija \"VIENOTĪBA\"",
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
@@ -3021,6 +3040,3006 @@
       "source": "https://data.gov.lv/dati/dataset/883279af-9d35-496d-bc30-f4a4fde984b0/resource/cbe31fc7-58e2-4af8-9edc-46951a5e1a9b/download/rezultsxml",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:557b7f60-aef7-46b8-935e-639acce0ffbb": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Dzintars Rasnačs",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a1272f5d-49fe-4a7c-b7fb-e751004a1319": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Einārs Cilinskis",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1de42f78-68bb-4d03-8f57-419eb2f2bb5f": {
+      "person_id": "89641bb6-9428-4617-89fd-1b18b271e54a",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a1fd64b0-5d8b-46dc-9cf0-45896824123e": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "8",
+      "ballot_name": "Lolita Čigāne",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1bf25b4b-3d43-49cd-b36f-e5770ad6aa09": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "13",
+      "ballot_name": "Andris Buiķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3d75d4e2-6e17-4922-9910-1411c6d0bc95": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "16",
+      "ballot_name": "Ojārs Ēriks Kalniņš",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:295341ec-168e-40fd-9102-ce1623ca36ba": {
+      "person_id": "95b1a04a-8519-4067-8b76-a92c8aba7c67",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ad00cd63-8e55-4fb9-9dce-7790bd7ff1c5": {
+      "person_id": "bb2c05f1-43e9-4538-b979-894688f43c95",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "20",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f9024f2b-b790-409d-89a4-69ccec085ef8": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "4",
+      "ballot_name": "Inguna Rībena",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6592f952-7105-4856-863f-a67dba62c074": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "6",
+      "ballot_name": "Ints Dālderis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0f3b451c-333c-4bab-8870-dd4693ca7c29": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "11",
+      "ballot_name": "Ilze Viņķele",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e68a1314-1672-43da-a067-de675532806d": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Urbanovičs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:12c1c157-7796-4b5a-a3ba-84c3840efff0": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Sergejs Dolgopolovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:752e6cec-4862-494f-a264-bff5f972c765": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "3",
+      "ballot_name": "Andrejs Klementjevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:5c7cb741-f021-4e32-aff2-6bf499e875ba": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "5",
+      "ballot_name": "Boriss Cilevičs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:083aab74-7883-4889-9bfc-f182bbbfa6c3": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "4",
+      "ballot_name": "Artūrs Rubiks",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b31b242b-525b-4ffb-baa4-d4450df2f725": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "9",
+      "ballot_name": "Nikolajs Kabanovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8929ddc7-d79b-439e-8033-c842710a791b": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "7",
+      "ballot_name": "Sergejs Mirskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:79d6b69a-4c72-4baf-884f-476df08e798f": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "16",
+      "ballot_name": "Igors Pimenovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2609e48c-10c5-4ceb-8f44-91317a7a4f08": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "13",
+      "ballot_name": "Mihails Zemļinskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4bce657e-20ff-48d7-bb82-084d4a057897": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "30",
+      "ballot_name": "Igors Meļņikovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:95e51bf3-2a01-4332-b005-e1d91a193a98": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "18",
+      "ballot_name": "Igors Zujevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2cc2b76c-003e-4a9b-b855-231d433d3073": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "21",
+      "ballot_name": "Ņikita Ņikiforovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:da8e025e-52e8-4bc8-8c65-57b33c190168": {
+      "person_id": "987a9a3e-7e0d-4eaf-bd9b-96f49b2e4cb8",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "14",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:da8bcb7b-a290-443a-a5d1-b82204a06ca8": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Raimonds Vējonis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:dc1e4700-7bc7-462a-a3ec-1d614eadaa71": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Kārlis Seržants",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:46b69e6b-8a39-488e-a4ad-62e3aede188b": {
+      "person_id": "d1031db6-d17c-4c36-800e-63fbeeb76ee6",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d35db4b8-7558-4480-bad5-a178668c7449": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Ainārs Šlesers",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ba48ecd5-145d-4088-b099-15626ac53341": {
+      "person_id": "e2fd504d-2c67-4008-b1bb-48f019eb3c66",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "1",
+      "ballot_number": "32",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e9359dc8-fd76-4308-bc60-498518ca5a83": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Raivis Dzintars",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2fe25ef3-ae44-47ca-8e84-a424695fb37e": {
+      "person_id": "a98048e5-24f9-4b13-bca7-290d3b7d6e23",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0b43bd59-b428-4232-8c0f-1d706da5dbbd": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "5",
+      "ballot_name": "Jānis Dombrava",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:aee7c986-c6d7-4f10-b4ce-c2b9496e9d1f": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Valdis Dombrovskis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:748a92f2-2f1c-406a-be0f-3888d8aecdd7": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Artis Pabriks",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9e37bc4d-50f1-441e-83f2-04b46801e654": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Ilma Čepāne",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e552abbd-af97-4a96-bc60-9067131244e3": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "7",
+      "ballot_name": "Ainars Latkovskis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0fb6302a-2b6c-4c48-a8a8-61c0f904b8d8": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "6",
+      "ballot_name": "Ina Druviete",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:227a1646-f5b1-4746-97de-694a9ea846bf": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "12",
+      "ballot_name": "Andris Vilks",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b484ff93-d7ce-4413-b6c0-e9279f4c9cf7": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "5",
+      "ballot_name": "Edvards Smiltēns",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e5d033d9-8792-4433-8b3a-9a964d0b7d9f": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "17",
+      "ballot_name": "Dzintars Ābiķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:507f61bf-e56b-4f89-9ae0-986b97e8fb4d": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "4",
+      "ballot_name": "Arvils Ašeradens",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:23229513-9273-464c-b905-c5010d823703": {
+      "person_id": "3de30f89-417b-4b53-9b05-37fbd642b537",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "19",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:193cc3b6-8d1c-4e1d-8cab-252032829c4f": {
+      "person_id": "d0dd8d28-6fe3-4f6b-ad03-798c4a76430a",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "18",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:809912b8-072f-40b8-b467-ad563771bcdc": {
+      "person_id": "32ab67bd-3e63-49b2-b639-5e937770ef41",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "24",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7ad63acd-4286-4e9f-a5ec-cf76fc04ce94": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Ivans Klementjevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:88be1153-f8cb-4622-a675-d00025e751a0": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Jānis Ādamsons",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:07ed4f2f-6256-4c3e-9b62-3f55137d9ca9": {
+      "person_id": "fdd51946-7360-45c3-9446-6954b2460490",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:757261d2-9a5f-4d9c-b91e-b1a239c86bb6": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "7",
+      "ballot_name": "Aleksandrs Sakovskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:bd9c7d4e-c77f-406c-9244-ef6e3c3471f2": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Ingmārs Līdaka",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8c1c15ae-aeaf-4424-9922-13ef2ed38194": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Dūklavs",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1d6f2bff-2e7b-4926-bdd0-10f6c24598bc": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "9",
+      "ballot_name": "Iveta Grigule",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b8edf938-c92d-47d0-8f86-dd151fb01ac4": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "4",
+      "ballot_name": "Andris Bērziņš",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a87e9127-0a21-46e1-acf4-95d7a4ea8885": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "5",
+      "ballot_name": "Armands Krauze",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:25a45c91-c68e-4743-a4dc-23b3da9fe73a": {
+      "person_id": "e9dc9ebf-e82c-4d0d-96c6-506b0da3ae88",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:76409600-7129-4580-a169-692399df0a32": {
+      "person_id": "e3fac09e-1ece-4129-925e-612a9b666f99",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:c0df28a9-8770-4840-b87f-4fbb05b76daa": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Māris Kučinskis",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6c66599c-4cd2-4c55-9ad7-40df4a1ce5eb": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "4",
+      "ballot_name": "Inese Laizāne",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:74c6d815-b5b3-45ba-bb5f-22abc34fb7be": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "1",
+      "ballot_name": "Aleksejs Loskutovs",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ecf40f05-79af-4f48-b375-fd2b28db3063": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "19",
+      "ballot_name": "Kārlis Šadurskis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b7074a27-df3c-48c3-ab33-cc4830215efc": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "7",
+      "ballot_name": "Ivans Ribakovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2f746127-1b1e-455f-8507-e2611de08fa3": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Tutins",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6219005a-51aa-4d51-95a8-e94c60a90ba7": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "2",
+      "ballot_name": "Raimonds Rubiks",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:db47c2f0-4a07-463a-883f-93b49d16e50d": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "15",
+      "ballot_name": "Vladimirs Nikonovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e6adc832-793a-4a1c-809d-8649617eda12": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "4",
+      "ballot_name": "Aleksandrs Jakimovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:47c0d5e8-eb54-4830-9a17-ad616949e1d2": {
+      "person_id": "30a74015-e229-4139-a02e-e5e7e17d5aeb",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a58603ae-58aa-4f83-a643-e5f82bfdfd21": {
+      "person_id": "8727cb40-bc7c-4e8a-994b-e9b85ad9526c",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "9",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:75bcc3b6-8d3b-4d37-9782-f038e9a1b17d": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "11",
+      "ballot_name": "Dmitrijs Rodionovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:da2d7008-2ef8-4b7a-9747-f42c8b5d04b5": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "10",
+      "ballot_name": "Jānis Klaužs",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9fbff7ef-e747-4c12-a9f0-8f798321db7c": {
+      "person_id": "d9a993a1-b924-47df-a786-56abeffb35ae",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:37928683-9f4f-48ce-b3a7-09b7fd699cd0": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "4",
+      "ballot_name": "Rihards Eigims",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2107f96c-85b0-4502-8bba-e7d10d397570": {
+      "person_id": "2c5725ca-d8f3-4be2-90e7-5e22d8cd6287",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8a651f5f-6a7d-4f8d-b7fe-3d7dde25dde0": {
+      "person_id": "1fa81ac3-410c-4c58-a8ae-0bf2e8959579",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d962183b-1db7-4d3b-97dc-0ef9e97e8b23": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Gaidis Bērziņš",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b481ab9a-0acf-4430-bc50-7d3e584bb36e": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Solvita Āboltiņa",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3bf69265-80cf-4515-b159-5eb1d0f5d28f": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "4",
+      "ballot_name": "Janīna Kursīte-Pakule",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1152b9a2-46ba-4c4d-a6c9-a75673793090": {
+      "person_id": "5e4b6c8d-99cc-4995-a00d-994f25a70cf2",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "7",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:57559ddb-1776-4faa-ae4f-b11f110b7316": {
+      "person_id": "858bb36a-9ff0-413a-bcf8-8c6b62427a31",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:c7656838-b3f7-4aef-9e3e-d60256949830": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Valērijs Agešins",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7afeb6e2-3214-4fb0-b891-7b394897c0e9": {
+      "person_id": "b382ce3a-7044-4561-8be9-4d0f94014021",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "5",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e05d1604-1649-4928-8641-5e8873251dec": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Gundars Daudze",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:598c4de2-d520-4279-9094-a625041914fa": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "2",
+      "ballot_name": "Aija Barča",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:17064547-135f-42ca-a43b-7e5c0ff71b30": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "15",
+      "ballot_name": "Jānis Vucāns",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:84e05442-d15f-427c-86f9-0e4f2f93693c": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "7",
+      "ballot_name": "Dana Reizniece",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ae1dfed1-1ac0-471c-81c5-73c6be5b2311": {
+      "person_id": "75a162e3-13cf-42a1-a8f6-4bdc14802835",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "5",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4ef49c89-a250-4527-a5d5-aba84a6d4c01": {
+      "person_id": "0c1c8813-457e-4da6-ba93-04a6c9a83f2b",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ab21b9be-9d19-43a4-81b4-23d536d4f9e7": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Imants Parādnieks",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:02aeda9c-1de9-4d4f-95ba-2fceb3cb7103": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "4",
+      "ballot_name": "Atis Lejiņš",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b067f9e1-4704-4aa4-ba7f-e4fc2ecff9b9": {
+      "person_id": "fd9992d2-1574-4f8e-b035-d0d7ace49f96",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:70b67ed0-9e3d-45a2-906f-f82bd4feca32": {
+      "person_id": "e86bc236-d710-4f0c-ac66-e4b3cc970244",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "6",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:77c8d0d4-8cc1-4605-9c84-65b0edbb4856": {
+      "person_id": "cfe94957-b169-404a-9d3a-189d1c2c4ee5",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:64c86bdd-a475-41ae-9d08-b2c665b63ef8": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "3",
+      "ballot_name": "Dzintars Zaķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:121ce476-ffa1-49fe-b950-70f8efdf2814": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "12",
+      "ballot_name": "Klāvs Olšteins",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:af16fdc1-7fce-4556-8388-113c314e1b1a": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Vitālijs Orlovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:66c818b7-6f24-4dd9-94aa-74a755241094": {
+      "person_id": "bcaecba9-cb33-48aa-9c3c-dc4030aec92e",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "7",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:402ab0f8-3c0a-4c5e-8b6a-c45002ae9971": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Augusts Brigmanis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:20e90776-37fd-4d25-bc6f-833967800797": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "2",
+      "ballot_name": "Andris Bērziņš",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:fee1b2a7-fd4e-4e49-9659-48b49ddb9c5e": {
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "8",
+      "ballot_name": "Uldis Augulis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b344ac7b-691e-463c-8aca-0a1686a0f19f": {
+      "person_id": "dede1cc7-e3a5-4493-8449-9eda997a4dd2",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "7",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0bba2104-97b5-4b3e-b19a-bea75ca96cfe": {
+      "person_id": "1881ae42-5144-4519-887b-f86c038ece2e",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "11",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:29b8d187-6f65-4559-9e68-192a7934a3ea": {
+      "person_id": "cdf96bee-152c-40af-8b40-ee80000e9f18",
+      "election_id": "lv:election:parliament:2010",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Partiju apvienība \"Par Labu Latviju\"",
+      "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:545e8d4b-122d-4fcd-a025-766579d7d7ec": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Andris Vilks",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8200fbb7-0559-47bc-8921-e951cafb054f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "7",
+      "ballot_name": "Ojārs Ēriks Kalniņš",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4347fb08-186c-41ce-b246-17e4eacf4ae8": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "4",
+      "ballot_name": "Andrejs Judins",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:40ec417d-ac0f-4f1e-9040-22793b33dd25": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "11",
+      "ballot_name": "Ilze Viņķele",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:75cf46a0-2761-4f8a-929b-5a51417be01b": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "6",
+      "ballot_name": "Andris Buiķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:97a16848-5f61-4272-a03c-d971433634d7": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "9",
+      "ballot_name": "Inguna Rībena",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ae932155-7d70-470b-9cfa-25bf658b9e35": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Raimonds Vējonis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:80032a57-87b9-41c3-b65c-c920185e03d8": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Kārlis Seržants",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:66d2e7bb-e2a5-4f5e-9eb9-dbc5eee72ecf": {
+      "person_id": "0ac49080-91c5-48e2-9143-38892c2db3c1",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d26d39b6-2a10-4c89-93c8-5d89ef56a92c": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Vjačeslavs Dombrovskis",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1d58c4cc-6f93-4750-a10f-d342579d1e3a": {
+      "person_id": "d8736a53-819c-442f-9a96-0ca67a37834b",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1c52f9ff-3bd1-40bf-bd92-09860c39f530": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "11",
+      "ballot_name": "Inga Bite",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:fe207fb9-83b9-4210-9040-f270ed4b3757": {
+      "person_id": "b29afc66-bbeb-4863-9319-c00fb28b0770",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:96f5ac5d-a30f-4b47-8676-c7d45f531faa": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Urbanovičs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:49b6484b-9fa0-4570-a066-b94db25711ad": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Andrejs Klementjevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a9924486-adf8-4b6f-8221-6a1d2a146429": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "3",
+      "ballot_name": "Artūrs Rubiks",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:fb9e8d4d-2bd0-49b6-bdd5-727a2b736788": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "4",
+      "ballot_name": "Boriss Cilevičs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8666db47-2fec-45f1-aa6b-b5c10c04f641": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "7",
+      "ballot_name": "Nikolajs Kabanovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7bc9d099-bce1-4a43-951a-9729090f9c63": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "6",
+      "ballot_name": "Sergejs Mirskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1d6d039b-bf97-471c-98ed-4917a9462d01": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "15",
+      "ballot_name": "Igors Pimenovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3455e066-bc51-46af-823c-4cd48827ee55": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "11",
+      "ballot_name": "Mihails Zemļinskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:fbaf343f-5952-4dae-992d-45119ba72157": {
+      "person_id": "e49161d3-b090-4d7b-85db-ea30345c7166",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "19",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:c68d61bf-bc58-4e8a-a993-d556f0841932": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "30",
+      "ballot_name": "Igors Meļņikovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:71ca0d6a-1c50-48b7-8ee8-de46ed9d293d": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "16",
+      "ballot_name": "Sergejs Potapkins",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:bf300a89-1f12-4bbc-9a4b-6acb3c0496ce": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "10",
+      "ballot_name": "Ņikita Ņikiforovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e12da353-9cc3-483e-8844-f2063efe899c": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "12",
+      "ballot_name": "Igors Zujevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:950973fa-1278-4281-864c-b5680ea1876f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "1",
+      "ballot_name": "Einārs Cilinskis",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2184e451-e6f5-490d-9fdf-bde3ce48925e": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "2",
+      "ballot_name": "Dzintars Rasnačs",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:603ed2e0-840e-4139-8c07-a0d4826f62eb": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "5",
+      "ballot_name": "Ilmārs Latkovskis",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9305528e-3d0e-444f-8a8c-fff1256d2f8d": {
+      "person_id": "be7432dd-c4f4-48a6-86ff-3dc8fc528cc9",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-rigas/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:67c791e2-4dec-43d6-8023-006a14004afc": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Dūklavs",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:594e828e-96d9-4195-8070-27b43daa6481": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Ingmārs Līdaka",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b6e73602-cfd4-4152-b5da-7ef43ce5e557": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "9",
+      "ballot_name": "Iveta Grigule",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Valdis Dombrovskis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:558277e3-436b-4551-9943-2ed4cf50d335": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Artis Pabriks",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:aecf1725-6de0-4065-be0c-a15e0192f04e": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Ilma Čepāne",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a5910e5c-db15-4a49-815c-67d5e55dfd45": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "4",
+      "ballot_name": "Ainars Latkovskis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:63213e18-0fb8-4be2-a98c-f3d3bf49ca74": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "5",
+      "ballot_name": "Ina Druviete",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:bf7d3e30-fb40-44ad-b357-77f68e2bf663": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "6",
+      "ballot_name": "Dzintars Ābiķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b0886ff2-e08f-486a-967e-3ec65d31c8d8": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "7",
+      "ballot_name": "Edvards Smiltēns",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:487ee843-90c3-46b7-bdc2-5d73cdc0d1ff": {
+      "person_id": "25fc0ae1-b48a-42ee-ad6a-1849202dca18",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:aca4ab17-fb3b-431b-bb2f-1920ec85291a": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "10",
+      "ballot_name": "Romualds Ražuks",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a4e3bbde-e4b7-4f67-81e7-dae4437a7b33": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "7",
+      "ballot_name": "Gunārs Rusiņš",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7298183e-856f-406d-a628-d117777af578": {
+      "person_id": "afdbca17-3c3c-4bd2-a4e9-ddd6de00c788",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "19",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:666f1256-6bd2-4f0d-bc6c-ea1d94002168": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Zanda Kalniņa-Lukaševica",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2a3685cf-a3a4-4118-9bd0-379770b95820": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "26",
+      "ballot_name": "Jānis Upenieks",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d4369f7b-5bfe-4a4e-bcb1-3ceab6955335": {
+      "person_id": "d63e459a-3699-4583-9adf-3f7eea586a21",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "13",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6c5976ec-7af1-418b-a8bc-cbe4380e5992": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Sergejs Dolgopolovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:65b0e665-4438-43ee-afe0-c5b0c288bac9": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Jānis Ādamsons",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:744164bc-1aef-47cc-b433-7772a32b867b": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Ivans Klementjevs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:264c0a9b-44dc-4d4e-abf3-1940c51322c1": {
+      "person_id": "cdceb837-5b1b-40b4-bfa3-a2cfb9acce22",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "5",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f9a9c6a0-9de5-4982-b604-4807b4cab635": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "4",
+      "ballot_name": "Aleksandrs Sakovskis",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2615ef18-8464-4eee-8e25-a1b5554480c7": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "1",
+      "ballot_name": "Raivis Dzintars",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b327e218-4511-4d14-806a-eb0f06372dc1": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "2",
+      "ballot_name": "Jānis Dombrava",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6f0d3f47-2e18-44ba-9614-782d4b0aae06": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "3",
+      "ballot_name": "Ināra Mūrniece",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:aa4789cf-2da0-49d8-aa10-5dd63ba75119": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "5",
+      "ballot_name": "Romāns Naudiņš",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8f642da7-69ce-4268-b98c-9a5b20267ea0": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "2",
+      "ballot_number": "7",
+      "ballot_name": "Kārlis Krēsliņš",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-vidzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4d35c3a6-7992-4ffc-bb61-e3cb911a31b6": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "3",
+      "ballot_name": "Jānis Klaužs",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:5d529e55-dce6-4d4f-8a6e-6ba8463d00a2": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "2",
+      "ballot_name": "Rihards Eigims",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1eb6301f-9087-46c8-863e-952c039545e3": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "2",
+      "ballot_name": "Aleksejs Loskutovs",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:069ab809-677d-46c6-90f2-220b2b36ff8c": {
+      "person_id": "d916d770-05c4-454c-ac81-9904fac6de69",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3d3c179f-146a-49c2-b002-f8e5e3f72dbb": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "3",
+      "ballot_name": "Juris Viļums",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:86c45c6e-2e29-4ac3-85d7-19cb4e549e03": {
+      "person_id": "861e9edd-481b-448d-9857-6475d3209e3e",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "18",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3c0d5dff-ef23-4962-9264-11899f1dfdac": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "3",
+      "ballot_name": "Ivans Ribakovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:23419b25-17d4-4bf2-b70c-a583e2fbb3c8": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Tutins",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:307cce1e-4a34-4777-b408-2de9f8c8a82b": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "2",
+      "ballot_name": "Raimonds Rubiks",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:addc1f0c-bc2f-41df-8218-4459ef1ae6ef": {
+      "person_id": "5643e8c4-b641-40e5-be46-c56dd1c8b62e",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "9",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:02886dc6-bd02-4363-80c1-4e506c141b78": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "8",
+      "ballot_name": "Dmitrijs Rodionovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8ef620f3-4adf-4831-991c-2293f4365f30": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "6",
+      "ballot_name": "Aleksandrs Jakimovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:43bff6d6-ff1d-423e-a946-84234822e4d6": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "5",
+      "ballot_name": "Vladimirs Nikonovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:59bcd245-a923-4f32-9c1b-fe1bfa6dc2c3": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "11",
+      "ballot_name": "Marjana Ivanova-Jevsejeva",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3b9a8ed7-81c9-4e43-ad2f-cd8242b6115d": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "3",
+      "ballot_number": "1",
+      "ballot_name": "Inese Laizāne",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-latgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7e4b8adc-8171-4d91-b44c-52333df7757f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Dana Reizniece-Ozola",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b64d69d9-40cc-46bc-995f-c7d54922798f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "2",
+      "ballot_name": "Aija Barča",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:21f92027-18bc-4a1a-afd8-e04f704b867e": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "3",
+      "ballot_name": "Jānis Vucāns",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b0500ab6-8677-41fd-a2c0-cd8a46d85835": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Solvita Āboltiņa",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f98fb1fc-ffd9-4db6-8ef1-c4882112da65": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "3",
+      "ballot_name": "Janīna Kursīte-Pakule",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9d33b618-42c3-4c02-bbc6-85c4f9f4f48f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "2",
+      "ballot_name": "Inese Lībiņa-Egnere",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:11f1e693-5b8e-4546-8265-c7825095915e": {
+      "person_id": "c1206ab0-2ab6-41ad-a841-1b4d43e5547a",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e61e02e2-64c7-4d5b-a682-22ecc5fe3c06": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "5",
+      "ballot_name": "Jānis Junkurs",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:297e79c8-3ae7-42fb-9dfc-4a97fb95f90a": {
+      "person_id": "3a7e9bbe-d1cb-4e26-859f-5ad0fe0e188c",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:82b82b7f-44d3-4df8-92eb-5e1f8cd1c96c": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Valērijs Agešins",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:66d9fa86-8281-4b18-9ea4-ad93dca6ebc1": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "2",
+      "ballot_name": "Andrejs Elksniņš",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:926f1221-bb86-4644-911f-b979e802ca80": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "1",
+      "ballot_name": "Gaidis Bērziņš",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:5b9d4f76-db46-4b05-9f42-72b799d4af20": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "4",
+      "ballot_number": "4",
+      "ballot_name": "Dzintars Kudums",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-kurzemes/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e9ac920c-9588-4a41-9e41-1f9a6305a4ee": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Augusts Brigmanis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:141767dc-b79e-48fc-a5ff-fd15fcd160ce": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "2",
+      "ballot_name": "Andris Bērziņš",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b2dd43a8-505f-45e9-a53f-61a127170338": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "3",
+      "ballot_name": "Uldis Augulis",
+      "other_list_name": "Zaļo un Zemnieku savienība",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:85dc7104-bff2-4f5c-ad44-f3b9543c4e1e": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "3",
+      "ballot_name": "Atis Lejiņš",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:06bc917f-ec00-4cd5-a5a2-c794de9a70db": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "4",
+      "ballot_name": "Dzintars Zaķis",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:5a5ee71a-5289-4662-8359-5e72e9046f81": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "5",
+      "ballot_name": "Jānis Reirs",
+      "other_list_name": "VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6e85f182-54d7-4fd6-8ee3-1a6a11085d22": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "2",
+      "ballot_name": "Klāvs Olšteins",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ebcf66fe-3958-44b9-9207-fdcf770f1ea3": {
+      "person_id": "2b9d0747-a3df-4b3e-8617-e783eaa31e96",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e91d0d9a-8795-4035-b890-fbacc61f56f3": {
+      "person_id": "66311266-bf1f-4313-b075-a80b9b19cd3d",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "4",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:dac6807f-25b4-41af-abfb-4445751cb661": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "7",
+      "ballot_name": "Viktors Valainis",
+      "other_list_name": "\"Zatlera Reformu partija\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a8256c53-3b4b-48c1-9f0a-01e5b9245c05": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "2",
+      "ballot_name": "Vitālijs Orlovs",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b060c10e-e3e5-493a-8af7-7da19f07af3f": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Ivars Zariņš",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4afd462d-d2f8-45e1-bb3b-9c3865bb25c5": {
+      "person_id": "56bc82cd-d96f-4f13-bf8a-2b94ad13f11e",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "5",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0555b783-733f-46bc-968d-15548285d982": {
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "1",
+      "ballot_name": "Imants Parādnieks",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:c78b0f99-858d-4f2c-b296-c6431ff4d07b": {
+      "person_id": "83ad77e9-c9c4-41e6-89b5-3acd6558dbb6",
+      "election_id": "lv:election:parliament:2011",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-balsis-zemgales/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0d17d34f-10cc-4bb0-badb-4d15104dcc7c": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "ballot_name": "Jūlija Stepaņenko",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f718a5be-d8c1-4af4-81de-d960551965f2": {
+      "person_id": "e0250afe-ea29-4ff4-9294-78b76bf990c3",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "2",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:33c3bf9c-8efc-40de-adeb-13b4d94e95f3": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "3",
+      "ballot_name": "Ļubova Švecova",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:dd297e9a-e352-475d-ad0f-cecd671d358e": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "6",
+      "ballot_name": "Jūlija Sohina",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d3f443a3-dc13-4bd8-834c-fd3db6afdd8f": {
+      "person_id": "4183eed1-0edc-4d58-b592-d5918abfbff0",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "7",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:16e0c108-b2ca-48ee-a8f5-a000250578fe": {
+      "person_id": "1333915b-1fa6-427a-9ab0-e2542e2cb594",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "4",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3f72d405-b3c9-4829-abcb-9f4b0f634737": {
+      "person_id": "568eaa0e-2d64-4f48-9814-bddd003963a1",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "5",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e268e6cf-86f3-4150-8960-2c202da2acbf": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Karina Sprūde",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b0ccaa8c-efb8-4831-be00-d085f2229a5e": {
+      "person_id": "aab43783-c1af-445d-9d16-cec246482c8f",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "3",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:f408c016-140a-476d-be30-420aaad8e25f": {
+      "person_id": "50be8ed9-ba27-4e7f-b0ca-015e2ab2c64f",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "2",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:5625fad4-58b8-4dde-89ac-e87bf068baca": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "1",
+      "ballot_name": "Vjačeslavs Stepaņenko",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:33ad45f6-a919-4b26-a546-412772b94335": {
+      "person_id": "13e55d1d-ba7e-45ac-beb1-b419d41647ea",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "2",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a7d4671f-41ed-4430-85bd-7e366830b7a7": {
+      "person_id": "6a93290e-a2db-4d07-a37f-f5e16c6e7d7a",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "3",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:11139867-1831-4662-ad3d-247c66733fb0": {
+      "person_id": "1c7775ac-4316-486b-aaa0-f812cf4d4c7f",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1852169a-e4dd-415d-9a88-dd50261a5af7": {
+      "person_id": "60abea12-0fba-41ba-bbca-2b818d2b0a99",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "other_list_name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-suverena-vara-apvieniba-jaunlatviesi/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ed12a742-a9cd-4956-b25d-7733066ed824": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "ballot_name": "Ilze Indriksone",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:51cc8e3c-98b8-47be-8afe-3ec0b05e4a21": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "2",
+      "ballot_name": "Nauris Puntulis",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2d0f70fa-855c-4e37-b6a8-6c7c9055b210": {
+      "person_id": "1cb24f5c-dea7-4fe0-a499-54d5a26f2cc9",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "3",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e486f7e9-ddca-4d48-b18f-98acc621709b": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Dombrava",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:10094a29-0ba0-4978-9732-61cac531293b": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "2",
+      "ballot_name": "Ināra Mūrniece",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b80df74a-9f3a-4cc5-a702-da659b52f53c": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "3",
+      "ballot_name": "Uģis Mitrevics",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:99cf93d4-3097-4595-b219-97ca5d0676fe": {
+      "person_id": "6fb9e754-2e19-4c19-90bf-b6ff274e4a49",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "3",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4eb282e1-ed92-4ece-ba14-8f916e3ff5a1": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "ballot_name": "Artūrs Butāns",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d3789b8d-f349-48b2-8376-3a21db19e58c": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "ballot_name": "Jānis Vitenbergs",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:77553caf-4eeb-4906-8a47-ac69997c15e6": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "2",
+      "ballot_name": "Edvīns Šnore",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-nacionala-apvieniba-visu-latvijai-tevzemei-un-brivibai-lnnk/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0459c19a-d4e9-405a-a8ec-dfa1e188e0f1": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "ballot_name": "Andris Kulbergs",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:af8f369b-c6f2-44ed-a1b2-c0dc5d2b9af2": {
+      "person_id": "c93c371e-7752-4f60-80b7-eda290f6590b",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "4",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e08906a4-a494-4500-83b3-7be2d239fbef": {
+      "person_id": "cfd245ba-3a0a-4276-a9ad-bf6b1872fd1a",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "5",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:03170254-b45c-4b72-b370-a0ba465e1858": {
+      "person_id": "0aecd23e-8aec-4147-a92d-40f370cdba7e",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "2",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:11affba5-6df4-45bc-9470-19957dbbedfb": {
+      "person_id": "def15315-cc05-497f-9b71-cd2a44a33796",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "6",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:996874bb-ac15-4d04-a5cf-1a825b6508f2": {
+      "person_id": "5eabb628-95af-47e2-94e9-5f637ff2175e",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "13",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:09fc59c9-c1c2-4bf0-a95e-4726e7666bbc": {
+      "person_id": "44fa23f7-b4a3-4fad-ab39-4a61077b33a0",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "16",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:874ff496-81e8-42b0-8858-3339f5421e9e": {
+      "person_id": "dfe20093-5f3f-4e97-98f9-71b26efc3bf5",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "10",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a0f7b8b1-4d62-45e3-b969-21766369a41f": {
+      "person_id": "f646c3c2-0bda-4d50-ba08-348c9c549051",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "28",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3524a850-505f-4acc-9759-9972dbc1f3fd": {
+      "person_id": "61f04219-65df-4893-a6c4-e334cad87a54",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "23",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:13e70c6f-af7a-465b-b9b0-c9f0bb636316": {
+      "person_id": "c6955243-4fec-4467-b790-0a3cb76f90d5",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "27",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e150d0fd-571f-48d0-bb74-9097bea20882": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "11",
+      "ballot_name": "Jānis Stērninieks",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1ec79207-68aa-48c7-abda-5c6e6f67e8cf": {
+      "person_id": "b1aa1ee2-3b44-42ee-a322-89d427060fa7",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "15",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e191e861-3720-48b1-8391-b241650b89a7": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "2",
+      "ballot_name": "Raimonds Bergmanis",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a79ff470-5045-4e58-9add-c7a7ba5aa389": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Edvards Smiltēns",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:51d928fa-2935-4f35-9bc5-0bde30c82c58": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "3",
+      "ballot_name": "Aiva Vīksna",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:93946560-8f7b-4b70-a6d1-fad40dae78d9": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "4",
+      "ballot_name": "Česlavs Batņa",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:182346fe-71d6-47de-bf42-292997f62f41": {
+      "person_id": "593f4d7b-c313-4d8c-8bdb-3ee802c28a63",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "8",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:798635f7-c8ae-44dc-a5e3-a0311e39b6e4": {
+      "person_id": "5b3c6c1c-bd5d-4836-999b-2a96e77eea71",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "7",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d111654a-8554-4bae-9b6a-8497120b7250": {
+      "person_id": "fbb44b3b-b3df-4852-b9f2-b924d1609c03",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "31",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b38232cf-c1d7-4e57-8c7b-7ed4cbe730db": {
+      "person_id": "9a7a1bc3-d73e-4b36-bfa9-47b6b7f3f580",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "13",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4888f84e-2223-44e7-81f4-7a5cf3d30539": {
+      "person_id": "f6492e9a-dc61-4f00-b4f6-ead217f7590c",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "5",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ba4a7ce7-da81-4ffd-a00d-b9bf76d204dc": {
+      "person_id": "d05519ef-58a2-4b23-914a-939c4e2a1a08",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "16",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:4323c2be-de53-45ad-ae12-583282acb0c2": {
+      "person_id": "0001206c-ab80-45c4-ab9a-a1d0f60b9545",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "11",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:133239af-ef79-4001-b1c0-ecabf79184d2": {
+      "person_id": "230bc3fd-0a22-4899-b1a4-d82520c66893",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "12",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1006c83d-703b-4b72-9d06-a8f73a0e06a5": {
+      "person_id": "fa7ef432-d8fa-45a0-897e-060579c01c85",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "20",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:a261c5cf-62b5-49b9-958a-6a85b923ffbc": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "1",
+      "ballot_name": "Juris Viļums",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:7f37db87-87c4-4927-afc5-1f84be65f5e3": {
+      "person_id": "e6a6610d-291c-4e76-a9c0-2f26facbbb65",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "15",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d9c115c9-2ef4-452e-bac0-4ad058e63429": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "2",
+      "ballot_name": "Raimonds Vējonis",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:70180e31-659f-4cca-8a42-bb99a0dae0af": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "2",
+      "ballot_name": "Linda Matisone",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e410c9c8-e98f-40d1-8a00-11b1853acc35": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "ballot_name": "Māris Kučinskis",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:58c7f194-4e4f-4b5e-9384-5cda92c06def": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "3",
+      "ballot_name": "Edgars Putra",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e76063e6-021a-4f39-b13e-11091f64b099": {
+      "person_id": "a09ca4d7-1faa-4922-91c8-56a02e95ee3b",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "4",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:12dc5777-0aab-4125-b70d-33d1099d21dc": {
+      "person_id": "4678aad6-e73c-4e69-ac76-a9f93fdd61d1",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "9",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:aec2962a-9f29-4a71-a405-3e472e28e0a4": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "10",
+      "ballot_name": "Nellija Kleinberga",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:056b1706-89f9-4acd-ac7a-42f0692fe831": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "ballot_name": "Edgars Tavars",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:31bb3b95-c7b0-487e-84d5-5018e8df1649": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "3",
+      "ballot_name": "Andris Skride",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:dcb8a813-ae16-41a6-a2a6-7e642e464e20": {
+      "person_id": "97016373-fd3f-4ce5-97a0-e0ff51c18822",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "7",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8cecb1d2-8126-44dd-8476-03ff947126a8": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "2",
+      "ballot_name": "Inga Priede",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:025a9731-3ade-4707-a32d-a382e59b145d": {
+      "person_id": "c22fd2a5-84a1-417b-8e21-37199a107546",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "6",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:45ce0ad2-17b4-44b2-be53-897e489363e3": {
+      "person_id": "bc712580-5ab8-4d1a-9a43-1aa39eaef02a",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "15",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-apvienotais-saraksts-latvijas-zala-partija-latvijas-regionu-apvieniba-liepajas-partija/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:da479849-2cd3-4ccb-b94c-a6c051e72d6d": {
+      "person_id": "fb712b3f-87da-4f4f-87cb-65f72a155dc2",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e2480c8d-c51a-4f0d-a472-381cf2341905": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "4",
+      "ballot_name": "Regīna Ločmele",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d63edaba-3750-4446-9ff8-6d57c578564a": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "2",
+      "ballot_name": "Andrejs Klementjevs",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8481caaa-1b3e-4371-b4d1-5d86ee1e4fe7": {
+      "person_id": "59bd3f0a-58a6-4dcb-896e-d2afefdd28ea",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "6",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9cc76526-d559-4624-b466-8574611c8c8e": {
+      "person_id": "058ec85a-7728-4734-8ab8-fc95c7ffd29a",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "5",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:41d7a195-d6a7-4c99-9ab7-602a26d095c1": {
+      "person_id": "232ff3ae-e350-483e-b828-10f5d32c632e",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "7",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1b1eebc0-dfd2-43e8-8730-21fc9239c9a0": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Linda Liepiņa",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1787d52b-80f7-4841-972b-1fddfcef7699": {
+      "person_id": "a606f68d-eab2-4d40-b029-8d0e3bfdb44d",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "17",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:424e0bda-c5a3-4cbb-93d9-1d66a745c8ea": {
+      "person_id": "a28ef6ba-51fd-4db2-ab9c-6be1aebdd6fb",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "20",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:2c81d22b-11d6-4b53-801b-27261ec4199c": {
+      "person_id": "fd05a02a-4e5f-45a3-86ba-e9193a1146e5",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "4",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:87012f35-1e98-4fe3-b106-601e82c0ac91": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "1",
+      "ballot_name": "Aleksandrs Bartaševičs",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:3c0c63b1-7769-4fac-83e2-5a6f7a682bf8": {
+      "person_id": "cbc2ce75-4363-4602-a540-dbd189d2638b",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "5",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:6bb27b83-0d60-4bae-8652-58f17fe0cad2": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "2",
+      "ballot_name": "Viktorija Pleškāne",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9aac5e72-583b-405e-af6d-646c2714d681": {
+      "person_id": "8b4cb539-8167-413e-8548-7eaec4dd2c0d",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "latgale",
+      "ballot_number": "9",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e417356f-4522-4364-b0e2-9cd0f9032977": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "ballot_name": "Ramona Petraviča",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e758a329-9fd9-4ae8-982a-7b9f0a1ad76d": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "ballot_name": "Edmunds Zivtiņš",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:550f23d4-601e-4ea8-a22a-d9af7a84814c": {
+      "person_id": "75585103-25a0-4559-b5e8-85fa4535c9b0",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "2",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-latvija-pirmaja-vieta/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:1adfab84-d35e-4430-934a-89fe4ab59ff5": {
+      "person_id": "b80110fe-ce67-4cfa-bf5a-ac5cdc6e24c7",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:81bff98b-cf4a-43b0-8abd-8071995973ef": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "4",
+      "ballot_name": "Andrejs Judins",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:ba85fef9-fe44-4aa9-adb3-136c776cf1e2": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "3",
+      "ballot_name": "Inese Lībiņa-Egnere",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:97c0e008-7e3b-46c7-bff4-30370d05937b": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "3",
+      "ballot_name": "Ainars Latkovskis",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:97390614-167b-4e0a-9d99-901151d056fc": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Evika Siliņa",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e024406f-4f62-484e-b5bd-08f72890a5bd": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "ballot_name": "Inga Bērziņa",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:19281fd2-6407-4a3a-ab69-ce313ae43495": {
+      "person_id": "4b7e7a3f-190b-4b6c-b32f-a594bfb27391",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-jauna-vienotiba/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:673baed7-a98b-432b-86a3-88776e35896d": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "1",
+      "ballot_name": "Andris Šuvajevs",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:712fbcda-6a90-49d6-92d0-f3ca203e3646": {
+      "person_id": "0baa8d95-04e0-4ac7-b9cc-81a8e6f95968",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "3",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:b67675f2-3c9c-410a-aed0-bf2dd0657f56": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "2",
+      "ballot_name": "Antoņina Ņenaševa",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:8d8df7bd-713b-40d1-8217-d325b64b2ae5": {
+      "person_id": "0ccce7e7-e20f-4a81-b025-3a587988c235",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "43",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:0921d42f-7cd0-47f1-9012-a9adae0eb175": {
+      "person_id": "4f34edcf-56d4-40ff-9271-3159354a9b48",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "5",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:682e1cba-014a-4568-a856-74da094efedb": {
+      "person_id": "b4186af4-a629-48a5-af63-b317443effcc",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "riga",
+      "ballot_number": "6",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:fe43689a-74d0-49ee-8c5b-a58627a36857": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "1",
+      "ballot_name": "Andris Sprūds",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:d6e01e38-ba58-4e47-b09a-f1288513de68": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "vidzeme",
+      "ballot_number": "2",
+      "ballot_name": "Jana Simanovska",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:9786e032-5d43-4548-bdfb-00ae7c062fae": {
+      "person_id": "b68d0ca4-50f6-445c-acee-2d69ce2a5624",
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "kurzeme",
+      "ballot_number": "1",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:e8553cd1-e75d-4e20-9cba-1ba1c51e2aa1": {
+      "election_id": "lv:election:parliament:2026",
+      "district_code": "zemgale",
+      "ballot_number": "1",
+      "ballot_name": "Atis Švinka",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
+      "elected": true,
+      "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
     }
   }
 }
