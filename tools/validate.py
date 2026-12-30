@@ -331,6 +331,21 @@ def validate(data, elections):
             if entry in list_rows:
                 raise ValueError('Duplicate Italian proclamation row')
             list_rows.add(entry)
+        target = district.get('list_vote_target', election.get('list_vote_target'))
+        if eid == 'gb:election:european-parliament:2019':
+            if 'list_vote_target' in election or target != ('candidate' if code == 'NI' else 'list'):
+                raise ValueError('Invalid UK regional ballot type')
+            number_scope = code
+            ballot = row.get('ballot_number', '0')
+            if code == 'NI':
+                if ballot.startswith('0') or int(ballot) > district.get('candidates', 0):
+                    raise ValueError('Invalid Northern Ireland ballot position')
+            elif 'other_list_name' in row:
+                number_scope = (code, row['other_list_name'])
+                if ballot.startswith('0') or int(ballot) > group.get('district_candidates', {}).get(code, 0):
+                    raise ValueError('Invalid UK regional list position')
+                if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
+                    raise ValueError('Outcome conflicts with regional closed list order')
         if eid in ('ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
             ballot = row.get('ballot_number', '0')
@@ -351,8 +366,7 @@ def validate(data, elections):
                     or ('elected' in row and row['elected'] != won)):
                 raise ValueError('Invalid Romanian independent ballot option or outcome')
         elif eid in EP_PREFERENCES or eid in EP_TARGETS:
-            target = EP_TARGETS.get(eid, 'list')
-            if election.get('list_vote_target') != target or 'other_list_name' not in row:
+            if target != EP_TARGETS.get(eid, 'list') or 'other_list_name' not in row:
                 raise ValueError('Expected a European Parliament list ballot')
             number_scope = (code, row['other_list_name'])
             list_id = group.get('list_number', row['other_list_name'])
@@ -422,7 +436,7 @@ def validate(data, elections):
             if limit is not None and counts[bucket] > limit:
                 raise ValueError('Published candidate count exceeded')
         if 'votes' in row:
-            if not row.get('independent') and election.get('list_vote_target') in ('list', 'list_or_candidates'):
+            if not row.get('independent') and target in ('list', 'list_or_candidates'):
                 raise ValueError('List-only ballots have no individual vote counts')
             for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:
                 if limit is not None:

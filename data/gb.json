@@ -1,0 +1,798 @@
+{
+  "country_code": "gb",
+  "sources": [
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=31",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=40",
+    "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-east.2019-05-23/North_East.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-northern-ireland.2019-05-23/European-Parliamentary-Election-2019-Statement-of-Candidates-Nominated.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-wales.2019-05-23/EU2-web-2019.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+    "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+    "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/0b3df224-0e53-4ced-a05d-e9ec094f6369/European-Election-2019-Declaration-of-Result",
+    "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/2d393c0e-ba88-48da-af69-fec342d34be0/European-Election-2019-Result-Sheet",
+    "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "gb:candidacy:591657fa-316a-41dd-8e8f-e9f7c2e755ee": {
+      "person_id": "b801b659-db6a-436d-abe4-06c0d294c938",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-east.2019-05-23/North_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=31"
+    },
+    "gb:candidacy:c8000410-9f18-4a48-ad80-19a85ab4b288": {
+      "person_id": "9f2dd8a2-5f00-4408-b05e-a723250b88a7",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-east.2019-05-23/North_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=31"
+    },
+    "gb:candidacy:3f7f4dbf-257e-4c6b-b2d5-7489a855bbff": {
+      "person_id": "c84dbf02-0e8e-4c88-a252-55fa53c7de5e",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NE",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-east.2019-05-23/North_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=31"
+    },
+    "gb:candidacy:f38295b9-32c5-4866-8982-cafbefc525da": {
+      "person_id": "8dc3d086-62b3-4ca5-a30d-18e9323a0245",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:85a0cce7-5856-45df-882c-20c053332866": {
+      "person_id": "a197a940-38da-4e04-bb64-9d6de875a216",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:f41c0e7f-c6dd-417a-b10a-fb3c501ba77f": {
+      "person_id": "32cc0a16-ed30-43b4-a066-8b5546a5be4b",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:b6c8ffed-802e-4793-a86d-a9510afd4e47": {
+      "person_id": "266bda9d-2e4d-4c3b-ab26-b219772ce645",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:75e76668-6872-4148-b173-b7ac391a38af": {
+      "person_id": "584adbd4-e84b-4d14-ab19-a78fe27a21de",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:7135a5f9-6348-4d3e-80f1-5df1c056ec31": {
+      "person_id": "a0820f3d-4bc0-4cf4-91ba-adb1a80147f7",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:f8d01a35-3c08-409b-8f92-1c87422f92e4": {
+      "person_id": "0ed21cb5-d80f-44d7-8553-a583f4b8447c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:1725e1d3-cf80-4e7b-9793-219f2327f237": {
+      "person_id": "8a55beee-afdf-4b83-8235-b75cdb9307d2",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NW",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-north-west.2019-05-23/North_West_revised.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=32"
+    },
+    "gb:candidacy:9fe30eff-fda5-4e2a-91aa-7201fd0e9e81": {
+      "person_id": "764db87c-ed09-4581-9313-4a0eadefbcc9",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:0788cf43-c3ff-4f95-ae46-a89611f62524": {
+      "person_id": "f9314aa1-f5ab-412b-aeff-8c1c345f8c7d",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:17b8a2d8-c9c3-4602-8892-84a2cc88e8d4": {
+      "person_id": "da646dd5-7c9e-42c3-8a16-e0b8761012ee",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:9c994d37-8e5d-4832-aee5-c97312adb307": {
+      "person_id": "6d59d242-8007-4c66-aa34-8614fd0e5c1b",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:c67314e1-8002-40d3-8325-6edf6363af99": {
+      "person_id": "6b20b9c0-6d4b-4eee-b0ce-60208e0387be",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:cce25fb0-ac78-449c-ba2e-095ddfab9975": {
+      "person_id": "8dfea861-3488-49cb-bc6d-5be7592599e6",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "YH",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=33"
+    },
+    "gb:candidacy:b2f4d56b-3746-475c-8ec5-c0c544c165c1": {
+      "person_id": "f5068cd6-3da0-4dba-8e91-1a3f4b37dc2f",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34"
+    },
+    "gb:candidacy:e3e95786-8da7-4e4c-83c2-f97827a45089": {
+      "person_id": "8bef33dc-b96c-460a-b232-b32b95842a6c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34"
+    },
+    "gb:candidacy:768c3e1f-88d5-418a-adc3-ef3c2f0ac234": {
+      "person_id": "7dee9c72-c0d6-4d5f-b74d-5a959c56aad5",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34"
+    },
+    "gb:candidacy:236f2ef0-211e-4da9-ae41-951aca9d3bd4": {
+      "person_id": "e68feee1-1c81-42e0-8c0a-5fe2b12afc43",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "EM",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34"
+    },
+    "gb:candidacy:571c2cd5-429b-4156-b27a-f033ecf3b2b8": {
+      "person_id": "48e81398-9d3a-4616-81fe-644bd6a46df6",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "EM",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-east-midlands.2019-05-23/East_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=34"
+    },
+    "gb:candidacy:afa8ae89-46a1-412a-8807-445406d73f3a": {
+      "person_id": "ddf1f1d9-e5ef-4d1d-a755-d476dd58084b",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Conservative and Unionist Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:7ce14f49-d434-409b-b7b5-0e7f04674442": {
+      "person_id": "4be0a4a9-83c9-4f5e-b7b7-a0623092fc3c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:460a27bc-12cf-4957-87c9-6b0efc1f860c": {
+      "person_id": "8f55974e-fde4-4875-9de0-13ec49f79add",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:7f42e82c-5b0d-4e33-9004-c6172dc36b1e": {
+      "person_id": "29cef554-fa59-4dcf-8733-b9a71eadb0e3",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:2a2425b7-07e7-4302-abf7-c85d91bdc3b1": {
+      "person_id": "d78661f8-4c21-4e61-be27-b916fd7a9e16",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:f5f5ed72-d3d0-4ae7-957e-f281b77b5c06": {
+      "person_id": "2be08ce5-43e3-4801-b43e-a2c60683d67e",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:903197a1-b834-45bb-ba1e-0fe6898622a1": {
+      "person_id": "b7ebaa6f-f1ca-48ee-b9a9-67d2b0f48f9e",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "WM",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-west-midlands.2019-05-23/West_Midlands.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=35"
+    },
+    "gb:candidacy:04513c8f-042d-4996-922c-8511dd677590": {
+      "person_id": "8d551eb7-b409-418a-86e9-7306c7b864a7",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Conservative and Unionist Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:00ffd554-19fd-413c-9c68-80552196e7c6": {
+      "person_id": "274a206d-49d9-478c-8f59-d508c4805afe",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:3e5e2fa2-1bce-4c28-b12a-d9310627a0fd": {
+      "person_id": "111065df-d775-4a61-a47a-23053138af22",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:2113b7ab-172f-46c6-b036-63848b5606b6": {
+      "person_id": "8d7a2d8a-ed59-49ef-914f-3e12e7feb011",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:b9521a17-3a67-47f4-958d-7bc049698276": {
+      "person_id": "4aed8b22-0ffc-4aae-8f0a-da979207f99d",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:8ae04b16-0abc-4a23-870b-5e38a2b75045": {
+      "person_id": "db2f61ef-2729-4383-9407-16811d9074d7",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:fb29efe7-e065-4e84-bbc7-8ce4a843e3c0": {
+      "person_id": "ef52fd1c-9d36-4991-bfed-7adba12f6e41",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-eastern.2019-05-23/25042019183351000000.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=36"
+    },
+    "gb:candidacy:89c51a38-7cd6-4b3d-ab7c-d299d2d22b3d": {
+      "person_id": "c94e53e0-0034-44a6-854f-e47dc824eea8",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:2ea8742a-9447-46c0-af27-60e078efdd80": {
+      "person_id": "707d0318-595e-4aeb-bd77-6a4de0c8b48f",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:5b9fc9fa-b870-4f85-b6a9-1f05759b8916": {
+      "person_id": "67fdc9ac-0c0a-4c6f-91d8-06a03bf14819",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:2cc2b671-3080-4a26-b46e-6d54b9bf9245": {
+      "person_id": "a0182e06-2b89-4135-8397-e70ac08501ef",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:e4b4ac33-5846-48bb-9238-77fa6b8c93d0": {
+      "person_id": "438387fd-e078-40e6-ab87-06838aaf206c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:0b38610b-3981-4f36-bc62-788096306f26": {
+      "person_id": "35183ae3-b9e1-4c1e-a448-da7f13420b90",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "3",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:1cbb77ad-9aa6-4063-9523-dce8d8d0c929": {
+      "person_id": "ea389dfd-a866-44ef-acc8-6f6fbcce1d1f",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:32ebc1f1-53ac-481b-b261-ad5ec3793bbe": {
+      "person_id": "6ce1594c-9f5f-40fc-b5f7-8bc6745deae4",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "L",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-london.2019-05-23/London.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=37"
+    },
+    "gb:candidacy:526160aa-d788-4126-86e2-aaec2a22e3be": {
+      "person_id": "bd4e7f0f-ebce-4a07-bec1-02890cbba8f6",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Conservative and Unionist Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:c6be4547-98ce-4461-9f4c-970b285e6a48": {
+      "person_id": "bb888795-a1c9-4a4f-94fc-3bf41f8e650d",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:99ebe5de-6f35-4756-962e-18e5759c652f": {
+      "person_id": "2451d6e4-4e62-4e59-a794-341cad9a03e5",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:9a2c46d7-7aaf-4e2f-b8f0-67723e383d2e": {
+      "person_id": "ff324de0-aaa4-4025-a74e-2fb412372841",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:6b39fc4c-9847-4995-bd02-93618008beaf": {
+      "person_id": "855200cc-609c-494c-9502-96c81cd1a94a",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:b0ea5473-659f-4450-92d3-f891bda1687b": {
+      "person_id": "976b255f-b2e3-47a9-a8cf-2e01ff357b1a",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "3",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:d1032afb-dfb9-4b95-9ec6-57e98413df79": {
+      "person_id": "50740242-1f5f-4738-8197-3c33c04c43ff",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:94853358-3697-4ecf-bd08-ba7fda12a87c": {
+      "person_id": "43a8ba8b-c6b3-4f11-bf40-f52fceeded67",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:fd2cc220-b564-4f6d-b9f1-18bd85396b5a": {
+      "person_id": "a91688dd-8be2-45cd-9400-d3a279a4fc20",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:eb67227b-afd2-49a9-958f-b3d68c2bc1b8": {
+      "person_id": "aa8577bb-6d36-4f93-9c3f-46ce5a9a1c3a",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SE",
+      "ballot_number": "4",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-east.2019-05-23/South_East.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=38"
+    },
+    "gb:candidacy:bae58bdd-1f35-4148-a0d7-9b2e0fa4a05a": {
+      "person_id": "b1733fcb-510a-4406-8131-98572cf5c436",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:8f78e67a-cdbe-4942-8423-4b1e0d8cdba5": {
+      "person_id": "1bc7492d-5648-47d4-8ade-bc46b42f1611",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:8c2945ac-a8ce-4d43-9590-4c6eed677516": {
+      "person_id": "ff54640c-4517-4350-a8e8-61ac83698908",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:c3c2b6a1-09cd-4b67-b990-3e313d2d1754": {
+      "person_id": "0eefec3e-45ff-47fd-902e-402ce7dbe2d3",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:800a4426-25cb-451a-9314-cbaa2f5cb67b": {
+      "person_id": "3a87ffda-b542-45c9-85fc-cf1aee77e13a",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:af46a6b7-f95a-4053-85e0-af98cceaec55": {
+      "person_id": "1fe41d56-5156-4cfe-b988-d18cc758b97a",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "SW",
+      "ballot_number": "3",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-south-west.2019-05-23/Statement-of-Parties-Individual-Candidates-Nominated-and-Notice-of-Poll-Online-Version.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=39"
+    },
+    "gb:candidacy:1d53c61c-22a6-4572-9725-6043c68f26b2": {
+      "person_id": "ac79ffae-d1e9-41b3-9cb8-be79b3fb7442",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-wales.2019-05-23/EU2-web-2019.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=40"
+    },
+    "gb:candidacy:b4e8bf06-a77a-478c-82c0-d399009fb6d9": {
+      "person_id": "d15553c0-49d9-4721-9836-a4b2f668b701",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Plaid Cymru - The Party of Wales",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-wales.2019-05-23/EU2-web-2019.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=40"
+    },
+    "gb:candidacy:2b4324b5-3816-44ca-92b4-56d67e068bda": {
+      "person_id": "1cd8abe2-a332-4c1b-976f-27d6e048ab84",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-wales.2019-05-23/EU2-web-2019.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=40"
+    },
+    "gb:candidacy:02b4a0fe-ae27-423c-9819-0d0ae19b521f": {
+      "person_id": "47b71b28-baf6-47c0-b169-156c3b9a31cc",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "W",
+      "ballot_number": "2",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-wales.2019-05-23/EU2-web-2019.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=40"
+    },
+    "gb:candidacy:68590e85-5af7-4b34-8d50-01f70e56c9e6": {
+      "person_id": "aa888a36-8a8c-4117-b146-95631dc70357",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Conservative and Unionist Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41"
+    },
+    "gb:candidacy:1cc8e4de-20f7-46dd-bca3-2f9223a3a9ab": {
+      "person_id": "672ebc19-804d-4df8-aa1a-c6cab223c7b4",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41"
+    },
+    "gb:candidacy:6cd479df-7c1d-4826-9e2b-cd8c7eb7c996": {
+      "person_id": "9035fc37-45f9-44f0-a064-0996bc54eab3",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Scottish National Party (SNP)",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41"
+    },
+    "gb:candidacy:98198af0-b09b-4fe5-bd0b-dbf0da964645": {
+      "person_id": "ad679f95-b4bc-437a-9327-fd45a287a85c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "2",
+      "other_list_name": "Scottish National Party (SNP)",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41"
+    },
+    "gb:candidacy:76868828-21ff-4e8d-aecb-a8890e7ba66c": {
+      "person_id": "a2820835-43d1-43a7-a718-70f366e9dc9e",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "3",
+      "other_list_name": "Scottish National Party (SNP)",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41"
+    },
+    "gb:candidacy:4b8ccfef-2fc1-45c4-9a4a-86a67f56131a": {
+      "person_id": "ddf21ee0-5e67-44a5-b458-7d6ed3fd5b88",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "The Brexit Party",
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-scotland.2019-05-23/notice_of_poll1.pdf",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/noFrame/replay/20210925125922id_/https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf#page=41",
+      "flags": [
+        {
+          "source": "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results",
+          "checked_on": "2026-12-30",
+          "comment": "The Scottish result differs by one letter in the surname. We kept the spelling in the notice of poll. The list won one seat and this is its first position."
+        }
+      ]
+    },
+    "gb:candidacy:31dc87ec-e5cc-4b68-8601-3e110c692006": {
+      "person_id": "a1fe86b1-5e07-4959-bd70-2870c92b270c",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NI",
+      "ballot_number": "2",
+      "other_list_name": "Sinn Féin",
+      "votes": 126951,
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-northern-ireland.2019-05-23/European-Parliamentary-Election-2019-Statement-of-Candidates-Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/0b3df224-0e53-4ced-a05d-e9ec094f6369/European-Election-2019-Declaration-of-Result",
+      "flags": [
+        {
+          "field": "votes",
+          "source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/2d393c0e-ba88-48da-af69-fec342d34be0/European-Election-2019-Result-Sheet",
+          "checked_on": "2026-12-30",
+          "comment": "First preferences come from the count sheet. The sheet omits one given name. We used the full nomination."
+        }
+      ]
+    },
+    "gb:candidacy:a8b392e4-a17f-4d44-ab25-82afd0c21ed3": {
+      "person_id": "c0afc4ee-086d-44f7-ad6d-52d83b4e1e7d",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NI",
+      "ballot_number": "5",
+      "other_list_name": "Democratic Unionist Party - D.U.P.",
+      "votes": 124991,
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-northern-ireland.2019-05-23/European-Parliamentary-Election-2019-Statement-of-Candidates-Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/0b3df224-0e53-4ced-a05d-e9ec094f6369/European-Election-2019-Declaration-of-Result",
+      "flags": [
+        {
+          "field": "votes",
+          "source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/2d393c0e-ba88-48da-af69-fec342d34be0/European-Election-2019-Result-Sheet",
+          "checked_on": "2026-12-30",
+          "comment": "First preferences come from the count sheet. The name and position agree with the nomination notice."
+        }
+      ]
+    },
+    "gb:candidacy:d812cbe1-3ab0-42d4-abc7-396b281f025b": {
+      "person_id": "b0fb26fb-82fb-4838-a9ac-c93ca0a3a67e",
+      "election_id": "gb:election:european-parliament:2019",
+      "district_code": "NI",
+      "ballot_number": "9",
+      "other_list_name": "Alliance Party",
+      "votes": 105928,
+      "source": "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-northern-ireland.2019-05-23/European-Parliamentary-Election-2019-Statement-of-Candidates-Nominated.pdf",
+      "elected": true,
+      "elected_source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/0b3df224-0e53-4ced-a05d-e9ec094f6369/European-Election-2019-Declaration-of-Result",
+      "flags": [
+        {
+          "field": "votes",
+          "source": "https://wayback.archive-it.org/11112/20190805095642/http://www.eoni.org.uk/getmedia/2d393c0e-ba88-48da-af69-fec342d34be0/European-Election-2019-Result-Sheet",
+          "checked_on": "2026-12-30",
+          "comment": "First preferences come from the count sheet. The sheet omits one given name. We used the full nomination."
+        }
+      ]
+    }
+  }
+}

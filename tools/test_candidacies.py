@@ -466,6 +466,37 @@ class CandidacyTest(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, 'Romanian'):
                         check(dict(win, ballot_number=pos))
 
+    def test_uk_regional_lists_and_northern_ireland_first_preferences(self):
+        eid = 'gb:election:european-parliament:2019'
+        groups = [dict(name=name, seats=2, votes=10, district_candidates={'L': 3, 'NI': 1},
+                       district_seats={'L': 1, 'NI': 1}) for name in ('A', 'B')]
+        districts = {'L': dict(list_vote_target='list'), 'NI': dict(list_vote_target='candidate', candidates=2)}
+        election = dict(seats=4, districts=districts, results={'other_lists': groups})
+        elections = dict(country_code='gb', elections={eid: election})
+
+        def check(*rows):
+            data = dict(snapshot(), country_code='gb', candidacies={
+                f'gb:candidacy:{uuid4()}': row for row in rows})
+            validate(data, elections)
+
+        a = dict(candidate(other_list_name='A', ballot_number='1', elected=True, elected_source=SOURCE),
+                 election_id=eid, district_code='L')
+        b = dict(a, other_list_name='B', person_id=str(uuid4()))
+        ni = dict(a, district_code='NI', votes=10, person_id=str(uuid4()))
+        check(a, b, ni)
+        check(dict(a, ballot_number='2', elected=False))
+        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+            check(ni, dict(b, district_code='NI'))
+        for change in (dict(votes=1), dict(ballot_number='0'), dict(ballot_number='2'),
+                       dict(ballot_number='4', elected=False), dict(elected=False)):
+            with self.assertRaises(ValueError):
+                check(dict(a, **change))
+        with self.assertRaisesRegex(ValueError, 'Northern Ireland'):
+            check(dict(ni, ballot_number='3'))
+        districts['NI']['list_vote_target'] = 'list'
+        with self.assertRaisesRegex(ValueError, 'regional ballot'):
+            check(ni)
+
     def test_italian_winners_use_proclamation_rows_within_district_lists(self):
         for eid, declaration in ITALIAN_DECLARATIONS.items():
             groups = [dict(name=name, seats=3, district_seats={'I': 2, 'II': 1}) for name in ('A', 'B')]
