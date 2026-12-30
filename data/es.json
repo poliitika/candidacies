@@ -6,7 +6,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -1242,6 +1244,553 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+    },
+    "es:candidacy:dbd2c2a9-7d40-4489-b315-29eb8d6ea7d9": {
+      "person_id": "4955177a-99ee-48ca-8b8a-2005357b64d8",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:faab49c6-2442-47e0-9295-ea88200186bf": {
+      "person_id": "f1ecb908-cefd-4ea1-96e2-7b563c6f815f",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:df37159e-126b-41d4-a76e-22aee2acef4e": {
+      "person_id": "bea5bcbc-de42-4845-8540-03cdef9b3dd4",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:f7797536-9994-41b8-9b04-95852ad85732": {
+      "person_id": "0afcf9dc-e7cd-4f57-8b59-2d6e2df7323f",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:b9310e4f-2373-486e-a859-3790c9d866c9": {
+      "person_id": "e93f53d0-19fe-4ed2-94a3-da7bc923eb98",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:f227af0e-2c1a-4f75-86c0-1f78ab90a3f4": {
+      "person_id": "a8b23513-69cc-4174-a5a1-eaf631f3bb7e",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:52492037-3607-4788-8cff-59bbd1e9ef4a": {
+      "person_id": "f380e2cc-3103-4f43-bc25-311d11eed72f",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Podemos",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:380e3797-ffb3-4151-a966-c1959c4cefdc": {
+      "person_id": "e1f8967b-831b-48c7-9f01-6539393909bf",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:a8431a62-9724-4ac6-9042-d9db690602e3": {
+      "person_id": "73c8ec8f-ef57-4b13-b288-daaf81501334",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:40be0c1d-b270-46a9-b21c-6a14b06f4bdf": {
+      "person_id": "6cf06f4e-7c52-418c-b622-d6292a66bf40",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Unión Progreso y Democracia",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:82b6b44d-cd4e-4987-ba3a-90030604785a": {
+      "person_id": "fd19f989-82de-43a0-9c36-dbea6b700198",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:a9cd398e-57ef-41cb-85b1-51e666578411": {
+      "person_id": "2293d609-21f4-4e2f-aa7d-5bb095c0af4a",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Coalición por Europa",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:0c35f227-cabd-4a14-b420-21522b1c658e": {
+      "person_id": "e5962c53-beee-4065-aaf9-027da62f2cb0",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:094ea642-6147-43c8-9fd4-ee17d640c3e0": {
+      "person_id": "8c3fd334-cd2d-4f38-a5da-4c312493af6c",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:fcd64ea5-9aa5-4f48-81ef-3038e72196e4": {
+      "person_id": "4546e21d-ec81-4377-8738-30860e350178",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:0c077f6f-e667-429e-b2fe-1d199631d700": {
+      "person_id": "f5b479cc-cd9b-47db-85ee-43f833f7c9b1",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:d4f8c63f-c4a0-4ef2-9d52-12f70a8efd9d": {
+      "person_id": "0a6a4216-7554-434c-939a-15223ef03c2a",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "L’ Esquerra pel Dret a Decidir",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:58090c34-7e1e-4f0f-950d-5a48dea0d8df": {
+      "person_id": "0c9a0333-c71e-49a4-bef7-f93bb9c383c4",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Podemos",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:0c985568-f6c6-4efa-876f-e6b6b61477f7": {
+      "person_id": "b7550b30-0b20-4c2c-b070-10001bffa918",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:cc793a49-3b6d-474e-b564-985eef029ec3": {
+      "person_id": "1ea47ed3-a15e-4ceb-9f32-fe713992b0de",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:e9560b88-f2ce-4bb1-9c4b-e935688d6d1e": {
+      "person_id": "ffb4e50c-37c2-4d2d-8e82-681230ca9739",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:3275ccb4-e88c-40da-9a31-e7aaa5c838f2": {
+      "person_id": "9d985111-6504-4fd7-978c-93b1a487970e",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:fc6b37a1-d8a7-4091-b25e-b7c264471304": {
+      "person_id": "c6bf62ce-700b-4db5-ac66-eca97039c1f1",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:5721d416-4d28-49ba-8eb3-9cb2c7443ccc": {
+      "person_id": "218bdef4-07ff-44af-ab55-fe22a60867a4",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Unión Progreso y Democracia",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:e373da7f-710e-4abe-a4d8-fee8a6e2ed68": {
+      "person_id": "3c2c253d-78c4-4fb1-8399-f5777c5bde06",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Ciudadanos-Partido de La Ciudadanía",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:a4edbcec-f7c9-4d4c-8927-0eb295a24c72": {
+      "person_id": "e8b03f5d-19d6-466d-a40a-8e8d61354c24",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:b4f33fc8-4166-4694-8422-a382fc51fadf": {
+      "person_id": "6d95d9eb-e663-428c-92d3-cd0762db0ba0",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:73317bdf-e1a5-4de3-af5e-3587e8155725": {
+      "person_id": "db7ad401-9f12-4ec7-8d8e-7a480684703e",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Coalición por Europa",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:fea8f815-90a4-417c-bfb5-595fae825a75": {
+      "person_id": "33c805d0-f13a-402d-84b8-9edeb93819b2",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Podemos",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:04660a8f-fbaf-4fa3-b5e4-8da86d8a0f7f": {
+      "person_id": "7632c47f-5ba4-44d3-b052-020f23ff4b20",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:e2a1a07d-248e-445f-918d-713696ef59f6": {
+      "person_id": "53b3e57c-ecbf-43c0-858e-6658b21e8be6",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:cea0c8d0-e5de-483c-a29f-08c8f18efd36": {
+      "person_id": "2b3e92f1-5f79-4c18-8b36-3cce8eb199ae",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:55b72859-a21a-4667-8544-a5833c35962a": {
+      "person_id": "caa9cf50-649f-4fb5-b5f2-531f6da784be",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:c82ad4c8-01ac-41ef-a3e0-7a5f8e384aff": {
+      "person_id": "e5b74353-316c-4dd5-9aa1-9b353457a078",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:f35e9589-fd94-4223-b7bb-43d6183c4836": {
+      "person_id": "4563a889-aa8e-4fd0-88f5-541c8dc17b55",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:cd823cb3-d7c1-4eb3-bad0-35123f6f6bce": {
+      "person_id": "53e737c9-6e93-4038-ac6d-cd64e98cfb2b",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Unión Progreso y Democracia",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:104c2449-7f67-4e81-9100-a46e70ff47f3": {
+      "person_id": "5615ecc6-5413-41c8-b6da-47c5e7c4be81",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:41fcd59f-a2ff-454c-9848-360f33309901": {
+      "person_id": "4f853678-1536-4f9c-8d18-1ae35d7ff5d3",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Los Pueblos Deciden",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:e02b12d6-515f-4bc1-8a65-59f5a93c1062": {
+      "person_id": "fab9d29d-c9a8-4c5c-ade1-a532599463d3",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:5943ff27-e090-47e2-8e70-afca5924220b": {
+      "person_id": "03bf8e16-0255-4b8b-bc48-b8aff86e38c7",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "L’ Esquerra pel Dret a Decidir",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:0e0ad6a2-fe95-4bba-8dca-2f97ede0a791": {
+      "person_id": "c563708b-63ff-42e8-b8f4-672584c5173d",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:06f0272b-f256-4058-95a6-c2e1647d7fd0": {
+      "person_id": "cdcff21b-4a5d-4449-8d58-d9a1db91fcb6",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Podemos",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:3658e2c0-c2c9-4631-bdb9-50a6008b2569": {
+      "person_id": "0e711612-2092-49cc-8685-836f718b4e61",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Primavera Europea",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:07208795-b9da-409b-a936-fe3de92bafcb": {
+      "person_id": "b31255a9-833a-436c-85e5-93b28283eadf",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:7015aef5-4f87-432f-b26e-b62d9c866fc2": {
+      "person_id": "a6a09a30-527e-4d4a-8dbc-ad94e78898e1",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:d8dfcac9-4d2b-40db-89b4-0ab836555080": {
+      "person_id": "c8c134bb-11fd-487e-9463-ffa98830889c",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Coalición por Europa",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
+          "comment": "One abbreviated name component in the nomination has a different spelling in the proclamation. We keep the nomination spelling. The last two words uniquely match on this list. The order of election within the list and the national seat quotient both confirm the position."
+        }
+      ]
+    },
+    "es:candidacy:1b06de62-766f-4c00-a22d-02f2c2117667": {
+      "person_id": "f9f6bcb4-4aa2-480e-85d2-7aa43d9afb8e",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:79996414-0d91-43b5-baa1-11930ac96257": {
+      "person_id": "9ac22ece-cb07-4caa-974e-5d95d1865ef3",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:cb52dbaf-fbe8-4f30-b900-9305b8c5c595": {
+      "person_id": "7bd768e9-267f-4d92-9be1-16365c6a29b2",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:8f10b892-47f4-45d6-bf28-fe9c195b36c3": {
+      "person_id": "a9a8fc64-4f4a-496a-a1ac-2e4b0b1b882c",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:37d7d10e-73b3-45fe-8422-051fd272578b": {
+      "person_id": "f645bc44-82ef-4323-bf6b-120b598b4437",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:9394716b-6ef4-4798-bc26-26a884c9e2fc": {
+      "person_id": "650f436f-7363-44b9-a078-11c7d5bce9a3",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Unión Progreso y Democracia",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:618d3cce-696d-40a1-94c2-11050b5d6986": {
+      "person_id": "8017498f-97fe-451a-85e5-27719e548738",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Podemos",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:12940194-e204-4b78-991d-d96b76040223": {
+      "person_id": "a867f185-0a1b-4c3b-9eaf-61ec9217bd04",
+      "election_id": "es:election:european-parliament:2014",
+      "district_code": "ES",
+      "other_list_name": "Ciudadanos-Partido de La Ciudadanía",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
     }
   }
 }

@@ -33,6 +33,7 @@ EP_PREFERENCES = {
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
     'fr:election:european-parliament:2019': 0,
@@ -45,6 +46,7 @@ EP_PREFERENCES = {
     'hu:election:european-parliament:2024': 0,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
+    'pt:election:european-parliament:2014': 0,
     'pt:election:european-parliament:2019': 0,
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
@@ -54,6 +56,7 @@ EP_PREFERENCES = {
     'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
+    'sk:election:european-parliament:2014': 2,
     'sk:election:european-parliament:2019': 2,
     'sk:election:european-parliament:2024': 2,
 }
@@ -71,6 +74,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
+    'pl:election:european-parliament:2014': 'candidate',
     'pl:election:european-parliament:2019': 'candidate',
     'pl:election:european-parliament:2024': 'candidate',
 }
@@ -89,9 +93,13 @@ EP_GAPS = {
     ('cz:election:european-parliament:2024', 10): {6},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},
+    ('pl:election:european-parliament:2014', '7', 2): {3},
+    ('pl:election:european-parliament:2014', '9', 5): {9},
+    ('pl:election:european-parliament:2024', '3', 8): {7},
     ('se:election:european-parliament:2019', 'Sverigedemokraterna'): {4},
     ('se:election:european-parliament:2024', 'Sverigedemokraterna'): {12, 37},
     ('se:election:european-parliament:2024', 'Liberalerna (tidigare Folkpartiet)'): {42},
+    ('sk:election:european-parliament:2014', 11): {6},
     ('sk:election:european-parliament:2019', 3): {13},
     ('sk:election:european-parliament:2019', 7): {1},
     ('sk:election:european-parliament:2019', 10): {2},
@@ -381,10 +389,8 @@ def validate(data, elections):
                 raise ValueError('Expected a European Parliament list ballot')
             number_scope = (code, row['other_list_name'])
             list_id = group.get('list_number', row['other_list_name'])
-            gaps = EP_GAPS.get((eid, list_id), ())
+            gaps = EP_GAPS.get((eid, code, list_id), EP_GAPS.get((eid, list_id), ()))
             size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
-            if eid == 'pl:election:european-parliament:2024' and (code, list_id) == ('3', 8):
-                gaps = {7}
             ballot = row.get('ballot_number', '0')
             if not cyprus and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')

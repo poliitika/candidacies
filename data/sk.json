@@ -9,7 +9,9 @@
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK21.pdf",
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf",
     "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
-    "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv",
+    "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+    "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
   ],
   "candidacies": {
     "sk:candidacy:859bdbe4-aa68-4aa8-b94a-77f257c7759f": {
@@ -319,6 +321,157 @@
       "source": "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
       "elected": true,
       "elected_source": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+    },
+    "sk:candidacy:2e82ab23-74a5-45a5-afda-2ec13ad61e17": {
+      "person_id": "2ab7514a-81ed-4f3e-8f04-dc03b62af5b0",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "NOVA, Konzervatívni demokrati Slovenska, Občianska konzervatívna strana",
+      "preference_votes": 18409,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
+          "comment": "The first 13 preference rows carry the label of list 8. The register places them on list 1. Their published percentages use the 38,316 votes for list 1."
+        }
+      ]
+    },
+    "sk:candidacy:c69616ae-ed46-4c76-b365-290cbf22e5c0": {
+      "person_id": "88bef921-fc16-44e5-ab85-c0420ba114cf",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Kresťanskodemokratické hnutie",
+      "preference_votes": 42976,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:8e13ab0c-d277-4ada-a127-f051a79e533f": {
+      "person_id": "50bb9020-ac2b-47fa-a879-c431f2dd47db",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Kresťanskodemokratické hnutie",
+      "preference_votes": 26705,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:9b0d893b-f0e4-4adc-a201-369639d452ad": {
+      "person_id": "6d134ad0-cb3a-4ad4-a0aa-b4a4fc905a9e",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 66966,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": {
+      "person_id": "94df24ca-6a56-4ece-adad-31df8fcbf66a",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 46860,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:2e923277-5f11-4e43-a5bb-4badee90bb36": {
+      "person_id": "a9038b75-0e84-4e11-a3a9-431052cfab03",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 18622,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:947d0aca-6902-41e5-ba92-04934a91a0dc": {
+      "person_id": "44d7feec-b826-4ab3-ac50-ea93b1b0a0dc",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 17704,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:8ceeb9e8-4c14-4136-8bca-3e22bdeec6b4": {
+      "person_id": "00e86cd7-5295-4d9f-b6fa-89a178c49be0",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "MOST-HÍD",
+      "preference_votes": 14896,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:db13f2b8-d98a-477c-b7df-cb15e4f46632": {
+      "person_id": "41493668-9d0e-4a53-9602-c4fbfd4c5a4c",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "OBYČAJNÍ ĽUDIA a nezávislé osobnosti",
+      "preference_votes": 15583,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:f7513fb9-6e67-4d9f-ae60-a86a649d5392": {
+      "person_id": "e0fbec47-22e5-4b52-b4d3-fdf7fa45075b",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Sloboda a Solidarita",
+      "preference_votes": 22607,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:80e183db-811b-4276-b8d5-857183484507": {
+      "person_id": "0cf84918-2e59-41c7-a60f-36f5a849e63b",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "preference_votes": 20912,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:f31c5bb0-344c-4859-97a5-cc53832b749d": {
+      "person_id": "59c95a6f-23c9-4047-b353-26202cd02aa1",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "preference_votes": 19439,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:acc0cb75-10c4-4820-8cde-8ff5466104e3": {
+      "person_id": "9fe007cb-8264-469a-b54c-dc64e8e179e4",
+      "election_id": "sk:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Strana maďarskej komunity - Magyar Közösség Pártja",
+      "preference_votes": 19406,
+      "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+      "elected": true,
+      "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
     }
   }
 }
