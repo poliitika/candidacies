@@ -1,0 +1,220 @@
+{
+  "country_code": "hu",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+  ],
+  "candidacies": {
+    "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": {
+      "person_id": "ad9aa7fa-a5b3-4fb6-a47f-110d3f09e37c",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DK-MSZP-Párbeszéd- ZÖLDEK",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:a9a95e48-960c-4a76-9c88-9b6cbe05fc13": {
+      "person_id": "19595772-63eb-4c44-88ce-b526ccf53a86",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "DK-MSZP-Párbeszéd- ZÖLDEK",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:77e02ec6-153b-4c1b-acd6-5f5af9e78d62": {
+      "person_id": "b7167f12-00bd-4f05-9b22-d3272da8dbf7",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15": {
+      "person_id": "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f": {
+      "person_id": "a2ee19c5-bb84-41ce-9c4b-f883731e6e78",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:49d4c800-9afd-4d8d-ae76-c18fa0c04705": {
+      "person_id": "8361f43a-ca41-448b-8eed-5ae78c2ac216",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:0380f5d5-d4a8-4f6e-82e3-778b763919e4": {
+      "person_id": "6f2b240e-931a-4c44-bbae-ffa457081b77",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:d5da6bbb-6637-46f1-9781-f6e072b4adf7": {
+      "person_id": "7e7772e2-d381-4fa4-9c6d-32a7340d3e68",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:e74ff6e8-ec21-4373-848e-e0656e2dd55c": {
+      "person_id": "c07f5e19-fde8-49c1-bb01-638fbd34f1ed",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:d4e2190c-e7e8-4dc6-8e3c-b531c7541b6f": {
+      "person_id": "c39fee99-bdbb-4715-901a-6266d7b12817",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:99e4ac66-01ef-4128-90b0-cc9df5252f09": {
+      "person_id": "a3cc1fce-ffd9-475b-8bb1-7caa40c23db0",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:89a8fcc8-7270-4a7b-9355-9552f747236e": {
+      "person_id": "adf7abfb-187f-43d1-8307-f318019ab261",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:6463cd17-6f9e-4b3a-b2df-01b30c78f55b": {
+      "person_id": "c05099a5-f875-4721-9d3d-dfbe4c44f028",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:2bd0a362-5e93-4e02-9c0e-0d079a80ba12": {
+      "person_id": "17aa8e45-7a02-4d6c-92bc-43219e584465",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:3ff06bf6-30dd-48dd-80ff-98743dac83bd": {
+      "person_id": "8404b35b-b966-46c3-b33a-dbdf60ea3a7d",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:320ec95e-a5c5-4cf8-a139-56a1a54d225c": {
+      "person_id": "061f073f-06e5-4b34-9e6e-c3f144eeac90",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:eb9a4a82-a663-44ef-962a-42e60d0cddbd": {
+      "person_id": "542eba5d-5d51-45c8-9365-d717d0c6a341",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:891f05f6-82b3-405e-80c3-9a82560b7492": {
+      "person_id": "cc2b96ea-4ef0-4b72-b3c4-7c7b7fd57fb2",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:667b5889-7785-4e0c-b89b-be4b722dae02": {
+      "person_id": "963c58cf-9101-4f39-bf99-63c804fe29bd",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:c6e2066f-e71b-4f37-b8bb-cf6918df5dd6": {
+      "person_id": "f2e342f6-22c5-4901-be9b-8f3434fdc623",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "TISZA",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    },
+    "hu:candidacy:db4dfad3-abba-4c1e-8be0-4fa6a5c7e589": {
+      "person_id": "cec37dee-7afa-41a2-920c-8856b0435daa",
+      "election_id": "hu:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Mi Hazánk",
+      "source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+      "elected": true,
+      "elected_source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json"
+    }
+  }
+}

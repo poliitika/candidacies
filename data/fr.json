@@ -1,0 +1,820 @@
+{
+  "country_code": "fr",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+  ],
+  "candidacies": {
+    "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
+      "person_id": "e8382cd2-b46a-4e7c-ab03-30348f3da66a",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:0f977999-0359-41a7-8033-ef1982bae04e": {
+      "person_id": "e7b0ed0a-7b12-47bd-8ae2-dc5ebfbcbdc7",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:9a13f2d1-b9f7-43d4-bf27-a7caea7ac1e5": {
+      "person_id": "ce11d1e8-4774-4950-a0dd-631f2951edef",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:e093c331-51cb-431c-ab97-b5edc4511bfc": {
+      "person_id": "b77cb8f4-7b95-4e33-a494-90c9750d7c68",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:44847995-8230-4598-b970-6976da1b103c": {
+      "person_id": "04b0b3e1-1afb-458d-9e2f-c9c39c779317",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:2069b093-ae35-4a7c-a298-3b4ac215e20f": {
+      "person_id": "88d00fbc-457f-4e24-8eb7-78bfd4662f92",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:14f7d1fb-5ad7-4df7-b176-e6cf7f055e7d": {
+      "person_id": "b41607e0-8230-41be-aebc-29b30a085eb2",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:ef729b21-7c48-4413-9ef4-6a0b743490d0": {
+      "person_id": "5c86b226-b1be-43ef-8171-a1706868f492",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:9b185d35-fddb-4c60-a199-27c731bba12e": {
+      "person_id": "8cce9602-c3e8-4762-bf55-4ad7983bdce1",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:596b759e-73ff-489c-83ca-1a364f0e8bd3": {
+      "person_id": "ff41582c-ba65-4a4f-97c1-7dfe463d6855",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:6e2f4e6b-e1ee-4666-86d7-5720699ce384": {
+      "person_id": "3d766071-fe25-4374-9127-d17491cb3aff",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:d95a741b-0e35-4b99-ad00-3d451bc5792b": {
+      "person_id": "261f6218-a59d-42f2-af05-c2adae4fa482",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:73edb743-8775-465d-b63c-f3a6a9d08f63": {
+      "person_id": "1ed71246-02c5-4d83-914e-84742c932642",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:900bb070-4092-42fa-bec0-a7f28258e503": {
+      "person_id": "55c7d4de-2563-4a0e-8164-816e9c5e19b0",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:18e362cc-9e58-4f54-8588-fcd47c7dfce6": {
+      "person_id": "0c37c6ea-53e5-464e-ac4f-9a45d9097291",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:a124f608-d4bb-4f74-acac-178ee84aa3c1": {
+      "person_id": "fa2656ff-b7d9-406b-ae49-a0e129962fbf",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:5e1ffc73-cb23-49be-8ff0-48c676d97c80": {
+      "person_id": "404f7402-1203-4f24-96e0-1907638d999f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:722c360b-9b67-40af-81f7-da5e0c593ac2": {
+      "person_id": "6cdccc61-eeae-4f75-b989-685639f1ed75",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:c1e4a112-26be-49b8-9703-18e6ad665dfd": {
+      "person_id": "3c08baf5-0032-40a1-917f-9c30d5ad7ddf",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:ff790fea-6212-469e-805c-9170a45b7556": {
+      "person_id": "b621d644-1914-4978-82c0-0579ac6c42c2",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:14e67d96-fbaf-4466-9245-41249c77f30a": {
+      "person_id": "765a299d-9fff-4486-98e2-12210857b496",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:be8b1950-4678-48bc-9c7f-586904698129": {
+      "person_id": "991ebf37-1c4e-4051-af84-c64233ac911e",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:1bfa8f95-a87d-40d9-8c17-7abe008058a4": {
+      "person_id": "dc12789c-7918-411f-99d5-fbfe034bf3a3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:36256580-6520-4d8a-a7aa-bbefadd894f4": {
+      "person_id": "a9692c87-844a-41b6-986f-379eb3077e0b",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:0a7fd4f4-1daf-4106-920b-56f4b950bdfe": {
+      "person_id": "d80b6f6d-ca8d-4027-b4bd-4d699bd93101",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:dc9f3782-ec26-4a48-8941-a84e3d620f1c": {
+      "person_id": "dcaf4fa8-e484-434c-a896-aae1e40f4c75",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:bcb95cb4-2934-43be-bb47-f37e215e9bb4": {
+      "person_id": "c8d8f2f8-c7bc-4b6a-8ab6-6d2335f74bd8",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:081e1b42-abc5-487e-84a8-99488bc8fb9a": {
+      "person_id": "3306fe58-038e-4cb5-ad60-d967c98c4a0f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:1899e876-f69e-44d3-8e3d-bf5257a178e0": {
+      "person_id": "9c65d449-e73b-48a6-9b25-340c442f3773",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:171d3a9b-0869-4b5e-8951-5dbd6bebc6ef": {
+      "person_id": "fe129689-ba9a-4109-b5a8-d99577c44833",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "16",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:c7c0a273-5c38-438b-8e31-786b65f07662": {
+      "person_id": "9537b3f9-1a55-4a8d-9652-7191cdf095b8",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "17",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:4950ec7a-5b2d-4ebf-83d1-99714e6dce7f": {
+      "person_id": "c4a47aad-beed-49e0-8ea0-be0be46464be",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "18",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:271ddb0c-180a-4ab5-96be-ef446ca95b83": {
+      "person_id": "8bade6bc-4e17-472f-ad25-fa7759fda475",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "19",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:a674dab9-b4fc-470d-847e-2143c9e029b7": {
+      "person_id": "973fc95b-dce8-4d1d-af66-34329b4ca10d",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "20",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:aa48143c-46d1-4787-ac08-87b04d1464a7": {
+      "person_id": "480af344-fd7a-43f6-a46e-25587c790202",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "21",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:4a7626fc-de46-45da-b47b-a6e986f9ff5a": {
+      "person_id": "2f4c35f4-8a62-4f9b-b923-62110fcea371",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "22",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:e0686195-d37a-4d27-a4fd-618b0968c929": {
+      "person_id": "f020a7b7-d082-48ed-b154-81cadce076c2",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "23",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:46161571-39a6-4dba-ae92-e493b3b79d2c": {
+      "person_id": "65428ae2-13a8-45b4-944c-fd85130508c6",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "24",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:a89bb817-b474-4b96-93c4-18ed1b529587": {
+      "person_id": "47786c1c-1bf3-442c-a5b3-ee7208e03c4a",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "25",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:597d1563-b04c-4286-8caa-ec44218ed01d": {
+      "person_id": "fa8b4e5f-00f5-4663-a464-0efcb3c27c02",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "26",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:913b5950-51c4-49f6-90ef-aa5928e9003a": {
+      "person_id": "9b47a1e1-2406-479f-ba43-3c2d6fac864f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "27",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:5edcfc69-3166-43aa-9040-959290f8d3cd": {
+      "person_id": "72202f27-d61c-4a4e-a063-8c4dba9e81c5",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "28",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:8ca03eb5-900b-42b1-8bd1-911a25368b97": {
+      "person_id": "3a29de40-87e8-4e31-ba61-85e7d748b349",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "29",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:845386d4-f020-4a0a-bf2b-6547384be6c9": {
+      "person_id": "ad448452-a4cb-4071-9e82-9dc520c4e425",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "30",
+      "other_list_name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:9fab01ee-f245-4eae-b517-63d27e6da44b": {
+      "person_id": "7433f36a-fea1-4468-95d0-0d5782d06d59",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:755052bd-c818-4698-9585-5e69e9236eb1": {
+      "person_id": "524b7020-e399-4da9-bc22-436daaa53119",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:892397ec-869f-4a69-a69b-e4619227769c": {
+      "person_id": "eb6fca23-7bc6-4453-a4ba-4e0d666141ea",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:b12862b1-bd70-4e63-a025-77857c92ee11": {
+      "person_id": "82ea09c7-4a52-47e6-9147-070f46b8e231",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:c746c79e-e7ae-4dcb-a2c9-66b271ace812": {
+      "person_id": "d3960c2b-d61d-41f4-9dea-c2c1d13c5ab0",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "EUROPE ÉCOLOGIE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:3e68ee31-0a57-4d02-876f-f6a2ccc3e5b9": {
+      "person_id": "3e34a03b-956a-4995-ad5d-217a77b38abe",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:ed42dc3b-b5ce-4f44-98e2-7005ffd36d1b": {
+      "person_id": "5cbf0498-8bc7-43f7-8877-4cca78c1f845",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:fdbd1049-9898-4e1d-bdd7-b7bc26f9e08c": {
+      "person_id": "1cdf2284-4ae7-4e1c-b81a-bf60ef341192",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:b5c25d26-2919-44f5-ba13-dc6511311308": {
+      "person_id": "23886d30-97ad-411e-abc7-5196a8f772b3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:96355e12-7826-4458-8a60-c709d3196ad6": {
+      "person_id": "2d4020bb-e32f-44c8-8dcb-27a3afad80d6",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:3ea8915c-4755-4b95-b8a0-b7b6ad8524a9": {
+      "person_id": "3a2d6b6c-1c41-480c-b2e4-a23a398a38be",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:87bc44d4-d272-491f-ae74-44da7e484589": {
+      "person_id": "519f9117-6a57-46cf-8561-88248158fae2",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:9508df84-1f3b-460a-9796-2fd22884f4c3": {
+      "person_id": "8fe70af3-740d-4760-a487-50565b74c700",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:b051a44b-83f7-4a06-8655-9445066ef88b": {
+      "person_id": "02d574e6-df72-4bb2-b9b2-c41181456e85",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:f99f414b-4b2e-4e12-ace4-fe3034ccb02b": {
+      "person_id": "e1d0591e-bf3c-430b-8c4b-b273b5858c96",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:a9363bb2-a464-4a36-9c34-1d00ab5ca701": {
+      "person_id": "f596eece-1c05-4453-9c64-c07a40b671c3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:bf19b3a3-f4a5-4691-ad77-0db50c8f065d": {
+      "person_id": "600d99b5-a468-4161-bc6e-5260fa0a35ac",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:d18f6695-491c-4b06-a12c-be145f0f63f1": {
+      "person_id": "7eee1389-e20a-4a25-aaf8-efc8383ec2df",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "BESOIN D'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:03e19362-8a3a-4ee3-a845-404589d382d8": {
+      "person_id": "b138c643-7f9d-4d1a-8de9-07e315af8933",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:27950bc9-5bb9-4208-928c-7d7e7c29c7e2": {
+      "person_id": "3e95eeb0-2d4d-4347-a106-6d2a8165bca3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:efb44235-e69b-4f7a-a735-14877201eae6": {
+      "person_id": "10be838c-73bb-4deb-a450-b7a714baf5b3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:e43c06d4-7d0a-4cb8-a19a-d7b0f697dcb7": {
+      "person_id": "3debf1b8-3433-4b85-8951-bc263b4af0f4",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:d8ee94e3-ec8a-404a-bad8-19ad43a7c99b": {
+      "person_id": "6d97bea6-30f6-4bd3-8cbc-d986d0aa5fb6",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:aaa2dc3c-4025-4407-ab74-c53b4965c8fa": {
+      "person_id": "19991048-3090-4932-bab2-25268254f597",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:63d51e25-3baf-47c0-9c5b-9b083482efa7": {
+      "person_id": "415c1c67-7c3b-4a15-8b63-b510d6bd09a0",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:215e3cda-a657-478c-9598-ca7422b950bd": {
+      "person_id": "d009bfc1-39bb-4a11-9e20-f5454f3d4d51",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:c94b765a-0c04-49e9-bbcb-fb7c90510b5b": {
+      "person_id": "d1f7c1de-73f7-46d0-a3d2-cddef517d0aa",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:0b7c8d98-c511-42e3-919d-6d530dd12d60": {
+      "person_id": "e1a5d05b-63c1-4e2e-a794-59c6aadcf77f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:93c198bd-2a74-45a9-99fe-bfd9b2a165ca": {
+      "person_id": "a541b27d-20b1-4479-a161-591cdec0cc4e",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:f279cd7c-fd02-4793-81b1-661a45154f96": {
+      "person_id": "6d8d73df-8711-4aac-8262-f02a5a843074",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:9f7b4bfb-7968-4db3-8060-02513996b5b6": {
+      "person_id": "5cb49596-15e9-4bea-a404-aab0311535f3",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:00c91727-a04d-4881-938e-ddf37babc344": {
+      "person_id": "7f9b750d-cc8f-41f3-a910-9a270e842c99",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:a01e68cf-7b08-4f5d-be7d-27c97c0ec0bf": {
+      "person_id": "2aea8a61-47c0-44c8-884d-31f60a06ea7f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:035741c5-88af-477e-a0ee-16aa419d57cd": {
+      "person_id": "6827adfe-894d-40d3-a1a4-bc4df990e32d",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:db9fdb7b-f59e-437b-afcd-af8baa29d573": {
+      "person_id": "35b68121-d9a0-4d49-be50-fcf3a3590b1a",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:8b20e17a-bc80-461d-b884-f7c063c5b399": {
+      "person_id": "c71787d4-4ac9-4ceb-b0b2-154bfa4e778d",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    },
+    "fr:candidacy:31efaef9-598a-4455-a773-25aa33b45b15": {
+      "person_id": "af9bc3e0-e3b9-47ec-a538-52b06ecb077f",
+      "election_id": "fr:election:european-parliament:2024",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "RÉVEILLER L'EUROPE",
+      "source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992"
+    }
+  }
+}

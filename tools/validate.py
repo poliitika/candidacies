@@ -20,7 +20,10 @@ EP_PREFERENCES = {
     'at:election:european-parliament:2024': 1,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:2024': 0,
     'hr:election:european-parliament:2024': 1,
+    'hu:election:european-parliament:2024': 0,
     'pt:election:european-parliament:2024': 0,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2024': 1,
@@ -268,11 +271,13 @@ def validate(data, elections):
             if (ballot.startswith('0') or int(ballot) in gaps
                     or int(ballot) > group.get('candidates', 0) + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')
+            limit = EP_PREFERENCES[eid]
+            if not limit and 'elected' in row and row['elected'] != (int(ballot) <= group['seats']):
+                raise ValueError('Outcome conflicts with closed list order')
             if 'preference_votes' in row:
                 votes = row['preference_votes']
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
-                limit = EP_PREFERENCES[eid]
                 if not limit or votes > group['votes'] or counts[bucket] > limit * group['votes']:
                     raise ValueError('Excess preference votes')
         elif 'preference_votes' in row:

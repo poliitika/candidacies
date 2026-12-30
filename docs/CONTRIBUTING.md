@@ -19,7 +19,7 @@ For a candidate list entry, verify the exact row against the dated report and li
 
 For a list ballot, omit `votes` for every candidate on the list. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` leaves the ballot rules open. The 2009 Estonian European election used a closed list. The Riigikogu privacy assessment applies to its own election series.
 
-For the [2024 European Parliament list results](../README.md#european-parliament-list-ballots-in-2024), keep the original position within the list in `ballot_number`. Verify positions after any withdrawals. Record optional marks in `preference_votes` only when the return verifies the individual count. Check how many marks each voter could make and reconcile each list’s seats separately.
+For the [2024 European Parliament list results](../README.md#european-parliament-list-ballots-in-2024), keep the original position within the list in `ballot_number`. Verify positions after any withdrawals. Record optional marks in `preference_votes` only when the return verifies the individual count. Check how many marks each voter could make and reconcile each list’s seats separately. For closed lists in France, Hungary, Portugal and Spain in 2024, verify that each reported outcome agrees with the original position and the final allocation. Check the proclamation separately for withdrawals and corrections.
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 

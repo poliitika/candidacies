@@ -247,10 +247,10 @@ class CandidacyTest(unittest.TestCase):
             validate(data, elections)
 
     def test_european_list_positions_and_preference_limits(self):
-        for cc in ('at', 'cz', 'dk', 'hr', 'pt', 'se', 'si', 'sk'):
+        for cc in ('at', 'cz', 'dk', 'es', 'fr', 'hr', 'hu', 'pt', 'se', 'si', 'sk'):
             eid = f'{cc}:election:european-parliament:2024'
-            lists = [dict(name=name, candidates=3, votes=10) for name in ('A', 'B')]
-            election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': lists})
+            lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
+            election = dict(districts={'1': {}}, list_vote_target='list', seats=2, results={'other_lists': lists})
             elections = dict(country_code=cc, elections={eid: election})
 
             def check(*rows):
@@ -261,9 +261,15 @@ class CandidacyTest(unittest.TestCase):
             a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
                          election_id=eid, district_code='1') for name in ('A', 'B')]
             check(a, b)
-            if cc == 'pt':
+            if cc in ('es', 'fr', 'hu', 'pt'):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=0))
+                winner = dict(a, elected=True, elected_source=SOURCE)
+                check(winner)
+                with self.assertRaisesRegex(ValueError, 'closed list order'):
+                    check(dict(winner, ballot_number='2'))
+                with self.assertRaisesRegex(ValueError, 'closed list order'):
+                    check(dict(winner, elected=False))
                 continue
             a['preference_votes'] = b['preference_votes'] = 10
             check(a, b)
