@@ -18,20 +18,32 @@ FI_WORKBOOKS = {
 }
 EP_PREFERENCES = {
     'at:election:european-parliament:2024': 1,
+    'bg:election:european-parliament:2024': 1,
     'cz:election:european-parliament:2024': 2,
     'dk:election:european-parliament:2024': 1,
     'es:election:european-parliament:2024': 0,
     'fr:election:european-parliament:2024': 0,
+    'gr:election:european-parliament:2024': 4,
     'hr:election:european-parliament:2024': 1,
     'hu:election:european-parliament:2024': 0,
+    'lt:election:european-parliament:2024': 5,
     'pt:election:european-parliament:2024': 0,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2024': 1,
     'sk:election:european-parliament:2024': 2,
 }
+# These ballots also use list positions, with different rules for individual votes.
+EP_TARGETS = {
+    'lu:election:european-parliament:2024': 'list_or_candidates',
+    'lv:election:european-parliament:2024': 'list',
+    'nl:election:european-parliament:2024': 'candidate',
+    'pl:election:european-parliament:2024': 'candidate',
+}
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
+    ('bg', 29): {12},
     ('cz', 10): {6},
+    ('lt', 11): {15},
     ('se', 'Sverigedemokraterna'): {12, 37},
     ('se', 'Liberalerna (tidigare Folkpartiet)'): {42},
     ('sk', 1): {15},
@@ -240,7 +252,8 @@ def validate(data, elections):
                 raise ValueError('Duplicate Finnish result row')
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
-                   'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023'):
+                   'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
+                   'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
@@ -262,22 +275,33 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in EP_PREFERENCES:
-            if election.get('list_vote_target') != 'list' or 'other_list_name' not in row:
+        if eid in EP_PREFERENCES or eid in EP_TARGETS:
+            target = EP_TARGETS.get(eid, 'list')
+            if election.get('list_vote_target') != target or 'other_list_name' not in row:
                 raise ValueError('Expected a European Parliament list ballot')
-            number_scope = row['other_list_name']
-            gaps = EP_GAPS.get((data['country_code'], group.get('list_number', number_scope)), ())
+            number_scope = (code, row['other_list_name'])
+            list_id = group.get('list_number', row['other_list_name'])
+            gaps = EP_GAPS.get((data['country_code'], list_id), ())
+            size = group.get('candidates', 0)
+            if eid == 'pl:election:european-parliament:2024':
+                size = group['district_candidates'][code]
+                if (code, list_id) == ('3', 8):
+                    gaps = {7}
             ballot = row.get('ballot_number', '0')
-            if (ballot.startswith('0') or int(ballot) in gaps
-                    or int(ballot) > group.get('candidates', 0) + len(gaps)):
+            if ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps):
                 raise ValueError('Invalid European Parliament list position')
-            limit = EP_PREFERENCES[eid]
-            if not limit and 'elected' in row and row['elected'] != (int(ballot) <= group['seats']):
+            limit = EP_PREFERENCES.get(eid)
+            if limit == 0 and 'elected' in row and row['elected'] != (int(ballot) <= group['seats']):
                 raise ValueError('Outcome conflicts with closed list order')
             if 'preference_votes' in row:
                 votes = row['preference_votes']
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
+                if target == 'list_or_candidates':
+                    counts[eid, 'marks'] += votes
+                    if votes > 2 * election['valid_ballots'] or counts[eid, 'marks'] > 6 * election['valid_ballots']:
+                        raise ValueError('Excess Luxembourg preference votes')
+                    limit = 1  # The list total already includes every individual mark.
                 if not limit or votes > group['votes'] or counts[bucket] > limit * group['votes']:
                     raise ValueError('Excess preference votes')
         elif 'preference_votes' in row:
@@ -321,7 +345,7 @@ def validate(data, elections):
             if limit is not None and counts[bucket] > limit:
                 raise ValueError('Published candidate count exceeded')
         if 'votes' in row:
-            if not row.get('independent') and election.get('list_vote_target') == 'list':
+            if not row.get('independent') and election.get('list_vote_target') in ('list', 'list_or_candidates'):
                 raise ValueError('List-only ballots have no individual vote counts')
             for scope, limit in [(None, group['votes']), (code, group.get('district_votes', {}).get(code))]:
                 if limit is not None:

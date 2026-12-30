@@ -1241,6 +1241,15 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34674.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34686.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34898.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34414.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34422.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34424.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34430.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34440.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34452.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34456.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1603.htm",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1604.htm",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1605.htm",
@@ -26041,6 +26050,127 @@
         "first_round_votes": 2344,
         "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rapgpl.htm-2%2B1.htm"
       }
+    },
+    "lt:candidacy:cc14308c-7038-455f-9b10-6395797a88ca": {
+      "ballot_name": "Dainius ŽALIMAS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Laisvės partija",
+      "preference_votes": 36283,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34440.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:7acdd787-3044-4127-b502-59549343d272": {
+      "ballot_name": "Vilija BLINKEVIČIŪTĖ",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 59695,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34422.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:28d8e70b-ce04-4d64-9996-654e36c7e422": {
+      "ballot_name": "Vytenis Povilas ANDRIUKAITIS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 45695,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34422.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:83647809-a838-4958-b065-3768008baf22": {
+      "ballot_name": "Aurelijus VERYGA",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos valstiečių ir žaliųjų sąjunga",
+      "preference_votes": 34518,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34414.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:da038106-bef4-414d-a4aa-54cc3d7ec758": {
+      "person_id": "7443ce71-0136-4b0d-9ea7-f1081515dbfd",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga",
+      "preference_votes": 21291,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34424.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:ce5cb9c8-f28c-42ca-b3f6-553a9634eafa": {
+      "ballot_name": "Petras GRAŽULIS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tautos ir teisingumo sąjunga (centristai, tautininkai)",
+      "preference_votes": 19780,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34452.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199": {
+      "ballot_name": "Petras AUŠTREVIČIUS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Liberalų sąjūdis",
+      "preference_votes": 22056,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34430.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:8e040416-1227-4e8e-aaef-6201c6e084a9": {
+      "ballot_name": "Virginijus SINKEVIČIUS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Demokratų sąjunga „Vardan Lietuvos“",
+      "preference_votes": 27155,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34456.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:48056de9-0155-45a5-9cbd-aa44cb6dfdaf": {
+      "ballot_name": "Andrius KUBILIUS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tėvynės sąjunga-Lietuvos krikščionys demokratai",
+      "preference_votes": 81465,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:a222f6b5-5ccc-40b8-8b8f-f77ab76656c6": {
+      "ballot_name": "Rasa JUKNEVIČIENĖ",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Tėvynės sąjunga-Lietuvos krikščionys demokratai",
+      "preference_votes": 70306,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:1c3fcfde-7a8a-4ec0-bb4e-07a7c63d062f": {
+      "ballot_name": "Paulius SAUDARGAS",
+      "election_id": "lt:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Tėvynės sąjunga-Lietuvos krikščionys demokratai",
+      "preference_votes": 56477,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
     }
   }
 }

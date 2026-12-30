@@ -36,7 +36,8 @@
     "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip",
-    "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip"
+    "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -17639,6 +17640,171 @@
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
       "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls"
+    },
+    "fi:candidacy:22fbae03-162d-47bd-8a0d-7f9e065ecf83": {
+      "ballot_name": "Mika Aaltola",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "214",
+      "votes": 95757,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:31e6d63e-a08d-407a-ae3f-bd7b72293939": {
+      "ballot_name": "Li Andersson",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Vasemmistoliitto",
+      "ballot_number": "63",
+      "votes": 247723,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:08172483-56aa-4fdd-9985-3cae2480925e": {
+      "ballot_name": "Eero Heinäluoma",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "128",
+      "votes": 96669,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:f8a2c2ee-5dd8-49d6-a8f3-a2685c397b8f": {
+      "ballot_name": "Henna Virkkunen",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "233",
+      "votes": 95392,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:339924c6-e01c-4727-99ae-bd56621b7e24": {
+      "ballot_name": "Elsi Katainen",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "110",
+      "votes": 67392,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:02a81e72-0838-4549-926f-baccdf78c292": {
+      "ballot_name": "Ville Niinistö",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "208",
+      "votes": 57630,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:38d4f56e-9801-442a-bd7b-7c4043119fc4": {
+      "ballot_name": "Merja Kyllönen",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Vasemmistoliitto",
+      "ballot_number": "70",
+      "votes": 27072,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:9d9c36a1-c581-42a7-927b-59c9f47b504d": {
+      "ballot_name": "Pekka Toveri",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "231",
+      "votes": 88712,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:a5edbf62-04e6-491e-8437-36a68c918a24": {
+      "ballot_name": "Sebastian Tynkkynen",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "59",
+      "votes": 34069,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:555120fc-a482-4d5a-8148-f65457f81e4b": {
+      "ballot_name": "Maria Guzenina",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "127",
+      "votes": 52986,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:7a0eb3ed-b740-41a7-8ab0-c620f233c6e8": {
+      "ballot_name": "Aura Salla",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "226",
+      "votes": 39708,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:1cfd732a-7d01-49eb-827e-5c16306eda6b": {
+      "ballot_name": "Anna-Maja Henriksson",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Suomen ruotsalainen kansanpuolue",
+      "ballot_number": "90",
+      "votes": 50074,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:ca1d90be-b31f-4110-af7d-c1a19fc4f2a5": {
+      "ballot_name": "Katri Kulmuni",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "113",
+      "votes": 67028,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:f30786e1-9bb4-481a-9639-275f26911edd": {
+      "ballot_name": "Jussi Saramo",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Vasemmistoliitto",
+      "ballot_number": "78",
+      "votes": 4918,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:5a41024c-4dcd-4767-9dde-141616fb675e": {
+      "ballot_name": "Maria Ohisalo",
+      "election_id": "fi:election:european-parliament:2024",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "209",
+      "votes": 36626,
+      "elected": true,
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+      "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
     }
   }
 }

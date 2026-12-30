@@ -1,0 +1,241 @@
+{
+  "country_code": "gr",
+  "sources": [
+    "https://ekloges.ypes.gr/current/dyn/e/21.js",
+    "https://ekloges.ypes.gr/current/stat/e/cd_0.js"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "gr:candidacy:115d9d38-3fbe-4ac5-a2bd-6eeda8db6936": {
+      "person_id": "f6ec88f1-ae5c-40f3-a6a8-7150d2094377",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 320176,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:6db260b3-6bb1-4c08-856e-9de22e35dd59": {
+      "person_id": "a2245eff-dd08-46b0-ba5a-726a8afe7d11",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "22",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 268952,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:4c6dd8e0-f7ab-4eef-b068-7ba0e775bc2a": {
+      "person_id": "ecac8a74-2c51-4f2f-86ca-1f64f3b9ecc7",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 254493,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:9dd13a06-7ec9-46a8-a2c5-d14f5c291d97": {
+      "person_id": "b3a61df6-4f8b-49bc-8196-7552e89f9cac",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "25",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 245874,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:ab325261-9bc7-4ae4-8a87-50c4b55a1bbc": {
+      "person_id": "5e2c0fa1-71f0-4968-b8d3-f368b8d0e0cb",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "23",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 178990,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:21cf5b4c-ccb7-43e1-a461-6ca8e8bf9284": {
+      "person_id": "de9473d1-5404-4fbe-8afe-9ead53085d68",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 168329,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:d45936b8-5f97-4c75-92e8-f7cad73fe673": {
+      "person_id": "92e92af5-4637-48ed-84b6-1a3d888e70a5",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "38",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 162541,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:cd41ea27-e69b-41cd-ada0-ad661ba63997": {
+      "person_id": "4e063f72-b72f-4540-8344-3056bbfac023",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΜΜΑΧΙΑ",
+      "preference_votes": 159786,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:8b05e054-0747-45f2-a9c6-52469c242c00": {
+      "person_id": "bd4f3524-8394-4246-942f-fece177709e0",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "41",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΜΜΑΧΙΑ",
+      "preference_votes": 141216,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:3c81c674-75bc-4788-bc8c-b40dc5c7127b": {
+      "person_id": "cc04b463-960e-4940-90ab-57446b2377d1",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "30",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΜΜΑΧΙΑ",
+      "preference_votes": 132024,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:4cc13d5e-03a6-43d2-9c2d-c12e64d07906": {
+      "person_id": "da391837-8325-4c64-a7b8-3fe88b4bf4c5",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "18",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΜΜΑΧΙΑ",
+      "preference_votes": 118689,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:28b4d749-b15d-4732-96bb-4d66807551ae": {
+      "person_id": "73f9a2b9-0712-4091-a81a-d1d23c8de7de",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "28",
+      "other_list_name": "ΠΑΣΟΚ - Κίνημα Αλλαγής",
+      "preference_votes": 127633,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:afa15d48-9ea4-4063-afa4-c09b1f508985": {
+      "person_id": "d4248ae5-eb37-41d7-b65a-6e7ac1a16b01",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "23",
+      "other_list_name": "ΠΑΣΟΚ - Κίνημα Αλλαγής",
+      "preference_votes": 111511,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:f906e887-eca0-4cc5-95f5-2e6ffe41f438": {
+      "person_id": "26b7d3f3-8dda-4e1a-b5ec-a6cf6cdfee13",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΠΑΣΟΚ - Κίνημα Αλλαγής",
+      "preference_votes": 94992,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:135d4eb6-c01a-4fcc-bf70-79185d7f99cf": {
+      "person_id": "a1cc3e72-ad80-439f-8f14-b1969cdd2b09",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "27",
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 112406,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:36f6cced-e1e2-4928-98cd-4ec683352463": {
+      "person_id": "5c1dc2f8-fd7f-46a3-985b-a758b43ec77a",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "29",
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 110461,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:5486517a-7d5c-4036-b3fa-506d4de53a0a": {
+      "person_id": "ddf6e651-9676-4445-8394-09085ce16fae",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "42",
+      "other_list_name": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ-ΚΥΡΙΑΚΟΣ ΒΕΛΟΠΟΥΛΟΣ",
+      "preference_votes": 114244,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:4e7e7afe-ed30-401e-9512-758804e97e05": {
+      "person_id": "9b7ea77f-5e7e-48bd-8cf7-bd24a7abfcd3",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ-ΚΥΡΙΑΚΟΣ ΒΕΛΟΠΟΥΛΟΣ",
+      "preference_votes": 53045,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:d378d7c0-a4a1-46b4-8dd8-e93fc9df29e5": {
+      "person_id": "d75174a8-7781-4dd6-b520-b4845f16db0e",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟ ΠΑΤΡΙΩΤΙΚΟ ΚΙΝΗΜΑ «ΝΙΚΗ»",
+      "preference_votes": 43369,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:bbaa9548-f2dd-4c38-a2a8-5b5ea62eae00": {
+      "person_id": "297764ae-7db7-4af6-a522-7ecddc7bd805",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ΠΛΕΥΣΗ ΕΛΕΥΘΕΡΙΑΣ-ΖΩΗ ΚΩΝΣΤΑΝΤΟΠΟΥΛΟΥ",
+      "preference_votes": 23946,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:dbad195b-5565-4bd3-9202-4206190f2ee4": {
+      "person_id": "4cf34f69-86f4-42bc-8e58-28dc6805ac18",
+      "election_id": "gr:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "24",
+      "other_list_name": "ΦΩΝΗ ΛΟΓΙΚΗΣ ΑΦΡΟΔΙΤΗ ΛΑΤΙΝΟΠΟΥΛΟΥ",
+      "preference_votes": 60745,
+      "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    }
+  }
+}

@@ -37,7 +37,9 @@
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/8c8e62fa-5cf2-4eca-bbe3-1adeb3b69768/download/candidate-list-results-nr-2.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b451a81a-e242-4533-81e1-73cd440548b4/download/candidate-list-results-nr-16.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json",
-    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json"
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -6040,6 +6042,96 @@
       "source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-balsis-progresivie/",
       "elected": true,
       "elected_source": "https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/"
+    },
+    "lv:candidacy:89148032-a2c3-4c3a-9a58-9a1158f0ece2": {
+      "person_id": "0896d0a8-2639-48ec-89a6-147c39380d8c",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Saskaņa\" sociāldemokrātiskā partija",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182": {
+      "person_id": "dfc7b153-b89f-4310-ac5d-67795e08c265",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:96dbbe0b-0c20-48c1-87f5-a8c7b3cd2df0": {
+      "person_id": "f3b2424b-67bb-4004-83fe-66eca0a3f138",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:27c2c202-a9e8-4008-96b9-7c33a1ab5233": {
+      "person_id": "6ae9b2fa-ddc6-406a-95e8-45cac1a3983b",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:7af52f58-7c5d-4de3-b3d4-41cd631330cb": {
+      "person_id": "219155bb-2d07-464f-80fa-ecf940276843",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Latvijas attīstībai\"",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:1de10c98-dba9-4e56-9ecb-47c95fd81be2": {
+      "person_id": "5908716b-4daf-43e0-8a85-66b4cf86089d",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:0563e27a-b752-46f1-a03b-55f095122d95": {
+      "ballot_name": "Mārtiņš Staķis",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "\"PROGRESĪVIE\"",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:be41b7a1-4f4f-4939-96a3-f68f898f8cdc": {
+      "ballot_name": "Valdis Dombrovskis",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
+    },
+    "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d": {
+      "person_id": "54d43227-fa84-43dc-9067-0255d21a3ac5",
+      "election_id": "lv:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Jaunā VIENOTĪBA",
+      "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+      "elected": true,
+      "elected_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json"
     }
   }
 }

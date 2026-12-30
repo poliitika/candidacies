@@ -1,0 +1,197 @@
+{
+  "country_code": "bg",
+  "sources": [
+    "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "bg:candidacy:bae297e9-7422-455b-9f5d-8227ee76abd4": {
+      "person_id": "5a7b119c-a9dd-4af6-9cb1-0e2c4adbddd5",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ПП ИМА ТАКЪВ НАРОД",
+      "preference_votes": 41000,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:bd508c80-fac9-4200-96d3-ac2faa94726e": {
+      "person_id": "dd14cced-ed00-476b-abb4-73fae8461728",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ВЪЗРАЖДАНЕ",
+      "preference_votes": 71287,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:354c1453-6bc0-42a8-a184-1ced56a7779c": {
+      "person_id": "8a63c436-5145-4fca-911a-239fdc2bfb50",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ВЪЗРАЖДАНЕ",
+      "preference_votes": 31346,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:0d5bb217-943e-478f-808a-f1eb644e9d9f": {
+      "person_id": "0b6dc9d3-5fe0-4d18-a034-38be0b123ba9",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ВЪЗРАЖДАНЕ",
+      "preference_votes": 4902,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:ddbbb8a1-a63f-47ff-adf2-b53fae1c4aeb": {
+      "person_id": "a1cbefb0-6c24-484a-bc37-8abef04ac559",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ",
+      "preference_votes": 44760,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:6f7494ea-c144-48a3-9fda-5eb2db364454": {
+      "person_id": "58713606-c67d-4319-8bc2-5a29bda08d07",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ",
+      "preference_votes": 37057,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:02442325-a9aa-4f54-8a9c-b7deb9819d58": {
+      "person_id": "5dab28e6-4f0a-497d-904f-06226c91f2f2",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ",
+      "preference_votes": 25580,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:67122d96-d236-420b-900c-e1ea55bf45fa": {
+      "person_id": "84298206-7413-4145-b214-7b8095dff743",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ГЕРБ-СДС",
+      "preference_votes": 35195,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:7ed54395-ba8b-4892-be25-6f09e36bf1b3": {
+      "person_id": "650700b6-678a-4678-8c37-6e93dc145b18",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ГЕРБ-СДС",
+      "preference_votes": 27601,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:13d2d0ea-b1fd-462e-ba16-4107fddfec1f": {
+      "person_id": "db55819a-587a-45ec-b147-be04508ea0fd",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ГЕРБ-СДС",
+      "preference_votes": 18047,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:4a14d602-5bad-429c-bd10-8ee9c9aaac46": {
+      "person_id": "f2cfa382-4210-442c-a28b-736a4d60527f",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ГЕРБ-СДС",
+      "preference_votes": 10241,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:49da6a13-a381-479f-ac0a-8bd0f0e6d1e8": {
+      "person_id": "b79dbf5a-8f2b-4a85-8312-669b5d9ee763",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ГЕРБ-СДС",
+      "preference_votes": 6345,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:6d859a7f-3eef-4685-994d-04d7ef0cb0be": {
+      "person_id": "82897c0a-9718-4b53-8fb3-5e6057338ef8",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "БСП за БЪЛГАРИЯ",
+      "preference_votes": 27171,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:14474c6d-1daa-43e4-a914-548825ca85f4": {
+      "person_id": "b98dd053-b57f-4a0e-b2c1-fad75f6d200c",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "БСП за БЪЛГАРИЯ",
+      "preference_votes": 9929,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:b08ea56c-7a78-4a48-98f7-7c5b6619ae66": {
+      "person_id": "a9302f2e-8778-4ff6-8c3b-4eb39f2f8393",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 8320,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:fe777107-666b-4f1f-8ebd-9ad08594059f": {
+      "person_id": "7538a27e-0252-4629-a5f7-e0cbdc30cbe9",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 3279,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    },
+    "bg:candidacy:f72f5f64-829c-487a-be6e-8426c80630ba": {
+      "person_id": "f26ab0f9-0189-4da8-91a2-4cfe5ee573fd",
+      "election_id": "bg:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Движение за права и свободи – ДПС",
+      "preference_votes": 4075,
+      "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+      "elected": true,
+      "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680"
+    }
+  }
+}

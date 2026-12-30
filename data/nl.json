@@ -1,0 +1,351 @@
+{
+  "country_code": "nl",
+  "sources": [
+    "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+  ],
+  "retrieved_on": "2026-12-30",
+  "candidacies": {
+    "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0": {
+      "person_id": "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 676268,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:3555fb86-fde0-4096-bc9c-3629774c2ad9": {
+      "person_id": "85c80c34-2c41-4e89-84a3-5f3ad1183fe6",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 182317,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:ba64d0f5-3194-4948-841f-71979f7ac379": {
+      "person_id": "47a340dd-b4c9-43c1-a3df-ec2474481a7c",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 128336,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:733aa863-db68-4264-ad4f-9b8412891df0": {
+      "person_id": "461c9ace-5c58-46a8-840d-5309f9636461",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 65274,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:cb564abc-6573-4eb4-93f3-59ea42e96fdc": {
+      "person_id": "ac4a85bc-8b83-4215-ab94-1a2f22e4be96",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 46348,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:4c769923-20ea-4991-8091-336141d31b78": {
+      "person_id": "113c68c1-2ff8-4790-afba-f374b3d3355e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 39881,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:01f1f12b-72e8-4302-8e9b-1eea51b754c6": {
+      "person_id": "0cbd3832-1881-4231-bb60-aca24270a4cd",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 31929,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:5a751877-125f-4a30-879f-d0c99bcb099f": {
+      "person_id": "df85f2a6-7da5-4106-a9dd-b376f921f2b1",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "19",
+      "other_list_name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+      "votes": 21633,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:d5a47dcb-e567-4ac4-86ce-75a968f8f78b": {
+      "person_id": "8b1ae61e-a069-44fb-9a1a-faa2ea452e8e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD",
+      "votes": 351733,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:a9323dfa-d0af-4232-88c4-aa1d868440ff": {
+      "person_id": "0390341a-56b8-4f31-a41b-307b7606c0e4",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD",
+      "votes": 107714,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:d3cd30f7-fb42-4987-a262-e09c907bd317": {
+      "person_id": "12ed8975-eb47-4015-b29b-2b0097fccaa0",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD",
+      "votes": 91653,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:e5af8871-cfb4-4711-beda-072efcccd968": {
+      "person_id": "be0c91a9-e27c-4736-94e4-69b967b90539",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "VVD",
+      "votes": 31569,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:542edf4b-b76f-4094-acc4-24aac26b6db8": {
+      "person_id": "5bbdc659-b8e4-4654-bf4e-5f387e2c4a96",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 366454,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:68bca2aa-53c4-4fd0-b95c-a7b8e895c223": {
+      "person_id": "4b69e859-aa6b-451b-b98b-865b11591471",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 63860,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:0666c7d3-f5bb-4030-81ce-2a27dfb1d5c2": {
+      "person_id": "f0fda155-a577-455c-a99d-32f7339ac27b",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 55781,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:ceb5c53d-b4aa-44c2-8dd1-ab28901f9621": {
+      "person_id": "e8144efe-3d90-4acc-80ca-74fe4646b265",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "D66",
+      "votes": 253866,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:4937d628-139e-48c5-b010-4a9416dfd0c1": {
+      "person_id": "5d085117-d373-4d7e-9e79-b11c90afdd1e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "D66",
+      "votes": 100504,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:c934bd29-bff8-45d3-b4c9-fb0ec23356da": {
+      "person_id": "6bb0ecfe-01f6-48c8-872a-4362b58cb429",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "D66",
+      "votes": 46436,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:24b06c2b-626f-4aba-aa37-9d9e9300207d": {
+      "person_id": "9ebe6b00-1273-48b0-80db-0ba38099184b",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partij voor de Dieren",
+      "votes": 157049,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:76dbf294-f588-482a-b31b-6dce6223e7f0": {
+      "person_id": "ae38987f-cbe6-4893-a194-abe36fc5e11e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 546868,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:e12e34d1-8240-44da-9322-a7b229c08bde": {
+      "person_id": "8c8e1a1b-a26c-438f-9582-e2e8cb1c498d",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "20",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 334356,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:c7150e4d-83db-412c-9c5d-e58a2b1f12ed": {
+      "person_id": "7e10ccc3-d242-461d-844f-74e8bf5b8168",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 56682,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:13afaf25-3b5a-4a2e-a762-97b7fc80db04": {
+      "person_id": "f4478e1e-52d5-442b-b10e-e54dcf2376bf",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 24318,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:db677731-0bb0-4766-baec-f8a64497a83c": {
+      "person_id": "5c3913a7-4ce9-42ad-85b8-06054851ae3e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 9243,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:65ea98ce-5791-4586-a611-a61693b21a56": {
+      "person_id": "80af3d2f-07b2-4111-a344-58d00f00082e",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 16359,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:ea0bf23c-5701-46f7-8231-506a56a89739": {
+      "person_id": "8652496b-0a05-412b-89f1-adeb6f7a7d41",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Staatkundig Gereformeerde Partij (SGP)",
+      "votes": 194433,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:668977ce-bcd8-40f7-8f71-92e622213595": {
+      "person_id": "d069accb-d00f-4fe5-87df-1d28c40e88cf",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "BBB",
+      "votes": 218669,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:82037517-63b3-496a-9a5c-6d670bf22082": {
+      "person_id": "6f6cc387-da4a-480c-849c-2956b71405e3",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "BBB",
+      "votes": 43868,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:b4a3e503-a61f-46e0-871d-e311ce9b2c7a": {
+      "person_id": "ad6b7f82-9b86-41bf-b1d6-61969cbb958d",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Volt Nederland",
+      "votes": 140073,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:8e0cd2d0-e985-4971-a688-3cee4874e33f": {
+      "person_id": "ada0648a-9fb4-4092-b4ab-9baf6e803679",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Volt Nederland",
+      "votes": 117793,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    },
+    "nl:candidacy:77637300-63de-4a23-a34e-9c2491b94308": {
+      "person_id": "357e37ff-4b77-4794-ae25-a94bbcafd3b5",
+      "election_id": "nl:election:european-parliament:2024",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "NSC",
+      "votes": 136176,
+      "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+      "elected": true,
+      "elected_source": "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    }
+  }
+}
