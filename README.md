@@ -1,11 +1,11 @@
 # Election candidacies
 
-The dataset covers **42,583 candidacies in 65 direct public elections**. Of 12,960 initial wins, 9,321 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **42,583 candidacies in 65 direct public elections**. Of 12,960 initial wins, 9,334 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 9 | 1,615 | 869 | 1,615 |
+| [Finland](data/fi.json) | 9 | 1,615 | 882 | 1,615 |
 | [Latvia](data/lv.json) | 7 | 609 | 318 | 609 |
 | [Lithuania](data/lt.json) | 9 | 1,133 | 301 | 1,133 |
 | [Austria](data/at.json) | 1 | 20 | 20 | 20 |
@@ -35,11 +35,11 @@ Use the [person index and lookup example](https://github.com/poliitika/people#na
 
 ## European Parliament list ballots in 2024
 
-Outside Estonia, the files cover all 617 initial winners in 25 countries. Of these, 590 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
+Outside Estonia, the files cover all 617 initial winners in 25 countries. Of these, 603 have a person link. See the [national totals](https://github.com/poliitika/elections#european-parliament-in-2024) and the [identification checks](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2024).
 
 [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2024.md) · [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md) · [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) · [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) · [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) · [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2024.md) · [Italy](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2024.md) · [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2024.md) · [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2024.md) · [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) · [Malta](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2024.md) · [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) · [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Romania](https://github.com/poliitika/elections/blob/main/docs/RO-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
 
-Use `election_id`, `district_code`, `other_list_name` and `ballot_number` together. Finland numbered candidates 2–233 nationally. The Netherlands and Poland numbered candidates within lists, starting again in each Polish district. All three required a personal vote, recorded in `votes`. List 8 in Poland’s district 3 skips position 7.
+Use `election_id`, `district_code`, `other_list_name` and `ballot_number` together. Finland numbered candidates 2–233 nationally. We [verified 13 links](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md#identity-and-reuse) to earlier Eduskunta winners. The Netherlands and Poland numbered candidates within lists, starting again in each Polish district. All three required a personal vote, recorded in `votes`. List 8 in Poland’s district 3 skips position 7.
 
 In Ireland and Malta `votes` holds first preferences. Read `elected` from the outcome after transfers. Ireland’s `ballot_number` gives the position across a constituency, including independents. For Malta we reconstructed each position within the party from the alphabetical order and marked the missing ballot check in `flags`.
 
@@ -129,7 +129,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/1b39d475d84d1ec2830c8916fb418d21c3b6791f). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/ea8e0bab54f61c85c16832ec86e1861c0bae70b6). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
