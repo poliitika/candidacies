@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **43,054 candidacies in 87 direct public elections**. Of 13,431 initial wins, 9,958 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **43,180 candidacies in 92 direct public elections**. Of 13,557 initial wins, 10,080 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,16 +12,16 @@ The dataset covers **43,054 candidacies in 87 direct public elections**. Of 13,4
 | [Belgium](data/be.json) | 2 | 43 | 43 | 43 |
 | [Bulgaria](data/bg.json) | 2 | 34 | 34 | 34 |
 | [Croatia](data/hr.json) | 2 | 23 | 22 | 23 |
-| [Cyprus](data/cy.json) | 1 | 6 | 6 | 6 |
+| [Cyprus](data/cy.json) | 2 | 12 | 12 | 12 |
 | [Czechia](data/cz.json) | 2 | 42 | 41 | 42 |
 | [Denmark](data/dk.json) | 2 | 28 | 28 | 28 |
 | [France](data/fr.json) | 2 | 155 | 152 | 155 |
-| [Greece](data/gr.json) | 1 | 21 | 21 | 21 |
+| [Greece](data/gr.json) | 2 | 42 | 42 | 42 |
 | [Hungary](data/hu.json) | 2 | 42 | 42 | 42 |
 | [Ireland](data/ie.json) | 2 | 25 | 25 | 25 |
-| [Italy](data/it.json) | 1 | 76 | 76 | 76 |
+| [Italy](data/it.json) | 2 | 149 | 145 | 149 |
 | [Luxembourg](data/lu.json) | 2 | 12 | 12 | 12 |
-| [Malta](data/mt.json) | 1 | 6 | 6 | 6 |
+| [Malta](data/mt.json) | 2 | 12 | 12 | 12 |
 | [Netherlands](data/nl.json) | 2 | 57 | 57 | 57 |
 | [Poland](data/pl.json) | 2 | 104 | 102 | 104 |
 | [Portugal](data/pt.json) | 2 | 42 | 42 | 42 |
@@ -29,7 +29,7 @@ The dataset covers **43,054 candidacies in 87 direct public elections**. Of 13,4
 | [Slovakia](data/sk.json) | 2 | 28 | 27 | 28 |
 | [Slovenia](data/si.json) | 2 | 17 | 16 | 17 |
 | [Spain](data/es.json) | 2 | 115 | 90 | 115 |
-| [Sweden](data/se.json) | 1 | 21 | 21 | 21 |
+| [Sweden](data/se.json) | 2 | 41 | 41 | 41 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
@@ -55,21 +55,25 @@ Optional `preference_votes` count marks for a candidate. In Czechia and Slovakia
 
 ## European Parliament in 2019
 
-The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 456 initial wins. The six [Estonian winners](#european-parliament-20042019) and 386 of the 450 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
+The [national totals](https://github.com/poliitika/elections#european-parliament-in-2019) cover 582 initial wins. The six [Estonian winners](#european-parliament-20042019) and 508 of the 576 winners outside Estonia have a [person link](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2019). Count the additional seats that took effect on 1 February 2020 separately.
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2019.md) allowed one preference. We kept the 18 awards in the 12 June declaration, including positions 8 and 11 on list 1. Their selection differs from the calculation using the full April register. The winners received 871,708 preferences.
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2019.md) elected 21 principal candidates in three colleges. The winners received 2,779,551 personal marks before transfers. Positions restart on each college list. We excluded substitute positions.
 * [Bulgaria](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2019.md) allowed one preference. The 17 winners in the declaration received 365,823 preferences. We kept the registered positions, including 3, 4 and 5 on list 20. The published preference codes add 100 to the position.
 * [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2019.md) allowed one preference. Eight winners reached 10% of list votes. We kept the original list positions and 406,526 preferences of the eleven initial winners. List 28’s fourth award was deferred.
+* [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2019.md) allowed two preferences on one list. The six winners received 167,830 marks. We used the Ministry’s candidate numbers within each list. The 2024 return lacks comparable positions.
 * [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2019.md) allowed up to two preferences. Three invalid nominations leave gaps at positions 3 and 8 on list 13 and position 2 on list 18. The 21 winners received 564,090 marks.
 * [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2019.md) allowed one preference. The register and actual ballot agree on all 135 positions. We included 13 initial winners from the Ministry’s count and excluded the fourth seat for Venstre. Personal vote totals remain unverified.
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) numbered candidates 2–270 nationwide. The Ministry of Justice returns give personal votes for all candidates. The 13 winners received 954,368 votes.
 * [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2019.md) used closed lists. We checked all 74 initial positions against part I of the proclamation. Part II identifies the five deferred awards.
+* [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2019.md) allowed four preference marks. All 21 winning positions agree with the Ministry’s results and account for 4,547,792 marks. The archive covers every polling station. It lacks a final certification flag.
 * [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2019.md) used closed lists. We checked all 21 awards against the 291 final nominations, the national result and the gazette. Positions start at one on each list.
 * [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2019.md) used the single transferable vote. The eleven initial winners received 887,201 first preferences. Ballot positions run across each constituency. The last awards in Dublin and South were deferred.
+* [Italy](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2019.md) proclaimed 73 distinct initial winners after district choices and waivers. We use the order of winners within each district list in the 25 June gazette. We omitted the three deferred seats, original ballot positions and preference totals.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2019.md) numbered candidates within each list. The CVK open data under CC0 give original positions without gaps. Adding positive marks and subtracting strikes from the list total reproduces each score. We retained the original positions.
 * [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2019.md) allowed up to five preference marks. The VRK registers give the original positions. List 14 skips position 9. Preference counts determine the final order, which can differ from registration order.
 * [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2019.md) allowed up to six marks across lists, with at most two per candidate. We calculated personal marks from the government XML by removing the votes received from list boxes. The proclamation confirms all six counts.
+* [Malta](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2019.md) used the single transferable vote. The six winners received 183,140 first preferences. The positions follow the order within each party in the first count. We have yet to check them against the printed ballot.
 * [Netherlands](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2019.md) used a national candidate vote. We checked the original list positions against the register. Twelve of the 26 positions differ from the order in the winner file. The winners received 4,100,473 votes.
 * [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2019.md) numbered candidates within each district list. The 51 initial winners received 8,120,780 votes. The deferred award on list 4 in district 10 is separate.
 * [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2019.md) used closed lists. We took initial winners in registration order and checked the 21 entries against the official map. It gives a longer spelling for one winner.
@@ -77,6 +81,7 @@ The [national totals](https://github.com/poliitika/elections#european-parliament
 * [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2019.md) allowed up to two preferences. We kept the printed positions after 12 withdrawals. All 13 initial winners reached the 3% preference threshold and received 547,960 marks in total. The second seat on list 14 was deferred.
 * [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2019.md) allowed one preference. All eight winners qualified for priority. We used the original positions on the approved lists and retained the spellings in the DVK results.
 * [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2019.md) used closed lists. We checked all 54 winners in order of award, including two on corrected list 24. We kept the nomination spellings and flagged seven differences in the proclamation.
+* [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2019.md) elected eleven candidates by preference and nine in list order. All 20 appear in the election authority’s decision and received 1,045,085 marks. We retained the gap at position 4 on list 17248.
 
 ## European Parliament in 2014
 
@@ -161,7 +166,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/a2f765e2201edda52dbf88d063192e7e98710cd7). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/8c9d007969ba2225972f327a8b6ce10e28c9eab8). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -220,7 +225,7 @@ Each `data/<country_code>.json` contains `sources`, `retrieved_on`, `country_cod
 | `council_code` | Required for municipal results. Preserve leading zeros. Check `municipal.councils[council_code].district_candidates[district_code]`. |
 | `ballot_number` | Candidate number or original [list position](#european-parliament-list-ballots-in-2024) as a string. Estonia uses election-wide numbering for national contests and requires a number per council for municipal results. In [Finland from 2003 through 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2003-initial-winners) each constituency starts at 2. In [Latvia from 2010 through 2026](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election) use the original position within the list and constituency. Never use a number to match people across elections. |
 | `party_id` **or** `other_list_name` **or** `alliance: true` **or** `independent: true` **or** `combined_nominations: true` | Exactly one. Use the last category only for the combined constituency associations in the two early Finnish workbooks. Use `results` for national contests or `municipal.results` for local contests. Match the party ID, election-time list name, combined local alliances or combined independents. |
-| `result_row` | In Finland in 1995 and 1999, one-based row of the cited results workbook, including headings and blank rows. In Italy in 2024, order among declared winners on the district list. Omit `ballot_number`. |
+| `result_row` | In Finland in 1995 and 1999, one-based row of the cited results workbook, including headings and blank rows. In Italy in 2019 and 2024, order among declared winners on the district list. Omit `ballot_number`. |
 | `source` | Official HTTPS evidence of candidacy, also listed in `sources`. |
 | `votes` | Optional individual vote count. Omit unknown values; zero is a known result. For `list` and `list_or_candidates`, only independents can have a `votes` count. |
 | `preference_votes` | Marks for this candidate on a [European Parliament list ballot](#european-parliament-list-ballots-in-2024). Omit when unknown or unavailable. |

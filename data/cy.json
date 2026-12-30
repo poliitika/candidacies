@@ -1,9 +1,11 @@
 {
   "country_code": "cy",
   "sources": [
+    "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
     "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
     "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
-    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide"
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+    "https://www.data.gov.cy/sites/default/files/Book2.csv"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -66,6 +68,79 @@
       "elected_source": "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
       "independent": true,
       "votes": 71330
+    },
+    "cy:candidacy:bee89720-b427-49a4-ba66-3d6718519ee8": {
+      "person_id": "2644d526-0993-4858-ad0f-e7567dff4672",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+      "ballot_number": "5",
+      "preference_votes": 43156,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+    },
+    "cy:candidacy:fdb95393-ae7b-4b26-8ec8-eff2fe981a95": {
+      "person_id": "10d59249-ef8e-41c1-a013-3067c3aaf443",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+      "ballot_number": "6",
+      "preference_votes": 39616,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+    },
+    "cy:candidacy:217a0edf-b00f-44ad-a697-b74932283e3c": {
+      "person_id": "e5da572d-dd4d-4032-aa15-d83b741a6c3e",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+      "ballot_number": "1",
+      "preference_votes": 27063,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
+      "flags": [
+        {
+          "checked_on": "2026-12-30",
+          "source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
+          "comment": "The Ministry’s preference file and the proclamation report differ in one vowel of the given name. We keep the Ministry spelling for this candidacy. The nomination and both proclamation reports agree on the other spelling."
+        }
+      ]
+    },
+    "cy:candidacy:7c233020-e1dd-48d6-b04c-3d7e6834fce4": {
+      "person_id": "f4e592ea-299c-498e-8034-6a7fa8177b78",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+      "ballot_number": "3",
+      "preference_votes": 25051,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+    },
+    "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": {
+      "person_id": "3a67dc24-9446-4c9d-82a4-5691a7c09257",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+      "ballot_number": "4",
+      "preference_votes": 21155,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+    },
+    "cy:candidacy:a0e08e80-ccc1-4322-8392-5eac1856e21a": {
+      "person_id": "8ac60fa7-4ec3-43fa-ac18-cad704656c84",
+      "election_id": "cy:election:european-parliament:2019",
+      "district_code": "0",
+      "other_list_name": "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ",
+      "ballot_number": "6",
+      "preference_votes": 11789,
+      "elected": true,
+      "source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+      "elected_source": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
     }
   }
 }

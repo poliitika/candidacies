@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import FI_WORKBOOKS, ITALIAN_DECLARATION, ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -250,8 +250,8 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
-        contests = [(cc, 2024) for cc in countries]
-        contests += [(cc, 2019) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'hr', 'hu', 'lt', 'pt', 'ro', 'si', 'sk')]
+        contests = [(cc, year) for cc in countries for year in (2019, 2024)]
+        contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
@@ -286,12 +286,19 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(a, **change))
             with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
                 check(a, dict(b, other_list_name='A', preference_votes=0))
-            limit = {'cz': 2, 'gr': 4, 'lt': 5, 'sk': 2}.get(cc, 1)
+            limit = {'cy': 2, 'cz': 2, 'gr': 4, 'lt': 5, 'sk': 2}.get(cc, 1)
             lists[0]['candidates'] = limit + 1
             full = [dict(a, person_id=str(uuid4()), ballot_number=str(i + 1)) for i in range(limit)]
             check(*full)
             with self.assertRaisesRegex(ValueError, 'preference votes'):
                 check(*full, dict(b, other_list_name='A', ballot_number=str(limit + 1), preference_votes=1))
+            if cc == 'se':
+                lists[0].update(name='Sverigedemokraterna', candidates=28)
+                entry = dict(a, other_list_name=lists[0]['name'])
+                check(dict(entry, ballot_number='29'))
+                with self.assertRaisesRegex(ValueError, 'list position'):
+                    check(dict(entry, ballot_number='4' if year == 2019 else '12'))
+                check(dict(entry, ballot_number='12' if year == 2019 else '4'))
             if year == 2024 and cc in ('bg', 'cz', 'lt'):
                 number, gap = {'bg': (29, 12), 'cz': (10, 6), 'lt': (11, 15)}[cc]
                 lists[0].update(list_number=number, candidates=gap)
@@ -369,7 +376,8 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, year, target in [('lv', 2014, 'list'), ('lv', 2019, 'list'), ('lv', 2024, 'list'),
-                                 ('mt', 2024, 'candidate'), ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
+                                 ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
+                                 ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -459,29 +467,32 @@ class CandidacyTest(unittest.TestCase):
                         check(dict(win, ballot_number=pos))
 
     def test_italian_winners_use_proclamation_rows_within_district_lists(self):
-        eid = 'it:election:european-parliament:2024'
-        groups = [dict(name=name, seats=3, district_seats={'I': 2, 'II': 1}) for name in ('A', 'B')]
-        election = dict(districts={'I': {}, 'II': {}}, list_vote_target='list', seats=6,
-                        results={'other_lists': groups})
-        elections = dict(country_code='it', elections={eid: election})
+        for eid, declaration in ITALIAN_DECLARATIONS.items():
+            groups = [dict(name=name, seats=3, district_seats={'I': 2, 'II': 1}) for name in ('A', 'B')]
+            election = dict(districts={'I': {}, 'II': {}}, list_vote_target='list', seats=6,
+                            results={'other_lists': groups})
+            elections = dict(country_code='it', elections={eid: election})
 
-        def check(*rows):
-            data = dict(snapshot(), country_code='it', sources=[SOURCE, ITALIAN_DECLARATION],
-                        candidacies={f'it:candidacy:{uuid4()}': row for row in rows})
-            validate(data, elections)
+            def check(*rows):
+                data = dict(snapshot(), country_code='it', sources=[SOURCE, *ITALIAN_DECLARATIONS.values()],
+                            candidacies={f'it:candidacy:{uuid4()}': row for row in rows})
+                validate(data, elections)
 
-        a = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
-                 district_code='I', source=ITALIAN_DECLARATION, elected_source=ITALIAN_DECLARATION)
-        b = dict(a, person_id=str(uuid4()))
-        check(a, dict(b, district_code='II'))
-        check(a, dict(b, other_list_name='B'))
-        check(a, dict(b, result_row=2))
-        with self.assertRaisesRegex(ValueError, 'Duplicate Italian'):
-            check(a, b)
-        for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
-                       dict(result_row=2, district_code='II'), dict(votes=1), dict(ballot_number='1')):
-            with self.assertRaises(ValueError):
-                check(dict(a, **change))
+            a = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
+                     district_code='I', source=declaration, elected_source=declaration)
+            b = dict(a, person_id=str(uuid4()))
+            check(a, dict(b, district_code='II'))
+            check(a, dict(b, other_list_name='B'))
+            check(a, dict(b, result_row=2))
+            with self.assertRaisesRegex(ValueError, 'Duplicate Italian'):
+                check(a, b)
+            other = next(url for key, url in ITALIAN_DECLARATIONS.items() if key != eid)
+            with self.assertRaisesRegex(ValueError, 'Invalid Italian'):
+                check(dict(a, source=other, elected_source=other))
+            for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
+                           dict(result_row=2, district_code='II'), dict(votes=1), dict(ballot_number='1')):
+                with self.assertRaises(ValueError):
+                    check(dict(a, **change))
 
     def test_latvian_positions_and_seats_are_local_to_a_list_and_district(self):
         eid = 'lv:election:parliament:2022'

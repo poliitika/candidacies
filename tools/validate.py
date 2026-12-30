@@ -16,12 +16,16 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
-ITALIAN_DECLARATION = 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf'
+ITALIAN_DECLARATIONS = {
+    'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
+    'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
+}
 EP_PREFERENCES = {
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
+    'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
@@ -31,6 +35,7 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2024': 0,
     'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
+    'gr:election:european-parliament:2019': 4,
     'gr:election:european-parliament:2024': 4,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
@@ -42,6 +47,7 @@ EP_PREFERENCES = {
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
+    'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
@@ -57,6 +63,7 @@ EP_TARGETS = {
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
+    'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
@@ -71,6 +78,7 @@ EP_GAPS = {
     ('cz:election:european-parliament:2024', 10): {6},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},
+    ('se:election:european-parliament:2019', 'Sverigedemokraterna'): {4},
     ('se:election:european-parliament:2024', 'Sverigedemokraterna'): {12, 37},
     ('se:election:european-parliament:2024', 'Liberalerna (tidigare Folkpartiet)'): {42},
     ('sk:election:european-parliament:2019', 3): {13},
@@ -312,10 +320,11 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid == 'it:election:european-parliament:2024':
+        if eid in ITALIAN_DECLARATIONS:
+            declaration = ITALIAN_DECLARATIONS[eid]
             position = row['result_row']
-            if (election.get('list_vote_target') != 'list' or row['source'] != ITALIAN_DECLARATION
-                    or row['elected_source'] != ITALIAN_DECLARATION
+            if (election.get('list_vote_target') != 'list' or row['source'] != declaration
+                    or row['elected_source'] != declaration
                     or position > group.get('district_seats', {}).get(code, 0)):
                 raise ValueError('Invalid Italian proclamation row')
             entry = (eid, code, row['other_list_name'], position)

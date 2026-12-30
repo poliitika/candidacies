@@ -1,6 +1,8 @@
 {
   "country_code": "gr",
   "sources": [
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js",
+    "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
     "https://ekloges.ypes.gr/current/dyn/e/21.js",
     "https://ekloges.ypes.gr/current/stat/e/cd_0.js"
   ],
@@ -236,6 +238,237 @@
       "source": "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
       "elected": true,
       "elected_source": "https://ekloges.ypes.gr/current/dyn/e/21.js"
+    },
+    "gr:candidacy:7478fd7b-1f18-40ed-a46d-61316e841d6c": {
+      "person_id": "4e063f72-b72f-4540-8344-3056bbfac023",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 220816,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:babeec75-94a9-44a8-a3d6-8f58630b0e6f": {
+      "person_id": "d43b6fd6-862e-41ce-89fb-52893c30440d",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 162974,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:6b5741f2-cc7f-4505-b4e0-3cbb9ec56f23": {
+      "person_id": "9da138fb-2cee-4852-954a-3a45c50e9004",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "13",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 140404,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:c7b57cc0-e7f3-487f-be8c-eb21b236e311": {
+      "person_id": "770c5df7-a83d-4585-aa80-e2f35c9cd3b3",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 198436,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:ebd17477-3558-4fd2-83ad-cb957b8b955a": {
+      "person_id": "da391837-8325-4c64-a7b8-3fe88b4bf4c5",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "18",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 236961,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:0e6ee104-0b90-493b-b357-b3b8fbcf439b": {
+      "person_id": "66d2dcdf-256e-403d-912c-dfd0e79b7434",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "31",
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+      "preference_votes": 272835,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:a2f1d8e1-82b6-43e1-80bd-1c2bf6ad8ee0": {
+      "person_id": "d36afbfd-c730-417d-9a76-50ea4d8df8cd",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 225211,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:0ae53c1c-3875-4263-b5f5-067591fd9442": {
+      "person_id": "ecac8a74-2c51-4f2f-86ca-1f64f3b9ecc7",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 288427,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:97fe8d24-204b-4f16-9bb1-a515f04e0278": {
+      "person_id": "9702cea1-79ab-4e19-a226-5f43250ab2d8",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "16",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 195264,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:3d2cd0e5-7c3f-438b-b4ca-abda13285783": {
+      "person_id": "de9473d1-5404-4fbe-8afe-9ead53085d68",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "19",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 257819,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:a20dbde7-7eea-4192-9e80-a1a7964d9729": {
+      "person_id": "410ec5d4-55ce-4536-b6c5-9c104232d987",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "21",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 577114,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:1d28dbdb-b306-43d4-b453-ccd1dc9867fc": {
+      "person_id": "1a313dea-450e-4cac-bba9-9de0b52eba5d",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "23",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 196929,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:1be6afc5-6d56-4c2f-aace-166e582c15b3": {
+      "person_id": "a2245eff-dd08-46b0-ba5a-726a8afe7d11",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "29",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 496600,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:ec0cd56c-0504-4d04-b6ce-3460c9766cc3": {
+      "person_id": "6986bd65-6d6f-4b1f-af73-08929c6f2cf8",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "37",
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "preference_votes": 319237,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:ee847110-4f68-491a-a09d-74f877704a63": {
+      "person_id": "dd87e2a6-6731-473e-a557-12903e7b8feb",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΛΑΪΚΟΣ ΣΥΝΔΕΣΜΟΣ - ΧΡΥΣΗ ΑΥΓΗ",
+      "preference_votes": 50360,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:20e5713f-6beb-4327-ba34-e804c1020d69": {
+      "person_id": "024a01d9-ad59-41b6-93c9-f7ad839c0e9f",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ΛΑΪΚΟΣ ΣΥΝΔΕΣΜΟΣ - ΧΡΥΣΗ ΑΥΓΗ",
+      "preference_votes": 130488,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:8ff93109-2394-4ee5-9daf-fbbfecea57ee": {
+      "person_id": "df094c3f-144e-484e-ab60-a27dc7da32ce",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Κίνημα Αλλαγής (ΠΑΣΟΚ-ΚΙΔΗΣΟ-Ένωση Δημ. Εθνικής Μεταρρύθμισης Ε.Δ.Ε.Μ.-Ανανεωτική Αριστερά-Προοδευτικό Κέντρο-Κινήσεις Πολιτών)",
+      "preference_votes": 180822,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:54f34360-519f-446b-adcd-07a713dfc0cf": {
+      "person_id": "d1adb788-79d2-4423-99be-1a6c271377fd",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "13",
+      "other_list_name": "Κίνημα Αλλαγής (ΠΑΣΟΚ-ΚΙΔΗΣΟ-Ένωση Δημ. Εθνικής Μεταρρύθμισης Ε.Δ.Ε.Μ.-Ανανεωτική Αριστερά-Προοδευτικό Κέντρο-Κινήσεις Πολιτών)",
+      "preference_votes": 145650,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:c4b3705f-c703-4790-9775-a32abbfc5bd3": {
+      "person_id": "1545cd95-c1db-4835-bf56-d6d8ed8b7742",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 36170,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:73f3817b-4ff2-4503-9ca0-cc11e8d49f5f": {
+      "person_id": "5c1dc2f8-fd7f-46a3-985b-a758b43ec77a",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "29",
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+      "preference_votes": 55956,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+    },
+    "gr:candidacy:f5058b8b-7418-4214-9f12-5762ad4b8071": {
+      "person_id": "5bab7a0f-7a19-42be-afd6-8841a7b8962a",
+      "election_id": "gr:election:european-parliament:2019",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ - ΚΥΡΙΑΚΟΣ ΒΕΛΟΠΟΥΛΟΣ",
+      "preference_votes": 159319,
+      "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+      "elected": true,
+      "elected_source": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
     }
   }
 }

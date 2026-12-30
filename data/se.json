@@ -2,6 +2,7 @@
   "country_code": "se",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
     "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
   ],
   "candidacies": {
@@ -263,6 +264,226 @@
       "elected": true,
       "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
       "elected_source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    },
+    "se:candidacy:990d88a4-8c1c-41da-9efc-21f6cadb5e87": {
+      "person_id": "e743d06e-5e6c-4f45-8038-97b710ce0bc1",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "1",
+      "preference_votes": 150726,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:6970129f-b211-4b16-a842-b4e1bc4a971f": {
+      "person_id": "9f4481d1-478e-40ad-a3f0-95bb56c7139c",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "2",
+      "preference_votes": 17945,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:25eecc4f-e42d-4d77-a754-d49178e5b905": {
+      "person_id": "aea4301c-a7b0-496d-b9ce-48183e85c4a7",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "3",
+      "preference_votes": 13503,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:40fd985f-8096-4eec-9607-a438b62a7e10": {
+      "person_id": "4b62b4e0-c7fc-4a6c-aa06-35d4001989bc",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "4",
+      "preference_votes": 10284,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:a6fa4342-d7f2-4df6-9c8e-c7ceab373bcf": {
+      "person_id": "9e23dc21-e5dd-496c-adae-596177a9a4d7",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "1",
+      "preference_votes": 108240,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:24f67e21-87ab-4064-81f7-3503804ee771": {
+      "person_id": "7946cec7-f121-422f-a47f-7223c3f95b38",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "2",
+      "preference_votes": 6352,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:1307e0df-40b6-49f1-b459-80c92a05bb55": {
+      "person_id": "7de79b39-a1ca-4170-b32f-6ed584f37c2d",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Liberalerna (tidigare Folkpartiet)",
+      "ballot_number": "1",
+      "preference_votes": 15826,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:0af8ff92-0800-4e96-ba48-9aa4e53fd098": {
+      "person_id": "83a3d4ce-c926-4fe0-b684-7ff40148de56",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 74325,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:95bdeb60-aa7b-4367-863a-8b0def6745ed": {
+      "person_id": "ccc76a41-0058-4141-a7ef-1f4597aa76a9",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 27862,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:2b7c38a6-bb23-4015-997b-03c9ab039e66": {
+      "person_id": "8ef2c04f-42d2-41e4-854a-acd9112e34df",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 73929,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:76f2c8d8-1a4a-4613-ba10-3658f1306640": {
+      "person_id": "9144b13c-9d72-4ab0-b6a9-798f95cc1feb",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 40136,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:12b59a72-0de8-4e60-a231-7c60e0bd9364": {
+      "person_id": "888c4907-842a-4860-927b-2264dc5ec47e",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 42617,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:79a95647-d17f-46fe-ba99-6f39655d61d9": {
+      "person_id": "de3dd9cd-df77-4f0b-aa5c-ac51eb76cc43",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "4",
+      "preference_votes": 17117,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:3a124f25-dbbe-4058-9aa0-fe0ee8d856bb": {
+      "person_id": "f5075b20-b18d-4d57-aebb-beb19bfb2580",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "5",
+      "preference_votes": 9479,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:f76c8eaf-b554-4afc-97c8-21550461a93b": {
+      "person_id": "d8657f6f-504d-4dab-916c-eea3cdb409b6",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 63264,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:8f6bfe5e-b11f-41bc-9eae-a6387ce37de2": {
+      "person_id": "3d3c3020-838f-46f7-890c-991ec2ef48de",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "1",
+      "preference_votes": 141106,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:2c0fc88b-6e88-4c41-bd34-373727da3312": {
+      "person_id": "11d52a9d-ee52-44e5-bc53-e6e34122922e",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "2",
+      "preference_votes": 73120,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:594ce590-4ea9-42a9-9b98-99e89405006a": {
+      "person_id": "31d3a587-7e3b-4e80-a95d-e178cc02cbe9",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 87384,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:c0bfe9a0-9c45-4483-964e-ad77b4d198d8": {
+      "person_id": "8184f9b6-bb6a-49f6-b30c-d064186bd623",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 41202,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
+    },
+    "se:candidacy:df802cb5-426b-4b4e-aa52-ea0d4a6ded38": {
+      "person_id": "4650ebfb-24f7-462c-973f-a86d429ef421",
+      "election_id": "se:election:european-parliament:2019",
+      "district_code": "00",
+      "other_list_name": "Sverigedemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 30668,
+      "elected": true,
+      "source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+      "elected_source": "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf"
     }
   }
 }

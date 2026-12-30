@@ -3,6 +3,7 @@
   "sources": [
     "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
     "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
   ],
   "retrieved_on": "2026-12-30",
@@ -787,6 +788,736 @@
       "elected": true,
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    },
+    "it:candidacy:ba7a07e4-3736-447d-b0da-d1af3c0cfeff": {
+      "person_id": "cf76e3a5-58bc-4c8e-8494-05069f74a511",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:8b48649e-57a3-493f-917a-0e6bb4202737": {
+      "person_id": "458f1d0d-6822-454a-ae99-99e2075e7046",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:c9d78ac6-0c18-4578-b400-b565c316fd00": {
+      "person_id": "80a726c1-7fb2-43fa-a342-0fe7118290e1",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:b13380c2-fedf-4438-8269-6ca0ba55ed96": {
+      "person_id": "4a92784f-d11a-4e8c-ae3e-a32031d01905",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:076a8ebf-1007-4af6-9b94-9211ce30c524": {
+      "person_id": "50ff34e1-d72b-48ef-ba07-586862f0d4b6",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2bb04d6c-e4b6-43f6-a0c6-192b50c38fdd": {
+      "person_id": "7ce85a47-7e6d-4e9b-a3f7-6fc647280ac1",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:eaa18f79-ddae-4e9d-98c6-8c5810e2c6b1": {
+      "person_id": "25c6addb-55f5-47ed-9576-29139e658fac",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:1f028a75-d205-4441-a63b-b15926e04c9f": {
+      "person_id": "41088143-c14b-47db-a964-4423602c392c",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 8,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:4d6e7d98-3460-49c2-81de-2591661bd951": {
+      "person_id": "fbe90b9c-e09d-4332-8408-71cce2d6aa55",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 9,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:c8948370-a1a0-46a3-add3-a99710eefc70": {
+      "person_id": "bca97a2f-8fbd-42b1-a0fb-95218811c1a5",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:c4aac1cc-7af4-4c65-b38b-d156bc9083bd": {
+      "person_id": "ffb89993-df28-4808-89ee-9f7f1cb6adae",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:c30311cf-8d56-4a5e-b0b1-bfcc61152f51": {
+      "person_id": "8ec74d1e-0809-467a-91f8-ec1019487fe7",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:851f01bf-1149-479a-a2b5-440dca4ce5ff": {
+      "person_id": "c2aec6b2-c256-40d6-a39e-d4771e3d00ad",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:c56b133b-f360-449b-a32f-e4940a17084a": {
+      "person_id": "ffd15ccc-fb7c-44e5-a6a3-b186832bcc30",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:0c86379d-f2f9-41d7-811d-9a438c6c491c": {
+      "person_id": "b0bd917f-e8a1-466b-a2f0-82689cca3e4a",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2af70e39-5ca2-4d5b-b9db-11dc262564b9": {
+      "person_id": "fd0a5c00-178b-4d7c-bbdc-13498275b169",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2754b432-48ae-4871-94df-88971499f46f": {
+      "person_id": "cbe60a40-18d8-435a-83e3-895a913292f9",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:72c38d1b-d5e1-4957-824d-668ec30f42e0": {
+      "ballot_name": "CECCARDI Susanna",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:4e515808-1373-441c-b676-3d36ebfa3dc6": {
+      "person_id": "5e03f9bf-dee3-4ddd-95a3-614f5f3ab073",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:82e40b58-728c-4b9b-8097-b03c80c9ef8d": {
+      "person_id": "7aacf71f-5f29-4c4c-81af-38466e294d4b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:ad66cf7e-c35f-4f47-a178-2d0cdda49310": {
+      "person_id": "eb1fe508-8e06-4173-8ea8-eefa22b39879",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:5d8fddec-568e-400e-8a32-dbdf50f7b226": {
+      "person_id": "ca649a49-69fc-4d68-8c61-4beb99cec518",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:f7532efd-886e-47e1-91dd-fb7364dafd0d": {
+      "person_id": "bd8dd519-26cf-43d2-8fe6-59792a77983b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:ecac0b92-5122-4d50-8316-80ca4f45333e": {
+      "person_id": "63afc59b-6b64-4fbe-b5c8-74803e74a275",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:6a7a52da-f12b-48ba-89df-8b8f543a4abd": {
+      "person_id": "8c8fbae4-db22-4389-87fc-2ccd4cbc1fe8",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:634ad3fb-7d19-46d2-8710-cb5e8ac181f2": {
+      "person_id": "965b58f4-4037-49ab-9b3a-0b9785979e15",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:eedae723-e406-4d58-a702-333df0d6b71b": {
+      "person_id": "9c6a5d27-c0fd-4a9f-a344-ed9a9d123e51",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:f3a36e0d-c5f0-404f-9eed-4883539f709e": {
+      "person_id": "043919db-c53f-44bd-9c13-4994a323c0d1",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "LEGA SALVINI PREMIER",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:96a62080-f39f-41cd-af28-7a3e7466cfe5": {
+      "person_id": "d14022c7-0037-4d71-b75a-4da6f740162d",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:9981b3b9-0ed7-4389-a3da-d22a4caf1782": {
+      "person_id": "086bbfdd-b04e-4779-9f57-4d98ac63a32b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:64ae2443-e950-48c5-937f-1e7833e6d9ce": {
+      "person_id": "1c312ea2-7e3b-412a-bfd0-6809bd2fab24",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:ac5b6906-f460-4dc3-81f9-883f3f3a03ce": {
+      "person_id": "96e637f9-919f-4aa8-90ed-38f87e9efe46",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:a02af56a-bac6-4ffe-8474-f38a48292b41": {
+      "person_id": "d5248928-9e6f-472e-b670-61881a42f704",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:3fb3a434-47f6-487d-9258-2774a2b4c83a": {
+      "person_id": "8db9d4a1-4dae-4798-a9e1-53ab6e5782f5",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2bdf2a91-de38-424a-b808-b7afbdf0f731": {
+      "person_id": "eceb30e4-786e-44c4-9976-bbc71d58ca50",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:8a6c1b1b-23b9-49a3-b5f9-9acb99515eb8": {
+      "person_id": "3c9b9382-3f29-411a-a363-84dd0cc99f41",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:5e2c00b5-8431-4d01-9dee-1fc1a0ebf9b6": {
+      "person_id": "f170d640-8955-428a-b8e9-ed9a87db0084",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:93d8d98e-00cf-4a4c-9e76-ada22e1195fd": {
+      "person_id": "7383784f-783c-4d65-9c9b-68e939a4009a",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:d291c5c9-2658-4d04-b8e7-24e5cde02ee7": {
+      "person_id": "26ce5ab6-ff45-465f-8bf0-fc3e3d38a7a4",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:cb4d8711-8568-4a18-805b-526803b4476c": {
+      "person_id": "df2da6bc-31e3-4ff4-ae0e-88e98942bfdc",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:155ee9e4-e748-4d95-a89f-74b0981d617f": {
+      "person_id": "3ccf4622-0302-48c5-b5e2-4dc5df62de6c",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:df803d5b-7573-4651-828e-1ef25b087b8b": {
+      "person_id": "4df7304b-bda3-4c21-a6c4-b826d1b86e0a",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:654b9041-594e-4177-b2e5-b675108e3dfe": {
+      "person_id": "87e0f78e-1b59-4cac-a659-1ac9e43077ba",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:9af05a99-d419-4473-8af4-21210d6797dd": {
+      "person_id": "386b3c80-7fbe-4b02-bf4a-bc359b8c5342",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:7f876dd3-5a5c-4676-b4dc-97b3a6b683fe": {
+      "person_id": "906336ad-dc88-4af2-86ee-4d5aebbcbe74",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:ff2a9046-6fa8-4fc2-9a65-7ce03c11b6ff": {
+      "person_id": "e2fb511a-5acd-42e7-8a6e-5ceb4f1dccc3",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:9aaab18e-8321-4c10-a909-68d041a8a3f0": {
+      "person_id": "10bb9d61-6748-4e09-be63-ad7eb551ea4b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:8e980947-5230-4e90-9b70-f50fbd176f04": {
+      "person_id": "205f25db-bf55-4484-b045-8b70f26ec483",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:071b943a-615b-4b27-860d-ff0c402c178c": {
+      "person_id": "f92ddf26-32a6-40c7-a90d-66a75d74a650",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:66469f49-4c30-4d5e-b737-1e489354c9b1": {
+      "person_id": "74cb3d59-f2ef-4b3b-b84c-200f3e287be8",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:cf85db75-51e0-4fce-b912-93d223566b0a": {
+      "person_id": "e41cc5b7-2c3f-46fc-a989-17578a7ff67a",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:dfbf4021-f201-47bc-96e1-e919034a3016": {
+      "person_id": "681c2333-0cf1-44d5-906d-b9b953e49818",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:97bf475c-9ebd-489f-a66b-abcab4f27641": {
+      "person_id": "944ac72f-c054-47b9-85a1-af7bdafce97c",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:b2bda127-27b2-430c-8330-742e2641ab54": {
+      "person_id": "d4e43c1e-a7da-448e-a91f-2b5208b2676f",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:335a84ea-8736-4916-981b-997f985a1617": {
+      "person_id": "3b95aabf-2520-40a8-bb9e-445a5d264baa",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2c056eca-35e7-4ec5-9c75-ea59b377c104": {
+      "person_id": "d5bc8243-f970-4cdb-b0ab-ec92d1e0e545",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:7a69a24c-8da2-4e7f-8797-6949acce6317": {
+      "person_id": "5c33b34a-4065-4c54-92a4-4b802d9aa510",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:54e95b76-ea19-4c7f-b3dd-37d498ac8b9b": {
+      "person_id": "37232e48-ba06-45e4-bdb4-9aaf35b6498b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:930aaa44-5500-4281-9026-8eed85ebd747": {
+      "person_id": "4b4b1afe-daf1-4afc-852c-6b55b2126361",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2c0ed966-abe4-4aea-9931-23845a7c30d9": {
+      "person_id": "d53056b5-d6d8-4661-a255-a36330de4856",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:aa4c8391-2e48-4337-95d8-a94879687a8a": {
+      "person_id": "fc75a323-e38e-475a-b4bd-a3313e5823de",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "MOVIMENTO 5 STELLE",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:58057e2e-0ca7-4422-b5e6-0c0f39a81726": {
+      "person_id": "8b4f71b3-8e09-415f-86a4-549bb6eb016a",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:e263ce84-a155-4b99-9903-efda7b7ad84a": {
+      "person_id": "05e51c04-2eef-4401-b12e-7a147ed67570",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:e0f48f1f-15b8-4fd8-8b19-c02210af8ecc": {
+      "person_id": "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "II",
+      "other_list_name": "SÜDTIROLER VOLKSPARTEI (SVP)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:030566e6-c238-41b2-a602-86fc96c2432c": {
+      "person_id": "2c482b1f-5096-427c-8bde-667806bf6de2",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:9417b35b-4a98-4bd0-8384-752e0a667d7c": {
+      "ballot_name": "PATRICIELLO Aldo",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:0c83d3e7-250f-4ea4-9bbe-ff86ad7abb37": {
+      "person_id": "9e9b1aaa-35b8-4928-a7b8-c8a92f787a45",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:6b1bc568-6442-4cb3-9575-ad1b695d10b6": {
+      "ballot_name": "MILAZZO Giuseppe",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:f644144a-7471-4677-8059-a603601c8330": {
+      "person_id": "474a53a9-9c41-4c86-b7e8-2c0d6c585add",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:d58fd9ba-7813-4b11-86b4-c513fca5547c": {
+      "ballot_name": "FIOCCHI Pietro",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "I",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:75cd2edc-1d6f-4474-87ad-9b7919c4d89d": {
+      "person_id": "b794c66a-d67f-4761-b6ab-16fcb0bdb361",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "III",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:49b0e26d-f4c6-4b3f-a274-7db85e0558cf": {
+      "person_id": "36d4b18f-22c7-4fd6-b133-bb514e4df57d",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "IV",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:5e63d09d-de57-4e87-9c8c-96c71d2dc631": {
+      "person_id": "8a098421-984b-492e-b44e-bde31eb0405b",
+      "election_id": "it:election:european-parliament:2019",
+      "district_code": "V",
+      "other_list_name": "FRATELLI D'ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
     }
   }
 }
