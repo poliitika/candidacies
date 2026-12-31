@@ -49,7 +49,9 @@
     "https://tulospalvelu.vaalit.fi/EP2004/e/valitut/kokomaaval.htm",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/430_euvaa_2004_2009-02-27_tau_125_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2004_2009-02-27_tau_126_fi.px",
-    "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+    "https://www.finlex.fi/sv/lagstiftning/forfattningssamling/1996/767"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -15480,11 +15482,11 @@
       "district_code": "01",
       "result_row": 40,
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Paasilinna Reino",
       "votes": 9535,
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
-      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls"
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
+      "person_id": "efb1b77b-9cc6-400e-a542-931a3d7f297f"
     },
     "fi:candidacy:2ea91a14-e5f7-4fc6-a081-eb1d9fa2e2ab": {
       "election_id": "fi:election:parliament:1995",
@@ -15579,11 +15581,11 @@
       "district_code": "01",
       "result_row": 82,
       "other_list_name": "Vasemmistoliitto",
-      "ballot_name": "Seppänen Esko",
       "votes": 11732,
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
-      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls"
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
+      "person_id": "311c26dd-54e9-44a8-a491-80477c1bfe73"
     },
     "fi:candidacy:08f64cd5-48b9-46c9-bc6c-0f4428a63cf2": {
       "election_id": "fi:election:parliament:1995",
@@ -16041,11 +16043,11 @@
       "district_code": "03",
       "result_row": 732,
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Paasio Pertti",
       "votes": 14606,
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
-      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls"
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
+      "person_id": "7b389c8d-f3bb-4f40-ad9e-cbc2ca08a4e8"
     },
     "fi:candidacy:c74f7f91-5e75-4380-bec1-7a518d4bfbc5": {
       "election_id": "fi:election:parliament:1995",
@@ -18576,6 +18578,198 @@
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
       "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:052e3fac-449a-4a22-8649-200b2d8c5938": {
+      "person_id": "fc1e41b7-6e92-43b2-ba57-a21b56146e5c",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "65",
+      "other_list_name": "Suomen Keskusta",
+      "votes": 157668,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:e80cfc51-ef64-486e-99a6-6d56b90ac8a1": {
+      "ballot_name": "Anttila Sirkka-Liisa",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "50",
+      "other_list_name": "Suomen Keskusta",
+      "votes": 112719,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:201351d2-1381-4082-bbca-e0e3338828a8": {
+      "ballot_name": "Ryynänen Mirja",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "61",
+      "other_list_name": "Suomen Keskusta",
+      "votes": 85886,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "flags": [
+        {
+          "field": "votes",
+          "checked_on": "2026-12-31",
+          "source": "https://www.finlex.fi/sv/lagstiftning/forfattningssamling/1996/767",
+          "comment": "The Finnish web text of notice 767/1996 adds a trailing digit. The Swedish notice and Statistics Finland table 4 agree on 85,886 votes."
+        }
+      ]
+    },
+    "fi:candidacy:fe3d4dd6-d76d-4744-90fe-2bfd90824b3a": {
+      "person_id": "97500fc7-2fc2-4c55-9a41-17775caede5e",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "63",
+      "other_list_name": "Suomen Keskusta",
+      "votes": 54315,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:0e65e55b-6656-483e-9505-b29ff67f5ce5": {
+      "person_id": "7b389c8d-f3bb-4f40-ad9e-cbc2ca08a4e8",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "91",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "votes": 118795,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:ffd8b3a7-0dbf-447f-b8c8-36bb390d9cb7": {
+      "person_id": "c85eed13-6bac-45b1-acde-c6c522099e07",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "82",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "votes": 80669,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:96047985-46da-4a6e-a909-4578d897571f": {
+      "ballot_name": "Myller Riitta",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "89",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "votes": 65116,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:3e022166-4345-44c4-abb2-5bf4e56aa7aa": {
+      "person_id": "efb1b77b-9cc6-400e-a542-931a3d7f297f",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "90",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "votes": 54228,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:2d0a1570-77dd-4c47-9f87-8fa80a345efe": {
+      "ballot_name": "Piha Kirsi",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "14",
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 147066,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:65b79bb7-1f9d-49a8-9db3-434e53e61c7c": {
+      "person_id": "8948399e-27bb-457f-8b7f-ff424020abc4",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "10",
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 77120,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "flags": [
+        {
+          "field": "votes",
+          "checked_on": "2026-12-31",
+          "source": "https://www.finlex.fi/sv/lagstiftning/forfattningssamling/1996/767",
+          "comment": "The Finnish web text of notice 767/1996 shows only 77. The Swedish notice and Statistics Finland table 4 agree on 77,120 votes."
+        }
+      ]
+    },
+    "fi:candidacy:9ec96b82-f4f3-459f-b65e-bfb4a921831b": {
+      "person_id": "520068fe-a692-48b3-b8ef-87618b9e96fe",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "3",
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 39803,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:3d09aaa6-d411-4efd-8445-015a51bd65a9": {
+      "person_id": "52338ab0-e8c5-47e1-a712-dbc852985a49",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "12",
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 24038,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:b8b8750f-0acc-4203-8e33-263630c5ffae": {
+      "person_id": "311c26dd-54e9-44a8-a491-80477c1bfe73",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "46",
+      "other_list_name": "Vasemmistoliitto",
+      "votes": 152216,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:77d6ab4f-ed93-4c50-8407-e33b29e925a1": {
+      "ballot_name": "Ojala Outi",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "42",
+      "other_list_name": "Vasemmistoliitto",
+      "votes": 20071,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:8a699bdb-8456-4b47-aaa6-4c4c7c2c60cc": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "134",
+      "other_list_name": "Vihreä liitto",
+      "votes": 83566,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+    },
+    "fi:candidacy:70faf0dc-7381-4b71-96fe-c2e09d7bad72": {
+      "person_id": "06fa17ad-4eee-476b-8519-dd5080a7fdf9",
+      "election_id": "fi:election:european-parliament:1996",
+      "district_code": "FI",
+      "ballot_number": "110",
+      "other_list_name": "Ruotsalainen Kansanpuolue",
+      "votes": 39666,
+      "elected": true,
+      "source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+      "elected_source": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
     }
   }
 }

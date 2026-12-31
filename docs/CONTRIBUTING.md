@@ -25,15 +25,19 @@ In Belgium in 1994 count `result_row` from one within each college list in the [
 
 In [Greece in 1994](https://github.com/poliitika/elections/blob/main/docs/GR-EP-1994.md#initial-winners) count winners from one within each list in the second Ikaria News table. Check the quotas against the list results and the names against both versions of the European Parliament decision.
 
+In the [Netherlands in 1994](https://github.com/poliitika/elections/blob/main/docs/NL-EP-1994.md#individual-awards) use the positions explicitly marked elected in the eleven candidate tables. Check the allocation against the Kiesraad. Omit personal votes until the candidate counts reconcile.
+
 In the [United Kingdom in 1994](https://github.com/poliitika/elections/blob/main/docs/GB-EP-1994.md) use personal votes without ballot numbers. Check the single highest vote in each of 84 constituencies and the transfer that elected the third winner in Northern Ireland. Keep first preferences in `votes`.
 
 In Portugal in 1994 count `result_row` from one within each winning list in the CNE declaration. Leave the draw numbers and original positions open. In Spain retain the gaps at lists 19, 21 and 28 and the 58 regular positions on list 10. Check the original nomination spelling and position of each winner against the proclamation.
 
 In [Sweden in 1995](https://github.com/poliitika/elections/blob/main/docs/SE-EP-1995.md#initial-winners) check preference votes and all ballot versions in table 6. Omit the position for C, FP and S. Keep the consistent position for each winner on M, MP and V.
 
+In [Finland in 1996](https://github.com/poliitika/elections/blob/main/docs/FI-EP-1996.md#initial-awards) use national ballot numbers 2–208. Compare the elected entries in both language versions of notice 767/1996 with table 4. Check numbers 61 and 10 against the Swedish text.
+
 For the [1999 European Parliament results](../README.md#european-parliament-in-1999) use the Finnish worksheet rows 13–152. Check personal votes and rank the candidates within each alliance or unallied list. In Ireland restart positions in each constituency and check first preferences against the outcome after transfers. Keep Munster position 3 in the non-party total.
 
-In Austria in 1999 check the 4% list and 7% preference thresholds. In Denmark check personal votes after the alliance and list allocations. In Sweden distinguish the 5% personal threshold from the 4% threshold for parties. Reconcile printed positions with the elected table.
+In Austria in [1996](https://github.com/poliitika/elections/blob/main/docs/AT-EP-1996.md#initial-allocation) and 1999 check the 4% list and 7% preference thresholds. In Denmark check personal votes after the alliance and list allocations. In Sweden distinguish the 5% personal threshold from the 4% threshold for parties. Reconcile printed positions with the elected table.
 
 In Belgium in 1999 number the proclaimed winners from one within each college list in the 1 July table. Use `result_row` and exclude substitutes and later replacements. In France check positions against the national register and apply the 5% threshold to the national commission’s valid total.
 

@@ -14,7 +14,8 @@
     "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
     "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255",
     "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
-    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1844,6 +1845,316 @@
       "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
       "elected": true,
       "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:aaf522bd-766c-4fe0-9f5f-5c9fcb239c81": {
+      "person_id": "3542f7bd-307c-4ff7-90c6-2060b6e52c3f",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:055af433-a4bf-4d34-a0b3-ec23e15a5af7": {
+      "person_id": "e4954b3f-5cbd-41b9-9759-5206227e1cfa",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:2b99d6d4-3002-45ab-83da-162d6b0ca973": {
+      "person_id": "187d4c2c-9e84-4df2-b838-957effc4b162",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:a933e1a9-1a05-45e3-84ee-8f21cec1591b": {
+      "person_id": "50bc4db8-17bf-4a08-9536-c9ebb378014a",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:a2e1c232-968c-4751-8923-b4d1409dedff": {
+      "person_id": "e33116a8-28eb-4c0d-9f90-72a6c02e62ab",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:cdd714fe-fdad-44d6-a776-4d5799ccdbd1": {
+      "person_id": "0e54affb-f3ac-45a7-bdee-b7bcc9946de8",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:615bb012-1e2c-46a8-a30a-dc4bf07edf3d": {
+      "person_id": "d6a823dd-1e9b-4dfb-885f-6e0f043ae521",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:419232f1-6e52-47f2-b398-d18fb8623ddb": {
+      "person_id": "335b7199-7d3c-48b2-8bee-022c4cb4ab7f",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:ac8b9bb3-e296-43ce-894a-cadaa114644c": {
+      "person_id": "2efd0d7c-de9d-4052-9c29-d441e41bb83d",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:fe36d27e-5780-4b4d-8ca2-3e4218f5b2da": {
+      "person_id": "bc94b36e-7e22-42ef-98d9-51012f2a0231",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "CDA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:70f27aa8-144a-42e6-82f7-88d09c4a2799": {
+      "person_id": "df85f2a6-7da5-4106-a9dd-b376f921f2b1",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:2e5023a3-0431-4072-a070-9fcb184dfa17": {
+      "person_id": "0a328a6f-bfd5-42ee-b875-28599a409a5c",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:998491d9-fb46-4ffb-b732-8379eb7ec721": {
+      "person_id": "bcf9497c-1b21-483f-8fc0-51a7dbffaa36",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:6f9a3eca-2a29-4dcb-8d20-8a8f1363c627": {
+      "person_id": "92e4cdb6-47cd-4522-a431-2b3f50e17ac3",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:bbe0728e-ec0b-4679-a75e-af0bb3556339": {
+      "person_id": "479db199-f0c7-45a8-bb3a-4e60466589eb",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:a9567357-31ff-45cc-aadb-e8c5de60f24b": {
+      "person_id": "66a5fc26-587f-496c-b866-f1ec9f981808",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:78110d23-b8f3-4b5f-960a-bfc7539cf15d": {
+      "person_id": "6d1b94e6-cd93-44bd-bded-f8818c12e387",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:07e0524a-e81c-4593-b5d5-1d7bdce46f08": {
+      "person_id": "eb0fa597-d992-4732-bc23-5b3590bdc408",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "PvdA",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:2ed7a6ef-d5ab-474a-bfda-000b08888994": {
+      "person_id": "ce183b56-cf8f-495d-a7df-32d523658d96",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:b0771370-e842-493f-882a-449e89b9b31e": {
+      "person_id": "8102729d-0a5c-4f11-9611-df07506563cb",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:efb8bd57-3a70-49b5-9614-f0ce692738b7": {
+      "person_id": "088bd262-898f-4f98-b2e0-ce38bd55e1eb",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:7c39e328-32fe-4190-bc11-fed888710df8": {
+      "person_id": "ef573eba-e119-4075-a152-9bbb85f9fd12",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:870213e3-2b59-4c6e-b440-a4782a6ee8a8": {
+      "person_id": "371bcb9f-442c-41ad-a7a4-50fbc9e9e6cc",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:8df37435-3d3c-4337-97dc-78ed7d93c52b": {
+      "person_id": "d86ffe27-7a23-45b9-9bf2-77f510230977",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "VVD",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:cf95c0d3-944f-4224-b04b-d4393d9ba4d7": {
+      "person_id": "48f282e1-22b6-4247-ac70-5e3721d67637",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "D66",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:c045cdf9-d878-4e47-b3ab-112687bb9801": {
+      "person_id": "6fa56de3-1a88-4239-93f4-47229f45e04b",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "D66",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:60a9efef-8401-4da4-9ce9-4d8b148485e8": {
+      "person_id": "5123375e-dd11-4b76-a17d-2066e71c2f41",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "D66",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:a1e53504-be5e-4626-8508-d2124deebcb0": {
+      "person_id": "86e4f11c-f701-4a75-83cc-b58e52e7dc02",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "D66",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:c9effe25-4ac2-4858-92d4-59b04667c61b": {
+      "person_id": "16b060e6-ee8d-4c07-862a-55dbd1e2c6b4",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SGP/GPV/RPF",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:68fe50b5-f483-4868-a274-cb46ed6f7f93": {
+      "person_id": "2a8eca91-6fd5-441b-a392-63ee508949fc",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SGP/GPV/RPF",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
+    },
+    "nl:candidacy:e8a50a2c-8d60-491b-b1a4-a40e7ca2f2dd": {
+      "person_id": "ec1c2f8e-25b4-4f38-9468-a69dc0e9135d",
+      "election_id": "nl:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
     }
   }
 }

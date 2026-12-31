@@ -37,6 +37,7 @@ NATIONAL_DECLARATIONS = {
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
 }
 EP_PREFERENCES = {
+    'at:election:european-parliament:1996': 1,
     'at:election:european-parliament:1999': 1,
     'at:election:european-parliament:2004': 1,
     'at:election:european-parliament:2009': 1,
@@ -145,6 +146,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:1994': 'candidate',
     'nl:election:european-parliament:1999': 'candidate',
     'nl:election:european-parliament:2004': 'candidate',
     'nl:election:european-parliament:2009': 'candidate',
@@ -414,7 +416,7 @@ def validate(data, elections):
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
-                   'fi:election:european-parliament:2004',
+                   'fi:election:european-parliament:1996', 'fi:election:european-parliament:2004',
                    'fi:election:european-parliament:2009', 'fi:election:european-parliament:2014',
                    'fi:election:european-parliament:2019', 'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.

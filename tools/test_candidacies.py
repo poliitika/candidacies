@@ -83,7 +83,7 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
     def test_finnish_numbers_restart_at_two_in_each_constituency(self):
-        for year in (2004, 2009, 2014, 2019, 2024):
+        for year in (1996, 2004, 2009, 2014, 2019, 2024):
             self.check_constituency_numbers(f'fi:election:european-parliament:{year}')
         for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
@@ -261,7 +261,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'fr', 'se'))
         contests.extend((cc, 1994) for cc in ('dk', 'es', 'fr'))
-        contests.extend([('se', 1995), ('cy', 2019)])
+        contests.extend([('se', 1995), ('at', 1996), ('cy', 2019)])
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
@@ -480,7 +480,7 @@ class CandidacyTest(unittest.TestCase):
                                  ('mt', 2004, 'candidate'),
                                  ('mt', 2009, 'candidate'), ('mt', 2014, 'candidate'),
                                  ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
-                                 ('nl', 1999, 'candidate'), ('nl', 2004, 'candidate'),
+                                 ('nl', 1994, 'candidate'), ('nl', 1999, 'candidate'), ('nl', 2004, 'candidate'),
                                  ('nl', 2009, 'candidate'), ('nl', 2014, 'candidate'),
                                  ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2004, 'candidate'),

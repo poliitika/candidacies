@@ -32,7 +32,9 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_vorzugsstimmen_listene.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/eu99wahlvorschlaege.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euwahl99vorzug.pdf",
-    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13"
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13"
   ],
   "candidacies": {
     "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
@@ -1432,6 +1434,405 @@
           "checked_on": "2026-12-31",
           "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
           "comment": "Initial award calculated under § 77 from the national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:6483db3e-6726-46f8-af23-0b8e7f705930": {
+      "person_id": "b8a805c7-7a69-4d9c-be4a-c12d59ac24ff",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 38763,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:ca9a9b4b-41a2-4706-a914-14c114d9da11": {
+      "person_id": "89e12bd2-16f9-4a65-a970-65b41aa628f2",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 1901,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:682be4a2-6aa0-4626-ab37-92dba94bc96b": {
+      "person_id": "974c946f-24ba-426d-908c-c91660a31e55",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 2051,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:623a25d6-52d5-4601-aaaa-b1125433772e": {
+      "person_id": "4365cc22-2d82-4a9c-83b1-0c8242fcf287",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 998,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:224c61e9-1567-40d7-b548-8521391046ea": {
+      "person_id": "1bd74355-6f77-4969-b550-ac96895bea02",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 1010,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:14c4c331-8eec-4f99-925d-544e14f5d98d": {
+      "person_id": "7afa4061-5b4f-49aa-a66c-bf70b983c448",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 1084,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:d6642268-1029-4930-8887-1d904ca8bd4d": {
+      "person_id": "730f92a3-fdaa-47dc-8e0a-3c7a88d70f01",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 168078,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:122ab77e-d52d-427e-a263-bc5acdc26a7f": {
+      "person_id": "ffa70610-2ec9-4b4e-b6eb-7192b587090a",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 30141,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:39327be2-45dc-4d58-a544-d61f02f2b8bf": {
+      "person_id": "911bc55f-3d97-428a-a308-25c7b1f9d69e",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 4323,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:0107dba9-e233-44f4-b0d2-64ea21a2f38f": {
+      "person_id": "030495a1-9753-4864-9fca-41ff955ac125",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 19935,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:c4ecc265-6cf6-4da7-99f7-e215e72ec25b": {
+      "person_id": "0bf8fd24-e481-41c1-8f02-f48579d30f79",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 21551,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:f2c989be-0444-4a6a-ae3f-cad8bd733ce8": {
+      "person_id": "cd853c8c-23d5-4d11-b035-4c55a3e1a7ee",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 5228,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:a9f1c1ed-281b-43a6-9340-bc6fbd9de7f5": {
+      "person_id": "c080909a-270e-47bb-ac18-105d00586563",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "7",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 1546,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:7ef66e26-9836-46c8-877c-ed341ff8269e": {
+      "person_id": "34b3d004-f95b-413e-87ea-7bf7ac8a6764",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 44749,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:f01f10be-78a2-42c3-aad2-e10ee991b777": {
+      "person_id": "56c97a39-cd6c-4863-88ba-f5d95042ed52",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 1844,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:3018e007-e169-499f-9c31-d02b46c2cc82": {
+      "person_id": "590d6f04-41a7-4a74-8920-7ced62705ac5",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 4925,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:d83340be-fa70-446b-9c45-02db839572f0": {
+      "person_id": "283cbb65-70ee-4279-88ed-01776fb5ad4f",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 618,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:745ae6bb-4fa3-4ec4-94bb-79fda7430d76": {
+      "person_id": "dc945814-36cd-4f5a-b49c-283acaf1f4a8",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 6444,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:8573e834-94da-4903-899e-be3281fdff9a": {
+      "person_id": "4787e6b9-0d5c-4ce4-acf7-7240157e3f32",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 715,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:fd54c872-9d82-4c4d-aa2f-8ebe44119503": {
+      "person_id": "9a5cd8bc-1a92-4ba7-8670-9bf39aee4a33",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Liberales Forum - Heide Schmidt",
+      "preference_votes": 9113,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
+        }
+      ]
+    },
+    "at:candidacy:f1a91d00-ae94-4400-8477-af77fd204341": {
+      "person_id": "98106444-b64b-4cce-a873-090cca8f6522",
+      "election_id": "at:election:european-parliament:1996",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 23783,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "Initial award calculated under § 77 from national list votes, preference totals and nomination order. The separate § 78 declaration remains unchecked."
         }
       ]
     }
