@@ -11,7 +11,9 @@
     "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
     "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
-    "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html"
+    "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+    "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+    "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -452,6 +454,72 @@
           "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
         }
       ]
+    },
+    "lu:candidacy:a260dfac-8d6a-458f-894a-c4fc9b51c25d": {
+      "person_id": "138d2b57-955b-4cf9-8db4-0f3424cddfa8",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "preference_votes": 14090,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
+    },
+    "lu:candidacy:8cd45ecb-0419-401f-97a7-8ba7316199ff": {
+      "person_id": "d0f3c090-7404-4ac3-b25c-0a34f92593ce",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "preference_votes": 10507,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
+    },
+    "lu:candidacy:e15d690a-6c1e-48ad-9f33-e7b4aba4a354": {
+      "person_id": "2689a3de-ddb5-4398-8d06-6c9364f1f91a",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Déi Gréng - GLEI-GAP",
+      "preference_votes": 11621,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
+    },
+    "lu:candidacy:86eaefb1-c2a2-46e4-b50f-4b20055f77ec": {
+      "person_id": "e2436007-9300-4489-b174-af22b360b9af",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 21929,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
+    },
+    "lu:candidacy:e08b287c-a5d9-4906-b2e6-94c396277c41": {
+      "ballot_name": "Santer Jacques",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 19702,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
+    },
+    "lu:candidacy:dea886e3-979b-4aab-9a57-470d0511601a": {
+      "person_id": "7bb72e97-fcee-419e-8969-2d2a48a8e1f9",
+      "election_id": "lu:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DP - Demokratesch Partei",
+      "preference_votes": 18093,
+      "source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+      "elected": true,
+      "elected_source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf"
     }
   }
 }

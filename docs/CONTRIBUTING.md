@@ -21,6 +21,8 @@ For a list ballot, omit `votes` for every candidate on the list. Never duplicate
 
 For the [1994 European Parliament results](https://github.com/poliitika/elections#european-parliament-in-1994) check the three Danish alliances before ranking candidates by personal votes within each list. In Ireland restart positions in each constituency and check first preferences against the declarations after transfers. Classify Munster position 4 as non-party.
 
+In Belgium in 1994 count `result_row` from one within each college list in the [CRISP analysis](https://github.com/poliitika/elections/blob/main/docs/BE-EP-1994.md#initial-winners). Exclude substitutes and use the order in which the report names the winners. In France use the Ministry’s vote columns as list numbers. Keep the evidence flags on the 28 winners on list 18 and the 11 reconstructed positions on list 20.
+
 In Portugal in 1994 count `result_row` from one within each winning list in the CNE declaration. Leave the draw numbers and original positions open. In Spain retain the gaps at lists 19, 21 and 28 and the 58 regular positions on list 10. Check the original nomination spelling and position of each winner against the proclamation.
 
 For the [1999 European Parliament results](../README.md#european-parliament-in-1999) use the Finnish worksheet rows 13–152. Check personal votes and rank the candidates within each alliance or unallied list. In Ireland restart positions in each constituency and check first preferences against the outcome after transfers. Keep Munster position 3 in the non-party total.
@@ -33,7 +35,7 @@ In [Greece in 1999](https://github.com/poliitika/elections/blob/main/docs/GR-EP-
 
 In the Netherlands in 1999 use the positions in the official register, including the preference winners at list 1 position 10 and list 3 position 21. Leave personal votes open. In Great Britain check winning positions within each regional list. For Northern Ireland record first preferences, omit unverified ballot positions and check all three awards after transfers.
 
-In Luxembourg use the registered order. Voters had six votes, with at most one per candidate in 1999 and 2004 and two from 2009. In 1999 flag the winners marked in the provisional return. Keep final preference counts open until the electoral bureau’s signed result is available.
+In Luxembourg use the registered order. Voters had six votes, with at most one per candidate in 1994, 1999 and 2004 and two from 2009. In 1999 flag the winners marked in the provisional return. Keep final preference counts open until the electoral bureau’s signed result is available.
 
 In Portugal in 1999 preserve the gap at draw number 2. Count `result_row` from one within each winning list in the official map. Leave the original candidate positions open. In Spain use the 64 regular positions per national list and exclude substitutes and territorial versions. Check the names and within-list order against the declaration.
 

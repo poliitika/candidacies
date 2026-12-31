@@ -20,7 +20,19 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+    "https://www.senat.fr/rap/l02-192/l02-192_mono.html",
+    "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+    "https://publications.europa.eu/resource/cellar/1ef3da3a-7539-4a24-802f-dfb26a6f677b.0004.01/DOC_1#page=18",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1#page=38"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -4687,6 +4699,1149 @@
       "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:c8a79148-924c-419e-861d-186b4953fef9": {
+      "person_id": "54e51756-b1b5-4bf8-9125-89c9cdc128a4",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:dddad9a2-11d4-495a-81dd-fc5665394d64": {
+      "person_id": "596c4dda-db37-4fbc-b5cf-037c46ab3810",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:4ae289f2-f44b-4bf2-9bfb-d151be82568b": {
+      "person_id": "9fd8e6ce-8cc4-4931-b45b-50f1bfff13c4",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:86b04720-fa57-42d7-b7f0-c3ed7f85ccc0": {
+      "person_id": "624f7c44-d7dc-425f-9907-c0312d3709d2",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:d386569b-efe9-4883-9e55-f5d5d15fde87": {
+      "person_id": "cac92aa4-cd5d-40a7-a7e3-05a39e239a2c",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:755cd0b4-27f7-4728-ab73-c0b4d306d249": {
+      "person_id": "7051fbda-ffeb-413b-95c4-020e0b677a55",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:59a7e092-1517-4e85-b1ee-41bbe6d95de2": {
+      "person_id": "12df8ad5-bcf4-4d6e-93b9-982a0c3e9530",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:8f2aad4e-1f0d-4386-9213-939dafa3a76b": {
+      "person_id": "f31a158a-0d3f-4fbd-8ef3-304e52b123c4",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:43652679-596c-48e9-820a-6de53a64d177": {
+      "person_id": "1d3cceee-b565-489e-9b2b-549fc169f5eb",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:8f1ba10f-3530-470b-a778-1c5fe7fbe888": {
+      "person_id": "85736b3c-36dc-477e-873f-e03a1bd03b6a",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:94da3885-2559-4cc6-a72d-461e13ac52eb": {
+      "person_id": "6a7fd5c7-6a7f-48eb-85f1-f97e94c03dad",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:b851859f-c151-47dd-999f-25dc9f23f97d": {
+      "person_id": "9d2cd96b-d536-40f9-a4b8-1631d06e9560",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:7a811866-4b72-43a7-81b4-ec69764b6c28": {
+      "person_id": "37319509-3a98-41d7-bd08-239331cb0e43",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:aad7d1f9-0b6d-4e59-9e0a-de864d2273e2": {
+      "person_id": "2fe92e1c-eeb0-4d63-b1d1-292f20d3749f",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:a59db92f-6e9e-4afd-b6bc-6116812e8ae0": {
+      "person_id": "acc31da8-c100-4e79-975f-c457dd3588f0",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:ab43f763-87e6-4ac5-aff0-6d43ba175c35": {
+      "person_id": "5ecfa4f9-13c8-42bf-9795-eb10015abedd",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:492b7067-1677-489b-b7b2-c9e463985c3b": {
+      "person_id": "8e24274a-732f-4317-87fd-3dced955f8f6",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:6fd98166-ec42-42b5-bfa5-5c91e22e7fd7": {
+      "person_id": "b620cb20-5765-42a1-bbac-6536dd2f2a3d",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:bdfd4f06-a195-4501-90d4-b4a49beb9972": {
+      "person_id": "8ecf6f44-0e1c-461d-8d1a-262612b617a5",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:405c3810-e9e7-4d76-be0a-9d57515b96ad": {
+      "person_id": "378ac91f-b61c-44b8-8208-80c6f394d983",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:d41ecc0e-8fff-465c-9632-ad83eacc60af": {
+      "person_id": "c604061d-03bf-453d-92c7-48858cf2af40",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:b4529afe-837c-4250-8cd1-4bcb08d7f50e": {
+      "person_id": "5d4e7dee-db53-484b-9c88-6251c99d06c3",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "L'EUROPE SOLIDAIRE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:5e4a1e2e-1501-4419-a4f2-4ff6b0f29627": {
+      "person_id": "f9c7cb3d-c2c1-4ad0-98a0-2963fca3ddb1",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:161db9ec-67b0-479f-a024-5314d9fef2ec": {
+      "person_id": "d7287590-db59-4afe-80ee-3b609e4898fb",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:c521fafe-78d2-43ab-9c82-e3b731898d18": {
+      "person_id": "ce3026e2-b05b-4fa5-8e49-8fe549373de9",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:85805586-b36f-42e0-aa52-144878935ce2": {
+      "person_id": "c6b4694c-c98d-48c0-b66b-85e335147d83",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:88823f31-594d-409c-b54f-b599d0e7be4e": {
+      "person_id": "18b6b25b-b17e-43ed-b086-4913da36d07e",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:8a9ef482-c411-46a9-adc9-4e4b49488ccb": {
+      "person_id": "c044c7f7-9635-4f6a-aa75-58cc3cb84038",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:113e6169-e53a-4086-a0fd-3ea0599316ff": {
+      "person_id": "2c63df83-f1d5-4855-9f3f-2d282174742b",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:f6e380d2-3aa2-4aa9-a89e-dec8259ed308": {
+      "person_id": "413fe324-22cd-41ea-aef2-3df90f99a3b2",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:fa835301-bd58-4b40-be6c-c20d6496aec0": {
+      "person_id": "8198779f-2bbf-425e-8d0a-447b71685027",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:98b1dcad-34ad-413a-bb64-ecca818941be": {
+      "person_id": "3d5d7987-e287-4670-95a5-99cd31482041",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:87bd727a-c350-40e0-b87d-7ec8e510bc5b": {
+      "person_id": "d92a8979-a7dd-46fd-a477-f10e04e483d9",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:333faee5-b770-4ae6-ba91-178d22d4119f": {
+      "person_id": "c157fd11-df11-463c-92a8-f7305bfbd4dd",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:407dbe30-fd97-4dfe-9e6a-802e5eab7575": {
+      "person_id": "7d54f87c-c66b-4b03-a469-0d6ad8264e4f",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:bc457d33-84ee-4720-85af-c36feef998fc": {
+      "person_id": "a021fb51-ba4f-4f75-b9a8-95ffe5752159",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:4da550c6-bae2-4eef-8bdf-2905bfe7c2d7": {
+      "person_id": "818d6888-dfb6-4b7c-b11d-b86302677843",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:380bc4f8-019b-45f1-9f48-4cc69b758e54": {
+      "person_id": "08726c58-a51d-47d6-a51e-2e8df31a024e",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:9a4df301-a23c-4de2-bb3b-cb1a320574f1": {
+      "person_id": "25c71deb-965b-4792-9aa9-8bf7668e60e7",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:6039f762-4100-4644-957b-f248eac00300": {
+      "person_id": "b7047de2-d088-409d-b6e5-93a4af86169b",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:c22cbded-7cca-4bef-9ed7-7e8202475edf": {
+      "person_id": "86949e3c-c3fd-4b6b-9105-907ccdc25f67",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:22c92d69-c019-48d1-996d-91d3c1f381f0": {
+      "person_id": "6145698c-86ec-4f9a-9fe3-b982d1622ce3",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:469796da-c6d1-47d1-943f-c16d51422ac2": {
+      "person_id": "b0e056d6-d9e8-4326-b3b8-d3618dd988bb",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:2639680e-dd8e-4150-8ca4-565e93dc4b6c": {
+      "person_id": "029671af-a17c-4328-8595-bed786310df2",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:e701e556-14f8-4874-bb09-9209bb1da278": {
+      "person_id": "dc3f003d-6d24-4017-a970-fcc0a64baea5",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:fcb56925-f0ee-48b0-85b3-b5e2d0520161": {
+      "person_id": "185c76e2-88d0-4494-9a13-8e0f92e95283",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:f7474a92-963c-4a70-9e27-25b3bf63f8ac": {
+      "person_id": "823bfef1-d07c-41ca-9618-e05c81512678",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:0f6f6e9b-a499-4179-a989-d55e4dd3d06e": {
+      "person_id": "e1d7792a-dd15-4cc7-b873-fcd556133fce",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:d6da358e-45ae-4243-bc12-b5dc8afe8783": {
+      "person_id": "3400c79f-a5f8-4eb7-bdd0-8590ac4cb54c",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:36409a7a-5d49-4264-8a50-ed28b8f798dc": {
+      "person_id": "9cab37fe-baea-43a1-90c2-018a6e27fe32",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:2ed9b4e7-2897-4288-84cc-5966658f9338": {
+      "person_id": "ae558972-4096-42a3-91bc-b042ed119485",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "16",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:90db2e99-2334-49cb-bb97-6669c218112c": {
+      "person_id": "ad479876-e2b7-4e49-a220-7865b2cf85ab",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "17",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:5630d642-2139-4989-b39f-3bbc21fab94c": {
+      "person_id": "f6286670-7aa8-4334-afaa-1d89067ad9f6",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "18",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:2cf19bdc-9750-48f1-b442-f9a0d5483771": {
+      "person_id": "d3b56bf0-6b87-44c8-b2e0-2e7c5874e210",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "19",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:dad587de-40df-4a88-8e95-2c5714eb549c": {
+      "person_id": "c4d36dd6-4515-4044-aecf-bd67dc70f3f3",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "20",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:e5a8584c-11fe-4223-8540-2793f1fca6e4": {
+      "person_id": "d3db553a-86e6-4ad9-b84f-dd40ed40ae90",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "21",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:505ef5ca-7a86-4b91-a066-da82f4ea52f8": {
+      "person_id": "7909503a-edc4-43a4-9f2d-e91be5a6c3fa",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "22",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:6a33d831-c5d2-4926-9569-417e4205df12": {
+      "person_id": "51d7a88d-f8ae-406b-9981-684e497b318e",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "23",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:a2a02b5c-c606-415e-9475-8a0901013164": {
+      "person_id": "60ca36da-2fb6-4bbe-8fa6-9936af822255",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "24",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:daf06972-1fcd-4c6d-b0e3-60664ddd04b8": {
+      "person_id": "514c49e5-15aa-4c0c-a11b-31e002bac3d8",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "25",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:be8b5929-0c14-4f24-bd2f-23468a87ba22": {
+      "person_id": "d0113e1a-ad1b-4f3d-9024-285f4418d155",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "26",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:b51e9702-f29f-4862-b51f-c9ea5c10e255": {
+      "person_id": "e7614352-0c12-4d27-8b47-cfee20bc211b",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "27",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:fe9149a1-69cf-44d0-bf2c-81039081f8f7": {
+      "person_id": "d0efd3fa-fed3-4814-bacc-7edff78b3d79",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "28",
+      "other_list_name": "L'UNION U.D.F.-R.P.R.",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+      "elected": true,
+      "elected_source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The electronic proclamation gives the list heading only. The Ministry’s votes elect the first 28 registered candidates under the closed-list rule. France Politique confirms the order."
+        }
+      ]
+    },
+    "fr:candidacy:873d11fa-0889-4177-9c13-96e36c48add4": {
+      "person_id": "fab457aa-e562-4512-8215-275c4a78ce1e",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:0f688da7-64a9-4d01-853d-d7f8a2734cfc": {
+      "person_id": "a65ccfc8-830c-4f03-bb57-24b0b4ca6b04",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:df955d2f-18b4-4838-8f9d-a4df245005d0": {
+      "person_id": "e9d1df4a-9748-4c37-8957-6070726feffe",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:d49b8712-d4a4-4e5a-b252-643f6a30245b": {
+      "person_id": "d197e54e-5ca5-4189-93d0-7059ce970851",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:a3f8283d-cdaf-4f0f-8f1f-b482d2513d72": {
+      "person_id": "44ef6302-5a9a-484e-bb6e-c289a527076d",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:73ba0f51-bd34-4144-9846-c9127d928af8": {
+      "person_id": "6cc97742-175c-464e-80be-f6776b5cb432",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:73ff8b1f-ec2f-4a16-93f4-a52d1554c022": {
+      "person_id": "3adf145f-9d4c-4d7d-a969-cb115036731c",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:4de78b72-36da-4e37-bb4c-025217a4fcfc": {
+      "person_id": "b0cd315c-765e-476d-a34b-8bd86c444e6b",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:2fbe7e70-6799-43bc-807d-477c77e8c844": {
+      "person_id": "ec216d1e-4c6d-4247-b10b-cf98afcdaa93",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:301ab99d-6acf-49fe-a84a-d3f6901d234a": {
+      "person_id": "a3da1809-1ac7-42e5-83b1-53acb5d6f127",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:a9a57088-cc62-4a95-aaed-fff58130e3e1": {
+      "person_id": "8b282d76-fa70-4087-b362-80f2faf739af",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:74a64e94-d6b8-4178-b398-e5b34603f2ba": {
+      "person_id": "c19912eb-9999-4f68-a825-d206068ce9e2",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:9acc8823-20c5-464c-abaa-71feb3d37b53": {
+      "person_id": "3194ad93-1a48-468d-b42c-cf2c1d922326",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450"
+    },
+    "fr:candidacy:e82f457a-d132-4bfa-8343-0a68e34f48cd": {
+      "person_id": "fc46c7ab-8afa-4f17-bb43-e48ee990b722",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:0b197929-c49c-4757-9f05-311ec695b63e": {
+      "person_id": "f29dc28c-9cb5-4a99-9511-56c830693f2a",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:7da9fef8-3b0f-43bb-95d2-42312ad327a7": {
+      "person_id": "815cdc18-9cad-4bd9-89cc-c3783ab8ab79",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:bc2a3a0a-d3ef-4233-827b-1799d32fe9af": {
+      "person_id": "42b3bdad-3c24-4d81-84f3-0f304e632d96",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:4694373c-1f24-4f45-95c4-35e3de992006": {
+      "person_id": "981d87f0-0a7f-479e-bcaf-a233b8c4edbf",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:f9cba43e-b05f-4108-8647-0b737dd7f01a": {
+      "person_id": "f2de802b-c595-4403-8b50-5f66cea831ab",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:e1170b22-de31-4d4d-adf9-a390b0ad05b9": {
+      "person_id": "02dc08b4-13eb-4f61-842d-43f2fe8de1b7",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:ce82a9a7-dcf0-4d12-b43c-133d51b652d8": {
+      "person_id": "8b91e707-9e78-4fef-bd91-6959d0ba6a77",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:1956d9e9-eeb7-4905-ba72-b0e2fb8b757d": {
+      "person_id": "0bad96c9-1773-46fc-bd80-fa8730ff7722",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:a64835de-57f5-4501-a1dd-15fbf2e73cad": {
+      "person_id": "23c58d3b-6d33-428c-a32d-14a5ca692d64",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
+    },
+    "fr:candidacy:9fff3962-2699-4a85-bf1a-1dbfe575df69": {
+      "person_id": "0a2166e0-0b40-496f-ad5c-9b747a4c3083",
+      "election_id": "fr:election:european-parliament:1994",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+      "source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "elected": true,
+      "elected_source": "https://www.france-politique.fr/elections-parlement-europeen-1994.htm",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+          "comment": "We reconstructed the closed-list position from the numbered initial winners in France Politique. The electronic nomination notice omits the names. The original ballot position remains unchecked."
+        }
+      ]
     }
   }
 }

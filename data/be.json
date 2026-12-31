@@ -37,7 +37,8 @@
     "https://api.electionresults.belgium.be/candidate?ListId=1218885&PageSize=50",
     "https://api.electionresults.belgium.be/candidate?ListId=1218886&PageSize=50",
     "https://api.electionresults.belgium.be/candidate?ListId=1218877&PageSize=50",
-    "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+    "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1252,7 +1253,7 @@
       "elected_source": "https://resultatselection.belgium.be/xml/2004_ParlementEurope.xml"
     },
     "be:candidacy:f51a401b-5b78-4be4-ba3d-826b10be60ee": {
-      "ballot_name": "Neyts-Uyttebroeck Anne-Marie",
+      "person_id": "b6d4fe8f-55bb-40fc-8f4d-71e38af6c248",
       "election_id": "be:election:european-parliament:1999",
       "district_code": "L12025",
       "other_list_name": "VLD",
@@ -1500,6 +1501,256 @@
       "elected": true,
       "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
       "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:25b11f69-a0d3-48a8-9f58-b82a7866550d": {
+      "person_id": "eead67f8-11b1-4f09-8c03-2ab33d49f5ec",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:53105ef6-8b79-45ee-8f6f-b0c698113812": {
+      "person_id": "3021d3fb-8962-4369-b7fc-43ba9af1138a",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:cc52b025-83d9-4ecb-b805-6ebebcb34d05": {
+      "person_id": "b40954ad-4e4f-47a9-a4dd-db425e21e07a",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:004e97d5-d4b5-49e2-b8f1-eac45a03a4f1": {
+      "person_id": "af7a2ee9-fb02-42ba-a6f8-3a37b07a6635",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:bbd873c4-459e-48f7-8584-59d3744705d4": {
+      "person_id": "b6d4fe8f-55bb-40fc-8f4d-71e38af6c248",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:c202480e-12bc-489c-b881-43186529670c": {
+      "person_id": "97a241db-af84-4c25-a4ed-c0cf524b9125",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:da4559f6-c731-48b8-ace8-45e349e72c99": {
+      "person_id": "fb4530b1-8615-4093-9d74-6778588dbb37",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:0a363409-42f3-4e8e-abe8-11c3bbfb17d6": {
+      "person_id": "da2daec8-0de0-4b40-8cd1-c97732289ffa",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "SP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:99c31d5d-c05a-4723-a5a1-bf8d3f9f582c": {
+      "person_id": "3c76843c-3b02-477b-8854-bf30b3194188",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "SP",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:c3d63975-1f57-42f1-902a-d882d6880556": {
+      "person_id": "c42778da-b2a7-4f25-a214-7feff6b84268",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "SP",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:cb01eaa7-6b45-4823-bbc1-4f26c46d32c3": {
+      "person_id": "19f56356-0a37-49dc-9d85-c7872ccfe2a9",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BLOK",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:48589410-cd26-4b65-97e8-73dddd2ebd9a": {
+      "person_id": "b00abc8a-ed27-417a-a39d-c8a7d1ec8ad2",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BLOK",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:1995839b-7a0a-4b08-b8d3-39a5191236b3": {
+      "person_id": "9b0ac947-53dd-4f2a-8aeb-da7023af2983",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "AGALEV",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:c74b6f0b-3832-441c-a32d-4aeb18b0a8ee": {
+      "person_id": "381a0410-1876-4c80-a17b-29f9de7d2d2d",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L12025",
+      "other_list_name": "VU",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:0eaebce1-b60b-40e3-9364-354927fea521": {
+      "person_id": "9ded76a8-6dfe-4c74-aaa9-5e3cd6b3ae03",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:8cff608f-65f6-4237-871b-0a5d3397b3e6": {
+      "person_id": "599df924-a844-4baa-9b5c-129d67827ff1",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:d210da7f-59d7-4b3d-a52c-108ad8a463b3": {
+      "person_id": "2052461c-a0ce-48ac-bc62-f9c61e492b1e",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:43bc2aa0-18cd-4e6d-96f7-176569725728": {
+      "person_id": "004b4c80-936e-41dc-8f6f-c2fb1e73aa08",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:7621f9a2-bf3f-48b1-99dc-5f31dccd1572": {
+      "person_id": "2b3f48e2-986a-4b1e-8700-4e9274685394",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:9f8471be-c7c3-4523-81d8-8b1ee208d154": {
+      "person_id": "e7db517d-3cfa-48c8-aad0-e9ecf533d2e3",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:0a554299-32fa-4dc8-a7ac-c3da474ac049": {
+      "person_id": "2f90693b-bb47-40c8-b25e-4f68380ac94c",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PSC",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:53bdef6b-df12-4635-8737-ab8c62525ba7": {
+      "person_id": "5e04bf1b-3b5f-4840-897d-9ce1d0f74838",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "PSC",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:8e03476f-f052-4bbd-83ea-93e80e32b68e": {
+      "person_id": "d833bb89-86c9-44fe-b9f5-36ba8543b73d",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:002849a0-41be-47f6-a3e1-227487e7ddb9": {
+      "person_id": "4c7073a1-3ae3-457c-8a0c-9aed5066bd54",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L92094",
+      "other_list_name": "FN",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
+    },
+    "be:candidacy:87d3e989-a18d-418f-9664-020ca35b4a29": {
+      "person_id": "bbe62785-eaa2-4749-8dd1-a3f711be4c23",
+      "election_id": "be:election:european-parliament:1994",
+      "district_code": "L63023",
+      "other_list_name": "CSP-EVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+      "elected_source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892"
     }
   }
 }

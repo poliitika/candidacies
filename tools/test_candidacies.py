@@ -260,7 +260,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'fr', 'se'))
-        contests.extend((cc, 1994) for cc in ('dk', 'es'))
+        contests.extend((cc, 1994) for cc in ('dk', 'es', 'fr'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -474,7 +474,7 @@ class CandidacyTest(unittest.TestCase):
                                  ('pl', 2004, 'candidate'),
                                  ('pl', 2009, 'candidate'), ('pl', 2014, 'candidate'),
                                  ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
-                                 ('lu', 1999, 'list_or_candidates'),
+                                 ('lu', 1994, 'list_or_candidates'), ('lu', 1999, 'list_or_candidates'),
                                  ('lu', 2004, 'list_or_candidates'), ('lu', 2009, 'list_or_candidates'),
                                  ('lu', 2014, 'list_or_candidates'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
@@ -513,7 +513,7 @@ class CandidacyTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=1))
                 continue
-            maximum = 2 if year in (1999, 2004) else 4
+            maximum = 2 if year in (1994, 1999, 2004) else 4
             marks = [dict(a, person_id=str(uuid4()), ballot_number=str(i), preference_votes=maximum)
                      for i in range(1, 12 // maximum + 1)]
             check(*marks[:-1], dict(b, preference_votes=maximum))
@@ -652,10 +652,10 @@ class CandidacyTest(unittest.TestCase):
             check(a, dict(b, district_code='II'))
             check(a, dict(b, other_list_name='B'))
             check(a, dict(b, result_row=2))
-            with self.assertRaisesRegex(ValueError, 'Duplicate .* proclamation row'):
+            with self.assertRaisesRegex(ValueError, 'Duplicate .* (?:proclamation|result) row'):
                 check(a, b)
             other = next(url for key, url in DISTRICT_DECLARATIONS.items() if key != eid)
-            with self.assertRaisesRegex(ValueError, 'Invalid .* proclamation row'):
+            with self.assertRaisesRegex(ValueError, 'Invalid .* (?:proclamation|result) row'):
                 check(dict(a, source=other, elected_source=other))
             for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
                            dict(result_row=2, district_code='II'), dict(votes=1), dict(ballot_number='1')):

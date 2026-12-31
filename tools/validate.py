@@ -18,6 +18,7 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
 DISTRICT_DECLARATIONS = {
+    'be:election:european-parliament:1994': 'https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892',
     'be:election:european-parliament:1999': 'https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf',
     'it:election:european-parliament:1999': 'https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf',
     'it:election:european-parliament:2004': 'https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf',
@@ -68,6 +69,7 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:1994': 0,
     'fr:election:european-parliament:1999': 0,
     'fr:election:european-parliament:2004': 0,
     'fr:election:european-parliament:2009': 0,
@@ -123,6 +125,7 @@ EP_TARGETS = {
     'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
+    'lu:election:european-parliament:1994': 'list_or_candidates',
     'lu:election:european-parliament:1999': 'list_or_candidates',
     'lu:election:european-parliament:2004': 'list_or_candidates',
     'lu:election:european-parliament:2009': 'list_or_candidates',
@@ -441,7 +444,7 @@ def validate(data, elections):
                 country = {'gr': 'Greek', 'pt': 'Portuguese', 'ro': 'Romanian'}[eid[:2]]
                 declaration = NATIONAL_DECLARATIONS[eid]
                 seats = group['seats']
-            label = 'result' if country == 'Greek' else 'proclamation'
+            label = 'result' if country == 'Greek' or eid == 'be:election:european-parliament:1994' else 'proclamation'
             position = row['result_row']
             if (election.get('list_vote_target') != 'list' or row['source'] != declaration
                     or row['elected_source'] != declaration or position > seats):
@@ -543,7 +546,7 @@ def validate(data, elections):
                 if target == 'list_or_candidates':
                     counts[eid, 'marks'] += votes
                     # Article 299 allowed two marks per candidate from the 2008 amendment.
-                    per_candidate = 1 if eid.endswith((':1999', ':2004')) else 2
+                    per_candidate = 1 if eid.endswith((':1994', ':1999', ':2004')) else 2
                     if votes > per_candidate * election['valid_ballots'] or counts[eid, 'marks'] > 6 * election['valid_ballots']:
                         raise ValueError('Excess Luxembourg preference votes')
                     limit = 1  # The list total already includes every individual mark.
