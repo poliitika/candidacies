@@ -6,9 +6,16 @@
     "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
     "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242",
     "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
-    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428",
+    "https://ep2009.cik.bg/elected/list_3.html",
+    "https://ep2009.cik.bg/elected/list_4.html",
+    "https://ep2009.cik.bg/elected/list_5.html",
+    "https://ep2009.cik.bg/elected/list_6.html",
+    "https://ep2009.cik.bg/elected/list_8.html",
+    "https://ep2009.cik.bg/elected/list_11.html",
+    "https://ep2009.cik.bg/elected/index.html"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "bg:candidacy:bae297e9-7422-455b-9f5d-8227ee76abd4": {
       "person_id": "5a7b119c-a9dd-4af6-9cb1-0e2c4adbddd5",
@@ -570,6 +577,193 @@
       "source": "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
       "elected": true,
       "elected_source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428"
+    },
+    "bg:candidacy:471278c5-faea-4238-9820-a4833fb9a683": {
+      "person_id": "522e675d-88f8-4adb-9671-1c697afb0070",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ГЕРБ",
+      "preference_votes": 65729,
+      "source": "https://ep2009.cik.bg/elected/list_3.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:0c0a5629-4c0e-4dbb-85a7-ebe71378b8d3": {
+      "person_id": "00fdc5e4-d8c3-4d38-9b77-34197124f9c0",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ГЕРБ",
+      "preference_votes": 8230,
+      "source": "https://ep2009.cik.bg/elected/list_3.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:33664248-79ed-49bd-ae92-bae3750e127e": {
+      "person_id": "3d1d0760-4d05-4d7e-80e4-900e4a289b0e",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ГЕРБ",
+      "preference_votes": 12993,
+      "source": "https://ep2009.cik.bg/elected/list_3.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:0be592e7-973d-4a82-b12b-b83f8bdbdced": {
+      "person_id": "9d80d509-cee0-4f03-a3bc-12ef0240521b",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ГЕРБ",
+      "preference_votes": 5077,
+      "source": "https://ep2009.cik.bg/elected/list_3.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:2c58fcb2-0c9e-4d8b-8676-cc30913210cb": {
+      "person_id": "05105266-f62f-4006-a190-1880e2007dc3",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ГЕРБ",
+      "preference_votes": 5466,
+      "source": "https://ep2009.cik.bg/elected/list_3.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:3590a91b-8a11-4190-8194-e65d46cf1600": {
+      "person_id": "8b2682f0-f382-471d-b5a9-4d7653162b39",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ДПС \"Движение за права и свободи\"",
+      "preference_votes": 14974,
+      "source": "https://ep2009.cik.bg/elected/list_4.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:205e5b3a-27ff-4e1e-8a2c-4c3499737845": {
+      "person_id": "ae524be7-1622-47b4-98b1-8962e2236598",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ДПС \"Движение за права и свободи\"",
+      "preference_votes": 1001,
+      "source": "https://ep2009.cik.bg/elected/list_4.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:b7632bb1-044a-4af8-a1d0-63702686ad34": {
+      "person_id": "1acff256-ab2f-48fc-970d-15821d74c3da",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ДПС \"Движение за права и свободи\"",
+      "preference_votes": 1298,
+      "source": "https://ep2009.cik.bg/elected/list_4.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:28904657-d4f1-4cf5-9a0c-50f02edccde9": {
+      "person_id": "96a34d25-467e-40b2-a1aa-d4e2a39b8c24",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Партия АТАКА",
+      "preference_votes": 30292,
+      "source": "https://ep2009.cik.bg/elected/list_5.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:e7c1a7c7-b3b9-43a8-8aba-10fc39199f72": {
+      "person_id": "e1175d3a-969b-40cd-8861-dd33d58fc638",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Партия АТАКА",
+      "preference_votes": 6323,
+      "source": "https://ep2009.cik.bg/elected/list_5.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:9aa39aa3-bd5e-4b1d-adbb-d3ec1ed650e0": {
+      "person_id": "f4159e4b-8dff-4227-a3b4-95e128da1160",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 50641,
+      "source": "https://ep2009.cik.bg/elected/list_6.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:df9264b5-ab99-4a84-8612-ce6d58ffdf04": {
+      "person_id": "dd1981ff-e8f0-47ed-b6be-23247d219906",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 9431,
+      "source": "https://ep2009.cik.bg/elected/list_6.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:74ba7ce3-11ab-4193-b8f3-cd94a9a01248": {
+      "person_id": "82897c0a-9718-4b53-8fb3-5e6057338ef8",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 4338,
+      "source": "https://ep2009.cik.bg/elected/list_6.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:e31d9f26-fb90-4f48-920c-f02a70c739cd": {
+      "person_id": "20973948-42ce-4ed8-aa03-4045268d3145",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+      "preference_votes": 2087,
+      "source": "https://ep2009.cik.bg/elected/list_6.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:b82b6b01-0a2f-468e-aeec-c2803aed17e1": {
+      "person_id": "dcf7a7cb-3fa1-4da8-aaff-5000649a3e3e",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "НДСВ",
+      "preference_votes": 58588,
+      "source": "https://ep2009.cik.bg/elected/list_8.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:f275e24e-4a2f-48d9-8d80-5fcc5cd9cb21": {
+      "person_id": "79683222-d171-4d67-ba8c-07798ba031e5",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "НДСВ",
+      "preference_votes": 3071,
+      "source": "https://ep2009.cik.bg/elected/list_8.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
+    },
+    "bg:candidacy:d6cb87b1-3f5b-43c5-83fb-819d86ac5afa": {
+      "person_id": "41611a85-ba3f-443f-9bb2-5e9687fb3045",
+      "election_id": "bg:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"СИНЯТА КОАЛИЦИЯ\"",
+      "preference_votes": 33919,
+      "source": "https://ep2009.cik.bg/elected/list_11.html",
+      "elected": true,
+      "elected_source": "https://ep2009.cik.bg/elected/index.html"
     }
   }
 }

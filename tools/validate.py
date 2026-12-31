@@ -21,11 +21,16 @@ ITALIAN_DECLARATIONS = {
     'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
+ROMANIAN_DECLARATIONS = {
+    'ro:election:european-parliament:2009': 'https://www.ilegis.ro/oficiale/index/act/106941',
+    'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
+}
 EP_PREFERENCES = {
     'at:election:european-parliament:2009': 1,
     'at:election:european-parliament:2014': 1,
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
+    'bg:election:european-parliament:2009': 1,
     'bg:election:european-parliament:2014': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
@@ -45,6 +50,7 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:2009': 0,
     'fr:election:european-parliament:2014': 0,
     'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
@@ -383,16 +389,20 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in ITALIAN_DECLARATIONS:
-            declaration = ITALIAN_DECLARATIONS[eid]
+        if eid in ITALIAN_DECLARATIONS or (eid in ROMANIAN_DECLARATIONS and not row.get('independent')):
+            if eid in ITALIAN_DECLARATIONS:
+                country, declaration = 'Italian', ITALIAN_DECLARATIONS[eid]
+                seats = group.get('district_seats', {}).get(code, 0)
+            else:
+                country, declaration = 'Romanian', ROMANIAN_DECLARATIONS[eid]
+                seats = group['seats']
             position = row['result_row']
             if (election.get('list_vote_target') != 'list' or row['source'] != declaration
-                    or row['elected_source'] != declaration
-                    or position > group.get('district_seats', {}).get(code, 0)):
-                raise ValueError('Invalid Italian proclamation row')
+                    or row['elected_source'] != declaration or position > seats):
+                raise ValueError(f'Invalid {country} proclamation row')
             entry = (eid, code, row['other_list_name'], position)
             if entry in list_rows:
-                raise ValueError('Duplicate Italian proclamation row')
+                raise ValueError(f'Duplicate {country} proclamation row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
         if eid in ('gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
@@ -418,16 +428,22 @@ def validate(data, elections):
                 raise ValueError('Invalid Irish constituency ballot position')
         cyprus = eid in ('cy:election:european-parliament:2009', 'cy:election:european-parliament:2014',
                          'cy:election:european-parliament:2024')
-        position_unknown = cyprus or eid == 'dk:election:european-parliament:2009'
+        # In 2009 two overseas section winners were not the heads of their French lists.
+        section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
+                        and group.get('district_votes', {}).get(code) in (70514, 103247))
+        position_unknown = cyprus or eid == 'dk:election:european-parliament:2009' or section_only
         if position_unknown and 'ballot_number' in row:
             raise ValueError('Result order does not establish ballot positions')
         if cyprus and row.get('independent'):
             if election.get('list_vote_target') != 'list' or 'votes' not in row:
                 raise ValueError('Expected Cypriot independent votes')
-        elif eid in ('ro:election:european-parliament:2019', 'ro:election:european-parliament:2024') and row.get('independent'):
+        elif (eid in ROMANIAN_DECLARATIONS or eid in ('ro:election:european-parliament:2019',
+                                                       'ro:election:european-parliament:2024')) and row.get('independent'):
             ballot = row.get('ballot_number')
-            options = ('14', '15', '16') if eid.endswith(':2019') else ('13', '14', '15', '16')
-            won = eid.endswith(':2024') and ballot == '15'
+            first, last, winner = {'2009': (8, 9, '8'), '2014': (16, 23, '22'),
+                                   '2019': (14, 16, None), '2024': (13, 16, '15')}[eid[-4:]]
+            options = {str(n) for n in range(first, last + 1)}
+            won = ballot == winner
             if (election.get('list_vote_target') != 'list' or ballot not in options
                     or ('elected' in row and row['elected'] != won)):
                 raise ValueError('Invalid Romanian independent ballot option or outcome')
@@ -442,7 +458,7 @@ def validate(data, elections):
             if not position_unknown and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')
             limit = EP_PREFERENCES.get(eid)
-            if limit == 0 and 'elected' in row:
+            if limit == 0 and 'elected' in row and not section_only:
                 seats = group['district_seats'][code] if 'district_seats' in group else group['seats']
                 won = int(ballot) <= seats
                 # France split the overseas seats by section. The Atlantic winner was third on this list.

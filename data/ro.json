@@ -4,9 +4,11 @@
     "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
     "https://www.ilegis.ro/oficiale/index/act/284123",
     "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
-    "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+    "https://www.ilegis.ro/oficiale/index/act/158680",
+    "https://www.ilegis.ro/oficiale/index/act/106941"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "ro:candidacy:5c768cd6-f13c-48a8-a2d3-344731bb8c0d": {
       "person_id": "52285c1e-bf7e-4698-9741-e3d462ff873f",
@@ -658,6 +660,658 @@
       "source": "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
       "elected": true,
       "elected_source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf"
+    },
+    "ro:candidacy:4c980359-8829-4e6c-b8e3-279342bdc4b3": {
+      "person_id": "10d1e09f-78cc-4db1-9ecb-7243e6f09a85",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:31f90aa8-f37f-4134-8e37-7a91504299cc": {
+      "person_id": "f4c1e9de-d46d-4975-a049-fab6bf243fe5",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:8c5bf52d-a1c5-44dc-a5ec-aa729fa57bb9": {
+      "person_id": "76b0868a-e87b-4be2-ad8f-53bb5502b2c2",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:65485a99-b53c-4364-b94c-2cc1365b089e": {
+      "person_id": "f6f43240-082a-45b6-8cce-b1ce84ddd1fe",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:3e9e221d-261e-424d-b890-c34480debee7": {
+      "person_id": "cfa3abcc-ff63-4b6c-a8a0-e244890fcc5f",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:d34492a8-27b2-4ec3-af4b-2dfce2dedf43": {
+      "person_id": "cd648dbf-5767-45ac-927d-39e6b8348939",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:7f7e8229-d653-4e43-a232-1c19e3484a4a": {
+      "person_id": "dc968404-641f-4aa5-8cd4-fe496b921d94",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:2b64c49e-c040-4803-84eb-bbab42401ace": {
+      "person_id": "68018a80-a1e7-4654-b127-d24cf9f8e1f1",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:61ea167d-6a21-4926-afcb-88f1f96bf50e": {
+      "person_id": "c6a0c98d-dfe1-415c-93f4-f33c8f9e4ec2",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:5846f62f-8ef1-4b62-a491-6539ac78341e": {
+      "person_id": "358e03aa-3b9b-4226-9ee1-9ff134056e9c",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:ddd705f4-85d5-43fa-91dc-a664387322db": {
+      "person_id": "a6b9af05-266d-4268-9bcc-6d8faaa83a3d",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 11,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:838b5e5c-245d-4f08-bfac-15f436ed38f1": {
+      "person_id": "b557c5eb-6051-4390-8ae4-4f53e19315cb",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 12,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:f562b6ff-c24d-4a42-ae39-ba51a3e0a8e8": {
+      "person_id": "f6e6d5bc-253b-46b7-8fa5-9db4b0cc52a0",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 13,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:44570005-3ffa-48aa-8dcf-54332d95053b": {
+      "person_id": "f903ee9d-7896-4878-91b6-03aa3d668903",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 14,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:533017e3-f9b5-468f-b87f-242fb1b6b7a7": {
+      "person_id": "4c90f191-29d6-471d-a87e-7f0b9a78c55f",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 15,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:f49ba8f8-f334-48d9-91bd-52aa97fc7572": {
+      "person_id": "934a0989-e768-4900-830b-5f270aeab453",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 16,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:ae63933f-f323-48dc-8b36-3da0327d36b8": {
+      "person_id": "e1480ee4-d455-4f44-8ffb-bf9412f19a7f",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:b8ec1d16-082e-4fb6-b5da-56f391a18381": {
+      "person_id": "20efe3b2-df67-41b3-9ddf-a2bd128ace2f",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:f9a16b39-272a-4fac-a978-0d2c34b1908f": {
+      "person_id": "e4a15f7f-5f4e-402c-81c5-32d44d4a13b4",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:965da0f8-9f17-4e67-a340-fcef645794a5": {
+      "person_id": "c75ca0f4-e880-4039-b8a3-f7062ef66c6e",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:f6a9346c-7771-4da4-95b0-6c7b6ff89cd7": {
+      "person_id": "9d6be14e-7c46-49b7-9e5b-8fefb730be28",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:1caa25a2-d69b-4d2d-84cf-c4d586dd77b0": {
+      "person_id": "b0380f9b-0ebc-4b77-b77b-1cc74092c68e",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:a4a04210-63d7-42ab-b6df-f3e80aaa1e8e": {
+      "person_id": "60560028-09df-4f12-92e8-60cec334d354",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:ed723a26-5728-4f70-aecb-2830fd235de5": {
+      "person_id": "047d40b2-fd2a-488f-aca3-c67d720d3a76",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:67610e23-d033-49d0-b6c7-d49315063260": {
+      "person_id": "c74fe930-b072-4b79-b038-f64a8bcf6550",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:bbd14832-c9a6-4be8-a34f-b5cc5c35e415": {
+      "person_id": "00f2b1b7-b9b6-47ea-8912-55cdb3724285",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:318600a0-c689-40d7-b9de-9f6fe40e3587": {
+      "person_id": "22c180c8-e877-41f8-bbfe-4049720dc600",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:15074a9b-3e93-476c-929c-07f53b95c0d3": {
+      "person_id": "3b05ddb3-b2d8-4fce-ae24-352a13b02c67",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "22",
+      "independent": true,
+      "votes": 379582,
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:b4f0f563-9d2f-408f-a10a-5d94e0aec1d2": {
+      "person_id": "52285c1e-bf7e-4698-9741-e3d462ff873f",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:0da37f88-d846-4e39-b868-14140f543518": {
+      "person_id": "90c0e4cb-bf38-4817-95ab-564a00aa94e5",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:7c86ec8e-9144-445c-86a7-1fd6a5f8abea": {
+      "person_id": "5e344ab0-527d-4ef5-b6d4-fcaeaa0b4800",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL MIŞCAREA POPULARĂ",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:0d567203-0329-4500-b9c4-e6fff949a224": {
+      "person_id": "e01a40a1-0d38-4277-b777-5c826bcc0750",
+      "election_id": "ro:election:european-parliament:2014",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL MIŞCAREA POPULARĂ",
+      "source": "https://www.ilegis.ro/oficiale/index/act/158680",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/158680"
+    },
+    "ro:candidacy:c10d0ad6-db27-4e92-9db3-b6301b9e5d26": {
+      "person_id": "68234505-ecd1-42af-84a6-80db1f8428e1",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:77c5be95-5417-4b02-aff1-f8d5c0da01b3": {
+      "person_id": "8edfd5dc-8486-4353-9d80-9c82e8281005",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:0513dc10-b933-40d9-9ab8-9c0821040c2b": {
+      "person_id": "68018a80-a1e7-4654-b127-d24cf9f8e1f1",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:be362a59-6ade-41a3-b2f3-7a187f5dad74": {
+      "person_id": "6bcc1560-8ab1-4e47-bc36-8fc02bcdf963",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:551b2646-2cca-49b2-8b83-2ad7b3df1dc9": {
+      "person_id": "dc968404-641f-4aa5-8cd4-fe496b921d94",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:b1a97a30-cf7f-4cd3-ad6a-21fa25f6f02e": {
+      "person_id": "10d1e09f-78cc-4db1-9ecb-7243e6f09a85",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:ac45b30e-7e94-4a3a-8a28-1d62c7992256": {
+      "person_id": "a6b9af05-266d-4268-9bcc-6d8faaa83a3d",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:07dc7dbf-1b06-4270-8ed8-982af8e583ff": {
+      "person_id": "8c2f4daa-3f41-46f4-b401-29b69f0ce590",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:a9105f4c-ffc8-4150-a37c-b73c6e91b78a": {
+      "person_id": "76b0868a-e87b-4be2-ad8f-53bb5502b2c2",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:308843c5-7fc8-4dae-8bcc-9cc4c089ddd2": {
+      "person_id": "1175f94d-8799-4b77-ae28-f52206301e1e",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:3846cffd-b278-46f6-a00b-435738c92286": {
+      "person_id": "c6a0c98d-dfe1-415c-93f4-f33c8f9e4ec2",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 11,
+      "other_list_name": "ALIANŢA ELECTORALĂ PSD+PC",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:07a0cfc6-28ba-4dfb-8abb-536ee65c9f61": {
+      "person_id": "60560028-09df-4f12-92e8-60cec334d354",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:4d18d55f-2df9-4b1a-93fd-14ba8d928b4c": {
+      "person_id": "047d40b2-fd2a-488f-aca3-c67d720d3a76",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:ac04d119-b8aa-4d1e-8413-df994a26a58a": {
+      "person_id": "c74fe930-b072-4b79-b038-f64a8bcf6550",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:d28f3519-2ca1-4251-93a0-bacc1e854ba7": {
+      "person_id": "5e344ab0-527d-4ef5-b6d4-fcaeaa0b4800",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:5f92d597-efed-4291-a5ce-5493a6b79841": {
+      "person_id": "00f2b1b7-b9b6-47ea-8912-55cdb3724285",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:f744150d-2c53-440f-bebe-5a61570f2b47": {
+      "person_id": "2c8d65aa-0117-482a-b0e5-cec1fecdf640",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:2dd259fd-7aaa-4183-a13c-6977f393685a": {
+      "person_id": "f560546d-bd9d-4419-91e9-41c2d8fb2412",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:6d7ae0b0-4930-4571-8f41-45adb8ccf9f2": {
+      "person_id": "32803257-d262-4eda-9c86-23cde6371d42",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:404b686e-b86e-4e9f-840c-bd7f3c0a4444": {
+      "person_id": "2644b7bd-7f81-4c29-a226-6bdf6eafd042",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:9c0b6b7c-8ba6-4b7c-a6cf-bb769c14ba0b": {
+      "person_id": "3901329e-3f5f-4884-aace-b68eb5f535a1",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "PARTIDUL DEMOCRAT LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:5046b798-d3c2-4270-b63b-23430d0bd0cd": {
+      "person_id": "e1480ee4-d455-4f44-8ffb-bf9412f19a7f",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:b8bb45df-87f8-4c3c-bd79-e8fff072b5e9": {
+      "person_id": "20efe3b2-df67-41b3-9ddf-a2bd128ace2f",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:87001a1c-3441-4cb4-8683-15ebfe8ac916": {
+      "person_id": "9d6be14e-7c46-49b7-9e5b-8fefb730be28",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:d93091a0-6e9b-4b61-b3c4-b7e777a85403": {
+      "person_id": "e4a15f7f-5f4e-402c-81c5-32d44d4a13b4",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:4c7895ec-4354-4fc5-acc8-2f05c9d35dc3": {
+      "person_id": "c75ca0f4-e880-4039-b8a3-f7062ef66c6e",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "PARTIDUL NAŢIONAL LIBERAL",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:42bf7862-967a-459f-aa2f-13fd5757d9ce": {
+      "person_id": "9d8f5864-ddab-4aa8-a718-fa3f36232f9c",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:aa3adbf2-b425-46da-890c-aedfb26d1bc8": {
+      "person_id": "52285c1e-bf7e-4698-9741-e3d462ff873f",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:70549bff-ea69-4f37-8008-e128bf8f97e9": {
+      "person_id": "90c0e4cb-bf38-4817-95ab-564a00aa94e5",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:90d4bbc1-8874-486b-b3ff-189eb9dcc820": {
+      "person_id": "0801f9c4-1d0a-4456-9a2a-02193ab8e40f",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "PARTIDUL ROMÂNIA MARE",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:c4058a06-8222-420d-bab6-d3ddabf549b6": {
+      "person_id": "bb5ceb9e-6d8c-4fd3-a772-3ac20580bd60",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "PARTIDUL ROMÂNIA MARE",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:a5e82599-91c9-4f46-b0b8-601e57e1c650": {
+      "person_id": "b557c5eb-6051-4390-8ae4-4f53e19315cb",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "PARTIDUL ROMÂNIA MARE",
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
+    },
+    "ro:candidacy:a491db09-3f8d-4b57-9c53-f411fd4a46fc": {
+      "person_id": "ab266e79-888a-4bd2-ba96-01c055a1a940",
+      "election_id": "ro:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "8",
+      "independent": true,
+      "votes": 204280,
+      "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+      "elected": true,
+      "elected_source": "https://www.ilegis.ro/oficiale/index/act/106941"
     }
   }
 }

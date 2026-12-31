@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, ROMANIAN_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -252,7 +252,7 @@ class CandidacyTest(unittest.TestCase):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
-        contests.extend((cc, 2009) for cc in ('at', 'cz', 'dk', 'es', 'gr', 'hu', 'lt', 'pt', 'si', 'sk'))
+        contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -315,6 +315,23 @@ class CandidacyTest(unittest.TestCase):
                 check(dict(a, ballot_number=str(gap + 1)))
                 with self.assertRaisesRegex(ValueError, 'list position'):
                     check(dict(a, ballot_number=str(gap)))
+
+    def test_french_section_order_does_not_establish_a_ballot_number(self):
+        eid = 'fr:election:european-parliament:2009'
+        for votes in (70514, 103247, 73110):
+            group = dict(name='A', district_votes={'8': votes}, district_candidates={'8': 9},
+                         district_seats={'8': 1}, seats=1)
+            election = dict(districts={'8': {}}, list_vote_target='list', seats=1, results={'other_lists': [group]})
+            elections = dict(country_code='fr', elections={eid: election})
+            row = dict(candidate(other_list_name='A', elected=True, elected_source=SOURCE),
+                       election_id=eid, district_code='8')
+            data = dict(snapshot(), country_code='fr', candidacies={f'fr:candidacy:{uuid4()}': row})
+            if votes == 73110:
+                row['ballot_number'] = '1'
+            validate(data, elections)
+            row['ballot_number'] = '2'
+            with self.assertRaisesRegex(ValueError, 'ballot positions|closed list order'):
+                validate(data, elections)
 
     def test_french_closed_lists_by_district_and_overseas_section(self):
         eid = 'fr:election:european-parliament:2014'
@@ -384,16 +401,17 @@ class CandidacyTest(unittest.TestCase):
             validate(data, elections)
 
     def test_romanian_independent_options_and_outcomes(self):
-        for year in (2019, 2024):
+        for year, first, last, winner in [(2009, 8, 9, '8'), (2014, 16, 23, '22'),
+                                          (2019, 14, 16, None), (2024, 13, 16, '15')]:
             eid = f'ro:election:european-parliament:{year}'
             election = dict(districts={'1': {}}, list_vote_target='list', seats=1,
-                            results={'independents': dict(seats=int(year == 2024))})
+                            results={'independents': dict(seats=int(winner is not None))})
             elections = dict(country_code='ro', elections={eid: election})
             row = dict(candidate(independent=True, elected_source=SOURCE), election_id=eid, district_code='1')
             data = dict(snapshot(), country_code='ro', candidacies={f'ro:candidacy:{uuid4()}': row})
-            for number in ('13', '14', '15', '16'):
-                row.update(ballot_number=number, elected=year == 2024 and number == '15')
-                if number == '13' and year == 2019:
+            for number in range(first - 1, last + 2):
+                row.update(ballot_number=str(number), elected=str(number) == winner)
+                if number < first or number > last:
                     with self.assertRaisesRegex(ValueError, 'Romanian independent'):
                         validate(data, elections)
                     continue
@@ -557,6 +575,23 @@ class CandidacyTest(unittest.TestCase):
         districts['NI']['list_vote_target'] = 'list'
         with self.assertRaisesRegex(ValueError, 'regional ballot'):
             check(ni)
+
+    def test_romanian_declaration_rows_are_per_list(self):
+        for eid, declaration in ROMANIAN_DECLARATIONS.items():
+            groups = [dict(name=name, seats=1) for name in ('A', 'B')]
+            election = dict(districts={'1': {}}, list_vote_target='list', seats=2, results={'other_lists': groups})
+            elections = dict(country_code='ro', elections={eid: election})
+            row = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
+                       district_code='1', source=declaration, elected_source=declaration)
+            b = dict(row, person_id=str(uuid4()), other_list_name='B')
+            data = dict(snapshot(), country_code='ro', sources=[SOURCE, declaration],
+                        candidacies={f'ro:candidacy:{uuid4()}': r for r in (row, b)})
+            validate(data, elections)
+            for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
+                           dict(result_row=2), dict(votes=1), dict(ballot_number='1'), dict(other_list_name='A')):
+                with self.assertRaises(ValueError):
+                    validate(dict(data, candidacies={f'ro:candidacy:{uuid4()}': r for r in (row, dict(b, **change))}),
+                             elections)
 
     def test_italian_winners_use_proclamation_rows_within_district_lists(self):
         for eid, declaration in ITALIAN_DECLARATIONS.items():

@@ -1,13 +1,14 @@
 {
   "country_code": "fr",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992",
     "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275",
     "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -2299,6 +2300,724 @@
       "source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621"
+    },
+    "fr:candidacy:6b869e09-94c3-4334-b363-c4f06763f53b": {
+      "person_id": "bef71c0f-3831-4efe-a4a3-abd4c55a6762",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Front de gauche pour changer d'Europe ― Liste conduite par Jacky Hénin, député européen, soutenue par le Parti Communiste français, le Parti de gauche, la Gauche unitaire et de nombreux acteurs du mouvement social et associatif",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:121ce3f3-22b7-4510-9401-504ca362ff34": {
+      "person_id": "c2fb31df-10bb-4c03-91fc-4e44d00f8803",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:d5adb986-86d4-4033-a963-7c2a91ee2102": {
+      "person_id": "4f9dbe12-5e4b-4a75-bf50-f1d85d1499dc",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:e5d10dc6-5519-40a0-8239-d8ad3a20aa2c": {
+      "person_id": "17a18da1-415c-4716-98d2-84c3b06fd906",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:bc0bbccc-b39d-4c26-a824-610025b70166": {
+      "person_id": "2e7059d7-da71-4d15-b753-fdb146bd6c5a",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:b7a7af92-2187-4050-985d-871c20bdf41c": {
+      "person_id": "a3412d7b-9286-4ec3-94ea-f384ef66d992",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Riquet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:dd613f04-4af6-47cf-a862-d6c4847da9f4": {
+      "person_id": "54208d4d-f5b4-457b-851b-583422383776",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Riquet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:1641edac-57f8-4f08-bb33-a9c3d59bd871": {
+      "person_id": "ed05d084-47a9-4e0d-9096-a7925c3009fe",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Riquet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:13317796-a402-4da6-9294-d26ac639ba37": {
+      "person_id": "f4caa335-13a3-4ef5-bc6f-cf5c7341deae",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Riquet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:4d9a2900-c27e-4613-80cd-2511920b9728": {
+      "person_id": "bbd52aad-4070-4d96-a3f6-909aa7f79b40",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:60afbd9f-ef34-42c3-bce4-1a85abbf2ee6": {
+      "person_id": "fab457aa-e562-4512-8215-275c4a78ce1e",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Liste d'union pour une autre Europe avec Philippe de Villiers, soutenue par le MPF, CPNT et Libertas",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:48664408-f79c-46a8-b8ba-4e145be9f49c": {
+      "person_id": "4ebed9ce-846c-41a2-90af-d161ee80f918",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:64e604b4-e250-4736-890d-6cb968cecc1d": {
+      "person_id": "326f474b-60f0-413d-8d5e-c8813b183bab",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:b84bcee4-1dda-453c-b511-1aa35f7dad71": {
+      "person_id": "b92938dd-2bf6-4e2f-9fc5-2ac0cace6bd3",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:e937d60e-a77c-47be-a4bd-4f2a034e08be": {
+      "person_id": "15081beb-adae-4e5c-87b7-f620fcbf51a3",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Christophe Bechu",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:8be7fd6c-e673-4e24-a91e-03262c1e22db": {
+      "person_id": "618797f7-41be-40ca-a606-557b0436797a",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Christophe Bechu",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:3faa3e2b-e3c3-4ebb-8cf5-cc613b2671d7": {
+      "person_id": "8556eb7d-53ad-4b58-a801-e7fcb9c3f14a",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Christophe Bechu",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:4361d78b-6b33-42b9-919c-31cec8697e5e": {
+      "person_id": "ac4140c2-554a-4ca3-9360-c667725e676f",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:266cfdee-df08-4e0c-9e0f-bec53b89cc73": {
+      "person_id": "7a342534-e85d-4642-bcf5-24eda4361a4e",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:d579fd3c-c41f-4992-a1b5-d6bafcfbaf0c": {
+      "person_id": "1d3cceee-b565-489e-9b2b-549fc169f5eb",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:ef49ed1e-4239-4fef-a2d5-42b46b8cf7ef": {
+      "person_id": "21d1f0e6-f60c-4353-ae00-1c15f2b808ee",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:6991c5ca-443f-47c9-90fd-77afe6a74de0": {
+      "person_id": "9cb6d6a5-0507-480c-9c6f-551dea5a75ee",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― Nouveau Centre ― la Gauche moderne conduite par Joseph Daul",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:dd78025d-e9ce-44db-9a56-a7f30152be09": {
+      "person_id": "bed50ac1-0863-49a6-8ffd-0a08fbf99aae",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― Nouveau Centre ― la Gauche moderne conduite par Joseph Daul",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:d1d973f8-2046-4546-8025-6439b4ced8ff": {
+      "person_id": "824c0c9d-e2b7-46f5-9ed8-d5b60220d8ff",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― Nouveau Centre ― la Gauche moderne conduite par Joseph Daul",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:1dbd3756-ec39-429f-b3be-2dab93636401": {
+      "person_id": "d8214952-dcb2-44e4-909d-41ceaa18857f",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "4",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― Nouveau Centre ― la Gauche moderne conduite par Joseph Daul",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:5c3f9cfd-7b2a-498e-9d95-dc07cd723771": {
+      "person_id": "ce4eb875-5709-47f0-9298-e98fe3dd0c5c",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie ― circonscription Est",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:8a43b0db-0c16-434b-9572-ce1fced0b2ea": {
+      "person_id": "815cdc18-9cad-4bd9-89cc-c3783ab8ab79",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national présentée par Jean-Marie Le Pen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:90651e15-be26-4627-a45a-aff3e1a9e7eb": {
+      "person_id": "f1128026-699a-48d6-b163-11114d9a66ae",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:b75fa05d-f67e-4337-ade6-2d9e6e591977": {
+      "person_id": "a021fb51-ba4f-4f75-b9a8-95ffe5752159",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Baudis",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:1d24d3ad-1a43-403b-b63e-60af5fc9e8fd": {
+      "person_id": "14618526-2754-4cbb-8a5e-e4be81ef6ed1",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Baudis",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:c606c8ad-8875-4ad2-9e31-4f3cf67464ee": {
+      "person_id": "e43bd343-2021-4d47-a560-b61a7f8a1e01",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Baudis",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:3ae02ff7-dc52-4950-8fd2-c9a224ad9d78": {
+      "person_id": "7ccc4114-0f1b-4a15-aaf5-4dd25646e997",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "4",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Dominique Baudis",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:bc34316f-b185-4e85-85f2-07ed251a8f3b": {
+      "person_id": "77572185-98f6-42b9-a497-4e32b8fff5b2",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe, maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:0dde6189-5dbf-434c-848c-f536c1d102f9": {
+      "person_id": "228a5774-0e41-46c2-8f15-da2d1fdd22a2",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe, maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:f1e4383c-c5cb-4ed0-8ac7-a95acfa28746": {
+      "person_id": "1457c920-e3d7-46dd-a629-f6b92b7702d8",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:0025fcbc-76df-4731-88e9-e126eb91aa44": {
+      "person_id": "4a2e649e-a1dc-4d41-a552-10b908e3759d",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly, José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:ee2d979c-ca33-4ad5-b24b-f2224ee8343f": {
+      "person_id": "b85504ca-4865-49ed-a20c-6b022800eefd",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly, José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:e05175c2-5630-4052-adc6-504c1c243e47": {
+      "person_id": "7a207b12-9766-4555-b12a-bed06b7755b4",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Front de gauche pour changer d'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:4e6e387d-a6ab-4cae-9c3f-8240de736a7d": {
+      "person_id": "2ae28e70-ae8e-4267-bde0-d89ff6f83863",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:900e0b79-5350-4a27-a2ee-948e94e7b5f7": {
+      "person_id": "fc46c7ab-8afa-4f17-bb43-e48ee990b722",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national présentée par Jean-Marie Le Pen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:0bdc8861-8135-48d6-a0f7-427190870486": {
+      "person_id": "551e54df-9ad2-4843-881f-af9b802998ff",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:0555d8d2-4c1c-47d4-ae38-43dc9bdaf34e": {
+      "person_id": "0e9de30e-5421-4cb4-8a7f-3947bca31979",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:1e91028e-87e7-4ed3-a213-4626e05c63ca": {
+      "person_id": "42301a35-1537-4fe6-8b11-9a2f05cd78ef",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:28031d68-c4f4-4656-8aa0-2b1befb57f9c": {
+      "person_id": "e1d7792a-dd15-4cc7-b873-fcd556133fce",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Françoise Grossetête",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:531e6f50-59ec-46de-b369-49b6f3407a04": {
+      "person_id": "01139dbd-332f-4a77-8454-255d132cd070",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Françoise Grossetête",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:dd149535-4755-416f-ae40-10a9b1f31fdf": {
+      "person_id": "afcd1c8a-9cda-4384-8459-9fabaa6d7613",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Françoise Grossetête",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:1833ec6c-86a2-49f6-b55f-3bba0c0de6da": {
+      "person_id": "ed08d15c-b3d9-4373-9e53-206340a78634",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "4",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Françoise Grossetête",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:01e379d1-3f80-4795-82e7-969ea4f9de3c": {
+      "person_id": "c3d5e96e-d4c9-4854-a3ec-cd8800e6c1e7",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "5",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Françoise Grossetête",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:b8f7f618-97a9-40a6-a82e-843f9afc7ad1": {
+      "person_id": "d557c9e9-44a6-4054-b64f-3f571cc54b03",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Front de gauche pour changer d'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:76f0b8f2-e306-411a-9e4f-0142cd3dc439": {
+      "person_id": "f79b2546-25ca-418d-a859-a14098fe9680",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:04ca8ba9-7820-4fbb-b652-d064a6f0b78b": {
+      "person_id": "ac4e06db-9a04-495e-a986-ea192f4400b9",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:eefc70d3-6952-45da-ae75-5c8391ead3ea": {
+      "person_id": "6959dbc7-9d39-459c-ae9c-86d108f40909",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:10bcf4b8-d38a-4893-bed6-b95f5736d135": {
+      "person_id": "b21ac3a0-e74b-4300-919f-c6ed276e861f",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Jean-Pierre Audy",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:a354a041-4890-4160-a4e6-1624078af221": {
+      "person_id": "2f080d8c-bde2-4006-b9f8-740f82fefd07",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "6",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Jean-Pierre Audy",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:b978c11e-a50b-4d13-8c36-bb97234914e4": {
+      "person_id": "83b6b887-210e-4ba5-9949-1d8b6985e491",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "6",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Jean-Pierre Audy",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:4f7e466d-4b44-41bc-a938-9cac2b28a3e7": {
+      "person_id": "1e7d1838-00a9-4f84-9935-b935003b1428",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:81b9fcbf-8130-4ec0-b118-a6cbc919446b": {
+      "person_id": "36f1fc8c-1cd8-4e6f-82fb-eaa02b059a70",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:5eccd7db-b9f3-4968-86e6-0bd11e25063c": {
+      "person_id": "9fdae02c-3db5-4836-9dbf-ee1a1aef8e76",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:d1b49f0a-2540-4037-8f46-ed31648cd0af": {
+      "person_id": "23886d30-97ad-411e-abc7-5196a8f772b3",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:bec550f8-a1cd-4744-a02e-5949b28426a4": {
+      "person_id": "15df2ef3-bbbc-4e60-ba2b-b85045b4a2c9",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "4",
+      "other_list_name": "Europe Ecologie avec Daniel Cohn-Bendit, Eva Joly et José Bové",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:99d0903c-845d-48aa-b2d7-c14e38020931": {
+      "person_id": "7bc7306a-9083-474c-b088-8dbd91676667",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Michel Barnier",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:4f453c55-41f3-4f86-b783-3b0f7d7f837c": {
+      "person_id": "c6107305-351f-4dec-8eac-7d9ca2a27fc1",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Michel Barnier",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:0f32b45a-c574-4b83-b72c-e4d87086b615": {
+      "person_id": "d54d3cbd-73eb-4155-8c28-863595ace86e",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Michel Barnier",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:f82b1ecb-5614-4dff-b695-b6d36ee4dcdb": {
+      "person_id": "db2bbc62-bfcf-4ecd-b9c6-1ecf565ff8b6",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "4",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Michel Barnier",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:73830f5f-66df-42a4-93c9-90a28d0511d9": {
+      "person_id": "8d3db2ad-8678-4737-87c0-61d4fd8fb070",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "5",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Michel Barnier",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:65d35029-1fe3-4523-92a3-305858ce5ddc": {
+      "person_id": "9a38942b-0c9a-4283-a803-ceb2ff812b61",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Front de gauche pour changer d'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:dbb3bdb3-8470-41a8-be34-01e33417c2d1": {
+      "person_id": "92982d70-8fae-4671-8da7-33db4ec53059",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:21414477-2d7f-4d1b-af66-5fe1f280acb3": {
+      "person_id": "8ecf6f44-0e1c-461d-8d1a-262612b617a5",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "Changer l'Europe maintenant avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:66ae2f02-1a89-4236-868b-8e99e2223a63": {
+      "person_id": "9cb438fe-acdd-405b-ace6-d39b47653c1e",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Démocrates pour l'Europe, liste soutenue par François Bayrou",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:995ea5d2-3326-4cfa-92d0-da9f599be59c": {
+      "person_id": "106442fb-14a5-42ac-816f-d6bed6341442",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "Alliance des Outre-Mers",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:e3131326-8203-4c71-8548-5a17a5d50a5b": {
+      "person_id": "8e2b8c46-b44b-4829-a847-e69c4548ee9d",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "8",
+      "other_list_name": "Changer l'Europe maintenant, avec les socialistes",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:3fa43e6f-1fd0-4c77-90a1-515d4e94c7bb": {
+      "person_id": "8e603ace-bf0d-4651-9286-65e02745da2b",
+      "election_id": "fr:election:european-parliament:2009",
+      "district_code": "8",
+      "other_list_name": "Quand l'Europe veut, l'Europe peut ― Majorité présidentielle ― UMP ― Nouveau Centre ― la Gauche moderne, conduite par Marie-Luce Penchard",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
     }
   }
 }
