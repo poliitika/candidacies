@@ -1,6 +1,6 @@
 {
   "country_code": "es",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13093",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
@@ -8,7 +8,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -1791,6 +1793,506 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234"
+    },
+    "es:candidacy:664e3dda-872c-4925-9e75-7270fe8c8415": {
+      "person_id": "71091985-e096-4090-b1b4-e132e53f85af",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:46f0a88f-8f81-4061-aa6a-1c10c44c43e3": {
+      "person_id": "fd19f989-82de-43a0-9c36-dbea6b700198",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:cb4cf3ec-53ca-4fa3-ac48-7481a094b0d0": {
+      "person_id": "73c8ec8f-ef57-4b13-b288-daaf81501334",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:bebfae08-3a0d-481c-aa18-5d4aa2a07aec": {
+      "person_id": "0afcf9dc-e7cd-4f57-8b59-2d6e2df7323f",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:b63fcb77-9c02-490e-bdf2-f500379263e0": {
+      "person_id": "a8b23513-69cc-4174-a5a1-eaf631f3bb7e",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:c6290eaf-5968-4b46-94fb-7b95faf3655c": {
+      "person_id": "455a181a-4394-4439-bce4-08449e81db7b",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:857b4bfd-86c0-4427-a104-cef54bb74f9f": {
+      "person_id": "2743b3d8-d8fa-4eab-80ac-41c0f6c5b509",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:a0e4db07-5b57-4cd8-8b30-0f3a07769a84": {
+      "person_id": "d6a81026-eb71-4970-802f-a66401e4cc38",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:16bd3e8c-83d0-42fc-8766-a331439e9799": {
+      "person_id": "e5962c53-beee-4065-aaf9-027da62f2cb0",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:d5773b25-ee67-4f5f-897e-efa256912507": {
+      "person_id": "bae61a57-a8a2-41ff-9746-f19a31c0a53b",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:d3f918be-9229-49c5-9902-e666ff32ca43": {
+      "person_id": "94b39450-70b3-49ec-8b15-9a5fa3532eac",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:c721b077-3adb-4eff-a76b-48f9f1d67fa6": {
+      "person_id": "300faabd-a729-439f-9b24-c4815ff95507",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:fa20e628-c957-4e12-90e0-ed93c675762d": {
+      "person_id": "ce75784c-9923-4617-a1fa-a9cf11f1957d",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:4dca1232-6cce-440d-9d1b-86a1e484df38": {
+      "person_id": "63265f40-5962-4dea-b5d1-934d049ea057",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:95d26b75-f02f-4404-87cd-ffd7cff7c6c2": {
+      "person_id": "e8b03f5d-19d6-466d-a40a-8e8d61354c24",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:79354e7e-92d5-4279-863d-6a402a9e85de": {
+      "person_id": "2293d609-21f4-4e2f-aa7d-5bb095c0af4a",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Coalición por Europa",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:8a573068-a3c2-4fb8-8405-ee83cea44322": {
+      "person_id": "4546e21d-ec81-4377-8738-30860e350178",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:5c5dacb0-257c-43f3-aea6-a1a258d6cb49": {
+      "person_id": "edd8bd58-53ee-418a-bbe7-25b23372ab1a",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:557a5f7f-6830-4543-ba7f-9320f56f6e44": {
+      "person_id": "6d95d9eb-e663-428c-92d3-cd0762db0ba0",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:172f3b4f-f635-401c-95ce-65766873d15f": {
+      "person_id": "1ea47ed3-a15e-4ceb-9f32-fe713992b0de",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:7e362db5-338d-4f1e-9cff-32ee046b65a3": {
+      "person_id": "f9f6bcb4-4aa2-480e-85d2-7aa43d9afb8e",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:0e1f48c3-9832-4cbb-a860-2ced67057abe": {
+      "person_id": "c6bf62ce-700b-4db5-ac66-eca97039c1f1",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:d9521825-5a25-404b-8739-bbbb21a24f5f": {
+      "person_id": "e93f53d0-19fe-4ed2-94a3-da7bc923eb98",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida-Iniciativa per Catalunya Verds-Esquerra Unida i Alternativa-Bloque por Asturies: La Izquierda",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:f60e9703-bcf2-4427-8633-8b5299a55080": {
+      "person_id": "f7e6cc05-5ac2-48b6-a388-dbfc085aa68b",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:db9d4031-2ce2-40d5-942c-5b31cdf7e814": {
+      "person_id": "f645bc44-82ef-4323-bf6b-120b598b4437",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:24254b45-d6f7-495d-b8da-abcff73dccdf": {
+      "person_id": "fab9d29d-c9a8-4c5c-ade1-a532599463d3",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:cfe1d791-0f70-4fed-abeb-186b311c3ae5": {
+      "person_id": "fed77d76-506a-4f1a-ba9e-159b28548b3f",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:4be1d36f-7caf-4713-ae46-19c299853db7": {
+      "person_id": "a6a09a30-527e-4d4a-8dbc-ad94e78898e1",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:9b054908-0382-4c2b-9818-7844b7145912": {
+      "person_id": "0a2d94f5-16f3-4304-b148-9d00bb4ea89e",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:0c15e1f5-5e6e-41c0-9091-247946e4ed06": {
+      "person_id": "6cf06f4e-7c52-418c-b622-d6292a66bf40",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Unión Progreso y Democracia",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:fa0e66fc-7f5c-43aa-8783-5ed1981c4598": {
+      "person_id": "7632c47f-5ba4-44d3-b052-020f23ff4b20",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:b9d99127-d467-439e-8c0e-42b210aa4fe6": {
+      "person_id": "53b3e57c-ecbf-43c0-858e-6658b21e8be6",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:e246122f-ec11-420b-8060-634fc085bbb0": {
+      "person_id": "099271ef-809c-427d-8134-eb821aec8381",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:98f37f2f-e633-4a19-a3e8-279cc08b032a": {
+      "person_id": "e1a1b0a8-cc0e-497d-abe5-9be5140bc5f8",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:ea9c5592-f90f-450c-b37c-fe9c3d154afb": {
+      "person_id": "db7ad401-9f12-4ec7-8d8e-7a480684703e",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Coalición por Europa",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:5bcc4113-750d-4926-97f8-738c3e9a71f5": {
+      "person_id": "14d21d06-6ecc-4846-b476-03459b81aad3",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Europa de los Pueblos-Verdes",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:debf1b79-b973-4809-bf1a-642da2f1f9f3": {
+      "person_id": "caa9cf50-649f-4fb5-b5f2-531f6da784be",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:a132a095-1fcd-481c-a0ce-f2be2d63ed07": {
+      "person_id": "f26c380f-8324-40c2-b612-8660e466719a",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:4d767500-7725-4911-9628-4900914533a8": {
+      "person_id": "e63d91cd-3ce7-40d3-aa9e-5d295c38eb8c",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:571645d7-3e9e-42aa-8cec-25353bf8a957": {
+      "person_id": "e50790fd-ef40-4d7b-bec4-b644fc8a14be",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:c1644a83-10f8-482b-a7cb-5eabcb1be11a": {
+      "person_id": "cfcdc402-0778-4ad1-9f21-18ac5c552dbe",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:8c84ae09-dd6a-41af-9ca3-2d59b9ffafdd": {
+      "person_id": "355c24bb-90a4-491c-9348-5961ede2530f",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:1fdd4ce9-58fb-4846-8dee-1cc820e56fc7": {
+      "person_id": "9ac22ece-cb07-4caa-974e-5d95d1865ef3",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:cd647f3a-51bf-4a51-85c1-656771d071a7": {
+      "person_id": "1ee47141-d2cd-4cb1-81f4-f8bb39610394",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:f23b9fed-bfff-4bf0-9a9e-30ed7e2221e4": {
+      "person_id": "e50ba4c6-b6b7-4a4d-bb05-e3252a4ac7bb",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:49004a65-b1fd-460f-823e-aa31b8141e81": {
+      "person_id": "802231a8-5b5d-4f38-a70e-f8f99e9ec838",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:4b8f830d-5b39-4d0b-911d-1f65d25a5d3f": {
+      "person_id": "c958f248-5537-477b-947b-7e8b9111deaf",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:499c3ae9-96a2-4740-ad11-5bdee9c5234e": {
+      "person_id": "3935057d-f996-4a01-873f-4de8131e7df9",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Izquierda Unida-Iniciativa per Catalunya Verds-Esquerra Unida i Alternativa-Bloque por Asturies: La Izquierda",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:08bbec4f-2aca-4e6a-93f0-25745fd2a17c": {
+      "person_id": "62a7d188-2550-4eec-9b1c-26fe9d3e7786",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Socialista Obrero Español",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:4076a25a-a0eb-4f0b-93d3-d21683b3c629": {
+      "person_id": "4563a889-aa8e-4fd0-88f5-541c8dc17b55",
+      "election_id": "es:election:european-parliament:2009",
+      "district_code": "ES",
+      "other_list_name": "Partido Popular",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
     }
   }
 }

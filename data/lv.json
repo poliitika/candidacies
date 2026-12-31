@@ -47,9 +47,16 @@
     "https://www.vestnesis.lv/op/2014/84.21",
     "https://www.vestnesis.lv/op/2014/84.23",
     "https://www.vestnesis.lv/op/2014/84.24",
-    "https://www.vestnesis.lv/op/2014/84.26"
+    "https://www.vestnesis.lv/op/2014/84.26",
+    "https://www.vestnesis.lv/ta/id/193609",
+    "https://www.vestnesis.lv/ta/id/192234",
+    "https://www.vestnesis.lv/ta/id/192237",
+    "https://www.vestnesis.lv/ta/id/192238",
+    "https://www.vestnesis.lv/ta/id/192241",
+    "https://www.vestnesis.lv/ta/id/192243",
+    "https://www.vestnesis.lv/ta/id/192249"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "lv:candidacy:a5047d8f-830f-4c6e-a6b5-d6f81191a1ba": {
       "person_id": "1d222cd8-e7f9-4782-a017-0bf5f496bebc",
@@ -6282,14 +6289,14 @@
       "ballot_name": "Arturs Krišjānis Kariņš"
     },
     "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665": {
+      "person_id": "ac375bf9-3cd0-4a01-845c-ed3f7647e533",
       "election_id": "lv:election:european-parliament:2014",
       "district_code": "1",
       "ballot_number": "1",
       "other_list_name": "\"Latvijas Krievu savienība\"",
       "source": "https://www.vestnesis.lv/op/2014/84.24",
       "elected": true,
-      "elected_source": "https://www.vestnesis.lv/op/2014/107.14",
-      "ballot_name": "Tatjana Ždanoka"
+      "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
     },
     "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed": {
       "person_id": "dfc7b153-b89f-4310-ac5d-67795e08c265",
@@ -6300,6 +6307,86 @@
       "source": "https://www.vestnesis.lv/op/2014/84.26",
       "elected": true,
       "elected_source": "https://www.vestnesis.lv/op/2014/107.14"
+    },
+    "lv:candidacy:3c9f8261-adeb-4f42-a59c-ae9c81d1ca6b": {
+      "person_id": "37320d33-5626-47d8-b855-6826688b6403",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partija \"LPP/LC\"",
+      "source": "https://www.vestnesis.lv/ta/id/192234",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331": {
+      "person_id": "ac375bf9-3cd0-4a01-845c-ed3f7647e533",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"PCTVL - Par cilvēka tiesībām vienotā Latvijā\"",
+      "source": "https://www.vestnesis.lv/ta/id/192237",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:a980854a-f365-4206-a893-861a36bfd75f": {
+      "person_id": "54d43227-fa84-43dc-9067-0255d21a3ac5",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Pilsoniskā savienība\"",
+      "source": "https://www.vestnesis.lv/ta/id/192238",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:1eafa91a-8434-4809-9f17-a8d27d5c411b": {
+      "person_id": "c357f816-ad77-406a-9a5b-332665f7056e",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "\"Pilsoniskā savienība\"",
+      "source": "https://www.vestnesis.lv/ta/id/192238",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:6b8dd6ac-2d6a-4b25-9e74-592ea55af9d7": {
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Jaunais laiks\"",
+      "source": "https://www.vestnesis.lv/ta/id/192241",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609",
+      "ballot_name": "Arturs Krišjānis Kariņš"
+    },
+    "lv:candidacy:a86d602b-d20d-4dfa-b2f4-c0878c7f49a6": {
+      "person_id": "f1549930-e7d7-4206-931d-f4cb2b5292fa",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://www.vestnesis.lv/ta/id/192243",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:30046179-572f-4666-9da8-c193030649d3": {
+      "person_id": "89fe1b02-be00-48f5-8473-db5c09485129",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+      "source": "https://www.vestnesis.lv/ta/id/192243",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8": {
+      "person_id": "dfc7b153-b89f-4310-ac5d-67795e08c265",
+      "election_id": "lv:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+      "source": "https://www.vestnesis.lv/ta/id/192249",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/193609"
     }
   }
 }

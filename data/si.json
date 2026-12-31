@@ -1,13 +1,15 @@
 {
   "country_code": "si",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv",
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
-    "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
   ],
   "candidacies": {
     "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00": {
@@ -284,6 +286,83 @@
       "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
       "elected": true,
       "elected_source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7": {
+      "person_id": "eace4d7d-adb2-4869-9e43-7d0890c8a8c7",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "NOVA SLOVENIJA - KRŠČANSKA LJUDSKA STRANKA",
+      "ballot_number": "1",
+      "preference_votes": 43499,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:674e0ac7-bd64-48fb-8511-54b173aa1809": {
+      "person_id": "0ecdc586-29f3-45cf-9cb0-07aa60b90aaf",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI",
+      "ballot_number": "1",
+      "preference_votes": 38849,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:3da614bc-90d1-4759-bfcf-28933ff6b4d5": {
+      "person_id": "cadde21f-66f4-463a-a3e8-f81f67e3d2c7",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "SOCIALNI DEMOKRATI",
+      "ballot_number": "2",
+      "preference_votes": 12947,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:9e5f2faf-654e-469d-b3d5-990174c0d6fd": {
+      "person_id": "e78d5139-1335-4c86-b34c-ebb2ecbb81b6",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "1",
+      "preference_votes": 70044,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:7a61ca08-36ce-48f0-84a9-c2023b321659": {
+      "person_id": "2d2fb4fb-eee5-475b-bd16-7aa10b27dd1a",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+      "ballot_number": "2",
+      "preference_votes": 8422,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:b021cda5-8ddd-4ac8-8b6a-44874e651d2b": {
+      "person_id": "ba213192-4c9a-424e-b2d9-f480c0bc303e",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "ZARES - nova politika",
+      "ballot_number": "1",
+      "preference_votes": 21031,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:d1c2d76a-24e7-4a10-9493-f23f4860d6ce": {
+      "person_id": "5edec982-4536-410f-aee8-b025b9994237",
+      "election_id": "si:election:european-parliament:2009",
+      "district_code": "1",
+      "other_list_name": "LDS LIBERALNA DEMOKRACIJA SLOVENIJE",
+      "ballot_number": "1",
+      "preference_votes": 36868,
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
     }
   }
 }

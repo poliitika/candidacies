@@ -39,9 +39,14 @@
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
-    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip"
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+    "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html",
+    "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tau_001_fi.html",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/430_euvaa_2009_2014-05-26_tau_125.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2009_2014-05-26_tau_126.px"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "fi:candidacy:0b3f33f8-1d33-4d09-ac23-a4750c969bb5": {
       "person_id": "55028a4f-f8d3-432b-b199-993b71d0fa80",
@@ -9086,11 +9091,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:4f3b4be8-54ee-423d-a48c-07868532959d": {
+      "person_id": "d0791135-aa88-43c4-bdf5-11b8a753c660",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "26",
       "other_list_name": "Perussuomalaiset",
-      "ballot_name": "Timo Soini",
       "votes": 19859,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -9108,11 +9113,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px"
     },
     "fi:candidacy:53f23acc-2805-4ab5-9256-cf2272e59f70": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
       "election_id": "fi:election:parliament:2007",
       "district_code": "02",
       "ballot_number": "46",
       "other_list_name": "Vihreä liitto",
-      "ballot_name": "Heidi Hautala",
       "votes": 12924,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -11275,11 +11280,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px"
     },
     "fi:candidacy:1acddbd4-5356-4e9c-b063-b3e86d0debda": {
+      "person_id": "d0791135-aa88-43c4-bdf5-11b8a753c660",
       "election_id": "fi:election:parliament:2003",
       "district_code": "02",
       "ballot_number": "23",
       "other_list_name": "Perussuomalaiset",
-      "ballot_name": "Timo Soini",
       "votes": 4397,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px",
@@ -11440,11 +11445,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px"
     },
     "fi:candidacy:6571047d-9533-4a12-afae-88a372dd7d81": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
       "election_id": "fi:election:parliament:2003",
       "district_code": "02",
       "ballot_number": "107",
       "other_list_name": "Vihreä liitto",
-      "ballot_name": "Heidi Hautala",
       "votes": 12675,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px",
@@ -17985,10 +17990,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
     },
     "fi:candidacy:60951775-a046-4ffc-9a18-3c86eca423ab": {
+      "person_id": "8537b6d5-d69c-4f3e-8d2a-cbf5c6ec1780",
       "election_id": "fi:election:european-parliament:2014",
       "district_code": "FI",
       "other_list_name": "Suomen Sosialidemokraattinen Puolue",
-      "ballot_name": "Liisa Jaakonsaari",
       "ballot_number": "233",
       "votes": 44061,
       "elected": true,
@@ -18062,10 +18067,10 @@
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
     },
     "fi:candidacy:b7f4c776-661e-4aff-8ec6-8aa5d5e92029": {
+      "person_id": "ae59a8ea-4bb2-4020-9af7-0d0e21704e67",
       "election_id": "fi:election:european-parliament:2014",
       "district_code": "FI",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Anneli Jäätteenmäki",
       "ballot_number": "195",
       "votes": 59538,
       "elected": true,
@@ -18093,6 +18098,149 @@
       "elected": true,
       "source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
       "elected_source": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip"
+    },
+    "fi:candidacy:40c49dd7-d671-44ae-b46d-e85cac81c69b": {
+      "person_id": "98ec23cd-596d-4590-90f0-9a99569307e5",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "43",
+      "votes": 66033,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:d5a7ef97-faa8-4e88-b648-b0078dd37290": {
+      "person_id": "a7341caa-6af3-4dd2-bbc0-4403acbfd011",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "46",
+      "votes": 51508,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:211c9ef1-f8f9-48e8-8194-2639b3da0a30": {
+      "person_id": "52b32885-ba36-4523-b2c9-dc16bb1633a6",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Kansallinen Kokoomus",
+      "ballot_number": "51",
+      "votes": 51493,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:5e7d1147-dd89-4eb0-933f-be9afe137867": {
+      "ballot_name": "Carl Haglund",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Ruotsalainen kansanpuolue",
+      "ballot_number": "132",
+      "votes": 16887,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:bc123126-4104-4f60-9dff-4a1b4e1c6cb5": {
+      "person_id": "ae59a8ea-4bb2-4020-9af7-0d0e21704e67",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "147",
+      "votes": 80156,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:2a4c6458-fe2e-469d-8910-b5bbaea8ba23": {
+      "person_id": "1ac712ef-a9ff-4cf3-b96c-8a582f000b8d",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "152",
+      "votes": 37330,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:ede1b001-ca13-4d58-93ee-8ff4e721fd1a": {
+      "person_id": "4e6d6fc1-db0d-4cc5-9de2-a4e7b6817dcf",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Keskusta",
+      "ballot_number": "158",
+      "votes": 39444,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:d51332d0-6173-4ca5-a4fd-51f39993e9cd": {
+      "person_id": "8537b6d5-d69c-4f3e-8d2a-cbf5c6ec1780",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "168",
+      "votes": 45325,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:d4a54311-61fc-419a-8f98-649fcf22ea67": {
+      "person_id": "b9d67dc6-f43a-4504-b09a-3d0046df212e",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Sosialidemokraattinen Puolue",
+      "ballot_number": "177",
+      "votes": 71829,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:18815fec-09bb-4655-b695-d4ba281c4e20": {
+      "person_id": "bd5ef077-52eb-491a-9a4a-6c18fb9e3e2d",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Suomen Kristillisdemokraatit (KD)",
+      "ballot_number": "183",
+      "votes": 53803,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:5d9f2019-1fbe-48c3-97b1-39dca7728af9": {
+      "person_id": "d0791135-aa88-43c4-bdf5-11b8a753c660",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Perussuomalaiset",
+      "ballot_number": "198",
+      "votes": 130715,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:96a2c422-9f0b-4b89-96e2-9630466031c5": {
+      "ballot_name": "Satu Hassi",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "227",
+      "votes": 57032,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
+    },
+    "fi:candidacy:17c9e582-4fb7-45c2-a77c-f8b072efb29d": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
+      "election_id": "fi:election:european-parliament:2009",
+      "district_code": "FI",
+      "other_list_name": "Vihreä liitto",
+      "ballot_number": "228",
+      "votes": 58926,
+      "elected": true,
+      "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+      "elected_source": "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html"
     }
   }
 }

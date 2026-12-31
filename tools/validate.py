@@ -39,6 +39,7 @@ EP_PREFERENCES = {
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:2009': 0,
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
@@ -57,6 +58,7 @@ EP_PREFERENCES = {
     'lt:election:european-parliament:2014': 5,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
+    'pt:election:european-parliament:2009': 0,
     'pt:election:european-parliament:2014': 0,
     'pt:election:european-parliament:2019': 0,
     'pt:election:european-parliament:2024': 0,
@@ -65,6 +67,7 @@ EP_PREFERENCES = {
     'se:election:european-parliament:2014': 1,
     'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
+    'si:election:european-parliament:2009': 1,
     'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
@@ -81,6 +84,7 @@ EP_TARGETS = {
     'lu:election:european-parliament:2014': 'list_or_candidates',
     'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
+    'lv:election:european-parliament:2009': 'list',
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
@@ -341,8 +345,8 @@ def validate(data, elections):
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
-                   'fi:election:european-parliament:2014', 'fi:election:european-parliament:2019',
-                   'fi:election:european-parliament:2024'):
+                   'fi:election:european-parliament:2009', 'fi:election:european-parliament:2014',
+                   'fi:election:european-parliament:2019', 'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.
             number_scope = code
             ballot = row.get('ballot_number', '')
