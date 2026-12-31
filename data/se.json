@@ -9,7 +9,9 @@
     "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf",
     "https://web.archive.org/web/20090912165245id_/http://www.val.se/val/ep2009/slutresultat/protokoll_00E.pdf",
     "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
-    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
   ],
   "candidacies": {
     "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014": {
@@ -1117,6 +1119,262 @@
       "elected": true,
       "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
       "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:60c917fb-af1a-4f7b-a2d3-ea23711d7c34": {
+      "person_id": "92f41b32-9b1f-4e1a-b7da-9e655f63038e",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "1",
+      "preference_votes": 102015,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:44e30a62-e50c-439c-897d-7345ce299d36": {
+      "person_id": "f680c266-9b34-4a21-9ddc-def4a479a44e",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "2",
+      "preference_votes": 95173,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:0aeee54b-d642-4354-924a-c9bba5cd7ca3": {
+      "person_id": "b906611f-a4f1-439e-a85c-3284504697ce",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "3",
+      "preference_votes": 28089,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+          "comment": "Table 3.13 gives a different surname spelling. The elected summary and table 13 in Me 15 SM 9901 agree with the parliamentary directory. The preference total reproduces the percentage for this position."
+        }
+      ]
+    },
+    "se:candidacy:2b90482e-ee5a-4e2c-8a17-dc9ed017cda5": {
+      "person_id": "da4d5669-5e8a-4e73-b084-d90a5e95a78c",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "4",
+      "preference_votes": 20573,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:842b6f92-92c5-4552-8565-7a7ec5db2159": {
+      "person_id": "acbe8b9f-b1cb-49d2-aaaf-2cb4fbbc284e",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "5",
+      "preference_votes": 9662,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:a99b4968-07eb-4e8f-af8c-24646360bb7e": {
+      "person_id": "441ced34-5550-40b6-8ea5-d79c55cf6f97",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "2",
+      "preference_votes": 44910,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:b70e4e13-5b80-476c-bb86-4248ca717781": {
+      "person_id": "0f4c9602-654b-42d1-b9c6-50fb728c8d57",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet",
+      "ballot_number": "1",
+      "preference_votes": 217976,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:cd98e21c-f0b3-4235-9c6c-093e40db1d23": {
+      "person_id": "1664eb59-d782-413c-9680-a39619aad5e4",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet",
+      "ballot_number": "2",
+      "preference_votes": 21900,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:1747c28e-3577-4f03-b917-3c0d66254f83": {
+      "person_id": "5bfa3625-1651-4fa0-a0c8-af764d7e5ba7",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet",
+      "ballot_number": "3",
+      "preference_votes": 4770,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:2477eb28-528c-420e-8b4c-07c3e5cc6a4f": {
+      "person_id": "6d9245bb-a388-4191-a2e6-ffdcb658be69",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 79677,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:632da4ee-e5bf-41ad-90db-3b6e6b2b96c4": {
+      "person_id": "a2cd3298-2489-4e5f-8ba5-ac8cbbae30d4",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "5",
+      "preference_votes": 12026,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:989e5765-015a-4ed3-903f-2a6344071bd5": {
+      "person_id": "1c6aaf80-2bcd-48fc-8f22-6d0cfb125272",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "1",
+      "preference_votes": 97308,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:5f158b63-4aee-41a6-9bad-9c2859a82564": {
+      "person_id": "b8074498-80b6-4a90-8994-ecb20e6e3daa",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "2",
+      "preference_votes": 15033,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:16924465-6311-4407-a7cf-ff5b91307162": {
+      "person_id": "ae004581-0eac-4bc2-b325-ee95397270a0",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 190235,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:1ab3a08f-833d-440d-a96b-250b0cd0774b": {
+      "person_id": "49815b1a-a3fa-4449-8c4a-fca5b2bb62c0",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 45354,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:694ce05f-df7c-49ff-bda7-662a01b62128": {
+      "person_id": "6b204fea-9fcb-46e9-afa5-3b3b4e1c997e",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 18799,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:02003780-958b-4740-ac05-67ca7b99e3d5": {
+      "person_id": "a4294ce4-8231-4ab8-bace-c8193ec277a8",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "4",
+      "preference_votes": 85261,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:de97605b-1f24-4c27-8af2-ce9d28003305": {
+      "person_id": "0b623936-6397-4e10-bcc1-ce1b1a191534",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "5",
+      "preference_votes": 8054,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+          "comment": "Table 3.13 gives a different surname spelling. The elected summary and table 13 in Me 15 SM 9901 agree with the parliamentary directory. The preference total reproduces the percentage for this position."
+        }
+      ]
+    },
+    "se:candidacy:677fc103-cc7f-4247-befe-b3bb78102624": {
+      "person_id": "9de0b29c-e3e3-463b-997e-fa50ee2a2292",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "ballot_number": "6",
+      "preference_votes": 13611,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:ad9da296-61ad-4bf3-9590-797d19af70f0": {
+      "person_id": "edf8342c-3923-4844-842c-e2cf0aa1e0e2",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 155278,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:da4cc6f6-184c-4baf-b2fe-d07c592dc74d": {
+      "person_id": "e6d150e4-7e90-4de8-86cf-db7007d1d722",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "2",
+      "preference_votes": 16662,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:f0973e0b-e122-4f2a-a2fa-16bb898adc18": {
+      "person_id": "5fa8d188-86fe-4828-bfb7-9e39e6e0b49b",
+      "election_id": "se:election:european-parliament:1999",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "3",
+      "preference_votes": 3804,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
     }
   }
 }

@@ -259,7 +259,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.append(('es', 1999))
+        contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'se'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -274,7 +274,7 @@ class CandidacyTest(unittest.TestCase):
 
             a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
                          election_id=eid, district_code='1') for name in ('A', 'B')]
-            if cc == 'dk' and year in (2004, 2009):
+            if cc == 'dk' and year in (1999, 2004, 2009):
                 with self.assertRaisesRegex(ValueError, 'ballot positions'):
                     check(a)
                 del a['ballot_number']
@@ -473,6 +473,7 @@ class CandidacyTest(unittest.TestCase):
                                  ('pl', 2004, 'candidate'),
                                  ('pl', 2009, 'candidate'), ('pl', 2014, 'candidate'),
                                  ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
+                                 ('lu', 1999, 'list_or_candidates'),
                                  ('lu', 2004, 'list_or_candidates'), ('lu', 2009, 'list_or_candidates'),
                                  ('lu', 2014, 'list_or_candidates'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
@@ -511,15 +512,16 @@ class CandidacyTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=1))
                 continue
-            marks = [dict(a, person_id=str(uuid4()), ballot_number=str(i), preference_votes=4)
-                     for i in range(1, 4)]
-            check(*marks[:2], dict(b, preference_votes=4))
+            maximum = 2 if year in (1999, 2004) else 4
+            marks = [dict(a, person_id=str(uuid4()), ballot_number=str(i), preference_votes=maximum)
+                     for i in range(1, 12 // maximum + 1)]
+            check(*marks[:-1], dict(b, preference_votes=maximum))
             with self.assertRaisesRegex(ValueError, 'preference votes'):
-                check(dict(a, preference_votes=5))
+                check(dict(a, preference_votes=maximum + 1))
             with self.assertRaisesRegex(ValueError, 'preference votes'):
                 check(*marks)
             with self.assertRaisesRegex(ValueError, 'preference votes'):
-                check(*marks[:2], dict(b, preference_votes=4),
+                check(*marks[:-1], dict(b, preference_votes=maximum),
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
 
     def test_college_preferences_constituency_order_and_independent_options(self):

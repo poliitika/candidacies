@@ -30,6 +30,7 @@ NATIONAL_DECLARATIONS = {
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
 }
 EP_PREFERENCES = {
+    'at:election:european-parliament:1999': 1,
     'at:election:european-parliament:2004': 1,
     'at:election:european-parliament:2009': 1,
     'at:election:european-parliament:2014': 1,
@@ -49,6 +50,7 @@ EP_PREFERENCES = {
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:1999': 1,
     'dk:election:european-parliament:2004': 1,
     'dk:election:european-parliament:2009': 1,
     'dk:election:european-parliament:2014': 1,
@@ -90,6 +92,7 @@ EP_PREFERENCES = {
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
+    'se:election:european-parliament:1999': 1,
     'se:election:european-parliament:2004': 1,
     'se:election:european-parliament:2009': 1,
     'se:election:european-parliament:2014': 1,
@@ -113,6 +116,7 @@ EP_TARGETS = {
     'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
+    'lu:election:european-parliament:1999': 'list_or_candidates',
     'lu:election:european-parliament:2004': 'list_or_candidates',
     'lu:election:european-parliament:2009': 'list_or_candidates',
     'lu:election:european-parliament:2014': 'list_or_candidates',
@@ -472,7 +476,8 @@ def validate(data, elections):
         section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
                         and group.get('district_votes', {}).get(code) in (70514, 103247))
         position_unknown = cyprus or section_only or eid in (
-            'dk:election:european-parliament:2004', 'dk:election:european-parliament:2009')
+            'dk:election:european-parliament:1999', 'dk:election:european-parliament:2004',
+            'dk:election:european-parliament:2009')
         if position_unknown and 'ballot_number' in row:
             raise ValueError('Result order does not establish ballot positions')
         if cyprus and row.get('independent'):
@@ -525,7 +530,9 @@ def validate(data, elections):
                     limit, total = size, group['district_votes'][code]
                 if target == 'list_or_candidates':
                     counts[eid, 'marks'] += votes
-                    if votes > 2 * election['valid_ballots'] or counts[eid, 'marks'] > 6 * election['valid_ballots']:
+                    # Article 299 allowed two marks per candidate from the 2008 amendment.
+                    per_candidate = 1 if eid.endswith((':1999', ':2004')) else 2
+                    if votes > per_candidate * election['valid_ballots'] or counts[eid, 'marks'] > 6 * election['valid_ballots']:
                         raise ValueError('Excess Luxembourg preference votes')
                     limit = 1  # The list total already includes every individual mark.
                 if not limit or votes > total or counts[bucket] > limit * total:

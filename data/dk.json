@@ -9,7 +9,8 @@
     "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
     "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf",
     "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
-    "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+    "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -704,6 +705,166 @@
       "elected": true,
       "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
       "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:652de6b2-9f6d-4866-8cb5-805730015223": {
+      "person_id": "456b06fa-6805-4f80-8994-b6e4c621f15b",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 84208,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:7939eff8-b42e-4a66-b3a0-499c166804b1": {
+      "person_id": "4fa3247a-54ee-4495-891d-038379264dd5",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 61703,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:a5bd229b-a35c-4133-9a10-0daae612f1f9": {
+      "person_id": "71165c1e-7776-4746-a13f-27db8cff0354",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 22890,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:a69ec5d4-8ac6-42ee-8c70-b8f73a45e51e": {
+      "person_id": "c7be5c94-9870-4809-ace6-0d6b66cbcb75",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Det Radikale Venstre",
+      "preference_votes": 123514,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:73569864-2c91-435d-9b28-4985651bf5a5": {
+      "person_id": "66263301-5d6d-4605-8982-eccf16ddac85",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 81539,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:dbe78f0d-65b5-4255-a4a9-8c5184cd03ba": {
+      "person_id": "b3affdf4-0ec4-464f-9e06-40552a76d7a2",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Socialistisk Folkeparti",
+      "preference_votes": 84858,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d": {
+      "person_id": "54439ff3-81c4-4377-a13e-3c1d5b08eb5d",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen - Mod Union",
+      "preference_votes": 117778,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:088095d3-de57-429a-9e81-0419a0d7ed33": {
+      "person_id": "0122ba6f-230c-4282-9a39-0fae62e0124b",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen - Mod Union",
+      "preference_votes": 34885,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:aca638eb-ad85-4ca8-bdc9-bc82deef5876": {
+      "person_id": "c79b7fe0-a3dc-4e80-90c8-ccaf34072414",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen - Mod Union",
+      "preference_votes": 44276,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891": {
+      "person_id": "c56bc1aa-5996-4981-b408-d11609c2ae6a",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EU",
+      "preference_votes": 63251,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:ac64fc60-bd0c-4754-b293-00803533ea56": {
+      "person_id": "4e0e2720-588d-4ba7-8380-eb01abd815e7",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "preference_votes": 77104,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:8119ad77-7e0a-42ba-b3b8-9c3992eea08e": {
+      "person_id": "cfbf2c0c-09d7-4e8f-a47a-576b2afd3a3d",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 180974,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3": {
+      "person_id": "cd69745c-2ca4-42f5-bf0b-c0d738c90f6f",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 43496,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:3a7f22ff-3ae4-48d7-a088-a7954b73c4d0": {
+      "person_id": "1a7310ef-78cf-4d16-8ffc-329450746aca",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 36925,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:bb03c5bb-2e30-44ef-94a1-dcb393393871": {
+      "person_id": "35caed4c-8079-4b4c-8acf-2914cb7acc70",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 22349,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:0e6ccf96-9919-41cd-914c-c72247872d0b": {
+      "person_id": "e2280447-d0ed-4aae-a3a6-4169a465d08d",
+      "election_id": "dk:election:european-parliament:1999",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 16150,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+      "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
     }
   }
 }

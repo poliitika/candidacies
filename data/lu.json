@@ -9,7 +9,9 @@
     "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf",
     "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
-    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -342,6 +344,114 @@
       "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
       "elected": true,
       "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:8f6f6cda-6c05-4c2a-a55b-2e1f82e09611": {
+      "person_id": "05c9f5a6-8af6-4914-8be4-ab388fc4e87d",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
+    },
+    "lu:candidacy:a2b220d9-041b-4056-a600-e9b04a4cd993": {
+      "person_id": "f9eb6a1a-6886-4060-b9fe-be31393cb426",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
+    },
+    "lu:candidacy:dc2f3608-a707-42df-80a2-c9ab77db7bea": {
+      "person_id": "a1ba4f9f-5926-4703-8766-1d7da1bdbdf5",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DP - Demokratesch Partei",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
+    },
+    "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3": {
+      "person_id": "e2436007-9300-4489-b174-af22b360b9af",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
+    },
+    "lu:candidacy:1b5763bf-d1cd-461f-8884-940e3a565671": {
+      "person_id": "87eb6c4b-af24-43a1-a54a-ce1030830dec",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
+    },
+    "lu:candidacy:8381ab07-2de2-45e8-b0fd-5cfafb08e20f": {
+      "person_id": "fc446431-1b44-4c38-82d4-7c5406cb71fb",
+      "election_id": "lu:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Déi Gréng",
+      "source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+      "flags": [
+        {
+          "field": "elected",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The provisional return marks this candidate as elected. Its ranking and both calculations of list seats agree. The signed final return remains unchecked."
+        }
+      ]
     }
   }
 }
