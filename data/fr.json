@@ -8,7 +8,9 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275",
     "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -3018,6 +3020,786 @@
       "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390"
+    },
+    "fr:candidacy:28ed4490-6efd-4ce1-ac76-9432ddcb84a0": {
+      "person_id": "bef71c0f-3831-4efe-a4a3-abd4c55a6762",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Avec les communistes, une autre voie pour une autre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:7f6d3169-c034-47cf-b5e1-2403acacb2fe": {
+      "person_id": "6959dbc7-9d39-459c-ae9c-86d108f40909",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:2b934d3a-c9cb-4e6b-9b2e-dcc41b06bc9d": {
+      "person_id": "baa09494-d8d1-4782-a855-23114a118914",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:6982d728-0c46-4cb2-b29b-3603c75db2a2": {
+      "person_id": "f79b2546-25ca-418d-a859-a14098fe9680",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:43f6492d-a646-4752-b00d-81e2c31854bb": {
+      "person_id": "034c2b34-e228-40fe-aef0-7be8fecc3864",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:1fe28d84-7f43-472a-aea8-f9d5f231159f": {
+      "person_id": "8a4789ed-bb33-4116-a005-019ba13f2009",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d": {
+      "person_id": "54208d4d-f5b4-457b-851b-583422383776",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:d8eeb1e8-c96e-48b4-8bbb-b84fc354fe05": {
+      "person_id": "ed05d084-47a9-4e0d-9096-a7925c3009fe",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:77192a1f-14e4-4bb7-bf46-dfcf322b1563": {
+      "person_id": "981d87f0-0a7f-479e-bcaf-a233b8c4edbf",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national soutenue par Jean-Marie Le Pen : - pour faire respecter les droits, les intérêts et la souveraineté de la France en Europe ; - pour y défendre nos emplois, notre niveau de vie, notre sécurité, nos libertés, nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:e120f055-c99c-4798-8157-b528427ec1f6": {
+      "person_id": "e03095e9-f319-46bb-a796-ef4f6f568f12",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Liste Front national soutenue par Jean-Marie Le Pen : - pour faire respecter les droits, les intérêts et la souveraineté de la France en Europe ; - pour y défendre nos emplois, notre niveau de vie, notre sécurité, nos libertés, nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:aae0d5e7-114e-4503-b128-7640e5862090": {
+      "person_id": "c2fb31df-10bb-4c03-91fc-4e44d00f8803",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:721dce7f-8570-49c2-b925-4850f5b53b24": {
+      "person_id": "185c76e2-88d0-4494-9a13-8e0f92e95283",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:fb003687-6129-46e7-9e5b-ebfb9093dfda": {
+      "person_id": "1cd89a3f-64fc-4684-91e4-9a49fbe29c96",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:d3d6a9c2-47a9-4912-8049-f542d367ec0e": {
+      "person_id": "0d9c7643-5878-4e23-8568-56c69ffc61eb",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:455a537a-6f4d-4607-a22a-5d5ffc9a12a5": {
+      "person_id": "3e2ce4bd-06c7-4b1d-96aa-94bba7b5eb64",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:5d33d038-2c64-4a4e-86dd-a2e86bd228c3": {
+      "person_id": "326f474b-60f0-413d-8d5e-c8813b183bab",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:0e03eec3-61b0-492b-8e57-73a388473fd5": {
+      "person_id": "b92938dd-2bf6-4e2f-9fc5-2ac0cace6bd3",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:88cd38da-790a-4eb0-a30a-11d531e9339a": {
+      "person_id": "ab0d808f-305e-4dff-b617-893e7719c7b2",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:d647b679-a0ee-45fb-b201-f2d26a6e6b84": {
+      "person_id": "ab4d579c-72dd-4d73-bfa2-67da1e353036",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "5",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:2083b080-b6f8-4479-8476-775e75f3a376": {
+      "person_id": "9b597a06-e1b0-44c3-b18f-ee033cad47e3",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:17d1fcdf-8370-4a05-aa77-8bc5a28f6408": {
+      "person_id": "fab457aa-e562-4512-8215-275c4a78ce1e",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Philippe de Villiers",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:10f7cb37-72a6-4e16-8bdc-3baf4fe5b14e": {
+      "person_id": "a563cb89-f8d8-4721-be77-c412a1122127",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:defc05c0-884b-487f-a1ea-f4bc72c71033": {
+      "person_id": "5ecfa4f9-13c8-42bf-9795-eb10015abedd",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:a351afb4-820e-4c34-a5ff-cce3d20c2fb5": {
+      "person_id": "56117c98-500b-4253-91ad-c667e663cef4",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:fb3f8cf7-b7ac-429b-ad96-1cc0ddb09e40": {
+      "person_id": "c3136ddc-2cd0-45cc-b42d-3b9845ca047f",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:48c5743b-5f66-46cd-be00-bbca79940ba3": {
+      "person_id": "1d3cceee-b565-489e-9b2b-549fc169f5eb",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:33ca7b14-339e-4d7a-8b6f-e46ec88cedf1": {
+      "person_id": "9cb6d6a5-0507-480c-9c6f-551dea5a75ee",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:6afb45ee-dbd0-4b83-872c-4c5d2e3fd94d": {
+      "person_id": "bed50ac1-0863-49a6-8ffd-0a08fbf99aae",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:41301f34-dd0e-4528-a035-8f104d9377af": {
+      "person_id": "815cdc18-9cad-4bd9-89cc-c3783ab8ab79",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Front national soutenue par Jean-Marie Le Pen. Pour faire respecter les droits, les intérêts et la souveraineté de la France en Europe. Pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions françaises. Contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:e2af3622-d74d-44e5-9b4d-ef2c5ac0772d": {
+      "person_id": "028ca725-059c-4cc6-9ab2-13fec031e9e7",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:baa17639-05b2-4957-9c01-4ecd1059ed67": {
+      "person_id": "c216ae8b-3e73-4686-91ab-34c659e35328",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:1686354b-aabd-4ead-901e-7eef69ec50e7": {
+      "person_id": "78560773-4074-4d71-9725-155d36939720",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "3",
+      "ballot_number": "2",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:5be89d51-ebcf-45c7-a57e-b932ee726655": {
+      "person_id": "e43bd343-2021-4d47-a560-b61a7f8a1e01",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:a1526fa3-abe8-4709-a76f-bd5819fe6576": {
+      "person_id": "14618526-2754-4cbb-8a5e-e4be81ef6ed1",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:f068e286-ff43-44c7-8329-6b767f722a38": {
+      "person_id": "77572185-98f6-42b9-a497-4e32b8fff5b2",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:dd6f1efb-55a0-4b1d-8c70-a4ae8359b0ae": {
+      "person_id": "7332d51d-7fe9-4b0a-a121-4e7a44251a67",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:b5739d5d-6cdd-4a23-a43a-0e1ef22f48c7": {
+      "person_id": "71f23604-5f2e-47ac-b04f-36ab2236610d",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:a71b47be-386d-423c-8d05-0bac811dc010": {
+      "person_id": "228a5774-0e41-46c2-8f15-da2d1fdd22a2",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:17b04f9a-b10b-4500-ae23-4420164e1d82": {
+      "person_id": "42b3bdad-3c24-4d81-84f3-0f304e632d96",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national soutenue par Jean-Marie Le Pen conduite par Jean-Claude Martinez. Pour faire respecter les droits de la France et des Français, nos emplois, notre protection sociale, nos services publics, notre ruralité, notre sécurité et nos traditions dans une Europe sans la Turquie",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:2a4d230a-8883-4ab6-82a0-221a50704e4b": {
+      "person_id": "c6a0b720-ba73-4ce2-bc25-80bcf0151602",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:09fab546-157c-4b5e-9bd5-0779f0b12cdb": {
+      "person_id": "d54d3cbd-73eb-4155-8c28-863595ace86e",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:3fc34265-7ddb-4535-89d0-244bc67169ed": {
+      "person_id": "06b40bea-f1ea-4618-a0d1-244e3877ecf2",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "4",
+      "ballot_number": "2",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:f6adc8fd-03ea-45c1-bb0f-ebef12f0936a": {
+      "person_id": "fc46c7ab-8afa-4f17-bb43-e48ee990b722",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Liste conduite par Jean-Marie Le Pen : - pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France ; - pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:55255e71-d075-4de0-acd5-e874e9494420": {
+      "person_id": "12707189-2f0f-4530-83d4-4483eea60591",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Liste conduite par Jean-Marie Le Pen : - pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France ; - pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:0e62e511-8f23-4852-8466-be49fce9f962": {
+      "person_id": "f31a158a-0d3f-4fbd-8ef3-304e52b123c4",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:4a7720f1-9cc7-44b0-82a6-8a06e7b548da": {
+      "person_id": "beaf3761-4ce5-47f8-9d0f-003eb6e348f6",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:4d7b6405-3c56-41ce-bc86-afa4d1499186": {
+      "person_id": "ac6a66fd-2d21-4af3-a642-da53b2a2a7c1",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:3c582307-9bf5-4e1e-929e-515d841c9e22": {
+      "person_id": "acd985c0-d3c3-4781-a431-1cd2a47ed37a",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87": {
+      "person_id": "e1d7792a-dd15-4cc7-b873-fcd556133fce",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:b3af9f63-24c5-4f0e-8a3c-6909fe26a918": {
+      "person_id": "0fa06d20-4aca-4ac6-b6b5-67d6c8b0855a",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:fcbb342d-05a7-413c-b678-b76dc70e9751": {
+      "person_id": "afcd1c8a-9cda-4384-8459-9fabaa6d7613",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "3",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:ce80108c-0e16-418c-a17c-e7c69f1b603d": {
+      "person_id": "2ae28e70-ae8e-4267-bde0-d89ff6f83863",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:d80ab169-5469-4fda-bedf-8388c0f36354": {
+      "person_id": "ba933309-5ecc-4db7-8be8-23904792de9f",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "Philippe de Villiers",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:3202989c-261d-4760-9605-5ada24c0be47": {
+      "person_id": "fbb8600b-56da-4a54-9eb8-fc724fb70ed2",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:cb018b52-4b09-490f-8929-7522965e81e1": {
+      "person_id": "8a1c1fb7-c24d-41c1-9af0-8d07dc72d571",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "5",
+      "ballot_number": "2",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:4c1e6f8b-b1b7-4904-be7f-40edba94824e": {
+      "person_id": "83b6b887-210e-4ba5-9949-1d8b6985e491",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:cb0e3221-96bc-4c7c-9526-e4b49663065a": {
+      "person_id": "fb7cc63b-b5dc-4c97-acd6-f6530ed8340a",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:82402f4e-a7a8-4bda-9161-d12cc40e24b4": {
+      "person_id": "ed2ebb5a-2512-4b44-b552-86359c37d065",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:39dbd56f-ed43-44c2-be78-f2e0ff79910d": {
+      "person_id": "9d2cd96b-d536-40f9-a4b8-1631d06e9560",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:16a82b93-3ded-410d-b619-18b1a4d71be4": {
+      "person_id": "adc8404e-7139-48b2-beaa-61496315f8a8",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:bb3aa6f5-99ec-4818-901b-4a9a39c0b813": {
+      "person_id": "231bfeb4-3162-4e68-a046-876f62cfcb13",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "6",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:f9801985-796b-4148-8da7-b856d958a333": {
+      "person_id": "4f9dbe12-5e4b-4a75-bf50-f1d85d1499dc",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Liste Front national conduite par Marine Le Pen pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France, pour y défendre vos emplois, votre sécurité, vos libertés, votre niveau de vie et vos traditions, contre l'entrée de la Turquie dans l'Union européenne",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc": {
+      "person_id": "92982d70-8fae-4671-8da7-33db4ec53059",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:573b46a2-7d77-4ecd-87ee-4ed64164dcef": {
+      "person_id": "8ecf6f44-0e1c-461d-8d1a-262612b617a5",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:64640cf8-3b3a-4f80-b452-f19920e03855": {
+      "person_id": "03a32702-8975-4715-950d-b6522eabd823",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:8de73394-f25c-4310-ad72-0b24a6b6e488": {
+      "person_id": "c1c085ac-558a-4321-b9a2-3e35dd8dfc5b",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "4",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:4d8894af-6e75-4004-bbe2-1f69e73078c6": {
+      "person_id": "e42ec607-fb83-4f96-8f03-36843b75f5ca",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "5",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:42ec9646-d4ef-42c2-b672-26ca47c2ed48": {
+      "person_id": "54e51756-b1b5-4bf8-9125-89c9cdc128a4",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "L'Europe oui. Mais pas celle-là ! La gauche populaire et citoyenne. Liste présentée par le Parti communiste français, Alternative citoyenne, manifeste pour une alternative républicaine et sociale et des militantes et militants syndicaux, associatifs, féministes, altermondialistes, antiracistes, avec Marie-George Buffet et Claire Villiers. Tête de liste : Francis Wurtz",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:feb2c0eb-4026-4ac1-9883-4c282314ad74": {
+      "person_id": "db87e589-0c06-4a9c-b62e-3edecd57bc77",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:ecdf2908-41f6-4232-b301-c395ee6344dd": {
+      "person_id": "6145698c-86ec-4f9a-9fe3-b982d1622ce3",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:19d6329e-e25d-4864-8614-4660aefb5534": {
+      "person_id": "783005f0-f3b5-4355-ab3f-d28c7817dbeb",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "3",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:cdc32535-4615-4c63-b6b0-fbdc7d951d71": {
+      "person_id": "03368865-c6c7-4c1b-a227-c45d798d1da3",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts - Parti Vert européen",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:1288b4e1-b8b2-4c24-838f-7629d3ff90e9": {
+      "person_id": "ee47bd38-7b8c-4568-b5e2-5c39d72903c8",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "Philippe de Villiers",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:e85918ef-5ef3-4fe8-b982-b44baba237fd": {
+      "person_id": "9cb438fe-acdd-405b-ace6-d39b47653c1e",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "1",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:45bf6573-6124-410d-a6f2-5a02842f2fbc": {
+      "person_id": "870d853b-a7b0-4f4e-addf-1c1a7dd8d990",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "7",
+      "ballot_number": "2",
+      "other_list_name": "UDF-Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:a1a989db-6fe2-46e4-914b-4c5589e0ef17": {
+      "person_id": "c53c92c2-a10e-4d7b-af79-7ac10e3f2535",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, voyons la France en grand !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:e213908b-d89c-4006-a523-e7fe2479e3e8": {
+      "person_id": "6585022f-dc89-4dcd-ba32-9304968b9143",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "Et maintenant, l'Europe sociale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:44cb2a99-f1d3-4735-a940-79d9051e9289": {
+      "person_id": "f1b37ff1-38ad-4f1f-8f20-be5492fdfe88",
+      "election_id": "fr:election:european-parliament:2004",
+      "district_code": "8",
+      "ballot_number": "1",
+      "other_list_name": "Pour défendre l'outre-mer dans une Europe élargie Liste de l'Alliance conduite par Paul Vergès",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
     }
   }
 }

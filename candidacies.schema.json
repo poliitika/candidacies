@@ -107,7 +107,7 @@
         "mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}},
         "preference_votes": {
           "required": ["other_list_name"],
-          "if": {"properties": {"election_id": {"enum": ["cy:election:european-parliament:2009", "cy:election:european-parliament:2014", "cy:election:european-parliament:2024", "dk:election:european-parliament:2004", "dk:election:european-parliament:2009"]}}},
+          "if": {"properties": {"election_id": {"enum": ["cy:election:european-parliament:2004", "cy:election:european-parliament:2009", "cy:election:european-parliament:2014", "cy:election:european-parliament:2024", "dk:election:european-parliament:2004", "dk:election:european-parliament:2009"]}}},
           "else": {"required": ["ballot_number"]},
           "properties": {"election_id": {"pattern": "^[a-z]{2}:election:european-parliament:"}, "votes": false}
         }

@@ -9,7 +9,9 @@
     "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009",
-    "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls"
+    "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -447,6 +449,101 @@
           "checked_on": "2026-12-31",
           "comment": "One-based position within the party in the University of Malta first count. The original printed ballot remains unchecked.",
           "source": "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls"
+        }
+      ]
+    },
+    "mt:candidacy:05e3d62c-77f3-4a64-8d43-6c487a83b7b4": {
+      "person_id": "4d7ed451-8968-4bb1-a668-ea2beb345014",
+      "election_id": "mt:election:european-parliament:2004",
+      "district_code": "MT",
+      "ballot_number": "1",
+      "other_list_name": "Malta Labour Party",
+      "votes": 25287,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Position within the group in the national count workbook. The printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:706447b3-3bcd-4088-a6d9-af9e238b50ea": {
+      "person_id": "e681f3d9-a624-491f-a5b0-b0c12d7f208e",
+      "election_id": "mt:election:european-parliament:2004",
+      "district_code": "MT",
+      "ballot_number": "5",
+      "other_list_name": "Malta Labour Party",
+      "votes": 15371,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Position within the group in the national count workbook. The printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:3cc90624-3ddd-43dc-9778-fcdfad1a2d04": {
+      "person_id": "23d3cab8-c0ae-4279-82a0-693d77532c07",
+      "election_id": "mt:election:european-parliament:2004",
+      "district_code": "MT",
+      "ballot_number": "8",
+      "other_list_name": "Malta Labour Party",
+      "votes": 36958,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Position within the group in the national count workbook. The printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:46bd3a6c-3cc1-4906-92a1-792b081d8837": {
+      "person_id": "7824b93c-c201-4f25-89be-e982fb9cedf2",
+      "election_id": "mt:election:european-parliament:2004",
+      "district_code": "MT",
+      "ballot_number": "1",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 58899,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Position within the group in the national count workbook. The printed ballot remains unchecked."
+        }
+      ]
+    },
+    "mt:candidacy:2b8e3e94-535e-4198-84af-bae64833e7e1": {
+      "person_id": "f7219606-975a-49e4-8313-969ffec71aa4",
+      "election_id": "mt:election:european-parliament:2004",
+      "district_code": "MT",
+      "ballot_number": "2",
+      "other_list_name": "Partit Nazzjonalista",
+      "votes": 8782,
+      "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+      "elected": true,
+      "elected_source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+      "flags": [
+        {
+          "field": "ballot_number",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Position within the group in the national count workbook. The printed ballot remains unchecked."
         }
       ]
     }

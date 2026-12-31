@@ -36,6 +36,7 @@ EP_PREFERENCES = {
     'bg:election:european-parliament:2014': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
+    'cy:election:european-parliament:2004': 2,
     'cy:election:european-parliament:2009': 2,
     'cy:election:european-parliament:2014': 2,
     'cy:election:european-parliament:2019': 2,
@@ -55,6 +56,7 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:2004': 0,
     'fr:election:european-parliament:2009': 0,
     'fr:election:european-parliament:2014': 0,
     'fr:election:european-parliament:2019': 0,
@@ -93,6 +95,7 @@ EP_PREFERENCES = {
     'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
+    'sk:election:european-parliament:2004': 1,
     'sk:election:european-parliament:2009': 2,
     'sk:election:european-parliament:2014': 2,
     'sk:election:european-parliament:2019': 2,
@@ -100,6 +103,7 @@ EP_PREFERENCES = {
 }
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
+    'be:election:european-parliament:2004': 'list',
     'be:election:european-parliament:2009': 'list',
     'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
@@ -113,6 +117,7 @@ EP_TARGETS = {
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
+    'mt:election:european-parliament:2004': 'candidate',
     'mt:election:european-parliament:2009': 'candidate',
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
@@ -121,6 +126,7 @@ EP_TARGETS = {
     'nl:election:european-parliament:2014': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
+    'pl:election:european-parliament:2004': 'candidate',
     'pl:election:european-parliament:2009': 'candidate',
     'pl:election:european-parliament:2014': 'candidate',
     'pl:election:european-parliament:2019': 'candidate',
@@ -156,6 +162,7 @@ EP_GAPS = {
     ('lt:election:european-parliament:2009', 5): {8},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},
+    ('pl:election:european-parliament:2004', '8', 3): {3},
     ('pl:election:european-parliament:2009', '4', 3): {4, 10},
     ('pl:election:european-parliament:2009', '6', 4): {1},
     ('pl:election:european-parliament:2009', '10', 8): {7},
@@ -450,8 +457,8 @@ def validate(data, elections):
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
                     or int(ballot) > district['candidates']):
                 raise ValueError('Invalid Irish constituency ballot position')
-        cyprus = eid in ('cy:election:european-parliament:2009', 'cy:election:european-parliament:2014',
-                         'cy:election:european-parliament:2024')
+        cyprus = eid in ('cy:election:european-parliament:2004', 'cy:election:european-parliament:2009',
+                         'cy:election:european-parliament:2014', 'cy:election:european-parliament:2024')
         # In 2009 two overseas section winners were not the heads of their French lists.
         section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
                         and group.get('district_votes', {}).get(code) in (70514, 103247))
@@ -501,7 +508,8 @@ def validate(data, elections):
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
                 total = group['votes']
-                if eid in ('be:election:european-parliament:2009', 'be:election:european-parliament:2014',
+                if eid in ('be:election:european-parliament:2004',
+                           'be:election:european-parliament:2009', 'be:election:european-parliament:2014',
                            'be:election:european-parliament:2019', 'be:election:european-parliament:2024'):
                     # A voter can mark every principal candidate once on the selected college list.
                     limit, total = size, group['district_votes'][code]

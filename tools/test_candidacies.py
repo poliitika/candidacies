@@ -253,7 +253,7 @@ class CandidacyTest(unittest.TestCase):
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'hu', 'lt', 'pt', 'se', 'si'))
+        contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -305,7 +305,7 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(a, **change))
             with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
                 check(a, dict(b, other_list_name='A', preference_votes=0))
-            limit = {'cy': 2, 'cz': 2, 'gr': 4, 'lt': 5, 'sk': 2}.get(cc, 1)
+            limit = {'cy': 2, 'cz': 2, 'gr': 4, 'lt': 5, 'sk': 1 if year == 2004 else 2}.get(cc, 1)
             lists[0]['candidates'] = limit + 1
             full = [dict(a, person_id=str(uuid4()), ballot_number=str(i + 1)) for i in range(limit)]
             check(*full)
@@ -362,6 +362,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_polish_list_gaps_are_local_to_a_district(self):
         for year, code, number, gaps, valid in [
+                (2004, '8', 3, ('3',), '10'),
                 (2009, '4', 3, ('4', '10'), '9'), (2009, '6', 4, ('1',), '10'),
                 (2009, '10', 8, ('7',), '10'), (2014, '7', 2, ('3',), '10'), (2014, '9', 5, ('9',), '10')]:
             eid = f'pl:election:european-parliament:{year}'
@@ -443,7 +444,7 @@ class CandidacyTest(unittest.TestCase):
 
         marks = dict(other_list_name='A', preference_votes=10)
         independent = dict(independent=True, votes=5)
-        for year in (2009, 2014, 2024):
+        for year in (2004, 2009, 2014, 2024):
             eid = f'cy:election:european-parliament:{year}'
             check(marks, marks, independent)
             for row in (dict(marks, preference_votes=11), dict(marks, ballot_number='1'),
@@ -457,10 +458,12 @@ class CandidacyTest(unittest.TestCase):
     def test_european_positions_and_types_of_personal_votes(self):
         for cc, year, target in [('lv', 2009, 'list'), ('lv', 2014, 'list'),
                                  ('lv', 2019, 'list'), ('lv', 2024, 'list'),
+                                 ('mt', 2004, 'candidate'),
                                  ('mt', 2009, 'candidate'), ('mt', 2014, 'candidate'),
                                  ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
                                  ('nl', 2009, 'candidate'), ('nl', 2014, 'candidate'),
                                  ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
+                                 ('pl', 2004, 'candidate'),
                                  ('pl', 2009, 'candidate'), ('pl', 2014, 'candidate'),
                                  ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2004, 'list_or_candidates'), ('lu', 2009, 'list_or_candidates'),
@@ -513,7 +516,7 @@ class CandidacyTest(unittest.TestCase):
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
 
     def test_college_preferences_constituency_order_and_independent_options(self):
-        for cc, year in [('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
+        for cc, year in [('be', 2004), ('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
                          ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},

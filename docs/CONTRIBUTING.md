@@ -25,15 +25,19 @@ In 2004 Austrian and Slovenian voters could mark one preference. Use the origina
 
 In 2004 Lithuania allowed up to five preference marks. Preserve the gaps at list 3 position 5 and list 12 position 19. Only lists with a whole seat could receive remainder seats. For Luxembourg keep personal marks separate from list credits. Use the final count for the awards and the register for the positions.
 
+In France in 2004 use the amended register for all eight constituencies, including the overseas constituency. Check each declared winner against the closed list order. In Malta use the group positions in the count workbook, record first preferences in `votes` and check all 18 counts.
+
+In Poland in 2004 preserve the gap at district 8 list 3 position 3. Identify the two lists numbered 20 by district. Exclude the 5,553 votes credited only to lists from personal totals. In Slovakia in 2004 voters could mark one candidate. Check the 10% preference threshold within each list before filling the remaining seats in ballot order.
+
 In 2004 Danish voters could mark one candidate. Record these marks in `preference_votes`. For Hungary and Portugal use the original closed list positions. In Hungary the declaration verifies only positions up to each list’s seat count. Keep the ballot draw order and total candidate count open. In Portugal count regular positions in the published register and exclude substitutes.
 
 For the [2009 European Parliament results](../README.md#european-parliament-in-2009), check Austrian preferences against the 7% threshold and exclude the two later seats. Czech voters could mark two candidates. Keep the original positions after exclusions, even where an entire list lost eligibility. In Luxembourg use the final personal marks from 22 June for ranking and include the list-box votes only in the allocation by list.
 
 In 2009 use national ballot numbers 2–242 in Finland. Keep the two allied lists separate for nominations and combine their votes for seat allocation. In Latvia use the valid envelopes for the threshold and preserve the original list positions. In Portugal and Spain use closed list order and exclude substitutes. In Slovenia include the supplementary count and check personal preferences against the final declaration.
 
-For Denmark in 2004 and 2009 omit `ballot_number` because the detailed return does not establish printed order. Record Irish and Maltese first preferences in `votes` and verify the outcome after transfers. Use positions within each Irish constituency and within each Maltese group. Exclude Malta’s later Lisbon seat. For Poland preserve positions within district lists, including gaps for the four documented removals. Keep votes credited only to a list out of personal totals.
+For Denmark in 2004 and 2009 omit `ballot_number` because the detailed return does not establish printed order. Record Irish and Maltese first preferences in `votes` and verify the outcome after transfers. Use positions within each Irish constituency and within each Maltese group. Exclude Malta’s later Lisbon seat. For Poland in 2009 preserve positions within district lists, including gaps for the four documented removals. Keep votes credited only to a list out of personal totals.
 
-In Belgium in 2009 count principal candidates only. Preserve their personal marks before transfers and check the outcome after transfers within each college. Use closed list positions in Hungary. In the Netherlands keep the original position on the list and check the preference allocation before filling the remaining seats in list order.
+In Belgium in 2004 and 2009 count principal candidates only. Preserve their personal marks before transfers and check the outcome after transfers within each college. For 2009 use closed list positions in Hungary. In the Netherlands keep the original position on the list and check the preference allocation before filling the remaining seats in list order.
 
 For Greece in 2009 check the closed list order against the six nomination announcements. The national candidate count remains unknown. Preserve the three gaps in Lithuania’s original numbering and use the final ranking for awards. In Slovakia check the preference order against the 10% threshold on list votes and fill other seats in original order.
 
@@ -51,7 +55,7 @@ In the United Kingdom in 2009 check the 69 closed-list awards against [Research 
 
 In the United Kingdom in 2014 and 2019 check the voting rule in each district. In Great Britain and Gibraltar verify the one-based list position against the regional nomination statement and compare it with that list’s regional seat count. Keep list votes out of individual results. In Northern Ireland use one ballot order across the region, record first preferences in `votes` and check the declaration after transfers.
 
-For Cyprus in 2019 use the Ministry’s candidate numbers within each list. In 2009, 2014 and 2024 omit ballot positions because the returns do not establish them. Keep individual preference marks separate from votes for independents.
+For Cyprus in 2019 use the Ministry’s candidate numbers within each list. In 2004, 2009, 2014 and 2024 omit ballot positions because the returns do not establish them. Keep individual preference marks separate from votes for independents.
 
 For Italy use the declarations published on 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2009, 2014 and 2024. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
 
