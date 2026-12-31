@@ -1636,7 +1636,14 @@
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3572.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3585.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
-    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html"
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1698.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1739.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1730.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1737.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -26568,6 +26575,149 @@
       "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html",
       "elected": true,
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:89517264-51cd-4d56-a549-4b22f2faf601": {
+      "person_id": "38b7e38b-dcce-4fcb-8d58-9a88440b5901",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 196413,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:b5598972-7d89-4e7e-a1d5-0d035bd8cafc": {
+      "person_id": "f8ba8b5f-ced8-4ce4-b396-ff8785e8e4d9",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 116891,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:ea52c45b-2e12-4bc9-888a-51c10509242d": {
+      "person_id": "812a7208-6304-4e3f-b0be-9d51a080e4e0",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 108898,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:acedc5c8-4720-4b09-84ea-25ae21c0f6c5": {
+      "person_id": "bb6f7ae2-5638-4433-bcff-ae5d116ffadc",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 96592,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:60706f9d-2328-423c-95ed-96843b651c0b": {
+      "ballot_name": "Šarūnas BIRUTIS",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 75808,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:951699d3-8f69-4d19-af2f-decc94732760": {
+      "person_id": "98afbad4-353a-4c45-8694-3f6bad246ed7",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 101882,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1698.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:f6f234c0-a2b1-4cf6-8e13-08c77fbb6622": {
+      "ballot_name": "Aloyzas SAKALAS",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 84822,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1698.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:7d192345-d93d-4b0b-83a5-36a74c09e14b": {
+      "ballot_name": "Vytautas LANDSBERGIS",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tėvynės sąjunga (konservatoriai, politiniai kaliniai ir tremtiniai, krikščioniškieji demokratai)",
+      "preference_votes": 100701,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1739.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:968c3771-2eeb-4aa1-95ce-1aac08fabb2e": {
+      "ballot_name": "Laima Liucija ANDRIKIENĖ",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Tėvynės sąjunga (konservatoriai, politiniai kaliniai ir tremtiniai, krikščioniškieji demokratai)",
+      "preference_votes": 70284,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1739.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:d1cefe28-9057-456e-9707-6502ed0b42b4": {
+      "ballot_name": "Eugenijus GENTVILAS",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Liberalų ir centro sąjunga",
+      "preference_votes": 93796,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:6b16793b-6a90-4ef3-a955-e854e41ebbbb": {
+      "person_id": "f600565f-305f-40bf-9150-692685d5d709",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Liberalų ir centro sąjunga",
+      "preference_votes": 61486,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:6bfa66ad-e4c3-4370-91c9-6532ec9e22bb": {
+      "ballot_name": "Kazimira Danutė PRUNSKIENĖ",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Valstiečių ir Naujosios demokratijos partijų sąjunga",
+      "preference_votes": 48852,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1730.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
+    },
+    "lt:candidacy:6715fbcd-a0cb-48c5-a823-22f767f22343": {
+      "ballot_name": "Rolandas PAVILIONIS",
+      "election_id": "lt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Liberalų demokratų partija",
+      "preference_votes": 54676,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1737.htm",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm"
     }
   }
 }

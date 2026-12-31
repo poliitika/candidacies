@@ -7,7 +7,9 @@
     "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
     "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
-    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -274,6 +276,72 @@
       "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
       "elected": true,
       "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:7f4045d2-9c7e-42c4-bae9-76658caba7ea": {
+      "person_id": "7bb72e97-fcee-419e-8969-2d2a48a8e1f9",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DP - Demokratesch Partei",
+      "preference_votes": 22179,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:8d43c41b-5301-4ca5-9214-0c157f326564": {
+      "person_id": "f032445f-ba5c-4cf5-aae7-d3134e0a522b",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LSAP - d'Sozialisten",
+      "preference_votes": 14461,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:2b5d4a7b-bad5-4c54-8392-547a6055e434": {
+      "person_id": "e2bc1e2c-2500-4e97-bade-9a7632426367",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Déi Gréng",
+      "preference_votes": 13828,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8": {
+      "person_id": "e2436007-9300-4489-b174-af22b360b9af",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 41535,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:f45308ea-5e69-45b9-b083-06da7019835b": {
+      "person_id": "a47567d1-5796-47c9-a7fc-4b7cc124ac8b",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 25228,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
+    },
+    "lu:candidacy:c2bd54d7-8270-403b-9e96-35b65ee67531": {
+      "person_id": "f3d26af2-5fa6-4518-baaf-369350262e45",
+      "election_id": "lu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CSV - Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 16929,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf"
     }
   }
 }

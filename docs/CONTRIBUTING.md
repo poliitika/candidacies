@@ -23,6 +23,8 @@ For the [2004 European Parliament results](../README.md#european-parliament-in-2
 
 In 2004 Austrian and Slovenian voters could mark one preference. Use the original list positions. In Austria check the 7% threshold and in Slovenia test whether the preferences exceed the list vote divided by twice the number of candidates. In Spain retain numbers 1–16 and 18–32, use closed list order and exclude substitutes.
 
+In 2004 Lithuania allowed up to five preference marks. Preserve the gaps at list 3 position 5 and list 12 position 19. Only lists with a whole seat could receive remainder seats. For Luxembourg keep personal marks separate from list credits. Use the final count for the awards and the register for the positions.
+
 In 2004 Danish voters could mark one candidate. Record these marks in `preference_votes`. For Hungary and Portugal use the original closed list positions. In Hungary the declaration verifies only positions up to each list’s seat count. Keep the ballot draw order and total candidate count open. In Portugal count regular positions in the published register and exclude substitutes.
 
 For the [2009 European Parliament results](../README.md#european-parliament-in-2009), check Austrian preferences against the 7% threshold and exclude the two later seats. Czech voters could mark two candidates. Keep the original positions after exclusions, even where an entire list lost eligibility. In Luxembourg use the final personal marks from 22 June for ranking and include the list-box votes only in the allocation by list.
@@ -43,7 +45,7 @@ For the [2024 European Parliament list results](../README.md#european-parliament
 
 For the Belgian colleges in 2014, 2019 and 2024, verify list positions and personal marks within each college before the distribution of list votes. Ireland and Malta used the single transferable vote. Record first preferences in `votes` and check the outcome after transfers. Ireland used one order per constituency. In Malta the position restarts by party. Check Romania’s independent options 13–16 separately from the closed lists.
 
-In Sweden in 2009 verify the original position on the formally submitted list. A voter could mark one name. Check the 5% threshold within each list before awarding the remaining seats in printed order. Exclude both additional seats from 2011.
+In Sweden in 2004 and 2009 verify the original position on the formally submitted list. A voter could mark one name. Check the 5% threshold within each list before awarding the remaining seats in printed order. For 2009 exclude both additional seats from 2011.
 
 In the United Kingdom in 2009 check the 69 closed-list awards against [Research Paper 09/53](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md#checking-the-69-closed-list-winners), pages 8–18. Count awards within each list to obtain the one-based list position. Use the Greater London Authority’s candidate appendix in London and regional declarations in East of England, West Midlands, South East and Scotland. Check Northern Ireland first preferences in `votes` and omit `ballot_number` because the official count gives no ballot numbers.
 

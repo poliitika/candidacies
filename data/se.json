@@ -5,6 +5,8 @@
     "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
     "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
     "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip",
+    "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+    "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf",
     "https://web.archive.org/web/20090912165245id_/http://www.val.se/val/ep2009/slutresultat/protokoll_00E.pdf",
     "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
     "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
@@ -906,6 +908,215 @@
       "elected": true,
       "source": "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
       "elected_source": "https://web.archive.org/web/20090912165245id_/http://www.val.se/val/ep2009/slutresultat/protokoll_00E.pdf"
+    },
+    "se:candidacy:3c863ac5-27f8-4266-a5de-8c607e535a05": {
+      "person_id": "b906611f-a4f1-439e-a85c-3284504697ce",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Moderata Samlingspartiet",
+      "ballot_number": "2",
+      "preference_votes": 84596,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:4f5d1254-2b90-4e5a-bfa9-aa1d36c83745": {
+      "person_id": "b4210a08-9c62-443b-b6b0-f2912b105724",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Moderata Samlingspartiet",
+      "ballot_number": "1",
+      "preference_votes": 74764,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:f2efe22f-a351-42a2-a37f-90f658f32cab": {
+      "person_id": "18afaa88-5a8e-4beb-8540-d9e0a51b8961",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Moderata Samlingspartiet",
+      "ballot_number": "3",
+      "preference_votes": 28174,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:4ad034f8-8864-4966-8cdd-db61730b159e": {
+      "person_id": "f1599abf-8dc9-41f5-ad77-a63998594798",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Moderata Samlingspartiet",
+      "ballot_number": "4",
+      "preference_votes": 13505,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:b99613ce-1faf-4b0b-98a1-b40a6c765c3d": {
+      "person_id": "25e3324b-e25f-4620-866f-d9c8e2d737df",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "ballot_number": "1",
+      "preference_votes": 56698,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:996420c3-8a9f-4fc4-8c14-ee4cb4c66763": {
+      "person_id": "1664eb59-d782-413c-9680-a39619aad5e4",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet liberalerna",
+      "ballot_number": "1",
+      "preference_votes": 82827,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:69c5e2b2-f81e-4210-ae75-99a975904282": {
+      "person_id": "26781202-6939-426c-b2fe-c5ddda17f296",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet liberalerna",
+      "ballot_number": "3",
+      "preference_votes": 17451,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:6f960bdb-4d7b-476f-8ac9-08bc6ac311aa": {
+      "person_id": "6d9245bb-a388-4191-a2e6-ffdcb658be69",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Kristdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 53213,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:6ed3606d-d1b9-4af9-8c18-2ae6f699951a": {
+      "person_id": "63bcb83c-abe3-471e-b0fe-26e41bed040b",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "1",
+      "preference_votes": 79855,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:9d8c756c-355b-4e3a-8967-a0b185201c0d": {
+      "person_id": "1b7db986-37d8-4438-a21e-ed1446faf61f",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "7",
+      "preference_votes": 41987,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:3b040580-000c-4fbc-b3ad-8da266388c4d": {
+      "person_id": "7456e9b5-1078-4500-a842-fb3ab69c866a",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "31",
+      "preference_votes": 32436,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:84aef4f6-84bb-456c-85bc-ff6ca5f5e58f": {
+      "person_id": "6b204fea-9fcb-46e9-afa5-3b3b4e1c997e",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "2",
+      "preference_votes": 25672,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:9dbdeb9c-7810-46a0-a619-623b6be97f90": {
+      "person_id": "9de0b29c-e3e3-463b-997e-fa50ee2a2292",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Arbetarepartiet-Socialdemokraterna",
+      "ballot_number": "3",
+      "preference_votes": 20576,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:2fc12b69-f3eb-429d-8eb1-f7e09b57c1d0": {
+      "person_id": "edf8342c-3923-4844-842c-e2cf0aa1e0e2",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 174633,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:ae71154d-d4a1-450f-8d57-246d37a42767": {
+      "person_id": "3790dae7-f99f-45df-b145-f90746a7c51d",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "2",
+      "preference_votes": 7315,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:b1eb500f-f6cb-4af6-ab6f-649d917c9c68": {
+      "person_id": "5a13c021-2e8d-4705-be40-03d9b9155612",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet de gröna",
+      "ballot_number": "1",
+      "preference_votes": 25710,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:5bf16b24-d3ca-4cec-8f12-a2226eeda0a9": {
+      "person_id": "7f215a40-4e89-4f72-a161-bdec5b4339f3",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Junilistan",
+      "ballot_number": "1",
+      "preference_votes": 132254,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:4d8e30c8-6a06-4e0a-9d62-737670928de9": {
+      "person_id": "51c6f80a-ac89-4083-9bcf-249f1099b818",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Junilistan",
+      "ballot_number": "2",
+      "preference_votes": 22263,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
+    },
+    "se:candidacy:301b1f26-9138-4d9e-bbc4-ae3e8e928b16": {
+      "person_id": "f97e2033-6a6e-42c6-8be3-d0e40e757279",
+      "election_id": "se:election:european-parliament:2004",
+      "district_code": "00",
+      "other_list_name": "Junilistan",
+      "ballot_number": "3",
+      "preference_votes": 10585,
+      "elected": true,
+      "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+      "elected_source": "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf"
     }
   }
 }
