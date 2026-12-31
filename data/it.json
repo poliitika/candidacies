@@ -4,9 +4,11 @@
     "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
     "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
-    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+    "https://www.eunews.it/2014/05/26/europee-i-nomi-degli-eletti-in-italia/"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8": {
       "person_id": "474a53a9-9c41-4c86-b7e8-2c0d6c585add",
@@ -1518,6 +1520,744 @@
       "elected": true,
       "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf"
+    },
+    "it:candidacy:2e2b0c59-4cd5-43a9-9cf4-a61c15985a71": {
+      "person_id": "747a5acc-af57-45f4-924b-240df37eb857",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:67fd0cc0-fb63-4dfc-9b04-9427758bed55": {
+      "person_id": "eb730213-163f-4fb8-a701-84a70d750c1c",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:5a39eab8-ddb4-4e81-89d4-220ac4c86028": {
+      "person_id": "9ae56c4d-6e9a-4ab0-ae17-6585ce137bd0",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:abb72849-ce33-4f40-a0d1-5b0f6e365b1c": {
+      "person_id": "96e637f9-919f-4aa8-90ed-38f87e9efe46",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:e63413de-2ef5-4e2f-9b7d-a9cc40486d97": {
+      "person_id": "cf5662fd-88ba-4044-9ecf-d916f586eea9",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:451660e3-6839-4968-826a-8198731fb790": {
+      "person_id": "6042918d-97cd-45fb-897e-a3eaea314dd0",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:163f3269-81d4-4e30-86cb-c50b2c6aaf1d": {
+      "person_id": "a1ee9503-276e-403e-8c7d-29fa722a4f2c",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:64dc90f5-925c-4f94-9931-37581637dc2c": {
+      "person_id": "d5248928-9e6f-472e-b670-61881a42f704",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 8,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:5f0a0f35-52b3-4840-9db7-7a90db1e0528": {
+      "person_id": "3c2c2054-c503-4549-81be-138b9706d048",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico",
+      "result_row": 9,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:973677f4-e2ea-45a7-bc6d-e47150a48a23": {
+      "person_id": "f170d640-8955-428a-b8e9-ed9a87db0084",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:90538425-5051-44a0-8123-d3b9f726eea9": {
+      "person_id": "a7d26911-4cae-403b-b6e8-298feaeec14f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:57d6a959-2df1-4188-b0d9-1b80c76936b8": {
+      "person_id": "34fb8c9b-7fd7-489e-b0b5-448e17056d72",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:47cea47b-0068-4019-8cae-1f16485d5858": {
+      "person_id": "3c9b9382-3f29-411a-a363-84dd0cc99f41",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:b77f8f71-afac-42a5-897f-bbde1d5f22fb": {
+      "person_id": "f5163786-9eb7-40b1-8b79-077cd0041124",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:b7ab1c94-2a4c-4ed6-9662-9328f358b453": {
+      "person_id": "7a3ee5ca-d7df-4553-a16e-8415465d868a",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:08650671-4c54-4a40-a85e-ed8be5fa3f86": {
+      "person_id": "7383784f-783c-4d65-9c9b-68e939a4009a",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:0f65ce46-dd4f-4b06-9342-eab5cce02f1e": {
+      "person_id": "26ce5ab6-ff45-465f-8bf0-fc3e3d38a7a4",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:b261503f-edc6-4796-be47-167c190f1052": {
+      "person_id": "3e99d269-9e1b-4331-9a71-adc53ed692e0",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:6c36a84c-e848-4668-b066-fa6369e1177f": {
+      "person_id": "ecd8bfd2-bd25-4f05-9ba0-94c91a183338",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:81313dfe-d066-4d09-8862-7bc2323c8f5f": {
+      "person_id": "d63b9a9d-3db6-43ef-927a-dac9026ac461",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:31853726-29ad-4719-bf50-8adf21f2c4a4": {
+      "person_id": "3688d429-1175-45e6-9812-411fdb4ef895",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:901a3906-1f05-4dc6-a13a-cae86498e61d": {
+      "person_id": "3ccf4622-0302-48c5-b5e2-4dc5df62de6c",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:57112099-d356-4456-9625-932b2968b283": {
+      "person_id": "3c6f0606-f3d8-4dc0-836c-03eef87a8981",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:044a4b9e-6177-40ce-ba41-7370c4f0bb5f": {
+      "person_id": "906336ad-dc88-4af2-86ee-4d5aebbcbe74",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:91c4a88a-7b59-49fa-a824-3c234e0f062f": {
+      "person_id": "2523c00c-6829-440b-be91-d7ab6f77be4c",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:81c1c424-34d3-4374-9551-b7e54e97dfdc": {
+      "person_id": "916faf5e-80c8-406a-8d71-7bb2209fe5f2",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:063b31a5-dd0d-404f-bde9-5457b47976c5": {
+      "person_id": "386b3c80-7fbe-4b02-bf4a-bc359b8c5342",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:9f07552f-adee-486c-a4c5-943971d8f924": {
+      "person_id": "5b4a8423-d294-4941-bd8d-c51760f2a60f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:df76879e-9f68-4836-8ecb-2b6e2aa46a95": {
+      "person_id": "7442cbba-814e-4f75-bbfb-b848bacdcedf",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "Partito Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:bc07f705-d3f4-4325-abb1-bedbb070e790": {
+      "person_id": "10bb9d61-6748-4e09-be63-ad7eb551ea4b",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "Partito Democratico",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:85b419ab-fe6c-486b-9ed0-17a0ee05c116": {
+      "person_id": "18d8e853-a588-404d-8cad-3c8c5bf0efd6",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "Partito Democratico",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:3258c60a-b282-46bb-acaf-25c8c97763d3": {
+      "person_id": "f92ddf26-32a6-40c7-a90d-66a75d74a650",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:a6131619-1086-494d-a7fb-e06d164f0f3d": {
+      "person_id": "b4f3b068-ba5d-4a1b-b127-97671adeea5b",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:77dd29b4-993d-4516-99ba-9ff4e4338552": {
+      "person_id": "205f25db-bf55-4484-b045-8b70f26ec483",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:abf2a13d-d3a2-4503-a42d-bca70f335056": {
+      "person_id": "41088143-c14b-47db-a964-4423602c392c",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:f6757e20-235f-405e-be49-3104258e8f5e": {
+      "person_id": "e3e36e81-939e-4f14-ba58-9232b5a5165f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:aef26fd9-5afb-4dcf-bac8-c52a44673aaa": {
+      "person_id": "c73b76d1-defd-4091-a062-9d839ef6107b",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:746f70d1-cd78-41d9-b587-7ebd0068f505": {
+      "person_id": "74cb3d59-f2ef-4b3b-b84c-200f3e287be8",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:832a171e-f508-4c66-ad91-f78634e0f3df": {
+      "person_id": "c8494faf-c1e9-46fb-93ee-167247e2a71e",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:10874036-aa2e-4845-a307-8ba691ded128": {
+      "person_id": "681c2333-0cf1-44d5-906d-b9b953e49818",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:8841b072-c23f-40c1-adfa-65d1fb56442c": {
+      "person_id": "d66e9455-d53e-4840-8039-9151cb265992",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:d9959a04-8418-4209-acd5-fa0926d7eb04": {
+      "person_id": "37232e48-ba06-45e4-bdb4-9aaf35b6498b",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:4ed27c0b-441e-478a-a3ff-e1a8cccc1249": {
+      "person_id": "3b95aabf-2520-40a8-bb9e-445a5d264baa",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:0c961f7b-77e6-4034-9061-6aed874abf22": {
+      "person_id": "5c33b34a-4065-4c54-92a4-4b802d9aa510",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:eed18796-1f9e-44b5-aa75-c0db01b5d670": {
+      "person_id": "608fcb82-a33c-4e9f-89db-608762874b68",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:23881f68-e185-411e-b328-d79495f8b018": {
+      "person_id": "d5bc8243-f970-4cdb-b0ab-ec92d1e0e545",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:f6824891-5dfa-4c67-acf8-ca8414cc00d7": {
+      "person_id": "fc75a323-e38e-475a-b4bd-a3313e5823de",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:a7ffe08a-4c70-43dc-a986-64665e846148": {
+      "person_id": "6a09f11c-d843-4d5d-84eb-b17c064224d0",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "Movimento 5 Stelle",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:7b18bdd7-c468-4584-82c2-6c1e32986683": {
+      "person_id": "84851a6e-c9a5-495e-b0f9-e5d5746cfe62",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:607efd3e-3aec-4b45-9c44-f776aa623d37": {
+      "person_id": "5b1f07f4-2ba4-4e6e-b72d-f9ebfa80b8ea",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:787ddb70-645c-4350-8aad-76dc6e248921": {
+      "person_id": "07153b79-8552-4903-a5e8-08979490af2a",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:e70b5eb4-daee-457a-aea0-c1342913ce4a": {
+      "person_id": "0ec5c472-6092-45c5-95c4-c3066daded6f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:724ac9ef-eedb-433e-ad94-762a748abfe4": {
+      "person_id": "18bfa839-6290-4173-8b5b-78920aad2535",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:7173dfcc-2da2-4eb8-8a2b-1b151f1f4c87": {
+      "person_id": "2c482b1f-5096-427c-8bde-667806bf6de2",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:214b709a-26f2-4cef-9b2a-841181be871e": {
+      "person_id": "585f80cb-1108-48cf-b290-2c5a335aeee5",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:0584009a-84d5-4140-b360-c23d9e92ac83": {
+      "person_id": "36d4b18f-22c7-4fd6-b133-bb514e4df57d",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:a4dd8101-d9b4-46d9-88d2-95b21f2fccd5": {
+      "person_id": "d15ccfbc-6693-4f82-97cf-d012d08ee8ed",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:11d27340-1109-450c-b299-c47fa2047ac1": {
+      "person_id": "9e9b1aaa-35b8-4928-a7b8-c8a92f787a45",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:78c23dcc-b723-49e4-ad9d-21acf23f0b19": {
+      "person_id": "7ecdd4cf-85a0-45db-b4dc-9c744318d56f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:34e9c423-e8ff-407e-8430-8abeabbc0d50": {
+      "person_id": "ec0a0bdb-40d5-419c-9703-1de5fa1ad1ec",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:49c0c727-732d-4de4-9fea-eb56cda2f605": {
+      "person_id": "6c83bbb5-ea8d-4bc5-9d27-193c6559e285",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "FORZA ITALIA",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:c7d5cd66-0985-488a-a61c-adf2df14e0f6": {
+      "person_id": "d53ab721-28a5-4802-979a-51a0ad726b9e",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Lega Nord per l’indipendenza della Padania",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:2d12dfe2-96c4-4e2f-94e7-4715adcf498b": {
+      "person_id": "2b457b38-4547-428e-b385-cfcdc1e40ddb",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "Lega Nord per l’indipendenza della Padania",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:41b2d0c3-59bd-4c02-8933-e476b54769b7": {
+      "person_id": "4a7e3693-8c7d-4249-98ac-4d9bda7595fd",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Lega Nord per l’indipendenza della Padania",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:99bea409-4765-4a66-9993-9e9cebe0bcf9": {
+      "person_id": "bca97a2f-8fbd-42b1-a0fb-95218811c1a5",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Lega Nord per l’indipendenza della Padania",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:7e1f8ce6-6248-4844-a57c-5d66c2036fea": {
+      "person_id": "811964b2-13d0-46e1-81af-d21e534fe69d",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "Lega Nord per l’indipendenza della Padania",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:0214c4c2-342c-48a0-8e90-7991735de690": {
+      "person_id": "2255a549-b742-4df1-ba15-59f00a5731b6",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "NUOVO CENTRO DESTRA (NCD) – UNIONE DEI DEMOCRATICI CRISTIANI E DEMOCRATICI DI CENTRO (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:2255ff82-88a0-4e80-a8aa-b14aa1b3284f": {
+      "person_id": "665941cb-3e1e-45c4-9833-ced952ef812e",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "NUOVO CENTRO DESTRA (NCD) – UNIONE DEI DEMOCRATICI CRISTIANI E DEMOCRATICI DI CENTRO (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:c86acfaf-db4f-4821-afda-5cb8fb240a76": {
+      "person_id": "3a6dbb6f-7e06-4533-9300-5ba93e8c0517",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "V",
+      "other_list_name": "NUOVO CENTRO DESTRA (NCD) – UNIONE DEI DEMOCRATICI CRISTIANI E DEMOCRATICI DI CENTRO (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:eddb483b-6ae8-4481-ba12-4144db3ff9ae": {
+      "person_id": "da99a4ba-0b0a-431b-89ec-7842043ebf99",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "I",
+      "other_list_name": "L’ALTRA EUROPA CON TSIPRAS",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:b5f5e4fc-d9a3-4c22-88a5-64de226efcb2": {
+      "person_id": "7a58ca8f-be45-446c-85fa-4c4d38ce850f",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "III",
+      "other_list_name": "L’ALTRA EUROPA CON TSIPRAS",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:07e60334-55f4-491f-a0b0-116056c39a0f": {
+      "person_id": "771ef9e2-faeb-44e4-aaa6-c01c9b7dc073",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "IV",
+      "other_list_name": "L’ALTRA EUROPA CON TSIPRAS",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf"
+    },
+    "it:candidacy:42f6b224-eb7d-4856-ab7c-9789909e5756": {
+      "person_id": "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac",
+      "election_id": "it:election:european-parliament:2014",
+      "district_code": "II",
+      "other_list_name": "Südtiroler Volkspartei – SVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://www.eunews.it/2014/05/26/europee-i-nomi-degli-eletti-in-italia/",
+          "comment": "The declaration lists the linked PD and SVP winners together in district II. The 26 May electoral report identifies the third winner as the sole SVP winner. The result row counts winners on that list only."
+        }
+      ]
     }
   }
 }

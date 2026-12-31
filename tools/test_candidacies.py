@@ -251,7 +251,7 @@ class CandidacyTest(unittest.TestCase):
     def test_european_list_positions_and_preference_limits(self):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
-        contests.extend((cc, 2014) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'pt', 'se', 'si', 'sk'))
+        contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -506,7 +506,11 @@ class CandidacyTest(unittest.TestCase):
                         check(dict(win, ballot_number=pos))
 
     def test_uk_regional_lists_and_northern_ireland_first_preferences(self):
-        eid = 'gb:election:european-parliament:2019'
+        for year in (2014, 2019):
+            with self.subTest(year=year):
+                self.check_uk_ballots(f'gb:election:european-parliament:{year}')
+
+    def check_uk_ballots(self, eid):
         groups = [dict(name=name, seats=2, votes=10, district_candidates={'L': 3, 'NI': 1},
                        district_seats={'L': 1, 'NI': 1}) for name in ('A', 'B')]
         districts = {'L': dict(list_vote_target='list'), 'NI': dict(list_vote_target='candidate', candidates=2)}

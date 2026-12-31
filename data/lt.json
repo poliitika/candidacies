@@ -1621,7 +1621,15 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-29804.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-30084.html",
-    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5046.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4895.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4953.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5055.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4947.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5087.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html"
   ],
   "retrieved_on": "2026-12-30",
   "candidacies": {
@@ -26300,6 +26308,127 @@
       "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28068.html",
       "elected": true,
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpIsrinktiNariai.html"
+    },
+    "lt:candidacy:bf980ce7-df96-45ff-9c6f-7a3985c1438c": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Gabrielius LANDSBERGIS",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 95990,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5046.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:41176c53-ecee-48c9-b075-c66f4f8011fd": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Algirdas SAUDARGAS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 80290,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5046.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:22708c6a-2ebb-4888-98b4-adb45cc7bf2f": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Vilija BLINKEVIČIŪTĖ",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 98166,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4895.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:a96079cb-b275-432b-a7db-0051eaafa14a": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Zigmantas BALČYTIS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 73581,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4895.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:f5ccf2c2-69a2-4ad6-a4a8-7851a7f5fd69": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Antanas GUOGA",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Lietuvos Respublikos liberalų sąjūdis",
+      "preference_votes": 97907,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4953.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:665789f8-39fe-4f40-9874-3c5b7c53e45c": {
+      "person_id": "0fcb8e3c-0cf1-4088-a88f-29b88b2af697",
+      "election_id": "lt:election:european-parliament:2014",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Lietuvos Respublikos liberalų sąjūdis",
+      "preference_votes": 93591,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4953.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:421bd375-d9fe-4842-a5e0-0eb55a74680b": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Rolandas PAKSAS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partija Tvarka ir teisingumas",
+      "preference_votes": 76065,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5055.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:8b990d81-4d08-488a-afc7-029776d09852": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Valentinas MAZURONIS",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partija Tvarka ir teisingumas",
+      "preference_votes": 47132,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5055.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:ff36dcd9-9b8b-48e3-93b9-735ecbbe7537": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Viktor USPASKICH",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 56651,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4947.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:9ad8c866-c9d6-45ff-a2ab-a6ed496af410": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Valdemar TOMAŠEVSKI",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lenkų rinkimų akcijos ir Rusų aljanso koalicija „Valdemaro Tomaševskio blokas“",
+      "preference_votes": 44272,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5087.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:eb76a1f4-853e-48d7-998f-ece54f5348b2": {
+      "election_id": "lt:election:european-parliament:2014",
+      "ballot_name": "Ramūnas KARBAUSKIS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos valstiečių ir žaliųjų sąjunga",
+      "preference_votes": 35509,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
     }
   }
 }

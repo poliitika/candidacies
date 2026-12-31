@@ -123,7 +123,7 @@
           "anyOf": [{"required": ["other_list_name"]}, {"required": ["combined_nominations"]}]
         },
         "else": {
-          "if": {"properties": {"election_id": {"enum": ["it:election:european-parliament:2019", "it:election:european-parliament:2024"]}}},
+          "if": {"properties": {"election_id": {"enum": ["it:election:european-parliament:2014", "it:election:european-parliament:2019", "it:election:european-parliament:2024"]}}},
           "then": {
             "required": ["other_list_name", "result_row", "elected"],
             "properties": {"elected": {"const": true}, "ballot_number": false, "votes": false}
@@ -145,7 +145,7 @@
         "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
         "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number or original position on a list. Check whether numbering restarts by council, constituency or list. Never a person ID."},
-        "result_row": {"type": "integer", "minimum": 1, "description": "One-based source position. Finnish workbooks include headings and blanks. Italy in 2019 and 2024 counts proclaimed winners within each district list after district choices."},
+        "result_row": {"type": "integer", "minimum": 1, "description": "One-based source position. Finnish workbooks include headings and blanks. Italy in 2014, 2019 and 2024 counts proclaimed winners within each district list after district choices."},
         "combined_nominations": {"const": true, "description": "Only the combined constituency association category is verified."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},

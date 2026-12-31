@@ -17,6 +17,7 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
 ITALIAN_DECLARATIONS = {
+    'it:election:european-parliament:2014': 'https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf',
     'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
@@ -51,6 +52,7 @@ EP_PREFERENCES = {
     'hu:election:european-parliament:2014': 0,
     'hu:election:european-parliament:2019': 0,
     'hu:election:european-parliament:2024': 0,
+    'lt:election:european-parliament:2014': 5,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
     'pt:election:european-parliament:2014': 0,
@@ -362,7 +364,7 @@ def validate(data, elections):
                 raise ValueError('Duplicate Italian proclamation row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
-        if eid == 'gb:election:european-parliament:2019':
+        if eid in ('gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
             if 'list_vote_target' in election or target != ('candidate' if code == 'NI' else 'list'):
                 raise ValueError('Invalid UK regional ballot type')
             number_scope = code
