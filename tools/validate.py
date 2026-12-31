@@ -19,6 +19,7 @@ FI_WORKBOOKS = {
 }
 DISTRICT_DECLARATIONS = {
     'be:election:european-parliament:1999': 'https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf',
+    'it:election:european-parliament:1999': 'https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf',
     'it:election:european-parliament:2004': 'https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf',
     'it:election:european-parliament:2009': 'https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf',
     'it:election:european-parliament:2014': 'https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf',
@@ -26,6 +27,7 @@ DISTRICT_DECLARATIONS = {
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
 NATIONAL_DECLARATIONS = {
+    'gr:election:european-parliament:1999': 'https://ikarianews.gr/archives/47561',
     'pt:election:european-parliament:1999': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf',
     'ro:election:european-parliament:2009': 'https://www.ilegis.ro/oficiale/index/act/106941',
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
@@ -433,16 +435,17 @@ def validate(data, elections):
                 declaration = DISTRICT_DECLARATIONS[eid]
                 seats = group.get('district_seats', {}).get(code, 0)
             else:
-                country = 'Portuguese' if eid.startswith('pt:') else 'Romanian'
+                country = {'gr': 'Greek', 'pt': 'Portuguese', 'ro': 'Romanian'}[eid[:2]]
                 declaration = NATIONAL_DECLARATIONS[eid]
                 seats = group['seats']
+            label = 'result' if country == 'Greek' else 'proclamation'
             position = row['result_row']
             if (election.get('list_vote_target') != 'list' or row['source'] != declaration
                     or row['elected_source'] != declaration or position > seats):
-                raise ValueError(f'Invalid {country} proclamation row')
+                raise ValueError(f'Invalid {country} {label} row')
             entry = (eid, code, row['other_list_name'], position)
             if entry in list_rows:
-                raise ValueError(f'Duplicate {country} proclamation row')
+                raise ValueError(f'Duplicate {country} {label} row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
         if eid in ('gb:election:european-parliament:1999',

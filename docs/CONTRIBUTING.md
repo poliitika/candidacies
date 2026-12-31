@@ -25,6 +25,8 @@ In Austria in 1999 check the 4% list and 7% preference thresholds. In Denmark ch
 
 In Belgium in 1999 number the proclaimed winners from one within each college list in the 1 July table. Use `result_row` and exclude substitutes and later replacements. In France check positions against the national register and apply the 5% threshold to the national commission’s valid total.
 
+In [Greece in 1999](https://github.com/poliitika/elections/blob/main/docs/GR-EP-1999.md#initial-winners) count `result_row` from one within each national list in the second Ikaria News table. Check the five seat totals against the Ministry return and all 25 names against the European Parliament decision. Leave ballot positions open.
+
 In the Netherlands in 1999 use the positions in the official register, including the preference winners at list 1 position 10 and list 3 position 21. Leave personal votes open. In Great Britain check winning positions within each regional list. For Northern Ireland record first preferences, omit unverified ballot positions and check all three awards after transfers.
 
 In Luxembourg use the registered order. Voters had six votes, with at most one per candidate in 1999 and 2004 and two from 2009. In 1999 flag the winners marked in the provisional return. Keep final preference counts open until the electoral bureau’s signed result is available.
@@ -73,7 +75,7 @@ In the United Kingdom in 2014 and 2019 check the voting rule in each district. I
 
 For Cyprus in 2019 use the Ministry’s candidate numbers within each list. In 2004, 2009, 2014 and 2024 omit ballot positions because the returns do not establish them. Keep individual preference marks separate from votes for independents.
 
-For Italy use the declarations published on 16 July 2004, 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2004, 2009, 2014 and 2024. In the 15 July 2004 declaration the fifth of the six winners in that group represents SVP. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
+For Italy use the declarations published on 16 July 1999, 16 July 2004, 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 1999, 2004, 2009, 2014 and 2024. In [1999](https://github.com/poliitika/elections/blob/main/docs/IT-EP-1999.md#allocation-and-declared-winners) the first of the two winners represents SVP. Combine the notices of 15 and 16 July. Keep the multi-district winner in III and use the four newly declared winners in the vacated first rows in I, II, IV and V. In the 15 July 2004 declaration the fifth of the six winners in that group represents SVP. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 

@@ -16,7 +16,8 @@
     "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
     "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
     "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
-    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+    "https://ikarianews.gr/archives/47561"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1188,6 +1189,256 @@
       "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
       "elected": true,
       "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:7584c72a-24c6-45a5-b67a-4a3e74703331": {
+      "person_id": "404ebc7f-3316-48d8-b981-c3b77950261d",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:5e8ef8d8-37b0-4f2d-b377-6e09deddcdd8": {
+      "person_id": "e3bb0eb5-69f9-4f1c-b369-d4614213c263",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:e662a58c-cc5a-4919-903e-1ba216dd5fbb": {
+      "person_id": "f76e17c3-43c5-41d2-8cab-6ced698b0dfd",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:81aaf777-d681-481e-a9d8-7ee50cb2d068": {
+      "person_id": "5d3273e1-93f0-407e-968f-823060a0c521",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:23275254-238f-40f1-96a4-ae639fdf7205": {
+      "person_id": "5f3af6bd-1b5e-4ead-b2ad-5f26a567a3df",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2": {
+      "person_id": "dddeb592-3f12-46f4-9383-c641a9c65779",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:518e62a7-dd5a-49ea-a6b4-a3648a8f90c0": {
+      "person_id": "58e6d906-e029-47ad-8067-8b63c06dc6b1",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:272419c5-8e5a-465f-a5ae-dd1bc876054d": {
+      "person_id": "b4fe9ccd-81ec-4f98-b894-3ff671b4ba92",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:a29f6f77-f1b2-4f59-87c7-91c8b4705965": {
+      "person_id": "3462149b-809e-40e5-b60e-7a91f4d3d332",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "N.Δ.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:8482762f-0b95-4ddc-bb16-7eedbeca15d7": {
+      "person_id": "161a674c-a2ff-4f7c-8baa-5ef35c0b3d37",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:a0266edf-a9df-448b-abbb-e5d905ffbdb5": {
+      "person_id": "46cc6ebb-d6bb-410a-9bc0-f45634975539",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:68b205d0-3ab5-406f-b190-e0844d24eaa6": {
+      "person_id": "1d4c318f-464e-4267-8ba8-0c8b021614a0",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:ab8fd8ba-8602-44d6-ac90-712daaddd6c6": {
+      "person_id": "f4d96007-78e5-42d6-a346-b4feaae5e14c",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:e71b3744-e301-4ae1-9c2f-d53d3bfd925c": {
+      "person_id": "b205ea86-0348-41da-b345-118d5520a9a9",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:ff5917bd-3497-49e5-8a22-4b5fa7de8d73": {
+      "person_id": "19dffea0-be25-458c-8690-8c33a9c4a58d",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:5a8b3b9e-8d56-4092-9ca2-a3452f20678c": {
+      "person_id": "270406b2-798a-48ce-a942-2243d49a7f91",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:e83f56b1-b064-48fa-aa96-e0c759778d45": {
+      "person_id": "e88c10fb-b96d-445c-bfde-9c7490f1d5cf",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:45aee0db-9f6f-4e8d-b9b6-db7705f1ebed": {
+      "person_id": "793aede2-bc38-4edb-a7f8-68844244b9bb",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:26e7a775-e6e6-42f4-aac6-915220aafa64": {
+      "person_id": "24d9de22-b007-4504-b365-3ac849c0ac74",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "K.K.E.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:05b384ed-229a-49b9-9ef1-5fa0b9372172": {
+      "person_id": "6e68e0fb-4372-43bc-a212-9bab72031c68",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "K.K.E.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:49f3486b-041f-4c6b-b997-f558963d02d8": {
+      "person_id": "b21d9af0-7d34-4917-861b-ecc2ddfcea44",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "K.K.E.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:3c4824ba-2581-4aa4-8307-b1e23b702576": {
+      "person_id": "7431fcd3-617c-4d9c-9f9c-ad9a6f85cbeb",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΔH.K.KI.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:e910e072-b103-4b56-9a44-239a7fcf8459": {
+      "person_id": "eac8d53d-c39f-4c3c-96eb-069834b6e538",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΔH.K.KI.",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:849d39b9-bba3-4ad2-b10c-30976921d1cf": {
+      "person_id": "07222868-e9f9-47ce-8a79-cd510df9f175",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΣYN",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:3fd4f6bd-968d-443e-9326-370ca4625f92": {
+      "person_id": "a795643f-764b-4338-936c-61d0f4b58789",
+      "election_id": "gr:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΣYN",
+      "source": "https://ikarianews.gr/archives/47561",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47561"
     }
   }
 }

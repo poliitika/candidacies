@@ -621,7 +621,7 @@ class CandidacyTest(unittest.TestCase):
             data = dict(snapshot(), country_code=cc, sources=[SOURCE, declaration],
                         candidacies={f'{cc}:candidacy:{uuid4()}': r for r in (row, b)})
             validate(data, elections)
-            if cc == 'pt':
+            if cc in ('gr', 'pt'):
                 independent = dict(row, independent=True)
                 del independent['other_list_name']
                 with self.assertRaises(ValueError):

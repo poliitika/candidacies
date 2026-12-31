@@ -10,7 +10,10 @@
     "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
     "https://it.wikipedia.org/wiki/Speciale:Permalink/153229223",
     "https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf",
-    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323411"
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323411",
+    "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -3778,6 +3781,916 @@
       "elected": true,
       "source": "https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf",
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf"
+    },
+    "it:candidacy:b2ad7542-b1fa-4eea-89ed-1c0daa6a5a37": {
+      "person_id": "4e8d6c16-c335-4874-acf6-501eee62f285",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "flags": [
+        {
+          "field": "result_row",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+          "comment": "The 16 July notice completed the allocation after a choice of district III. We placed this winner in the vacated first row of the 15 July list."
+        }
+      ]
+    },
+    "it:candidacy:353d4ef5-6b94-419c-95fd-48abea39d603": {
+      "person_id": "813df053-7047-432a-b7a7-575841b78fa5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:75b9b895-602e-4b63-9416-cb1392ca117d": {
+      "person_id": "27112df8-2d87-4005-be5a-316c92315053",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:e17de505-456f-42b2-912d-7027cd56682c": {
+      "person_id": "1b2a6a9c-5efa-4fb9-bf52-95b499d7a599",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:7feebae2-42fa-437f-8d6a-967c9fdd1569": {
+      "person_id": "a0cc726e-1b82-4061-b81b-53a3e2efe8d7",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:0ad58162-e8e1-4bc5-b87b-e0b76b0a4448": {
+      "person_id": "9de6fe86-3b7e-460f-86a7-434701f543d4",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:9591fb22-16db-4944-b741-30573e2ce4f0": {
+      "person_id": "34813d1c-28ae-4401-9201-0a619af7052d",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:c0ed0edd-cc0f-45b6-acf1-e0fba05dbdd7": {
+      "person_id": "6c252aee-eae3-4833-94eb-11462ac0e6e2",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:78de6b1f-9e5d-4d51-ba3b-d788988dea2e": {
+      "person_id": "0d5be3e4-3faa-47ea-86c1-436047e554ee",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:891ec4e1-d20f-4461-a2f9-c76a6c4153b0": {
+      "person_id": "c419c159-d346-4fcf-af0e-c7e4038b665f",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:22b198b8-f94d-4661-b27f-f85d8791a37e": {
+      "person_id": "3fc693c7-dd27-44fb-8195-353ddc69219b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356": {
+      "person_id": "aac9253b-af5e-4990-a711-2d151e1d1dad",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552": {
+      "person_id": "e518b76a-2ea7-45c4-81c5-478bd01c9aae",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:27887548-b4cb-40a9-ae0d-d0342ff4afb9": {
+      "person_id": "61402575-25b1-434f-ad28-142199089f80",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:34c97f14-d510-4748-8688-84a178def4de": {
+      "person_id": "ab573c46-8e3e-4af6-bb86-86fc635dc6d7",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:6a0f57c8-4d09-4e37-b6a9-a6ccd2bcc8a0": {
+      "person_id": "c5abd10e-c4ee-40f9-aa32-1057ebd8e07d",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "I Democratici",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:7b621863-7d19-437a-8d34-22fc122544ba": {
+      "person_id": "cef3b65d-d5ff-4ca5-88ca-8392c68f18ad",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "I Democratici",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:ed6020f0-8365-4ecf-94da-52209b66a60a": {
+      "person_id": "88ba797e-fd17-4653-a198-d1199b36185b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:3ef932cd-795a-4ff1-9b01-8cd38421e023": {
+      "person_id": "8a7b6c32-f5d9-47c0-bdd6-8d5fbd6832d2",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:5fa56d89-fb29-4c0a-831a-524e1bd41420": {
+      "person_id": "fc8195a6-f2af-498d-8f69-a939f5a64d32",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:4fdb71a1-8543-4230-b35c-d4ee9356bc08": {
+      "person_id": "eaa7b161-edf8-413b-a05b-f1831a407194",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:85d2c19a-0857-4638-adc9-c08d455a0b54": {
+      "person_id": "37d6f178-98e9-44b6-81c6-c2fc9c16fba2",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:afae715a-74f8-4cc8-96bf-dea948f0e0d4": {
+      "person_id": "9ff7401c-9dbc-4c3b-963f-3361eab525c2",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Cristiani Democratici Uniti",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:875f2602-fef7-431c-94a7-a314e01a6e84": {
+      "person_id": "85bdddcf-1b5f-4c8f-a982-05c01776af3b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Partito dei Comunisti Italiani",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:4787585b-34db-4676-9b24-4f8a6b5396c4": {
+      "person_id": "3ccff36b-160e-484d-a890-c0a327a654e5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Federazione dei Verdi",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:b41bf968-bfb5-4bcb-b5cf-6a0bbcd61605": {
+      "person_id": "f1b38d32-41dc-4afa-b0f9-cc1eff1be03b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "I",
+      "other_list_name": "Partito Pensionati",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:a342592c-3760-4d74-8b76-54bef3bac721": {
+      "person_id": "efa713e5-57ca-4544-ab4e-61df48b88145",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "flags": [
+        {
+          "field": "result_row",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+          "comment": "The 16 July notice completed the allocation after a choice of district III. We placed this winner in the vacated first row of the 15 July list."
+        }
+      ]
+    },
+    "it:candidacy:9a110626-fb17-4f4e-b7b2-dd7bbfe4c41b": {
+      "person_id": "3fb12de7-5c8f-4d6c-b016-5d2f997c1951",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:3be5cccd-b798-41a6-a837-48ac4e2b07be": {
+      "person_id": "4c1e0cb8-fcb0-40a1-9dd4-b9f114d75e91",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:15f39385-4cdd-4986-a693-f1b3d34bb86a": {
+      "person_id": "554b6cc7-9552-4fd5-ae7a-d5956c7af64e",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:9e5e352e-aae0-4516-805d-af67f5d81616": {
+      "person_id": "5391a40e-e054-460d-8dac-f638e7c10ca5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:b5995b55-bcd4-4417-b946-4d350ea895e1": {
+      "person_id": "d5fea0a1-1abe-4526-bdb5-f91314e75d10",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:a516c7cc-f1db-4e5f-92ac-e6c45cba1e89": {
+      "person_id": "daa6194d-3998-4223-8fb3-e7edd6ed6d5a",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:69db2ad7-832c-43e3-986f-fc09228b3c3f": {
+      "person_id": "ea59f766-b3c7-46b9-965e-df806bb17634",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:a319b4ee-af72-4a45-abef-7c3d8f48da30": {
+      "person_id": "f1fddf0a-ac88-4dde-9ba8-5eee44c1a156",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:3ce2d987-01bc-466a-851a-bad98a449ee7": {
+      "person_id": "4865b32d-2130-4fbe-88c6-58680ed88d3d",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:775fed84-ec8e-4a16-8b3d-b8acfb2ab306": {
+      "person_id": "52a1fff5-8ec4-475b-80fa-852f82bac42a",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8": {
+      "person_id": "4664ff7a-0e0f-4d57-903b-995b6e907f02",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Südtiroler Volkspartei",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405",
+          "comment": "The declaration groups two linked lists. The constituency table identifies the first of the two winners as the SVP winner. We counted each list separately."
+        }
+      ]
+    },
+    "it:candidacy:92f83551-676c-43d7-8e61-41f1fe5b9b52": {
+      "person_id": "8ca51da8-fed2-48d1-885f-4bebda12a376",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "I Democratici",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:cc59ed73-ba75-4e03-8533-ed40ee66c046": {
+      "person_id": "b1710682-c631-45ea-9c40-5a755bb5c5bb",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Lega Nord",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:ad96394e-3e1e-410f-b14e-5f1d018bddc9": {
+      "person_id": "1643cb19-1516-4602-ba9f-831fd226a78a",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:a209c0be-0e01-4009-bfc1-4abbfef09837": {
+      "person_id": "71b21a37-5699-43dd-9498-42f52e32334b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "II",
+      "other_list_name": "Federazione dei Verdi",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:e2819b9c-50c6-4cfa-923c-1b5e04fd6520": {
+      "person_id": "8b4f71b3-8e09-415f-86a4-549bb6eb016a",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2": {
+      "person_id": "2c482b1f-5096-427c-8bde-667806bf6de2",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:7217a9db-ac37-4c11-94d7-e42e90299d58": {
+      "person_id": "a38291a4-7d8d-4765-a458-67b38fa0f79c",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:cdb88f2c-afa7-4685-bba0-f71a6b8f2bf5": {
+      "person_id": "5e8bab0d-aae8-4cce-8daf-67a034147eb1",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:6034cfed-8f10-41d4-8b35-22fdea6aba04": {
+      "person_id": "e5406845-12ef-42aa-b85d-b359fadf4fb3",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:389f1bc6-e8ab-4846-833e-861a2df89b57": {
+      "person_id": "614265f9-d6c8-4ea2-8d68-57b56e91d0fd",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:4fe645d6-47ec-4daf-8ead-bf1e70813ecf": {
+      "person_id": "dc924bf8-d994-4861-bbf7-78b888933438",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:6b68241b-f64d-45c4-a4cb-05e318dde2bb": {
+      "person_id": "cb09e1b8-8324-4700-91ae-8e45d4aec77c",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83": {
+      "person_id": "1a3564eb-c3d5-4cc2-b509-4431968ac793",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:376a69a0-5386-4ca4-8f23-5760616d825a": {
+      "person_id": "5404f1e9-a360-40c5-acb2-59d0c7ee7674",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:2baa66c2-a8f4-4bc3-9618-177f3d0f1994": {
+      "person_id": "52a1c05d-ef5d-4aa5-b74c-12f809bf1565",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:2c0a65ba-cdb5-4d3a-8e31-16220547d104": {
+      "person_id": "902bf8e9-2eb5-4f96-9f1d-eeab2b5eca7b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:54f761ec-51dc-4dc7-8642-13c077f5da1b": {
+      "person_id": "de7d6a0d-426e-4dcb-8ac8-0369da296725",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "I Democratici",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:32dedef7-f7dc-4016-9fc6-05fcecb831ce": {
+      "person_id": "65549ee2-ab27-4449-8f0b-b6767aa0b18a",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:dc33fff8-7081-4f11-8d9a-71e229074435": {
+      "person_id": "37bd0a16-1f3d-48ad-a9b4-b0399a593cb4",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:343938c6-7726-4e09-a1be-34f3751b7ecc": {
+      "person_id": "355c3180-604d-4a30-a658-d63dac3aa353",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Socialisti Democratici Italiani",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:ebb82b95-98e3-4f88-a939-7638a1f71447": {
+      "person_id": "0bf21df8-a2bd-469f-9f25-52ab20b84372",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "Partito dei Comunisti Italiani",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:95af30fb-2ae2-4383-9b9d-f58cf8d32ed6": {
+      "person_id": "55d30842-16ed-4702-8aac-c05275662916",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "III",
+      "other_list_name": "PRI - Liberali",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:8ef5e5f8-532a-48b0-8351-08cf134ec658": {
+      "person_id": "107a56d2-b933-49fa-aa02-72dec597b00e",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "flags": [
+        {
+          "field": "result_row",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+          "comment": "The 16 July notice completed the allocation after a choice of district III. We placed this winner in the vacated first row of the 15 July list."
+        }
+      ]
+    },
+    "it:candidacy:a6961598-b459-4c56-b550-551ebea9cd1a": {
+      "person_id": "36d4b18f-22c7-4fd6-b133-bb514e4df57d",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:27733e41-0203-4830-b43f-85dfa616b5f2": {
+      "person_id": "204b45b6-7071-4aec-9715-ab0f663b0bb5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:f60b6955-fe5a-49cc-9465-e6b439c2fbcd": {
+      "person_id": "43b98e22-d066-4665-ad07-8d44b5891822",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:46915e65-e3fb-4b34-a339-b9fb5a3a7fab": {
+      "person_id": "ae9d2888-37cb-4d3c-81c8-d4c1438e95eb",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:9c5ef70f-c4b2-43c1-b2d6-2508387444cb": {
+      "person_id": "604b6f5d-794f-4e08-9be8-90924fbe8189",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:d4b8a5a9-81be-422f-b4a7-f5e975c0eb8f": {
+      "person_id": "3c6f0606-f3d8-4dc0-836c-03eef87a8981",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:16c370bd-ba6c-4435-8466-ed6657f709fc": {
+      "person_id": "71e8b181-b873-485b-86c5-ed23178356c5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:65d9047b-8cba-49aa-be42-d62c21ac0cc0": {
+      "person_id": "8f243a8d-b846-435b-85f1-61e0e841648b",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:d575d95f-f1c8-46da-8934-9517927ed441": {
+      "person_id": "6686e925-385d-42f3-aa31-02fdbf696f47",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:42367fb6-525d-484e-bf37-efbc086186d0": {
+      "person_id": "aab73ade-7318-4e1b-9623-8973ca6c54fe",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Lista Emma Bonino",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:ca07e1aa-ec17-43de-8179-0e2fa0a5494e": {
+      "person_id": "edf6d41a-3a50-471a-9ae6-469d349248cd",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "I Democratici",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:07af1786-f51c-4f62-912d-82b687a5c977": {
+      "person_id": "0259b150-7344-4321-9022-db39e60d04b5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "I Democratici",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:1124cfbe-57f3-408c-baea-bffcfbedfb0f": {
+      "person_id": "e7bd2056-2ecc-446a-8e50-cf2e6878c1e4",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:fe6fa790-5458-4bea-bab1-c269ce0fce90": {
+      "person_id": "4a4ecc62-9f75-4b13-b0c9-2f7658716cb5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:a2cd7885-b8da-4d1c-8e62-0bba82a8661e": {
+      "person_id": "27fdb35d-f187-420a-a5f1-068bd16d9795",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Centro Cristiano Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:13df8cc8-7cb8-46aa-9cef-644c9684ef0e": {
+      "person_id": "8eebaec7-35b8-4432-bd5d-5d2777061a0f",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Socialisti Democratici Italiani",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:5ef1bbcf-d7a1-4f24-bebc-39ef14953f71": {
+      "person_id": "4ee7f848-919b-42d5-9d11-6705952fe6f6",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Cristiani Democratici Uniti",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:53f0a37d-4467-49ef-8405-a8620ab6b2d3": {
+      "person_id": "b69e7cbd-46ff-40d8-9956-f54843afa94f",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Udeur",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:26790904-2651-4555-8eba-3df0730f9fe7": {
+      "person_id": "54ac7873-b39f-4401-94cf-180815199956",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Fiamma Tricolore",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:e994d3cf-ab33-46ef-8a4b-c38b6dc6e3f4": {
+      "person_id": "89fb95ef-1cc6-430f-a4f0-98ed4a058e02",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "IV",
+      "other_list_name": "Rinnovamento Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:c600dee4-1843-4fa6-844b-cd06aac620a9": {
+      "person_id": "77a339c1-a282-4308-a208-d6694c72f4bb",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "flags": [
+        {
+          "field": "result_row",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+          "comment": "The 16 July notice completed the allocation after a choice of district III. We placed this winner in the vacated first row of the 15 July list."
+        }
+      ]
+    },
+    "it:candidacy:aab6cbba-92ef-48be-9fdd-c98f2c228bb2": {
+      "person_id": "a1c70ec6-9e3b-42f9-babe-ba071300f9a9",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:8a7e5f94-d71a-4900-b191-176f9bf9c299": {
+      "person_id": "831c3440-6dd2-485a-85e4-f0610f15bb01",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Democratici di Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7": {
+      "person_id": "9920f1e0-f0fe-42b0-adcf-99765090ec96",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Alleanza Nazionale - Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:7e0ea3af-e8e1-4875-9fc0-83983da509e9": {
+      "person_id": "ace15219-a2c0-4880-861e-1aa3c388baf5",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:6fbb2492-2ec9-4279-b94d-76ddd7993dc9": {
+      "person_id": "ade27f3a-8c80-49d4-a432-15484a174a76",
+      "election_id": "it:election:european-parliament:1999",
+      "district_code": "V",
+      "other_list_name": "Centro Cristiano Democratico",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
     }
   }
 }

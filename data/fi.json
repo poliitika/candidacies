@@ -10097,11 +10097,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px"
     },
     "fi:candidacy:1ab6c5cb-6968-40fa-8dcd-4378b6b03d7d": {
+      "person_id": "2f575519-d523-4a37-92de-94404dfe53f7",
       "election_id": "fi:election:parliament:2007",
       "district_code": "07",
       "ballot_number": "176",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Pertti Salovaara",
       "votes": 6350,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
@@ -11065,11 +11065,11 @@
       "person_id": "ae59a8ea-4bb2-4020-9af7-0d0e21704e67"
     },
     "fi:candidacy:6381d254-d799-48c2-a210-55ca521bd5cd": {
+      "person_id": "2f575519-d523-4a37-92de-94404dfe53f7",
       "election_id": "fi:election:parliament:2003",
       "district_code": "01",
       "ballot_number": "19",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Pertti Salovaara",
       "votes": 1600,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px",
@@ -11219,11 +11219,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px"
     },
     "fi:candidacy:85d9c4a8-1a4e-4d6a-b7d7-4170fa79f2f9": {
+      "person_id": "25500192-909b-4577-900a-6e71580dc29c",
       "election_id": "fi:election:parliament:2003",
       "district_code": "01",
       "ballot_number": "130",
       "other_list_name": "Kansallinen Kokoomus",
-      "ballot_name": "Leena Harkimo",
       "votes": 6690,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px",
@@ -11417,11 +11417,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px"
     },
     "fi:candidacy:898d7f5a-2cf8-4dad-be08-beef6bcdb17d": {
+      "person_id": "06fa17ad-4eee-476b-8519-dd5080a7fdf9",
       "election_id": "fi:election:parliament:2003",
       "district_code": "02",
       "ballot_number": "98",
       "other_list_name": "Ruotsalainen kansanpuolue",
-      "ballot_name": "Astrid Thors",
       "votes": 5311,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px",
@@ -12726,11 +12726,11 @@
       "elected_source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2003_fi.px"
     },
     "fi:candidacy:67f93769-e7d8-4707-b3c5-806e59b76322": {
+      "person_id": "0e0fc76c-b547-424a-98d8-6a6340433e70",
       "election_id": "fi:election:parliament:2003",
       "district_code": "12",
       "ballot_number": "43",
       "other_list_name": "Suomen Keskusta",
-      "ballot_name": "Mari Kiviniemi",
       "votes": 6781,
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2003_fi.px",
@@ -18424,6 +18424,7 @@
       "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
     },
     "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": {
+      "person_id": "06fa17ad-4eee-476b-8519-dd5080a7fdf9",
       "election_id": "fi:election:european-parliament:1999",
       "district_code": "FI",
       "result_row": 15,
@@ -18431,8 +18432,7 @@
       "votes": 81092,
       "elected": true,
       "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
-      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
-      "ballot_name": "Thors Astrid"
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
     },
     "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": {
       "person_id": "efb1b77b-9cc6-400e-a542-931a3d7f297f",
