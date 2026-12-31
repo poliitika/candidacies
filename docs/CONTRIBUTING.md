@@ -39,7 +39,7 @@ For the Belgian colleges in 2014, 2019 and 2024, verify list positions and perso
 
 In Sweden in 2009 verify the original position on the formally submitted list. A voter could mark one name. Check the 5% threshold within each list before awarding the remaining seats in printed order. Exclude both additional seats from 2011.
 
-In the United Kingdom in 2009 check London positions against the Greater London Authority’s candidate appendix and table 4. In South East and Scotland count awards within each closed list in the regional declarations. Check Northern Ireland first preferences in `votes` and omit `ballot_number` because the official count gives no ballot numbers. Keep the other eight regions at list level until official records identify their winners.
+In the United Kingdom in 2009 check the 69 closed-list awards against [Research Paper 09/53](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md#checking-the-69-closed-list-winners), pages 8–18. Count awards within each list to obtain the one-based list position. Use the Greater London Authority’s candidate appendix in London and regional declarations in East of England, West Midlands, South East and Scotland. Check Northern Ireland first preferences in `votes` and omit `ballot_number` because the official count gives no ballot numbers.
 
 In the United Kingdom in 2014 and 2019 check the voting rule in each district. In Great Britain and Gibraltar verify the one-based list position against the regional nomination statement and compare it with that list’s regional seat count. Keep list votes out of individual results. In Northern Ireland use one ballot order across the region, record first preferences in `votes` and check the declaration after transfers.
 

@@ -1,6 +1,6 @@
 # Election candidacies
 
-The dataset covers **44,467 candidacies in 142 direct public elections**. Of 14,844 initial wins, 11,407 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **44,512 candidacies in 142 direct public elections**. Of 14,889 initial wins, 11,452 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -30,7 +30,7 @@ The dataset covers **44,467 candidacies in 142 direct public elections**. Of 14,
 | [Slovenia](data/si.json) | 4 | 32 | 32 | 32 |
 | [Spain](data/es.json) | 4 | 219 | 218 | 219 |
 | [Sweden](data/se.json) | 4 | 79 | 79 | 79 |
-| [United Kingdom](data/gb.json) | 3 | 173 | 173 | 173 |
+| [United Kingdom](data/gb.json) | 3 | 218 | 218 | 218 |
 
 Use the [person index and lookup example](https://github.com/poliitika/people#name-history) for linked names. An unlinked result retains its ballot name. Pin compatible commits from both repositories.
 
@@ -118,7 +118,7 @@ We verified [655 initial wins](https://github.com/poliitika/elections#european-p
 
 ## European Parliament in 2009
 
-We verified [592 initial wins](https://github.com/poliitika/elections#european-parliament-in-2009). All six [Estonian winners](#european-parliament-20042019) and 573 of the 586 below have [person links](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2009).
+We verified [637 initial wins](https://github.com/poliitika/elections#european-parliament-in-2009). All six [Estonian winners](#european-parliament-20042019) and 618 of the 631 below have [person links](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2009).
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2009.md) elected 17 candidates. The winners received 323,524 preferences. On list 2 the candidate in second position ranked first. The two additional seats from 2011 are separate.
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2009.md) elected 22 principals across three colleges. Their 3,528,516 personal marks precede the transfers used in the award. We excluded all 202 substitute positions.
@@ -144,7 +144,7 @@ We verified [592 initial wins](https://github.com/poliitika/elections#european-p
 * [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2009.md) elected six candidates by preference and one by list order. The winners received 231,660 preferences. The national declaration and archive differ by 46 marks for two unelected candidates.
 * [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2009.md) elected 50 candidates on six closed lists. The national nominations skip list numbers 16 and 33. All 50 declarations agree with the quotient order.
 * [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2009.md) elected 13 candidates by personal votes and five in printed order. All 18 winners stood on formally submitted lists and received 1,131,174 personal votes in total.
-* [United Kingdom](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md) returned 72 members. We verified eight London, ten South East and six Scottish winners from closed lists. The three Northern Ireland winners received 297,423 first preferences. The official count omits ballot numbers. We still need official records for 45 winners in eight regions.
+* [United Kingdom](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md) returned 72 members. The House of Commons Library’s regional tables confirm all 69 closed-list winners in the calculated order. The three Northern Ireland winners received 297,423 first preferences. The official count omits ballot numbers.
 
 ## Finland and Latvia
 
@@ -222,7 +222,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/03c3cf1dee6c6c013d92c5df7983707cc77c6bf4). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/059f9a114f8097a2c0e70dac79f4c78ac4a084f8). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -386,7 +386,7 @@ We selected and reformatted election facts from the Department of Housing, Local
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 
-For [Sweden in 2009](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2009.md) we used Valmyndigheten’s decision, results and archived ballots and checked the counts against Statistics Sweden. The [Italian declaration](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2009.md) comes from the Gazzetta Ufficiale. The [UK results](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md) credit the Electoral Office for Northern Ireland, the South East and Scottish returning officers, Dover District Council and the City of Edinburgh Council. Contains Greater London Authority information © Greater London Authority 2009 under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
+For [Sweden in 2009](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2009.md) we used Valmyndigheten’s decision, results and archived ballots and checked the counts against Statistics Sweden. The [Italian declaration](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2009.md) comes from the Gazzetta Ufficiale. The [UK results](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md) credit the House of Commons Library, the Electoral Office for Northern Ireland and the returning officers for East of England, West Midlands, South East and Scotland. The declarations come from the council archives of Southend-on-Sea, Bromsgrove, Dover and Edinburgh. Contains Greater London Authority information © Greater London Authority 2009 under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 
 The Italian and UK notes link the specific results tables by Wikipedia contributors. We checked and reformatted vote totals, corrected two UK figures and recalculated seats. Adaptations of the tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

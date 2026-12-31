@@ -43,9 +43,12 @@
     "https://wayback.archive-it.org/11112/20190805100700/http://www.eoni.org.uk/getmedia/693afda7-a19d-4ba8-95a9-d140f2a651ba/Declaration-of-Result",
     "https://wayback.archive-it.org/11112/20190805100700/http://www.eoni.org.uk/getmedia/9876ef21-8906-42d1-bc90-161fef91ca04/European-Election-2014-Result-Sheet_1",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/f89affa3-9c3b-4ae3-9613-a5108ad7d28c/european_election_2009_-_result",
+    "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+    "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
     "https://www.dover.gov.uk/Council--Democracy/Elections/Election-Results/European-Parliamentary-Election-South-East-Region-4-June-2009.pdf",
     "https://www.edinburgh.gov.uk/downloads/file/23173/scotland-region-results-2009",
-    "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results"
+    "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results",
+    "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1884,6 +1887,456 @@
           "comment": "The Electoral Office count identifies this winner and their first preferences. The sheet has no ballot numbers. The original nomination statement and ballot order remain unchecked."
         }
       ]
+    },
+    "gb:candidacy:8a4faccc-610f-4e34-8170-b36f79a6c8aa": {
+      "person_id": "e706e5a5-f09f-491b-a619-c3f29a0ca12a",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:fe391ae1-fd58-4703-ac1b-5cda2dd540e2": {
+      "person_id": "32ccb8c3-3062-4b12-9c3a-7ef79efd8070",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:2717d166-ca7f-4917-8312-31312fe2be58": {
+      "person_id": "c6416d7b-cc36-4885-bf25-785303072bb4",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:4312d25f-01ca-4132-b83e-2287842e88a9": {
+      "person_id": "8143cbb3-4691-4e7f-8559-f75017ab1167",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:44d6bb7c-d5a3-4e7b-a60a-788f73c4b58b": {
+      "person_id": "df1b8485-4506-47f1-84b8-456d587506a3",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:c1e78d9b-a417-4409-8dce-bba2b4f07fed": {
+      "person_id": "5a3cd83e-3c6d-4521-914a-ad574611e04e",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:af4cf4ee-3bab-4b67-a4d6-7f47c5516149": {
+      "person_id": "266bda9d-2e4d-4c3b-ab26-b219772ce645",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:0f347817-cf20-4810-917c-de8b7c2d6960": {
+      "person_id": "00e92364-d75a-4f50-9f59-d245ce2982de",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:365918ba-feca-4fc6-96f1-2a35d4ee934e": {
+      "person_id": "0c7a277b-5d23-423e-89e1-c703a5959588",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:1d83bf7b-4d8d-41dc-be06-315181285cfe": {
+      "person_id": "7e6f6c9e-5b9f-4e01-9d92-24b6ae773b42",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:756564de-9c3f-43d7-8e59-ac1a7c306168": {
+      "person_id": "12bc58ab-9a6e-4df8-a293-07b5d59c6720",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "British National Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:fa97f8d7-c41b-4640-b0d1-dde9ef1c6f99": {
+      "person_id": "a3c96da6-8e30-4090-b260-c610a9b253ed",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:963678dd-5fce-4536-ab7a-5801dcfdc987": {
+      "person_id": "63e9e267-2df8-4a5e-997a-fb8729cbae1d",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:814a1484-3d38-4b46-bccc-43b6daf69140": {
+      "person_id": "32054202-0059-4e63-b5b0-e50317515ba8",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:696874f1-7f59-4361-9456-8b5a2ada2f08": {
+      "person_id": "7e1aa900-aaaa-47d3-9887-1ebbec33f7e8",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:24e52675-3c44-463b-aced-b7d7a80fef50": {
+      "person_id": "daa24288-1a5d-48c0-9a80-38cb57bef5e6",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:c5b46a77-7192-4e3a-a8cf-cfc33b30423b": {
+      "person_id": "13d722e8-5f84-49f1-a62a-511ea32071da",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "British National Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:653ecc20-9ff7-4305-9677-b441fcb0cc64": {
+      "person_id": "ed46e8ec-9658-42ae-a83d-5cee29d002e3",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:4f542bf1-c293-4446-bd82-310a470b3be6": {
+      "person_id": "bedfb771-f07f-4cd5-8fe1-b06949b57b12",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:f62535fe-f32a-4251-ad13-7c0f65510002": {
+      "person_id": "1be8ae8d-0652-4c9b-97e1-dadf5b7af93e",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:f8f2b0eb-193d-4f8e-a7a8-0af18df593fb": {
+      "person_id": "64bf179d-9c5e-49fc-8097-87c0a37aafd3",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "EM",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:4994d018-4faf-4c98-baff-ca2fa41cc91d": {
+      "person_id": "8bef33dc-b96c-460a-b232-b32b95842a6c",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:70efb144-4272-400a-9ac9-622566865233": {
+      "person_id": "c5eb5a60-b139-47ad-8d2d-97ae52065efd",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:4298d3fe-0018-43ca-8369-ca7bc05b26e2": {
+      "person_id": "3d86dade-5efb-487b-b707-d7ca99e0b9fc",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:bdf26fc6-ad15-4235-a3d3-9be7eb52522b": {
+      "person_id": "940b4943-3084-437f-b432-4eb6d7dc25e0",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:5b91459b-5837-4e2d-b057-364b0b1a421d": {
+      "person_id": "d1c25ed1-d730-4e25-84f5-62151b99db43",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:97334815-4289-491b-8cd6-504f03f72687": {
+      "person_id": "5cc2b076-a2ce-48ef-ac64-64000dadc6fc",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:08105a1e-bc82-448e-8f2a-a0c9392ca71c": {
+      "person_id": "6694f7a3-40f3-4518-877f-cda03b00ada7",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "WM",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
+      "elected": true,
+      "elected_source": "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf"
+    },
+    "gb:candidacy:b9e67a61-2618-4aa8-a542-be1d744143e0": {
+      "person_id": "8d551eb7-b409-418a-86e9-7306c7b864a7",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:4d64e513-2f50-4872-9118-c3869706f7db": {
+      "person_id": "734a8dbf-31f4-45e0-a3cc-5d90b429c4de",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:641ca3ce-5fdb-4db8-954e-a5b2ad30d4a2": {
+      "person_id": "c35ea3a3-f13d-412e-b498-dcc845e1a90d",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:50f98aea-5c1d-4c79-917d-bc483c6c8f9e": {
+      "person_id": "76df53ad-cd01-4d9b-9ffa-683a26794310",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:cc25a0c3-941c-4e57-85ca-8aa6257b3657": {
+      "person_id": "785615f5-c902-4ea7-b9b4-071fe1bbc880",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:7efedd65-5196-4025-848e-118ba45abfa3": {
+      "person_id": "d2682c82-5f0f-48af-b995-22e1c8799726",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:d3357d7e-c20d-47bd-afc5-36d6e988274c": {
+      "person_id": "dfef605b-a489-438b-a049-a8d4830730af",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+      "elected": true,
+      "elected_source": "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    },
+    "gb:candidacy:085ac74a-a519-415c-9dca-09e79d4c6dc6": {
+      "person_id": "309c8d36-967c-456a-9659-31b36a20e00b",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:b762ccfa-4cf7-4df4-ac20-c934a97aedd6": {
+      "person_id": "d44e3620-985a-4ad7-a7a8-cfb9d9ecedd0",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:e50220ac-b3d0-4e30-9eb8-a106f7086406": {
+      "person_id": "a3d2969e-d19e-4f63-aaa2-3373f6ea178e",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:253f3a8e-b28d-4058-a9d4-44f6b287c29a": {
+      "person_id": "efad74a1-68e4-46b8-bba2-d1632c2efc85",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:0c3a5d4a-2bf9-4aef-a21f-29a6652576e5": {
+      "person_id": "8589a3ac-2e0c-45d1-9c53-d5799a1767d4",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:f48ec70e-2886-457b-8af5-5aa94e2a4ce8": {
+      "person_id": "f1eecf18-7280-45f5-8d8d-5263946e7cc7",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "SW",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:d367bf59-cab0-46c9-ad76-23d7d0546bc8": {
+      "person_id": "68d82f9f-bcc3-48f2-8234-e3c3c82ccabf",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:e3301723-894e-46bc-b5e5-ae9aad107027": {
+      "person_id": "3d684a17-e79f-41b7-9ab8-def6ad8a82fe",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:4afd3f80-8974-4ebc-956a-20193c71f4de": {
+      "person_id": "d15553c0-49d9-4721-9836-a4b2f668b701",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Plaid Cymru",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:c4dd06a6-df1d-416e-b75a-da9326ecd2e2": {
+      "person_id": "e13d1e53-f072-4c77-acbc-231789502020",
+      "election_id": "gb:election:european-parliament:2009",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
     }
   }
 }
