@@ -37,11 +37,15 @@ For the [2024 European Parliament list results](../README.md#european-parliament
 
 For the Belgian colleges in 2014, 2019 and 2024, verify list positions and personal marks within each college before the distribution of list votes. Ireland and Malta used the single transferable vote. Record first preferences in `votes` and check the outcome after transfers. Ireland used one order per constituency. In Malta the position restarts by party. Check Romania’s independent options 13–16 separately from the closed lists.
 
+In Sweden in 2009 verify the original position on the formally submitted list. A voter could mark one name. Check the 5% threshold within each list before awarding the remaining seats in printed order. Exclude both additional seats from 2011.
+
+In the United Kingdom in 2009 check London positions against the Greater London Authority’s candidate appendix and table 4. In South East and Scotland count awards within each closed list in the regional declarations. Check Northern Ireland first preferences in `votes` and omit `ballot_number` because the official count gives no ballot numbers. Keep the other eight regions at list level until official records identify their winners.
+
 In the United Kingdom in 2014 and 2019 check the voting rule in each district. In Great Britain and Gibraltar verify the one-based list position against the regional nomination statement and compare it with that list’s regional seat count. Keep list votes out of individual results. In Northern Ireland use one ballot order across the region, record first preferences in `votes` and check the declaration after transfers.
 
 For Cyprus in 2019 use the Ministry’s candidate numbers within each list. In 2009, 2014 and 2024 omit ballot positions because the returns do not establish them. Keep individual preference marks separate from votes for independents.
 
-For Italy use the declarations published on 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2014 and 2024. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
+For Italy use the declarations published on 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2009, 2014 and 2024. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 

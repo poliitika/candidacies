@@ -6,7 +6,9 @@
     "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
-    "https://www.eunews.it/2014/05/26/europee-i-nomi-degli-eletti-in-italia/"
+    "https://www.eunews.it/2014/05/26/europee-i-nomi-degli-eletti-in-italia/",
+    "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153229223"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -2258,6 +2260,734 @@
           "comment": "The declaration lists the linked PD and SVP winners together in district II. The 26 May electoral report identifies the third winner as the sole SVP winner. The result row counts winners on that list only."
         }
       ]
+    },
+    "it:candidacy:c3bb551a-de4a-42f7-ab58-b61cecf67826": {
+      "person_id": "27112df8-2d87-4005-be5a-316c92315053",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:3a1c6de0-3444-4227-bc16-9b765c10cf23": {
+      "person_id": "d4891f5f-18fe-4d31-bb73-7bb664a2425b",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:eb05248a-aeaa-4866-bb24-2be827d32b6c": {
+      "person_id": "5b1f07f4-2ba4-4e6e-b72d-f9ebfa80b8ea",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:96d09bed-c360-4065-b829-360e2c5ab4af": {
+      "person_id": "f2e64a88-e868-4ff3-bb86-b493318784e6",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:f9dd8ae7-e3ea-4c63-a762-244ac921e651": {
+      "person_id": "607926f3-ccc3-4145-b348-daab17a20949",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:5caa2015-5d94-4431-8c2f-4b541053c9e8": {
+      "person_id": "474a53a9-9c41-4c86-b7e8-2c0d6c585add",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:2b5c1d6e-94dd-4eb3-93a2-7d191cd72758": {
+      "person_id": "aac9253b-af5e-4990-a711-2d151e1d1dad",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:6ba17d37-1728-4c08-bfe0-286d1f0d2524": {
+      "person_id": "ac9f09d3-c0e2-4a2d-a8c9-d16453daeef3",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 8,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:92ab2db4-5d91-4ef8-81b2-d78aa907d329": {
+      "person_id": "0ec5c472-6092-45c5-95c4-c3066daded6f",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:2600d3bf-913d-4641-b048-ceabbec6c032": {
+      "person_id": "f1fddf0a-ac88-4dde-9ba8-5eee44c1a156",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:0e2c5b3f-c031-460f-847f-a9c7235e743e": {
+      "person_id": "554b6cc7-9552-4fd5-ae7a-d5956c7af64e",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:1eb606f3-5938-4cb3-a7fa-8dd4e7c571fc": {
+      "person_id": "3e5b94f2-0843-4c8f-8d9c-74e67abebc55",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:244f199f-1c70-49ba-a7f2-a6c632f9cb78": {
+      "person_id": "e411ebb0-6fbe-4d91-9f1c-3b359f3fe0df",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:a97ecc65-9fb9-42dd-9f55-6715b124dee2": {
+      "person_id": "1a3564eb-c3d5-4cc2-b509-4431968ac793",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:9403d12e-19f9-422c-847c-13e6519eba08": {
+      "person_id": "a88d106c-ecb4-4ced-aca1-8e2639c64c4e",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:abcf921f-f7e1-4621-8b97-8de9aecd0f33": {
+      "person_id": "6fbab9ee-c55d-4b9e-a937-26a1d987b113",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:028fcf6d-043f-4676-8d07-71eb201fbeb0": {
+      "person_id": "58e64606-d22f-4334-aae0-ac3a3a34f671",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:c0e425b3-2200-4b69-adf3-549d10f8bf0f": {
+      "person_id": "d7c53752-ae1e-4800-a96f-e12599cf6898",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:a65e4922-7f91-439e-828b-6103dc1a87a7": {
+      "person_id": "1e035cdc-5586-434b-a579-437b117075cb",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:c2ffc8fc-bf6e-4953-91f2-38da076a5069": {
+      "person_id": "7ecdd4cf-85a0-45db-b4dc-9c744318d56f",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:ab4dee0f-7890-4b1f-834a-7b49879cd00d": {
+      "person_id": "8191a088-7a43-4ec2-8bf4-f72cc8d0b5c8",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:5f2bb90a-4ca6-4450-b986-3ec30349b71a": {
+      "person_id": "d15ccfbc-6693-4f82-97cf-d012d08ee8ed",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:2a26eaca-d670-4c49-a7cc-710749767958": {
+      "person_id": "b69e7cbd-46ff-40d8-9956-f54843afa94f",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:21b666ed-e7d1-4576-8f2c-2dc9ef538162": {
+      "person_id": "057bbbb5-2e2c-4b45-9ead-b0cf48e492cf",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:1d1b3088-8d8e-4aef-b274-9810ed77a914": {
+      "person_id": "bfca5d81-5285-45cb-9a83-537a9ba9b820",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:9afc8352-e142-45c7-a509-99d960e37c46": {
+      "person_id": "29a5b6b0-f79f-41ba-aeae-00bb6ad5c2ed",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:a095f18e-809f-426b-b001-7b07d81dec28": {
+      "person_id": "356b61c2-9449-4dc8-bc52-09f3725c01b8",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 8,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:c2c675c0-f30b-492c-8cf2-d4f0cc0efef8": {
+      "person_id": "3a6dbb6f-7e06-4533-9300-5ba93e8c0517",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:b6033788-fa52-4988-ac0b-9f63cfd095d1": {
+      "person_id": "e1f9e3d7-c609-43be-9cfb-c2688c3d7a66",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "IL POPOLO DELLA LIBERTÀ",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:e33cfbb3-556d-44ed-be29-fd37461b42be": {
+      "person_id": "eb730213-163f-4fb8-a701-84a70d750c1c",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:764244fd-2098-4d17-99d3-169760e131d8": {
+      "person_id": "96e637f9-919f-4aa8-90ed-38f87e9efe46",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:94fcd12e-0160-403e-b0a6-e3e0e97cb668": {
+      "person_id": "cf5662fd-88ba-4044-9ecf-d916f586eea9",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:5c762ffb-7f3d-428d-a524-61b077f4b670": {
+      "person_id": "47b6f76f-2869-4a8f-82e0-0e838a161864",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:fb9c7c69-50cd-4fff-8224-e992f9234a13": {
+      "person_id": "80aefb85-e10c-4f8d-81f4-a383a256f838",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:b02bdaa7-e303-4f63-b593-15cce53b504c": {
+      "person_id": "5e5eb89f-f491-4e44-9a01-8bb35c0ed5d3",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:54a3e0a7-c283-4472-a14c-b2615e3ec60d": {
+      "person_id": "2048865c-b6c3-4006-80d8-22dfd7cb35cc",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:356205f9-034a-4bd3-b9db-a88dd5487f8b": {
+      "person_id": "885d5cb4-9b13-4945-a0fc-cccde9f2a0ca",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:e30f455e-4393-47d8-8d19-6196ecf61539": {
+      "person_id": "3e30135d-92ea-41be-97fb-257cf26e0136",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:d037ab4e-f589-40b0-8087-e96ad0231b92": {
+      "person_id": "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "Südtiroler Volkspartei - SVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/153229223",
+          "comment": "The declaration reports five names together on the linked PD and SVP lists. The Italian account of the seventh Parliament lists the fifth winner under SVP. The other four retain their order on PD."
+        }
+      ]
+    },
+    "it:candidacy:6e809e08-b472-4f50-90e1-fd3f1e2c4d98": {
+      "person_id": "26ce5ab6-ff45-465f-8bf0-fc3e3d38a7a4",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:b7cb0abf-c9ca-47f7-9e76-e024e14313af": {
+      "person_id": "3688d429-1175-45e6-9812-411fdb4ef895",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:bf9d6478-17e2-465a-ab84-ea2a20c4195c": {
+      "person_id": "c4dfd6ea-40c1-41e7-b1b1-4b07cb13c53e",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:ba6634aa-e927-413f-9fd6-1db0d99b8108": {
+      "person_id": "ff6c8205-1df9-4939-b8f2-a04cfeda59e4",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:a7089f31-cce8-41c7-a73b-f8407a961727": {
+      "person_id": "a81659ad-5b62-498a-9fd8-61264790ae86",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:3fabba11-b6c3-4216-b429-77e5753e6ade": {
+      "person_id": "3ccf4622-0302-48c5-b5e2-4dc5df62de6c",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:ccea9dd6-560b-4353-9eac-c79c45cd9da1": {
+      "person_id": "386b3c80-7fbe-4b02-bf4a-bc359b8c5342",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:e1f00601-8dde-41d6-939a-04bc59fbbc8f": {
+      "person_id": "3c6f0606-f3d8-4dc0-836c-03eef87a8981",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:d721e7a3-ba4d-4951-9f42-19f9778fe0c1": {
+      "person_id": "3c9b9382-3f29-411a-a363-84dd0cc99f41",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:0602911b-0b90-42a2-98d9-308a02ca2bb0": {
+      "person_id": "a09e19ac-c87a-4812-9a94-ce88e860702e",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:d2a0ec29-3407-49ac-ae53-a087aa558a90": {
+      "person_id": "fdf1a0dc-1326-4894-a6ba-b4fe30b871ea",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:15806e9f-adb5-4083-be98-8aa608d60831": {
+      "person_id": "29c341aa-a835-44d2-a5b6-50e07fa238ae",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "PARTITO DEMOCRATICO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:50554370-8a6b-4d03-84cb-73885d138dd4": {
+      "person_id": "d53ab721-28a5-4802-979a-51a0ad726b9e",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "LEGA NORD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:1d156a03-67a6-4899-9ca5-14619328bb5d": {
+      "person_id": "811964b2-13d0-46e1-81af-d21e534fe69d",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "LEGA NORD",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:16a57754-1800-4c60-bcb7-6e7cba0a0494": {
+      "person_id": "1b49337c-ee17-4f9e-8dfd-032b1cb92d5a",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "LEGA NORD",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:091a944a-d9ec-46fd-9ad3-782ec53ba11a": {
+      "person_id": "fc8195a6-f2af-498d-8f69-a939f5a64d32",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "LEGA NORD",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:f940d90e-b0ea-47ae-a401-aec4a392a5b0": {
+      "person_id": "378ad3ee-3d8a-4d8d-af56-a725826ba934",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "LEGA NORD",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:4aa8853f-2ba4-4db2-86ea-5af53cf2a3d6": {
+      "person_id": "64818e96-5da8-4e96-a644-9326c86afcdc",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "LEGA NORD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:78278fcc-0188-4150-9a44-7bb110ee5b3c": {
+      "person_id": "4afeef6e-d912-4c65-8b54-9e6fc328f775",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "LEGA NORD",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:d55aa538-c668-4119-a260-607b76bac4cd": {
+      "person_id": "bca97a2f-8fbd-42b1-a0fb-95218811c1a5",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "LEGA NORD",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:eacd5f90-f6b6-4ec0-8d67-82c991a97d23": {
+      "person_id": "b9fe2e42-32ae-457e-bd34-ca8902f2e680",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "LEGA NORD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:b345f27e-42a1-484c-ae76-a7270cfa138b": {
+      "person_id": "6331cfca-6895-41f5-abf1-951142e5fb03",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:8519f84b-f741-460d-8813-3876bb465914": {
+      "person_id": "0d5be3e4-3faa-47ea-86c1-436047e554ee",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:bec86edb-37d4-4b91-8446-7b425cbf1a97": {
+      "person_id": "411926fe-8ee9-4e56-a139-de0c33be4548",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:a144a55a-b24b-4152-a8a4-d745fda307e4": {
+      "person_id": "9878d64a-9ddc-478d-b738-8f63afd63181",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:e74a7671-42fc-46b3-9c78-5144ef817cec": {
+      "person_id": "6ec7266c-8d9b-47a0-b529-6b84b3212d16",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:2f429dc8-1622-45b8-8401-df660bd387fd": {
+      "person_id": "4979a995-9cdd-4c0c-9ded-9fbaf5310894",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:21dbad14-0bcd-4252-b87d-5fcb82a19958": {
+      "person_id": "9fc9d9db-5d49-46f8-8665-8af373fbd660",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "Italia dei Valori - Lista Di Pietro",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:93ed8071-d820-4ced-b5d8-657c62dcee0d": {
+      "person_id": "e257ccea-9429-4280-b8fe-2f132ce3cbb3",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "I",
+      "other_list_name": "Unione dei Democratici Cristiani e Democratici di Centro (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:00682319-1269-4ed1-aac8-e87bcf4ad915": {
+      "person_id": "5c19594f-18ef-41f9-8f0b-5142607d3777",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "II",
+      "other_list_name": "Unione dei Democratici Cristiani e Democratici di Centro (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:ecd04dc0-a13c-4fda-8c5d-33b48b10950b": {
+      "person_id": "24ee88c4-8180-4a1a-9d93-ff3e9b0f28d0",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "III",
+      "other_list_name": "Unione dei Democratici Cristiani e Democratici di Centro (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:5374c57d-3b01-472b-a7ca-83b73b61fb7b": {
+      "person_id": "4a4ecc62-9f75-4b13-b0c9-2f7658716cb5",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "IV",
+      "other_list_name": "Unione dei Democratici Cristiani e Democratici di Centro (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
+    },
+    "it:candidacy:ac2fd480-467e-47d1-8541-d48b9a3ed18a": {
+      "person_id": "ec250600-e274-4279-9f9d-48d3753ca427",
+      "election_id": "it:election:european-parliament:2009",
+      "district_code": "V",
+      "other_list_name": "Unione dei Democratici Cristiani e Democratici di Centro (UDC)",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf"
     }
   }
 }

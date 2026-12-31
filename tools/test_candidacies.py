@@ -252,7 +252,7 @@ class CandidacyTest(unittest.TestCase):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
-        contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'si', 'sk'))
+        contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -542,7 +542,7 @@ class CandidacyTest(unittest.TestCase):
                         check(dict(win, ballot_number=pos))
 
     def test_uk_regional_lists_and_northern_ireland_first_preferences(self):
-        for year in (2014, 2019):
+        for year in (2009, 2014, 2019):
             with self.subTest(year=year):
                 self.check_uk_ballots(f'gb:election:european-parliament:{year}')
 
@@ -562,10 +562,19 @@ class CandidacyTest(unittest.TestCase):
                  election_id=eid, district_code='L')
         b = dict(a, other_list_name='B', person_id=str(uuid4()))
         ni = dict(a, district_code='NI', votes=10, person_id=str(uuid4()))
+        if eid.endswith(':2009'):
+            with self.assertRaisesRegex(ValueError, 'Northern Ireland'):
+                check(ni)
+            del ni['ballot_number']
+            with self.assertRaisesRegex(ValueError, 'Northern Ireland'):
+                check({k: v for k, v in ni.items() if k != 'votes'})
+            with self.assertRaisesRegex(ValueError, 'regional list position'):
+                check(dict(a, ballot_number='2', elected=False))
+        else:
+            check(dict(a, ballot_number='2', elected=False))
+            with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
+                check(ni, dict(b, district_code='NI'))
         check(a, b, ni)
-        check(dict(a, ballot_number='2', elected=False))
-        with self.assertRaisesRegex(ValueError, 'Duplicate ballot'):
-            check(ni, dict(b, district_code='NI'))
         for change in (dict(votes=1), dict(ballot_number='0'), dict(ballot_number='2'),
                        dict(ballot_number='4', elected=False), dict(elected=False)):
             with self.assertRaises(ValueError):

@@ -17,6 +17,7 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
 ITALIAN_DECLARATIONS = {
+    'it:election:european-parliament:2009': 'https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf',
     'it:election:european-parliament:2014': 'https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf',
     'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
@@ -75,6 +76,7 @@ EP_PREFERENCES = {
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
+    'se:election:european-parliament:2009': 1,
     'se:election:european-parliament:2014': 1,
     'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
@@ -405,17 +407,23 @@ def validate(data, elections):
                 raise ValueError(f'Duplicate {country} proclamation row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
-        if eid in ('gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
+        if eid in ('gb:election:european-parliament:2009', 'gb:election:european-parliament:2014',
+                   'gb:election:european-parliament:2019'):
             if 'list_vote_target' in election or target != ('candidate' if code == 'NI' else 'list'):
                 raise ValueError('Invalid UK regional ballot type')
             number_scope = code
             ballot = row.get('ballot_number', '0')
             if code == 'NI':
-                if ballot.startswith('0') or int(ballot) > district.get('candidates', 0):
+                if eid.endswith(':2009'):
+                    if 'ballot_number' in row or 'votes' not in row:
+                        raise ValueError('Expected Northern Ireland first preferences without ballot positions')
+                elif ballot.startswith('0') or int(ballot) > district.get('candidates', 0):
                     raise ValueError('Invalid Northern Ireland ballot position')
             elif 'other_list_name' in row:
                 number_scope = (code, row['other_list_name'])
-                if ballot.startswith('0') or int(ballot) > group.get('district_candidates', {}).get(code, 0):
+                # Only winning positions are verified in the 2009 regional returns.
+                field = 'district_seats' if eid.endswith(':2009') else 'district_candidates'
+                if ballot.startswith('0') or int(ballot) > group.get(field, {}).get(code, 0):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
