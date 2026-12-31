@@ -36,6 +36,7 @@ EP_PREFERENCES = {
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:2009': 1,
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
@@ -88,12 +89,14 @@ EP_TARGETS = {
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
     'lv:election:european-parliament:2024': 'list',
+    'mt:election:european-parliament:2009': 'candidate',
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
     'nl:election:european-parliament:2014': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
+    'pl:election:european-parliament:2009': 'candidate',
     'pl:election:european-parliament:2014': 'candidate',
     'pl:election:european-parliament:2019': 'candidate',
     'pl:election:european-parliament:2024': 'candidate',
@@ -122,6 +125,9 @@ EP_GAPS = {
     ('cz:election:european-parliament:2024', 10): {6},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},
+    ('pl:election:european-parliament:2009', '4', 3): {4, 10},
+    ('pl:election:european-parliament:2009', '6', 4): {1},
+    ('pl:election:european-parliament:2009', '10', 8): {7},
     ('pl:election:european-parliament:2014', '7', 2): {3},
     ('pl:election:european-parliament:2014', '9', 5): {9},
     ('pl:election:european-parliament:2024', '3', 8): {7},
@@ -394,16 +400,17 @@ def validate(data, elections):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
-        if eid in ('ie:election:european-parliament:2014', 'ie:election:european-parliament:2019',
-                   'ie:election:european-parliament:2024'):
+        if eid in ('ie:election:european-parliament:2009', 'ie:election:european-parliament:2014',
+                   'ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
             ballot = row.get('ballot_number', '0')
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
                     or int(ballot) > district['candidates']):
                 raise ValueError('Invalid Irish constituency ballot position')
         cyprus = eid in ('cy:election:european-parliament:2014', 'cy:election:european-parliament:2024')
-        if cyprus and 'ballot_number' in row:
-            raise ValueError('Cypriot return serials do not establish ballot positions')
+        position_unknown = cyprus or eid == 'dk:election:european-parliament:2009'
+        if position_unknown and 'ballot_number' in row:
+            raise ValueError('Result order does not establish ballot positions')
         if cyprus and row.get('independent'):
             if election.get('list_vote_target') != 'list' or 'votes' not in row:
                 raise ValueError('Expected Cypriot independent votes')
@@ -422,7 +429,7 @@ def validate(data, elections):
             gaps = EP_GAPS.get((eid, code, list_id), EP_GAPS.get((eid, list_id), ()))
             size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
             ballot = row.get('ballot_number', '0')
-            if not cyprus and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
+            if not position_unknown and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')
             limit = EP_PREFERENCES.get(eid)
             if limit == 0 and 'elected' in row:

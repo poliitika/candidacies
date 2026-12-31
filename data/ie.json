@@ -10,9 +10,11 @@
     "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
     "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf",
     "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
-    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+    "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+    "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "ie:candidacy:76ed65e8-6936-4c04-8096-5602c15b3783": {
       "person_id": "c1cf738d-60a1-452d-a574-5805f383c71c",
@@ -409,6 +411,138 @@
       "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
       "elected": true,
       "elected_source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/03f86916-57ab-4962-b2e2-b9dfc196a643/download/european-parliament-election-results-2014.pdf"
+    },
+    "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6": {
+      "person_id": "74f90396-e03f-4388-a9ce-85d541676093",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Labour",
+      "votes": 83471,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:14d1c991-6afe-498d-8538-3d07e77a7207": {
+      "person_id": "9b02017d-a9cb-401b-a127-f10545d602d5",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Socialist Party",
+      "votes": 50510,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:f909621d-3966-452b-8c01-71150290307a": {
+      "person_id": "9906276e-129e-450e-bf99-b75b43010a65",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Fine Gael",
+      "votes": 96715,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:ce2e08ab-b2fa-426e-b821-13ceafad17fc": {
+      "person_id": "dc6f3ed2-6a30-45d8-b4d7-395a886c5061",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Fianna Fáil",
+      "votes": 74666,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:fa5fef0b-e403-43ea-9b9d-e2f81d347cd9": {
+      "person_id": "76ee393d-d19c-462e-b692-e32b4796382e",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Labour",
+      "votes": 78338,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770": {
+      "person_id": "7e50c4d5-d2c7-45bb-ac11-0ea9bf35739a",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "2",
+      "ballot_number": "7",
+      "other_list_name": "Fine Gael",
+      "votes": 110366,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:93a8a2a0-9ebf-4f69-9771-4bc40053e485": {
+      "person_id": "359a9e10-8805-4fb5-810b-12628245fce1",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Fianna Fáil",
+      "votes": 82643,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb": {
+      "person_id": "511e8fb5-b77c-486a-b58c-9957db1cdb8a",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "3",
+      "independent": true,
+      "votes": 84813,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:3f1a54f9-aeed-47ec-abb1-186ca8643de2": {
+      "person_id": "303eb97e-dd53-4797-a109-29bbe481da5c",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "3",
+      "ballot_number": "4",
+      "other_list_name": "Fine Gael",
+      "votes": 80093,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": {
+      "person_id": "70a8294d-06d0-4771-b921-376779763721",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "Fianna Fáil",
+      "votes": 118258,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:00f41b49-5526-47df-bb96-94b06b607007": {
+      "person_id": "fde3b381-2c8c-4146-8c62-063efc1b2d27",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "5",
+      "other_list_name": "Labour",
+      "votes": 64152,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+    },
+    "ie:candidacy:b6711837-6fc1-44b9-a1c3-923eb64b2a6d": {
+      "person_id": "cb542a18-9060-4bba-af7b-43d4fcb91c6b",
+      "election_id": "ie:election:european-parliament:2009",
+      "district_code": "4",
+      "ballot_number": "6",
+      "other_list_name": "Fine Gael",
+      "votes": 92579,
+      "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
     }
   }
 }

@@ -1,13 +1,14 @@
 {
   "country_code": "dk",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
     "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
     "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
     "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
-    "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf",
+    "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -432,6 +433,136 @@
       "elected": true,
       "source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
       "elected_source": "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf"
+    },
+    "dk:candidacy:c1f8f98c-3f0f-418c-b1e2-53495b4a3c54": {
+      "person_id": "0f1a9363-eea6-4657-a653-141874c084bf",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 233266,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:9bba6456-85ed-4cdc-a24b-857092047d8a": {
+      "person_id": "6be2b322-f6aa-451d-bb99-8f09430e54de",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 32569,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:7de01783-b845-4c89-ac4e-8c1e52481d63": {
+      "person_id": "5bec3086-f8a7-49ea-82a7-283a9afd880f",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 43855,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:d8a387f0-4fc2-46df-b6f5-7203e559b01e": {
+      "person_id": "5e765428-61aa-411d-a755-f40a49e9354c",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 20597,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:0d9c1f1a-06dd-49f5-b08a-32639f186707": {
+      "person_id": "fc0ba0a3-6a38-4dbe-9eff-c97b46229924",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 176786,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:e4fa0d20-d9b0-485d-b7ec-24f3ea817c2d": {
+      "person_id": "0e089551-2db3-4e82-97dc-4cd5203be3fc",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "preference_votes": 204111,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:785aa212-bb6b-4e8f-aed1-b9c7996dba9d": {
+      "person_id": "043bb206-c741-41e8-b93b-00436965ac7d",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "preference_votes": 37330,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:3c92b593-fff8-41c4-bfd5-3c719433714b": {
+      "person_id": "396f18f5-3448-418c-adaf-a26a3d37f86a",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EU",
+      "preference_votes": 107429,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:9fca338f-3753-47af-ac0b-7346c34da62a": {
+      "person_id": "ce1c5fec-d84e-469d-8727-688c694b03ef",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "preference_votes": 284500,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:c745adec-cfa8-41f4-b73d-53d8bd5a8781": {
+      "person_id": "2dc6888e-44f2-4964-82af-e78f83106f25",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "preference_votes": 3592,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:4a4e9a0d-016a-4967-8337-95c90ed08525": {
+      "person_id": "5274c9fe-62e0-4f3e-befd-c5c1b26b0ed5",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 171205,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:586a85b5-a0ea-478c-9382-912f0fddbed3": {
+      "person_id": "1a7310ef-78cf-4d16-8ffc-329450746aca",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 47906,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:5667533a-bf93-4d70-b421-ca852105ada8": {
+      "person_id": "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34",
+      "election_id": "dk:election:european-parliament:2009",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 57175,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
     }
   }
 }
