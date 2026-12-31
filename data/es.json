@@ -12,7 +12,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -2849,6 +2851,646 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:e5ad4d7a-d673-4806-b634-5b03947e8c96": {
+      "person_id": "9802a7e1-9be8-4a28-bb61-9a05fc986390",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA-ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:235e946e-04d5-4d5b-9432-6133c59e572a": {
+      "person_id": "fbeb4db0-da2c-48ec-bfde-c37ce32e2c23",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA-ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:c8ddac92-8ab3-4db9-a853-7236e3e07190": {
+      "person_id": "0bdb0ff2-dbfd-4f8a-b728-f0d3ffdb7138",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA-ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:c26e216c-0780-43e9-9a86-ffe78a85300c": {
+      "person_id": "d7572e22-3dd6-449f-a52a-069471786f97",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA-ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:0883c687-bb7c-4645-b1dd-b56601886883": {
+      "person_id": "23415872-55df-4c7c-b7e2-ae610a945bf6",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN NACIONALISTA + EUROPA DE LOS PUEBLOS",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:7e583d04-f2b5-44e3-b6ac-15a2914ee862": {
+      "person_id": "24b33ae7-a636-4bba-a3f4-14376c1c5ef7",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN NACIONALISTA + EUROPA DE LOS PUEBLOS",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:f5744646-5a85-4c04-b0ef-171a18104ec6": {
+      "person_id": "0be1cf9d-1fff-40df-9021-cdfdd6823885",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "BLOQUE NACIONALISTA GALEGO",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:0468a1a6-15e3-4ad6-a16a-1b568da880fc": {
+      "person_id": "0832a3a0-0f04-4007-b3ec-da2b570b6782",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:09bf973c-5724-460f-97f6-a87cd38f3cb9": {
+      "ballot_name": "José María Obiols i Germa",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:0753e399-5605-431c-8109-d95ed4fbeaf6": {
+      "person_id": "f2be452d-53c8-42fa-bfe1-95222691adc9",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:494b7bed-c862-4efc-a2bc-167b0c7f486f": {
+      "person_id": "b096b728-8776-491a-bbd4-4538f028b15e",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:90158b57-e23f-47d3-adae-d47fecd4ce0e": {
+      "person_id": "e60a9860-d9e9-4691-aab7-11373be742b2",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:82ec5a7f-7dd4-4add-a9bc-5de9f3a17ab1": {
+      "person_id": "89de3c3a-75ec-4384-9ade-b5748f087a8f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:67850820-67e3-4f29-8f44-20c097539d66": {
+      "person_id": "651eec14-1e68-469f-9794-6c333f04c7d0",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:6a6b15dc-dcf6-43dc-a6a8-2ca20e472614": {
+      "person_id": "a98da0bf-0c1d-4123-9ea1-b98b56df6630",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:1222001b-d14c-4d68-a84e-a72f07f3e618": {
+      "person_id": "0d0dd11f-fcba-4700-a9b0-0b767194859a",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:0ecfa228-9e13-49ca-8a03-796b1a116701": {
+      "person_id": "a0830b7a-547b-4379-8d64-d0595c52c5ff",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:efe92bb3-41b7-40f9-879d-837487bc2791": {
+      "person_id": "1f6fb88d-015c-4ae1-bf37-5d67771574a0",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:1ae7bc45-3a99-406e-a55f-0240e437356d": {
+      "person_id": "ec55c0da-618d-43cd-b929-e5040913c141",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:52efd6ac-5805-4093-a103-12312f6d75a9": {
+      "person_id": "f1ecb908-cefd-4ea1-96e2-7b563c6f815f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:60eeaec6-1f83-444d-ab8c-09d3763ac067": {
+      "person_id": "f9c3a044-b75d-4bff-b443-43f3f9c42c7f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:6c03fc99-af8a-44e7-8c5e-31c738ae5a24": {
+      "person_id": "29e286fd-cd37-4a62-a306-6b7d70f8bc1f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:557e3b8a-7b09-4e34-8d7b-9abf510f9922": {
+      "person_id": "63265f40-5962-4dea-b5d1-934d049ea057",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:1c5462dd-2e8f-4865-90a2-43a1b8bc1a58": {
+      "person_id": "cb33e0bc-5b9b-4ee0-aba7-aacbc1605664",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:2e98c1fb-2a6e-4221-87bb-a0e36d07ef3a": {
+      "person_id": "c4f35204-131b-4057-9992-2111c2bbcb80",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:08f1ce81-9dd8-46a6-9375-c585383196b9": {
+      "person_id": "bae61a57-a8a2-41ff-9746-f19a31c0a53b",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:be54c3aa-5f34-4c36-8933-ae7172d13990": {
+      "person_id": "06671c0b-7b17-4ecd-ae50-2e78bfbc070c",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:f6e75e1e-6dee-4a4d-baf5-cf75484293d0": {
+      "person_id": "460a8352-0056-403f-a21c-d987977a536a",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:655f6885-dc16-46ec-9e24-8a2f1b8a893b": {
+      "person_id": "51e76bc8-fd71-4ed4-af6f-865117c00fbe",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:9f8d80f4-2504-4385-9978-60291decd977": {
+      "person_id": "355c24bb-90a4-491c-9348-5961ede2530f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:d3668cb1-504f-4467-9a77-12170eb94642": {
+      "person_id": "e7d6b501-5a87-4b90-9e13-bf3df92b073c",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+      "ballot_number": "24",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:46cabae3-89e6-4910-b46e-30c69ebf5683": {
+      "person_id": "ba573465-535d-4fa0-ba00-0cb3fa54e02f",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN EUROPEA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:9104df33-5640-4338-af8c-d3b2da9c4ce6": {
+      "person_id": "a796e33a-3300-4046-81d2-57958b772fbe",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN EUROPEA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:737992fd-032f-497b-97a3-0f200725c345": {
+      "person_id": "4b82af68-d50f-414c-b152-ff4754d1872a",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:52874f2a-7eb0-4e68-ac3e-078ec030cd0b": {
+      "person_id": "d08a899c-e8ba-4ada-bd97-a6ab6627de59",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:5da3ac68-e37b-4d22-9b5a-ea951b87dc58": {
+      "person_id": "af172a47-fcc3-4e3b-9be4-59cdba63ff18",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:a6ffb2b9-92a4-4c0b-a91b-66136b54a0e9": {
+      "person_id": "2743b3d8-d8fa-4eab-80ac-41c0f6c5b509",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:912feada-11dc-459e-bcc2-2874758e124f": {
+      "person_id": "ce75784c-9923-4617-a1fa-a9cf11f1957d",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:ce6ce469-7819-425e-ba04-548757eb0899": {
+      "person_id": "ce5d4a13-bd81-439e-8354-d91f88629ff6",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:baaed008-5db9-40fd-b734-3a5888930683": {
+      "person_id": "060c422c-2111-414e-849e-d9959a2af9f6",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:02a7e742-8e38-478d-a316-1cd6d1b964a4": {
+      "person_id": "94b39450-70b3-49ec-8b15-9a5fa3532eac",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:c180bff1-826b-488e-b56d-aa76d6c0e5b8": {
+      "person_id": "0ac92102-fa79-4911-a259-8e63fecc0274",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:85ad9ec0-1e21-4cb5-a29f-724b63b8c790": {
+      "person_id": "ed375b95-fa17-4283-ae4f-b63b87ff14d9",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:4b6eb532-9d1b-47cb-8c87-35457c0a28cd": {
+      "person_id": "6c10d64a-acd8-4b59-83c8-6901467532b5",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:cb417050-e924-49d8-b1c1-937f5f56340b": {
+      "person_id": "fa6413a7-3d27-4df4-8764-f894091d5f28",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:ece28637-7694-4129-ab11-7b7f7209189d": {
+      "person_id": "6d7c2267-de3f-4ac2-9f80-6896830e43f6",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:27b419db-7d76-4747-ace4-912446345d05": {
+      "person_id": "e21b6843-7e3d-4f2a-ba90-1c27a686a2e3",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:a513cf07-efb5-405e-9d57-0a4f9bda1061": {
+      "person_id": "4925c4a3-86e6-424b-a3f8-c12fd3b11f16",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:18f785a2-520d-47ad-b53c-bf8b240d8570": {
+      "person_id": "ddb85afb-c389-4411-ab34-c2f1d4fb19b5",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:84147ed6-07dc-421e-bdcf-8ace8166cfd0": {
+      "person_id": "a6a09a30-527e-4d4a-8dbc-ad94e78898e1",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:5d31ef8f-5dc7-41d1-93fa-a70d7c83ec35": {
+      "person_id": "edd8bd58-53ee-418a-bbe7-25b23372ab1a",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:4cedc42d-e523-4d0f-a067-bdb4228be8b4": {
+      "person_id": "cfcdc402-0778-4ad1-9f21-18ac5c552dbe",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:75b374ea-f0b5-48f4-9179-c9583d108bf9": {
+      "person_id": "66fa6ab5-a61f-4226-a7fd-6c25db379b30",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:be418f18-b4b5-4556-966b-0f62aa30b348": {
+      "person_id": "32224eab-ac66-4f69-82f4-1e70bd542660",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:cfdd441b-fa0a-4c80-8772-e817dedb6709": {
+      "person_id": "d74ed3ac-7e42-4f40-b0b3-482463a653f2",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:7fa2e1ff-0003-410d-a617-2fa76e0eb721": {
+      "person_id": "682945b4-9c78-410d-84aa-c8d46a36ff4e",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:048b1ce5-eb77-4d37-b178-e5044b2674e0": {
+      "person_id": "c958f248-5537-477b-947b-7e8b9111deaf",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "24",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:7eb31a3e-ff7d-42e3-ba0d-93acc149c77a": {
+      "person_id": "40f0dd49-121c-42dc-a0a4-1aa84b35a34d",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "25",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:33182f2d-ec36-4583-8fc7-f0bef152080c": {
+      "person_id": "508e8088-7386-4ca1-b3bf-5a64e823d4e3",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "26",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:bc0ec52d-171b-4f9e-af1b-692b84a3b11d": {
+      "person_id": "e63d91cd-3ce7-40d3-aa9e-5d295c38eb8c",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "27",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:9fcf83b5-acb6-4b2d-b314-3b67d2566142": {
+      "person_id": "cbc0bc08-841a-429e-b29d-46a2ef454729",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "EUSKAL HERRITARROK",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:e2291b7b-8852-43f5-b4b7-3c8bcd2acfed": {
+      "person_id": "1f7c2cb4-56b6-4c10-ae76-6b112556d990",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "CONVERGÈNCIA I UNIÒ",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:5b4f043b-b5c4-4dbd-956e-0cb062340be5": {
+      "person_id": "3f0364ac-e53e-453d-94cd-d247c7381d74",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "CONVERGÈNCIA I UNIÒ",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:6b439718-29bf-4922-b4f5-16bebfffb791": {
+      "person_id": "d280473d-6b97-4996-8570-ae10526296e5",
+      "election_id": "es:election:european-parliament:1999",
+      "district_code": "ES",
+      "other_list_name": "CONVERGÈNCIA I UNIÒ",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
     }
   }
 }

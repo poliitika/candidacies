@@ -48,7 +48,8 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2004_2009-06-01_tau_123_fi.px",
     "https://tulospalvelu.vaalit.fi/EP2004/e/valitut/kokomaaval.htm",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/430_euvaa_2004_2009-02-27_tau_125_fi.px",
-    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2004_2009-02-27_tau_126_fi.px"
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2004_2009-02-27_tau_126_fi.px",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -18399,6 +18400,182 @@
       "elected": true,
       "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2004_2009-06-01_tau_123_fi.px",
       "elected_source": "https://tulospalvelu.vaalit.fi/EP2004/e/valitut/kokomaaval.htm"
+    },
+    "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079": {
+      "person_id": "7f030cc6-377a-478d-a811-e5b443856bd7",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 13,
+      "other_list_name": "Vihreä Liitto",
+      "votes": 115502,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58": {
+      "person_id": "8948399e-27bb-457f-8b7f-ff424020abc4",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 14,
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 107444,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": {
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 15,
+      "other_list_name": "Ruotsalainen Kansanpuolue",
+      "votes": 81092,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "ballot_name": "Thors Astrid"
+    },
+    "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": {
+      "person_id": "efb1b77b-9cc6-400e-a542-931a3d7f297f",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 16,
+      "other_list_name": "Suomen Sosialidemokraattinen puolue",
+      "votes": 64204,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b": {
+      "person_id": "fc1e41b7-6e92-43b2-ba57-a21b56146e5c",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 17,
+      "other_list_name": "Suomen Keskusta",
+      "votes": 64009,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca": {
+      "person_id": "311c26dd-54e9-44a8-a491-80477c1bfe73",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 18,
+      "other_list_name": "Vasemmistoliitto",
+      "votes": 59954,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:3a8b94f6-6292-464f-8639-68eda801c93c": {
+      "person_id": "71cd7b39-4ace-4eb9-a11d-8c329b7a639e",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 19,
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 58836,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf": {
+      "person_id": "97500fc7-2fc2-4c55-9a41-17775caede5e",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 20,
+      "other_list_name": "Suomen Keskusta",
+      "votes": 50075,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:73fd5c90-c423-4baf-9c05-6a96fe892ce4": {
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 21,
+      "other_list_name": "Suomen Sosialidemokraattinen puolue",
+      "votes": 47939,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "ballot_name": "Myller Riitta"
+    },
+    "fi:candidacy:c92e7e8b-898a-42d3-aa3b-f27f690ff800": {
+      "person_id": "b7e56223-b409-48a5-93c7-68dc708c3466",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 22,
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 38364,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:a9f6f7d5-eb02-4b88-8f01-c29e8f331639": {
+      "person_id": "a7341caa-6af3-4dd2-bbc0-4403acbfd011",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 23,
+      "other_list_name": "Suomen Kristillinen Liitto",
+      "votes": 28095,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:b774b86b-d411-40e7-b9f2-c8f4839f575d": {
+      "person_id": "e22e993c-d1ab-42ba-ba8a-0480514caf68",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 25,
+      "other_list_name": "Vihreä Liitto",
+      "votes": 26846,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:2460e685-c25f-4b6f-824f-6da25508df14": {
+      "person_id": "3a31d921-fe7c-4e8b-ab9c-4ec4767e2922",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 26,
+      "other_list_name": "Suomen Keskusta",
+      "votes": 25333,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:e5541f62-0fae-4d9b-b513-bb8f9f364267": {
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 27,
+      "other_list_name": "Suomen Keskusta",
+      "votes": 24281,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "ballot_name": "Pesälä Mikko"
+    },
+    "fi:candidacy:9106fdc3-ed79-421c-b558-af2d6fc8315c": {
+      "person_id": "6bf7f17d-87be-4f8f-b6fe-e56ed0c9391c",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 28,
+      "other_list_name": "Suomen Sosialidemokraattinen puolue",
+      "votes": 24091,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
+    },
+    "fi:candidacy:e92cefc0-d6be-4cc2-bdb4-5cd107e4493e": {
+      "person_id": "2766b163-eca3-4bde-854a-3b8bf19bd471",
+      "election_id": "fi:election:european-parliament:1999",
+      "district_code": "FI",
+      "result_row": 29,
+      "other_list_name": "Kansallinen Kokoomus",
+      "votes": 18221,
+      "elected": true,
+      "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+      "elected_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls"
     }
   }
 }

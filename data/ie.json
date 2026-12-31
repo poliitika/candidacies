@@ -14,7 +14,9 @@
     "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
     "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
     "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
-    "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/0a53bf7b-5b5c-48e6-8932-c29245bbc371/download/2004-european-parliament-election-results.pdf"
+    "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/0a53bf7b-5b5c-48e6-8932-c29245bbc371/download/2004-european-parliament-election-results.pdf",
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -688,6 +690,171 @@
       "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
       "elected": true,
       "elected_source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/0a53bf7b-5b5c-48e6-8932-c29245bbc371/download/2004-european-parliament-election-results.pdf"
+    },
+    "ie:candidacy:2eba2054-1a17-4ad5-a25c-843719ff40b8": {
+      "person_id": "519d7d69-0918-470d-87a1-66668e7cab3d",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Fianna Fáil",
+      "votes": 44176,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:21e66baf-0b0e-4b84-a047-b9f768bb1468": {
+      "person_id": "c61e16f8-2ede-4582-92d5-807bf059ff23",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Fine Gael",
+      "votes": 56593,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:7d2dcd54-8c11-47ac-9312-63920c0ac3c9": {
+      "person_id": "74f90396-e03f-4388-a9ce-85d541676093",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Labour",
+      "votes": 28748,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:d7dfa355-4341-495d-bf8c-b1b07e8a3f18": {
+      "person_id": "701a87a2-dab1-4146-b45a-4d352056091c",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "Green Party",
+      "votes": 35659,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:610dac0a-4f42-4064-a007-e01f2f67b4ae": {
+      "person_id": "fa5d7790-54b7-4818-846d-009e1932ffb1",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "votes": 47184,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:f89cf681-dd75-4cdb-9b23-a1c4898b420d": {
+      "person_id": "2c3b1072-9540-4a5d-8a91-70044bf9c3de",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "2",
+      "ballot_number": "3",
+      "other_list_name": "Fine Gael",
+      "votes": 67881,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:6c4def14-ceec-4e51-a0bd-2cb40d2912aa": {
+      "person_id": "763e8148-f666-4387-a702-f94d5bda3aed",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "2",
+      "ballot_number": "4",
+      "other_list_name": "Fianna Fáil",
+      "votes": 58750,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:bccf1fd7-cdc1-4c42-bbfe-609e4c1eb2dd": {
+      "person_id": "89e9f2ba-4ba2-45ca-995b-651b1ff1ec19",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "2",
+      "ballot_number": "7",
+      "other_list_name": "Fianna Fáil",
+      "votes": 58477,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:e43efd4c-d466-4e4e-8dbd-b920152a52ec": {
+      "person_id": "f9226bd1-2111-4d38-a032-34ecea1fdfe1",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "3",
+      "ballot_number": "1",
+      "other_list_name": "Fianna Fáil",
+      "votes": 83106,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:214d6a9a-e161-420d-9393-a086a5533e9e": {
+      "person_id": "364eb7be-8ff1-4f82-8c59-f44cc1f031fe",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "3",
+      "ballot_number": "3",
+      "independent": true,
+      "votes": 63954,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:0cad97c4-9a17-47bf-a9de-c97e9b485841": {
+      "person_id": "70a8294d-06d0-4771-b921-376779763721",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "3",
+      "ballot_number": "4",
+      "other_list_name": "Fianna Fáil",
+      "votes": 154195,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:3cfaa326-d659-40fc-a466-d1823c7637e4": {
+      "person_id": "02c403db-f48d-4ecd-8de0-72885fc5b3c4",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "3",
+      "ballot_number": "5",
+      "other_list_name": "Fine Gael",
+      "votes": 46100,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:2152a013-4f72-41f4-92c5-cf9dab76af44": {
+      "person_id": "359a9e10-8805-4fb5-810b-12628245fce1",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "4",
+      "ballot_number": "3",
+      "other_list_name": "Fianna Fáil",
+      "votes": 66055,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:2cb0ed81-8694-40dd-87e0-d5647936209a": {
+      "person_id": "937eb26a-fa80-43c1-8517-87cb1eadf481",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "4",
+      "ballot_number": "7",
+      "other_list_name": "Fine Gael",
+      "votes": 63632,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:af92e08c-00f8-4716-8c67-ae19659d691c": {
+      "person_id": "727deb22-983b-49d8-982e-c1d4e0782b0a",
+      "election_id": "ie:election:european-parliament:1999",
+      "district_code": "4",
+      "ballot_number": "9",
+      "independent": true,
+      "votes": 51086,
+      "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
     }
   }
 }

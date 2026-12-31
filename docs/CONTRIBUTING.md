@@ -19,6 +19,10 @@ For a candidate list entry, verify the exact row against the dated report and li
 
 For a list ballot, omit `votes` for every candidate on the list. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` leaves the ballot rules open. The 2009 Estonian European election used a closed list. The Riigikogu privacy assessment applies to its own election series.
 
+For the [1999 European Parliament results](../README.md#european-parliament-in-1999) use the Finnish worksheet rows 13–152. Check personal votes and rank the candidates within each alliance or unallied list. In Ireland restart positions in each constituency and check first preferences against the outcome after transfers. Keep Munster position 3 in the non-party total.
+
+In Portugal in 1999 preserve the gap at draw number 2. Count `result_row` from one within each winning list in the official map. Leave the original candidate positions open. In Spain use the 64 regular positions per national list and exclude substitutes and territorial versions. Check the names and within-list order against the declaration.
+
 For the [2004 European Parliament results](../README.md#european-parliament-in-2004), keep Czech list positions after three exclusions. A voter could mark two preferences. In Finland use numbers 2–228 nationwide and combine the two allied lists only when computing the quotients. In Ireland restart numbering in each constituency and check the outcome after transfers. Use `votes` for Finnish personal votes and Irish first preferences.
 
 In 2004 Austrian and Slovenian voters could mark one preference. Use the original list positions. In Austria check the 7% threshold and in Slovenia test whether the preferences exceed the list vote divided by twice the number of candidates. In Spain retain numbers 1–16 and 18–32, use closed list order and exclude substitutes.
@@ -65,7 +69,7 @@ For Italy use the declarations published on 16 July 2004, 10 July 2009, 19 June 
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 
-In the Finnish results for 1995 and 1999, cite the [reviewed workbook](../README.md#checking-constituency-results) and its original worksheet row. Never convert a row number to a ballot number. Use the combined category only where the result supports that category.
+In the Finnish parliamentary results for 1995 and 1999, cite the [reviewed workbook](../README.md#checking-constituency-results) and its original worksheet row. Never convert a row number to a ballot number. Use the combined category only where the result supports that category.
 
 For [Lithuanian Seimas winners](../README.md#lithuania), check the candidate in each ballot contested. Preserve the original registration, preference order and district returns by round. Record the initial seat once using the official elected table. A list winner may also appear in the district runoff.
 

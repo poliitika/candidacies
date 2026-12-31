@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, ROMANIAN_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, NATIONAL_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -92,7 +92,7 @@ class CandidacyTest(unittest.TestCase):
     def test_finnish_workbook_row_is_a_source_locator(self):
         group = dict(seats=1, votes=10, district_seats={'05': 1})
         election = dict(seats=2, districts={'05': {}}, results={
-            'combined_nominations': group, 'other_lists': [dict(group, name='List')]})
+            'combined_nominations': group, 'other_lists': [dict(group, name='List'), dict(group, name='Other')]})
         for eid, (url, first, last) in FI_WORKBOOKS.items():
             elections = dict(country_code='fi', elections={eid: election})
             row = dict(election_id=eid, district_code='05', ballot_name='Example',
@@ -100,6 +100,11 @@ class CandidacyTest(unittest.TestCase):
                        votes=7, elected=True, elected_source=url)
             data = dict(snapshot(), country_code='fi', sources=[SOURCE, url],
                         candidacies={f'fi:candidacy:{uuid4()}': row})
+            if eid == 'fi:election:european-parliament:1999':
+                with self.assertRaises(ValueError):
+                    validate(data, elections)
+                del row['combined_nominations']
+                row['other_list_name'] = 'Other'
             validate(data, elections)
             for change in [dict(result_row=first-1), dict(result_row=last+1), dict(votes=11),
                            dict(source=SOURCE), dict(elected_source=SOURCE),
@@ -107,7 +112,7 @@ class CandidacyTest(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     validate(dict(data, candidacies={f'fi:candidacy:{uuid4()}': dict(row, **change)}), elections)
             other = dict(row, other_list_name='List')
-            del other['combined_nominations']
+            other.pop('combined_nominations', None)
             data['candidacies'][f'fi:candidacy:{uuid4()}'] = other
             with self.assertRaisesRegex(ValueError, 'Duplicate Finnish'):
                 validate(data, elections)
@@ -254,6 +259,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
+        contests.append(('es', 1999))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -518,7 +524,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_college_preferences_constituency_order_and_independent_options(self):
         for cc, year in [('be', 2004), ('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
-                         ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
+                         ('ie', 1999), ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
                          district_votes={'1': 10, '2': 20})
@@ -601,21 +607,27 @@ class CandidacyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'regional ballot'):
             check(ni)
 
-    def test_romanian_declaration_rows_are_per_list(self):
-        for eid, declaration in ROMANIAN_DECLARATIONS.items():
+    def test_national_declaration_rows_are_per_list(self):
+        for eid, declaration in NATIONAL_DECLARATIONS.items():
+            cc = eid[:2]
             groups = [dict(name=name, seats=1) for name in ('A', 'B')]
             election = dict(districts={'1': {}}, list_vote_target='list', seats=2, results={'other_lists': groups})
-            elections = dict(country_code='ro', elections={eid: election})
+            elections = dict(country_code=cc, elections={eid: election})
             row = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
                        district_code='1', source=declaration, elected_source=declaration)
             b = dict(row, person_id=str(uuid4()), other_list_name='B')
-            data = dict(snapshot(), country_code='ro', sources=[SOURCE, declaration],
-                        candidacies={f'ro:candidacy:{uuid4()}': r for r in (row, b)})
+            data = dict(snapshot(), country_code=cc, sources=[SOURCE, declaration],
+                        candidacies={f'{cc}:candidacy:{uuid4()}': r for r in (row, b)})
             validate(data, elections)
+            if cc == 'pt':
+                independent = dict(row, independent=True)
+                del independent['other_list_name']
+                with self.assertRaises(ValueError):
+                    validate(dict(data, candidacies={f'{cc}:candidacy:{uuid4()}': independent}), elections)
             for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
                            dict(result_row=2), dict(votes=1), dict(ballot_number='1'), dict(other_list_name='A')):
                 with self.assertRaises(ValueError):
-                    validate(dict(data, candidacies={f'ro:candidacy:{uuid4()}': r for r in (row, dict(b, **change))}),
+                    validate(dict(data, candidacies={f'{cc}:candidacy:{uuid4()}': r for r in (row, dict(b, **change))}),
                              elections)
 
     def test_italian_winners_use_proclamation_rows_within_district_lists(self):

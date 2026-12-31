@@ -11,7 +11,9 @@
     "https://www.eleicoes.mai.gov.pt/europeias2009/candidatos.html",
     "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf",
     "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
-    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/ce_pe1999.pdf"
   ],
   "candidacies": {
     "pt:candidacy:f806c348-a351-4644-be5f-ccd2d79fae55": {
@@ -1103,6 +1105,264 @@
       "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
       "elected": true,
       "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:a85055ed-c669-47a3-8e91-06c3acaa9601": {
+      "person_id": "835284ed-d085-4ab4-9503-00ee0d2a8496",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:781499de-7d61-476e-b96d-5c2d69c3757f": {
+      "person_id": "706b4828-1ebe-4d0a-aea9-06ce62626977",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:3997736d-9530-446f-89c7-754da6fc6231": {
+      "person_id": "a600e886-161d-4e78-82b4-57f622b48c87",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:4e6b9b4a-9649-4fc1-9252-831bd5e85a4b": {
+      "person_id": "57868d8c-4080-4a76-97ab-015389507eb0",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:8f6c3cf3-21d0-4629-94d7-d0ce782d30bc": {
+      "person_id": "377002a2-b513-4ff2-bd6d-8df59cea89f2",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:26dc33d0-b9f9-4ed4-b114-04c96e18bef2": {
+      "person_id": "3352bdf4-4e24-417a-ae6d-0470df8fc819",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:215bb677-6766-4352-a1ab-0740da127341": {
+      "person_id": "8b97ec4a-0622-4195-800a-ce9ca1f7fb86",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:3ec347e2-2604-4724-8b8e-69162eb0992e": {
+      "person_id": "ec48147e-63ff-4f82-902d-895c21e46e82",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:b0988210-8df0-4ad8-946d-b05d77f44b85": {
+      "person_id": "14ae7283-1cf4-4c2a-884f-1ce7aacc228c",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:2371fbf5-bddc-444d-8cc2-c3ea5a02a63a": {
+      "person_id": "56c367a8-3d57-4b31-bcb1-0764f5f3b2c8",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:c7840626-eb22-4295-80b9-041dca4780ba": {
+      "person_id": "2e03ac55-4367-4133-b0da-039e5fbf1e7b",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 11,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:d54eb205-f8d4-4d1a-b849-21686b303e55": {
+      "person_id": "c457ba7f-496e-4b14-b3c5-4f31124c2358",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 12,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:6dad51f6-a89d-45ab-a808-3359b9c32b1f": {
+      "person_id": "5489aaed-3141-4fd6-b3c1-ea47976daa1a",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:d0347e99-4940-44af-b213-94f9b5272fde": {
+      "person_id": "48a78704-0526-4860-9d04-693bc9b851e3",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:b41fd380-bf67-4636-964d-f1eb28039aad": {
+      "person_id": "35b66de1-8707-432f-80ec-1d8fd8e4afe5",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:dea389d4-cd48-40c6-91db-84cfbfab5508": {
+      "person_id": "dab3d45c-7874-4700-a8be-7abc0a0f6163",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:1bc979b7-8745-4db7-a017-31dd7208dcf0": {
+      "person_id": "a556c462-a185-455b-91f8-8f587fe875eb",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:4c51d6b6-276a-41b8-88d1-d5bd078b8789": {
+      "person_id": "2bf72eff-c41b-4669-9c13-e18c2e7bcd11",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:bca96b49-778d-45e7-a34f-8bfc6d67b6e3": {
+      "person_id": "96b33f3e-0ffb-4721-8c0e-202f45b2baf1",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:d391b1e9-56a4-4b7f-ab65-4547c9b77f04": {
+      "person_id": "d5ce587c-e0ba-4d70-919b-c8627ea8d15c",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "flags": [
+        {
+          "field": "person_id",
+          "checked_on": "2026-12-31",
+          "comment": "The CNE register spells the second name component differently. Official Map 1/99 agrees with the full names in the 2004, 2009 and 2014 returns.",
+          "source": "https://www.cne.pt/sites/default/files/dl/ce_pe1999.pdf"
+        }
+      ]
+    },
+    "pt:candidacy:8f293603-6f35-46d8-b739-849cd44bbe4b": {
+      "person_id": "935bcd47-1b46-4b87-b00f-e3a3755e6743",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:a7e19bf4-8abc-4a88-80ad-94fe541497bf": {
+      "person_id": "8a0e6284-63d6-485a-be15-2c187fc71248",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:2852956b-c39b-49bf-90cf-2097f55931d8": {
+      "person_id": "e2cacf2e-caf8-4b1c-86b2-7dfe14ef815f",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:16d499b3-ec2c-402b-b14d-42798b8cd3ef": {
+      "person_id": "3b2ea670-3db1-4220-aa80-cbf2973ef2e4",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido Popular",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:b2e39bd5-409e-4a0d-a7e2-528cbf3b6432": {
+      "person_id": "556230e6-8d29-424f-aece-8f3d667f82e3",
+      "election_id": "pt:election:european-parliament:1999",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido Popular",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
     }
   }
 }

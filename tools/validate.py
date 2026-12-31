@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / 'candidacies.schema.json').read_text(encoding='utf-8'))
 VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
 FI_WORKBOOKS = {
+    'fi:election:european-parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls', 13, 152),
     'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
@@ -23,7 +24,8 @@ ITALIAN_DECLARATIONS = {
     'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
-ROMANIAN_DECLARATIONS = {
+NATIONAL_DECLARATIONS = {
+    'pt:election:european-parliament:1999': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf',
     'ro:election:european-parliament:2009': 'https://www.ilegis.ro/oficiale/index/act/106941',
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
 }
@@ -52,6 +54,7 @@ EP_PREFERENCES = {
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:1999': 0,
     'es:election:european-parliament:2004': 0,
     'es:election:european-parliament:2009': 0,
     'es:election:european-parliament:2014': 0,
@@ -417,12 +420,13 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in ITALIAN_DECLARATIONS or (eid in ROMANIAN_DECLARATIONS and not row.get('independent')):
+        if eid in ITALIAN_DECLARATIONS or (eid in NATIONAL_DECLARATIONS and not row.get('independent')):
             if eid in ITALIAN_DECLARATIONS:
                 country, declaration = 'Italian', ITALIAN_DECLARATIONS[eid]
                 seats = group.get('district_seats', {}).get(code, 0)
             else:
-                country, declaration = 'Romanian', ROMANIAN_DECLARATIONS[eid]
+                country = 'Portuguese' if eid.startswith('pt:') else 'Romanian'
+                declaration = NATIONAL_DECLARATIONS[eid]
                 seats = group['seats']
             position = row['result_row']
             if (election.get('list_vote_target') != 'list' or row['source'] != declaration
@@ -454,7 +458,7 @@ def validate(data, elections):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
-        if eid in ('ie:election:european-parliament:2004',
+        if eid in ('ie:election:european-parliament:1999', 'ie:election:european-parliament:2004',
                    'ie:election:european-parliament:2009', 'ie:election:european-parliament:2014',
                    'ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
@@ -474,8 +478,8 @@ def validate(data, elections):
         if cyprus and row.get('independent'):
             if election.get('list_vote_target') != 'list' or 'votes' not in row:
                 raise ValueError('Expected Cypriot independent votes')
-        elif (eid in ROMANIAN_DECLARATIONS or eid in ('ro:election:european-parliament:2019',
-                                                       'ro:election:european-parliament:2024')) and row.get('independent'):
+        elif eid in ('ro:election:european-parliament:2009', 'ro:election:european-parliament:2014',
+                     'ro:election:european-parliament:2019', 'ro:election:european-parliament:2024') and row.get('independent'):
             ballot = row.get('ballot_number')
             first, last, winner = {'2009': (8, 9, '8'), '2014': (16, 23, '22'),
                                    '2019': (14, 16, None), '2024': (13, 16, '15')}[eid[-4:]]
