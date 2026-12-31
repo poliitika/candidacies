@@ -27,7 +27,9 @@
     "https://www.volby.cz/pls/ep2014/ep1511?xjazyk=CZ&xstrana=24",
     "https://www.volby.cz/pls/ep2014/vysledky",
     "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
-    "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0",
+    "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+    "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
   ],
   "candidacies": {
     "cz:candidacy:ff423e8e-8aea-4e46-8ef8-24e5e6a3b02a": {
@@ -964,6 +966,270 @@
       "preference_votes": 9386,
       "elected": true,
       "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:7b1912b5-d6d2-45a7-a279-4a1f8a7dc7a7": {
+      "person_id": "8f1a7855-97cd-4768-a111-ba713ded964a",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SNK sdruž.nez. a Evropští dem.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 83828,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:eef80809-ad2c-48f3-a1ed-e60e4a8433bb": {
+      "person_id": "20a708ca-f3ac-4cbe-9af2-e6a3ce0ad5ce",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SNK sdruž.nez. a Evropští dem.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 59282,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:b8ff693d-ad39-4fc1-869f-f4328e7106e6": {
+      "person_id": "a4437568-b6be-4773-9c9d-ac529856a2a4",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SNK sdruž.nez. a Evropští dem.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 4110,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:65b2cb35-f89d-4aec-9885-fd00e9181db5": {
+      "person_id": "d06b0099-ccff-40f7-a1b2-ae723b7b8c74",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 39885,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:aec0e6d8-14e2-457a-9179-4bee19fbc856": {
+      "person_id": "e2abd810-7ddf-456e-925e-d4e753006720",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 47270,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:1b3fb6e8-2609-498e-9efe-8f91f9356f67": {
+      "person_id": "1853b8f1-4cec-482a-a8f3-bc614a51e556",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 129888,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:6d8c29b6-c7ce-4ccd-a9cc-4ff637de466c": {
+      "person_id": "a81373c0-9d3c-4032-9afe-6fa090f881ae",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 31175,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:f73f9f93-e3d8-450e-945f-9d5847d62ff1": {
+      "person_id": "fb9b17f0-3553-4104-88ad-448424f4ef64",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 5771,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:cc2c9a62-c7ce-4c5b-9d49-423cf2a2a496": {
+      "person_id": "399b236c-974e-47f7-b0d1-682476a48995",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 4840,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:49f943ed-ce76-4795-97c7-4da30b43d678": {
+      "person_id": "93d67508-6e35-4e6e-b3f5-686beef5e5b7",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 9352,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:5a7952fd-372d-49e7-b1dc-e6595304a5bb": {
+      "person_id": "549e711f-5490-4d62-b015-a78e034ac222",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 5865,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:f728f0a4-0b5b-4196-8aab-3495abadda44": {
+      "person_id": "0c917eb4-7efd-457a-a6fa-1ee59bc3ffb6",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 10801,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:e4499a58-7393-48dd-9166-6bec00ec1234": {
+      "person_id": "36ad982a-9aa6-4b91-9ac9-4127205574fe",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 5719,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:679383b8-ad22-43fc-a7d6-b5d7bd3d14b1": {
+      "person_id": "4fbeca5a-632f-437a-b9bf-7ae0ae4fbfdd",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 54957,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:2ce67a73-3475-4638-bf44-d3d718dbafa5": {
+      "person_id": "07fd653d-76af-4fa1-bdf3-a5c876d2fdbb",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Křesť.demokr.unie-Čs.str.lid.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 52166,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:719f9335-5886-482e-bbba-2d994a8ff0d0": {
+      "person_id": "89e3fe83-db9a-408e-9223-8d82a2d83043",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Křesť.demokr.unie-Čs.str.lid.",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 27854,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:8c1c9909-4179-4b81-8a84-addd7d5b3d28": {
+      "person_id": "9df14930-537e-425f-8f68-8e8d284db937",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 142444,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:ee012d2a-321d-4f37-98d8-f71ed947697e": {
+      "person_id": "024e3c55-e211-45f3-886a-66785d1efce3",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 85272,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:1b46c667-61e0-4983-9ea0-74ba9993e792": {
+      "person_id": "4559b10b-ee65-44d0-81c0-3065c2a17cfa",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 9338,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:376f2d25-caf8-45dc-8a6e-957af1f15979": {
+      "person_id": "a44daddc-503c-4e3c-80f4-c79710008e01",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 13317,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:ab84508c-6540-4e37-9489-ceb6538c222a": {
+      "person_id": "7dd32bd6-5146-4fb4-82b5-e4a0072038b9",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 8711,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:190f5942-3fba-477d-94c6-40cc5a4acec9": {
+      "person_id": "1b433425-f7e2-4772-9789-3bab2641aafd",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 1808,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:cef713bd-772e-4af3-8636-047235cf7f27": {
+      "person_id": "27dab75b-f124-4f5b-b07c-a5916dcd8a90",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "NEZÁVISLÍ",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 62638,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
+    },
+    "cz:candidacy:b3e899cc-ecae-462d-b87d-5d41e2aebf96": {
+      "person_id": "38d91074-17f1-4e0c-8403-16c18c7ce517",
+      "election_id": "cz:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "NEZÁVISLÍ",
+      "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+      "preference_votes": 99368,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0"
     }
   }
 }

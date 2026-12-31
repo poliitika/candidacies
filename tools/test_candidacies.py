@@ -83,7 +83,7 @@ class CandidacyTest(unittest.TestCase):
                 validate(snapshot({**a, 'ballot_number': value}), self.data)
 
     def test_finnish_numbers_restart_at_two_in_each_constituency(self):
-        for year in (2009, 2014, 2019, 2024):
+        for year in (2004, 2009, 2014, 2019, 2024):
             self.check_constituency_numbers(f'fi:election:european-parliament:{year}')
         for year in (2003, 2007, 2011, 2015, 2019, 2023):
             with self.subTest(year=year):
@@ -253,7 +253,7 @@ class CandidacyTest(unittest.TestCase):
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.append(('cy', 2019))
+        contests.extend([('cz', 2004), ('cy', 2019)])
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
@@ -374,13 +374,14 @@ class CandidacyTest(unittest.TestCase):
         for cc, year, number, gaps, valid in [
                 ('lt', 2009, 2, [8, 12], 11), ('lt', 2009, 5, [8], 7),
                 ('lt', 2019, 14, [9], 11), ('lt', 2024, 11, [15], 14),
+                ('cz', 2004, 10, [20, 30], 6), ('cz', 2004, 21, [21], 6),
                 ('cz', 2009, 13, [9, 12, 19], 16), ('cz', 2009, 33, [18], 16),
                 ('cz', 2014, 21, [1, 3], 16), ('cz', 2014, 35, [8, 12, 19], 16),
                 ('cz', 2019, 13, [3, 8], 18), ('cz', 2019, 18, [2], 13),
                 ('cz', 2024, 10, [6], 13), ('sk', 2014, 11, [6], 4), ('sk', 2019, 3, [13], 4),
                 ('sk', 2019, 24, [2, 5, 11, 12], 23), ('sk', 2024, 1, [15], 2)]:
             eid = f'{cc}:election:european-parliament:{year}'
-            group = dict(name='A', list_number=number, candidates=20, votes=10)
+            group = dict(name='A', list_number=number, candidates=max(20, max(gaps)), votes=10)
             election = dict(districts={'1': {}}, list_vote_target='list', results={'other_lists': [group]})
             elections = dict(country_code=cc, elections={eid: election})
             row = dict(candidate(other_list_name='A', preference_votes=10),
@@ -393,7 +394,7 @@ class CandidacyTest(unittest.TestCase):
                 group['list_number'] = valid
                 validate(data, elections)
                 group['list_number'] = number
-            row['ballot_number'] = str(20 + len(gaps))
+            row['ballot_number'] = str(group['candidates'] + len(gaps))
             validate(data, elections)
             row['ballot_number'] = str(gaps[0])
             row['election_id'] = eid[:-4] + ('2024' if year == 2019 else '2019')
@@ -502,7 +503,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_college_preferences_constituency_order_and_independent_options(self):
         for cc, year in [('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
-                         ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
+                         ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
                          district_votes={'1': 10, '2': 20})

@@ -19,6 +19,8 @@ For a candidate list entry, verify the exact row against the dated report and li
 
 For a list ballot, omit `votes` for every candidate on the list. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` leaves the ballot rules open. The 2009 Estonian European election used a closed list. The Riigikogu privacy assessment applies to its own election series.
 
+For the [2004 European Parliament results](../README.md#european-parliament-in-2004), keep Czech list positions after three exclusions. A voter could mark two preferences. In Finland use numbers 2–228 nationwide and combine the two allied lists only when computing the quotients. In Ireland restart numbering in each constituency and check the outcome after transfers. Use `votes` for Finnish personal votes and Irish first preferences.
+
 For the [2009 European Parliament results](../README.md#european-parliament-in-2009), check Austrian preferences against the 7% threshold and exclude the two later seats. Czech voters could mark two candidates. Keep the original positions after exclusions, even where an entire list lost eligibility. In Luxembourg use the final personal marks from 22 June for ranking and include the list-box votes only in the allocation by list.
 
 In 2009 use national ballot numbers 2–242 in Finland. Keep the two allied lists separate for nominations and combine their votes for seat allocation. In Latvia use the valid envelopes for the threshold and preserve the original list positions. In Portugal and Spain use closed list order and exclude substitutes. In Slovenia include the supplementary count and check personal preferences against the final declaration.

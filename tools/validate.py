@@ -39,6 +39,7 @@ EP_PREFERENCES = {
     'cy:election:european-parliament:2014': 2,
     'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
+    'cz:election:european-parliament:2004': 2,
     'cz:election:european-parliament:2009': 2,
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
@@ -119,6 +120,8 @@ EP_TARGETS = {
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
     ('bg:election:european-parliament:2024', 29): {12},
+    ('cz:election:european-parliament:2004', 10): {20, 30},
+    ('cz:election:european-parliament:2004', 21): {21},
     ('cz:election:european-parliament:2009', 3): {1},
     ('cz:election:european-parliament:2009', 7): {20, 21},
     ('cz:election:european-parliament:2009', 8): {7},
@@ -368,6 +371,7 @@ def validate(data, elections):
             list_rows.add((eid, position))
         if eid in ('fi:election:parliament:2003', 'fi:election:parliament:2007', 'fi:election:parliament:2011',
                    'fi:election:parliament:2015', 'fi:election:parliament:2019', 'fi:election:parliament:2023',
+                   'fi:election:european-parliament:2004',
                    'fi:election:european-parliament:2009', 'fi:election:european-parliament:2014',
                    'fi:election:european-parliament:2019', 'fi:election:european-parliament:2024'):
             # Ballot numbers restart at 2 in each constituency without gaps.
@@ -427,7 +431,8 @@ def validate(data, elections):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
-        if eid in ('ie:election:european-parliament:2009', 'ie:election:european-parliament:2014',
+        if eid in ('ie:election:european-parliament:2004',
+                   'ie:election:european-parliament:2009', 'ie:election:european-parliament:2014',
                    'ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
             ballot = row.get('ballot_number', '0')

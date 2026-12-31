@@ -1,11 +1,11 @@
 # Election candidacies
 
-The dataset covers **44,512 candidacies in 142 direct public elections**. Of 14,889 initial wins, 11,452 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
+The dataset covers **44,563 candidacies in 145 direct public elections**. Of 14,940 initial wins, 11,507 link to a person. Sources identify each contest and outcome. We normalized the records and assigned the IDs. See the [schema](candidacies.schema.json) and [evidence and corrections](docs/CONTRIBUTING.md).
 
 | Country | Elections | Candidacies | Linked to a person | Initial wins |
 | --- | ---: | ---: | ---: | ---: |
 | [Estonia](data/ee.json) | 18 | 38,644 | 29,308 | 9,021 |
-| [Finland](data/fi.json) | 12 | 1,654 | 1,140 | 1,654 |
+| [Finland](data/fi.json) | 13 | 1,668 | 1,158 | 1,668 |
 | [Latvia](data/lv.json) | 10 | 633 | 342 | 633 |
 | [Lithuania](data/lt.json) | 12 | 1167 | 311 | 1167 |
 | [Austria](data/at.json) | 4 | 73 | 73 | 73 |
@@ -13,12 +13,12 @@ The dataset covers **44,512 candidacies in 142 direct public elections**. Of 14,
 | [Bulgaria](data/bg.json) | 4 | 68 | 68 | 68 |
 | [Croatia](data/hr.json) | 3 | 34 | 31 | 34 |
 | [Cyprus](data/cy.json) | 4 | 24 | 24 | 24 |
-| [Czechia](data/cz.json) | 4 | 85 | 85 | 85 |
+| [Czechia](data/cz.json) | 5 | 109 | 109 | 109 |
 | [Denmark](data/dk.json) | 4 | 54 | 54 | 54 |
 | [France](data/fr.json) | 4 | 301 | 301 | 301 |
 | [Greece](data/gr.json) | 4 | 85 | 85 | 85 |
 | [Hungary](data/hu.json) | 4 | 85 | 85 | 85 |
-| [Ireland](data/ie.json) | 4 | 48 | 48 | 48 |
+| [Ireland](data/ie.json) | 5 | 61 | 61 | 61 |
 | [Italy](data/it.json) | 4 | 294 | 294 | 294 |
 | [Luxembourg](data/lu.json) | 4 | 24 | 24 | 24 |
 | [Malta](data/mt.json) | 4 | 23 | 23 | 23 |
@@ -118,7 +118,7 @@ We verified [655 initial wins](https://github.com/poliitika/elections#european-p
 
 ## European Parliament in 2009
 
-We verified [637 initial wins](https://github.com/poliitika/elections#european-parliament-in-2009). All six [Estonian winners](#european-parliament-20042019) and 618 of the 631 below have [person links](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2009).
+We verified [637 initial wins](https://github.com/poliitika/elections#european-parliament-in-2009). All six [Estonian winners](#european-parliament-20042019) and 619 of the 631 below have [person links](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2009).
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2009.md) elected 17 candidates. The winners received 323,524 preferences. On list 2 the candidate in second position ranked first. The two additional seats from 2011 are separate.
 * [Belgium](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2009.md) elected 22 principals across three colleges. Their 3,528,516 personal marks precede the transfers used in the award. We excluded all 202 substitute positions.
@@ -126,7 +126,7 @@ We verified [637 initial wins](https://github.com/poliitika/elections#european-p
 * [Cyprus](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2009.md) elected six candidates from four lists. We checked 1,124 polling centres. The contemporary report gives personal marks for three winners. The other three counts and all ballot positions remain unverified.
 * [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2009.md) elected 22 candidates who received 589,310 preferences. We kept the original positions after 32 exclusions. List 17 received 1,501 valid list votes despite having no eligible candidates.
 * [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2009.md) elected 13 candidates by personal votes. Their 1,420,321 preferences agree with table 18 of the national report. The original ballot positions remain unverified.
-* [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2009.md) elected 13 candidates with 760,481 personal votes. Numbers 182–201 competed as one alliance. Two of the winners still need independent identity evidence.
+* [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2009.md) elected 13 candidates with 760,481 personal votes. Numbers 182–201 competed as one alliance. One winner still needs independent identity evidence.
 * [France](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2009.md) elected 72 candidates from 38 lists across eight constituencies. We verified all three overseas sections and left two original list positions open.
 * [Greece](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2009.md) elected 22 candidates on six closed lists. We checked the 132 positions on those lists and all 57 area returns. The other 21 list sizes remain unverified.
 * [Hungary](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2009.md) elected 22 members from four closed lists. We checked all 330 nominations and reproduced the 88 published quotients. The turnout figures include 831 more participants than counted ballots.
@@ -146,6 +146,14 @@ We verified [637 initial wins](https://github.com/poliitika/elections#european-p
 * [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2009.md) elected 13 candidates by personal votes and five in printed order. All 18 winners stood on formally submitted lists and received 1,131,174 personal votes in total.
 * [United Kingdom](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md) returned 72 members. The House of Commons Library’s regional tables confirm all 69 closed-list winners in the calculated order. The three Northern Ireland winners received 297,423 first preferences. The official count omits ballot numbers.
 
+## European Parliament in 2004
+
+We verified [57 initial wins](https://github.com/poliitika/elections#european-parliament-in-2004). The six [Estonian winners](#european-parliament-20042019) and 49 of the 51 winners below have [person links](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#european-parliament-in-2004).
+
+* [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2004.md) returned 24 members with 995,659 preferences. On list 6 the candidate at position 10 moved up to second, displacing position 9.
+* [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2004.md) returned 14 members with 903,312 personal votes. Numbers 145–164 formed an electoral alliance. Two winners still need independent identity evidence.
+* [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2004.md) returned 13 members in four constituencies. The winners received 1,040,883 first preferences. Six reached quota and seven won below quota.
+
 ## Finland and Latvia
 
 These files cover all initial parliamentary winners in the fourteen elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
@@ -154,7 +162,7 @@ These files cover all initial parliamentary winners in the fourteen elections be
 | --- | ---: | ---: | ---: | ---: |
 | Eduskunta 1995 | 15 | 2,083 | 200 | 12 |
 | Eduskunta 1999 | 15 | 1,993 | 200 | 14 |
-| Eduskunta 2003 | 15 | 2,029 | 200 | 120 |
+| Eduskunta 2003 | 15 | 2,029 | 200 | 125 |
 | Eduskunta 2007 | 15 | 2,004 | 200 | 157 |
 | Eduskunta 2011 | 15 | 2,315 | 200 | 195 |
 | Eduskunta 2015 | 13 | 2,146 | 200 | 196 |
@@ -222,7 +230,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/059f9a114f8097a2c0e70dac79f4c78ac4a084f8). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/8f5bcafe5fc233d527a91a81c9701cdef8602144). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
@@ -382,7 +390,9 @@ For the 2024 European Parliament results we used the Austrian Federal Electoral 
 
 For the 2024 European Parliament election we also used the Bulgarian Central Election Commission, the Finnish Ministry of Justice, the Greek Ministry of the Interior and Supreme Court, Latvia’s CVK, Lithuania’s VRK, the Luxembourg government, the Dutch Kiesraad and Poland’s Państwowa Komisja Wyborcza. We matched initial winners to original nominations and reformatted the electoral facts. The [country notes](https://github.com/poliitika/elections#european-parliament-in-2024) give sources and terms.
 
-We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+For the 2004 European elections we recalculated seat allocations and checked the initial awards against [Český statistický úřad (ČSÚ)](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2004.md#identity-and-reuse) and [Statistics Finland and the Finnish Ministry of Justice](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2004.md#reuse). The ČSÚ statistical publications and StatFin tables are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 
