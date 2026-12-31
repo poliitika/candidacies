@@ -252,7 +252,7 @@ class CandidacyTest(unittest.TestCase):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
-        contests.extend((cc, 2009) for cc in ('at', 'cz', 'dk', 'es', 'pt', 'si'))
+        contests.extend((cc, 2009) for cc in ('at', 'cz', 'dk', 'es', 'hu', 'pt', 'si'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -429,7 +429,8 @@ class CandidacyTest(unittest.TestCase):
                                  ('lv', 2019, 'list'), ('lv', 2024, 'list'),
                                  ('mt', 2009, 'candidate'), ('mt', 2014, 'candidate'),
                                  ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
-                                 ('nl', 2014, 'candidate'), ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
+                                 ('nl', 2009, 'candidate'), ('nl', 2014, 'candidate'),
+                                 ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2009, 'candidate'), ('pl', 2014, 'candidate'),
                                  ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
                                  ('lu', 2009, 'list_or_candidates'), ('lu', 2014, 'list_or_candidates'),
@@ -481,7 +482,7 @@ class CandidacyTest(unittest.TestCase):
                       dict(b, person_id=str(uuid4()), ballot_number='2', preference_votes=1))
 
     def test_college_preferences_constituency_order_and_independent_options(self):
-        for cc, year in [('be', 2014), ('be', 2019), ('be', 2024),
+        for cc, year in [('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
                          ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},

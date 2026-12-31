@@ -53,6 +53,7 @@ EP_PREFERENCES = {
     'hr:election:european-parliament:2014': 1,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
+    'hu:election:european-parliament:2009': 0,
     'hu:election:european-parliament:2014': 0,
     'hu:election:european-parliament:2019': 0,
     'hu:election:european-parliament:2024': 0,
@@ -78,6 +79,7 @@ EP_PREFERENCES = {
 }
 # These ballots also use list positions, with different rules for individual votes.
 EP_TARGETS = {
+    'be:election:european-parliament:2009': 'list',
     'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
@@ -93,6 +95,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:2009': 'candidate',
     'nl:election:european-parliament:2014': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
     'nl:election:european-parliament:2024': 'candidate',
@@ -445,8 +448,8 @@ def validate(data, elections):
                 bucket = (eid, number_scope, 'preferences')
                 counts[bucket] += votes
                 total = group['votes']
-                if eid in ('be:election:european-parliament:2014', 'be:election:european-parliament:2019',
-                           'be:election:european-parliament:2024'):
+                if eid in ('be:election:european-parliament:2009', 'be:election:european-parliament:2014',
+                           'be:election:european-parliament:2019', 'be:election:european-parliament:2024'):
                     # A voter can mark every principal candidate once on the selected college list.
                     limit, total = size, group['district_votes'][code]
                 if target == 'list_or_candidates':

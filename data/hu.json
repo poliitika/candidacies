@@ -1,6 +1,6 @@
 {
   "country_code": "hu",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
     "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
@@ -12,7 +12,12 @@
     "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_14.html",
     "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
     "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_18.html",
-    "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes",
+    "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl1.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl4.html",
+    "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
   ],
   "candidacies": {
     "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": {
@@ -644,6 +649,226 @@
       "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
       "elected": true,
       "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+    },
+    "hu:candidacy:0ef76cec-0d40-4cb4-bec2-bbb13fc5376e": {
+      "person_id": "a7cdaccd-718d-40b4-8e2d-e3593b5206e9",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c": {
+      "person_id": "821f5163-78a2-4d06-81a2-78834799e205",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2": {
+      "person_id": "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:383a01fc-dfac-4cee-89dd-dbdd7735fe38": {
+      "person_id": "94662f27-ec39-42ce-a75f-8aed088b4a70",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:2d3b4f02-28ca-4a8c-b425-3664a3be8e77": {
+      "person_id": "091e9ffd-7842-4591-bfc9-1046b5437592",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:a41e5af9-dde4-4a52-ab76-9fac463720e8": {
+      "person_id": "b7167f12-00bd-4f05-9b22-d3272da8dbf7",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105": {
+      "person_id": "12c945c2-ef90-4e82-a7b3-13cffc09f6dc",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:73ec18e7-d66e-4ad5-9556-4808a90bb7fc": {
+      "person_id": "f8bd9404-5303-48fa-b665-bfc00dd7bbfd",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:8ca5417f-9e19-4a20-8cf8-30cf99ab6c7c": {
+      "person_id": "a2ee19c5-bb84-41ce-9c4b-f883731e6e78",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:4a09e0d7-1ad5-4b4b-b04e-e259aa0df6db": {
+      "person_id": "0a13ad6b-6c57-4030-b77f-de339c85b9ce",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:7b9e0a71-beff-4331-bd6b-4d78b38d1daf": {
+      "person_id": "b4cea6e8-89ff-4caf-877c-8cb60580a609",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:cd6fdcc0-8600-4849-aa13-c7be95bcf6b2": {
+      "person_id": "2ec3f980-1bef-4cf0-8c70-87d70330eb14",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:b852c60c-5707-461e-aaa7-072141aa8d77": {
+      "person_id": "7e0338c8-4bc2-48ac-80a9-b19349039b33",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "13",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:730f3f04-abfa-4fac-9b16-e52b58062797": {
+      "person_id": "a3cc1fce-ffd9-475b-8bb1-7caa40c23db0",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "14",
+      "other_list_name": "FIDESZ-KDNP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:859e85fa-f39d-4554-9e31-e67c248e47b2": {
+      "person_id": "33663a8d-0d88-4d35-98f9-15872b3dcfc3",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:eba922aa-41d7-433d-96fb-ee0630cac588": {
+      "person_id": "c3d72f30-989a-48a9-9045-105c23b8f13e",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:9d21de43-cc0c-4ef6-bc6b-45db0c12808f": {
+      "person_id": "5acc42b7-6789-4fbc-839b-feb7144117a1",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:226a9167-9971-4dab-be7b-e50ea56f2a57": {
+      "person_id": "e57e8193-c3b8-48ab-95a7-10f3cba58ea3",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "MSZP",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:81ae4a0d-1d4d-4100-94e8-7c094fd72917": {
+      "person_id": "ca3eef4a-ab42-4585-b283-6b75b2fecff7",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl1.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:0ce626f1-c088-42f2-a237-21eed8f59658": {
+      "person_id": "1c61c3fe-a2a6-47a6-af9f-1016055a26ad",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl1.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:fceaff30-55c5-4fc4-a8de-5c93242f13c3": {
+      "person_id": "4ae54bf4-7ae7-4c18-a415-d7757c99bf28",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "JOBBIK",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl1.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:b192ecdb-3b18-4798-842c-298c35d4ced1": {
+      "person_id": "27cd05f2-ca43-4ba7-9ea8-4753fcfd7010",
+      "election_id": "hu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MDF",
+      "source": "https://static.valasztas.hu/ep09vt/l2-tl4.html",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
     }
   }
 }

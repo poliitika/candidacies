@@ -12,9 +12,22 @@
     "https://elections.fgov.be/sites/default/files/inline-files/EU_L63023.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
     "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
-    "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+    "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml",
+    "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230335&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230337&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230338&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230339&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230340&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230341&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230342&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230353&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230354&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230355&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230356&PageSize=50",
+    "https://api.electionresults.belgium.be/candidate?ListId=1230347&PageSize=50"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "be:candidacy:e914865e-a473-49ff-a1f5-b483f696c7ef": {
       "person_id": "357937e4-1466-4af6-b615-3c28535738fd",
@@ -719,6 +732,248 @@
       "elected": true,
       "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_63023_Elus.xls",
       "elected_source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml"
+    },
+    "be:candidacy:2ed79c6a-4f04-4c08-87bb-37b324a4a542": {
+      "person_id": "1d25f936-63ea-4b02-a1a8-6a948af4b907",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "SP.A",
+      "ballot_number": "1",
+      "preference_votes": 146992,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230335&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:294ecd40-a93a-4231-9f2d-7a6fd4cb2a24": {
+      "person_id": "da32bce6-ec77-4fa6-9cd0-5a598244ed40",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "SP.A",
+      "ballot_number": "2",
+      "preference_votes": 50408,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230335&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:dd1098a0-37da-486d-b16d-9c680f3019a5": {
+      "person_id": "36a8c72d-9742-4828-a837-6830da591661",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "N-VA",
+      "ballot_number": "13",
+      "preference_votes": 218605,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230337&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:ae5a583f-5d9f-4201-8d0e-d1c0b0e3783d": {
+      "person_id": "f5d11edd-c2ed-42b6-89bb-bec42352b93d",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "GROEN!",
+      "ballot_number": "1",
+      "preference_votes": 97036,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230338&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:cb4cd61b-3280-40c9-ae5a-49cb665b38e3": {
+      "person_id": "b00abc8a-ed27-417a-a39d-c8a7d1ec8ad2",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "1",
+      "preference_votes": 161371,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230339&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:5de7cb8d-74f9-4d24-b436-36ca7731e854": {
+      "person_id": "60392e73-803a-4629-a3bd-0d6f449e4f13",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BELANG",
+      "ballot_number": "12",
+      "preference_votes": 150584,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230339&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:7845430d-b695-4771-9e87-06985909ad85": {
+      "person_id": "85832530-ff3f-489a-9fe4-507634ece203",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "CD&V",
+      "ballot_number": "1",
+      "preference_votes": 450149,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230340&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:9391f030-d0d8-4a51-be14-f97d2673c83c": {
+      "person_id": "b40954ad-4e4f-47a9-a4dd-db425e21e07a",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "CD&V",
+      "ballot_number": "2",
+      "preference_votes": 187303,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230340&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:0e1a9466-019c-472e-a43f-15ebc5f22feb": {
+      "person_id": "69805d2b-e912-45b4-b641-8f4aab511b74",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "CD&V",
+      "ballot_number": "3",
+      "preference_votes": 157775,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230340&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:38760934-744c-4191-b503-e5c47b5eea30": {
+      "person_id": "bc893589-d9db-4f2e-a843-e0ab3de5bfc6",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "open vld",
+      "ballot_number": "1",
+      "preference_votes": 565359,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230341&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:98ca755a-7bed-4e53-b547-1f0047c4d01a": {
+      "person_id": "b6d4fe8f-55bb-40fc-8f4d-71e38af6c248",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "open vld",
+      "ballot_number": "2",
+      "preference_votes": 58369,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230341&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:751a58fb-3a87-45fb-9457-3755b51cbd5d": {
+      "person_id": "48966391-b8ab-44da-9060-2380c55a9dcc",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "open vld",
+      "ballot_number": "3",
+      "preference_votes": 100226,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230341&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:64eee1f4-3f1f-4baf-a31f-93b93eba9c20": {
+      "person_id": "e7ac6937-aa2a-422f-9412-664aed6d5554",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L12025",
+      "other_list_name": "Lijst Dedecker",
+      "ballot_number": "1",
+      "preference_votes": 149768,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230342&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:59235829-769f-4e26-97c8-5a3a959905d3": {
+      "person_id": "145f54df-1826-442e-a3c0-f99937f9878e",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "1",
+      "preference_votes": 155409,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230353&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:3b9100bd-a650-4590-9216-dd3f149e6749": {
+      "person_id": "68867fb2-595e-47aa-86a0-092f02b68e61",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "2",
+      "preference_votes": 61024,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230353&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:88317fe4-83ae-4102-917e-05addfaf9946": {
+      "person_id": "e0f1ce1c-7158-47e3-856f-2ec149e6cec1",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "ballot_number": "5",
+      "preference_votes": 90294,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230353&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:21d29c8c-67c1-43e8-ba03-a1d718980aa0": {
+      "person_id": "e1db14d9-0051-49a4-900b-034dbae4dcc2",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "CDH",
+      "ballot_number": "1",
+      "preference_votes": 124718,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230354&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:ee48ab2d-de66-4ca8-849d-e20d6669ef6e": {
+      "person_id": "7a290f39-98c1-4385-a3f7-fde1eeb50da7",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "1",
+      "preference_votes": 305363,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230355&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:1ca1a3a4-c7a3-44c0-9ae2-f210e927d917": {
+      "person_id": "2460275b-f39a-4485-b4b6-63fece08224c",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "MR",
+      "ballot_number": "2",
+      "preference_votes": 116398,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230355&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:c267d574-577a-45ca-9175-2ea5d6cce561": {
+      "person_id": "22b45b9a-4b33-4aa5-97a0-01fddc78c38a",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "ballot_number": "1",
+      "preference_votes": 150173,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230356&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:f523e4da-ae12-4360-b77b-c14d18d10573": {
+      "person_id": "44984d16-1c99-406c-9953-661b589e9c77",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "ballot_number": "2",
+      "preference_votes": 26430,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230356&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
+    },
+    "be:candidacy:fc9a8bd9-83f6-4fe6-ba37-77bd35f277c6": {
+      "person_id": "bbe62785-eaa2-4749-8dd1-a3f711be4c23",
+      "election_id": "be:election:european-parliament:2009",
+      "district_code": "L63023",
+      "other_list_name": "CSP",
+      "ballot_number": "1",
+      "preference_votes": 4762,
+      "elected": true,
+      "source": "https://api.electionresults.belgium.be/candidate?ListId=1230347&PageSize=50",
+      "elected_source": "https://resultatselection.belgium.be/xml/2009_ParlementEurope.xml"
     }
   }
 }

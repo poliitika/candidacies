@@ -6,9 +6,11 @@
     "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
     "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014",
     "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
-    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024"
+    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
+    "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+    "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0": {
       "person_id": "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d",
@@ -930,6 +932,289 @@
       "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
       "elected": true,
       "elected_source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014"
+    },
+    "nl:candidacy:08947145-1825-4708-8ec0-b3170b0f5b32": {
+      "person_id": "d06c3331-639f-47ad-809b-ad1d5d49dd8a",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 579775,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:0dd61f26-2ce6-4243-997f-d03fb2a36bdb": {
+      "person_id": "cb039283-653f-4c4b-a4dd-c62de15911e8",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 48270,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:63c3370e-e9c4-4b29-8a02-4982b0a8ed20": {
+      "person_id": "526dbd85-b3bb-447e-ada3-b810e579cc24",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 43406,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:3d1fb566-045c-4790-b849-189b1eafa691": {
+      "person_id": "6f73ec09-6fd5-413a-9081-c573a3a29cb7",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 41846,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:7d013265-97cf-460b-a9b1-60ac7d65a0e1": {
+      "person_id": "e33116a8-28eb-4c0d-9f90-72a6c02e62ab",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "25",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 70388,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:b4effe8b-ec41-45ef-98c4-5244994f2d4f": {
+      "person_id": "da5dd030-06fa-4074-9705-6df91cde5034",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 372060,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:29f7603f-0f6e-47f1-ad34-14736cd2ffe4": {
+      "person_id": "78756a28-0540-4e20-b4bc-cf9045a4ba91",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 66385,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:a6b97d4d-c46e-4b6c-936f-cb58e869426c": {
+      "person_id": "de593eee-63b8-4058-bacd-3489d33bd176",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 18553,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:1cc1bb98-2160-4de9-bb7c-7c92e73c3232": {
+      "person_id": "36b8ca60-e425-45b5-839a-3e7660bfc2e6",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "votes": 367796,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:0f6e93fc-3d54-4c0d-b4b1-e3a01848a431": {
+      "person_id": "ad2b9d1d-5081-43b1-b01e-6491a6023480",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "votes": 52184,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:97ac10f6-4f70-4e9f-a20f-299751ab9986": {
+      "person_id": "292115f9-bb04-498e-a484-4db98dc038c8",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "votes": 34973,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:eec2fab1-8b7e-4711-bc37-650ce8fec323": {
+      "person_id": "d62dfb9c-b91e-4d0e-8837-884594bdd0ef",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "votes": 321744,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:55b08b87-1b6f-43dc-8ad0-ccea287fd500": {
+      "person_id": "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS",
+      "votes": 13782,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:984f954b-ab11-4838-8c0d-d03b8f92b23a": {
+      "person_id": "23734940-1e3e-4505-8cba-91df9d286d96",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "GROENLINKS",
+      "votes": 14486,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:7802de8e-a73d-4286-91f2-4f68afad42ea": {
+      "person_id": "a77b8f35-301f-4aa9-b5dd-b45e9434b1d5",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 194359,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:25f8dbad-2385-4034-bfc9-f31684bface3": {
+      "person_id": "54954a9d-40ff-4481-bb15-e456669505b4",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 32426,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:b1eb2d34-5131-45f6-8661-69b05ba35fbc": {
+      "person_id": "33ef1cbb-e1bd-4a21-a1b5-384fd2cbc412",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 209947,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:af3ca2af-1fe0-424a-9a69-426b1f7a17f6": {
+      "person_id": "885fb148-39c9-4c60-9c9d-0781fc2fe950",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ChristenUnie-SGP",
+      "votes": 53450,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:e3007b6a-6876-43aa-bed3-8667877f9403": {
+      "person_id": "6505e50f-9da2-4c52-a33f-9a4244dbcc01",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 433957,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:71020965-2eaf-464d-87c2-20aff90edcfc": {
+      "person_id": "e8144efe-3d90-4acc-80ca-74fe4646b265",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 18107,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:1c075813-b2da-46d5-942b-5476e1c59a7d": {
+      "person_id": "5bdeeecb-fdc8-4225-ad6f-4c1e651f022c",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 18662,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:e04fe6a4-d537-4bc8-a5a9-54dd9951d96a": {
+      "person_id": "d85766f3-9005-4242-84ec-8ce524431faf",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 382610,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:7c31c479-8074-4419-90d7-ad38a04db5ac": {
+      "person_id": "6cb8724e-ea01-481d-9bec-413225907c0f",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 6751,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:65cc3edc-8e21-4e0d-bbfa-49cde0676c41": {
+      "person_id": "954b21df-834d-4208-bad4-84175c91fec8",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 5650,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    },
+    "nl:candidacy:7f0c3f65-0448-43ea-9d8a-0a208ef993e0": {
+      "ballot_name": "Wilders, G. (Geert)",
+      "election_id": "nl:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "PVV (Partij voor de Vrijheid)",
+      "votes": 334846,
+      "source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+      "elected": true,
+      "elected_source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
+      "flags": [
+        {
+          "field": "ballot_name",
+          "checked_on": "2026-12-31",
+          "comment": "The same ballot spelling appears at the end of the same list in later elections. Independent evidence connecting the 2009, 2014 and 2024 initial awards remains unavailable.",
+          "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+        }
+      ]
     }
   }
 }
