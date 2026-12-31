@@ -8,7 +8,9 @@
     "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
     "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
     "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
-    "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
+    "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
+    "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1215,6 +1217,303 @@
           "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
         }
       ]
+    },
+    "nl:candidacy:ce6a27d5-d996-4040-843c-ff0d502e17a5": {
+      "person_id": "cd598123-c4c9-4ac5-a994-c19f9a8fe7d5",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 938025,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:cedc7b85-cc82-4326-bc63-34228e968c83": {
+      "person_id": "c0328acb-d74c-424a-b1de-5e071d107d57",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 50493,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:5471eb44-9e03-49bf-960f-caf206a35ac2": {
+      "person_id": "a08971ab-31c9-4d7f-8a3a-2e0643211ab0",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 30948,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:69993bf7-679f-4b0b-98f3-ea0e71b809ab": {
+      "person_id": "cb039283-653f-4c4b-a4dd-c62de15911e8",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 9776,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:53480659-0010-48b4-b973-e1ac7225d64e": {
+      "person_id": "9a1ff467-82d4-44a1-aefe-10ae0d241370",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 4842,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:f9153b0f-cd58-4495-b4e5-48fec50fe4aa": {
+      "person_id": "6f73ec09-6fd5-413a-9081-c573a3a29cb7",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 27957,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:35a481be-d1ba-4b69-ad0d-f8bf01a01418": {
+      "person_id": "e33116a8-28eb-4c0d-9f90-72a6c02e62ab",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "votes": 29719,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:4ff386a5-f948-48da-a56f-2220cd487d60": {
+      "person_id": "9c126d74-82d1-4b51-8f10-b0025979dc6c",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 879972,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:7afd3a37-4d85-4c49-b694-eb30e994e5c4": {
+      "person_id": "6d1b94e6-cd93-44bd-bded-f8818c12e387",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 27067,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:48195c7e-b742-4279-a5e6-ea04e4d2f896": {
+      "person_id": "1f3d0cce-f764-4abe-bd4b-6f80186de78c",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 92018,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:a16b33f7-9deb-499c-b5bf-4822fe620bf3": {
+      "person_id": "47a29cd4-4fca-460e-a77d-484572ff1d5a",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 17847,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:6e9f9d51-cc57-41a2-88ac-f86f7e6aa2c9": {
+      "person_id": "da5dd030-06fa-4074-9705-6df91cde5034",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 6825,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:2216a0ad-793c-4d90-be56-961aeb89bcfa": {
+      "person_id": "7bd4a103-80a9-4031-b5ce-37dc56fb2310",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 7695,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:e168085f-594f-428b-bd00-208549f42f1b": {
+      "person_id": "78756a28-0540-4e20-b4bc-cf9045a4ba91",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "votes": 24359,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:ddc74785-3e95-4deb-b566-f03ee6e18388": {
+      "person_id": "c1b5d687-614a-4e23-add5-00869cf2cf23",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD – Europese Liberaal-Democraten",
+      "votes": 412688,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:3376cc4d-fcc3-4ac9-ad71-d3b1a44c6abe": {
+      "person_id": "ef573eba-e119-4075-a152-9bbb85f9fd12",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD – Europese Liberaal-Democraten",
+      "votes": 43376,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:df8cdaca-3fda-4dd0-9b32-88bf8316ff41": {
+      "person_id": "292115f9-bb04-498e-a484-4db98dc038c8",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD – Europese Liberaal-Democraten",
+      "votes": 32819,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:898999e2-ce6c-4767-9236-32725e4f6452": {
+      "person_id": "ad2b9d1d-5081-43b1-b01e-6491a6023480",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "VVD – Europese Liberaal-Democraten",
+      "votes": 44064,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:c4825abe-7d30-408a-a8fd-8705cb29c655": {
+      "person_id": "8207d844-9b1a-4ed0-8a26-e2c8e88eddb4",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "votes": 297237,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:9be37cc3-1983-424e-8f09-6727ce136540": {
+      "person_id": "e5aac8be-c3b5-49ab-9bf4-302dc06545e1",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS",
+      "votes": 12405,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:2a9a1adb-f8c5-4e4d-b1ae-739da9a3de97": {
+      "person_id": "2a8eca91-6fd5-441b-a392-63ee508949fc",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ChristenUnie/SGP",
+      "votes": 197031,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:e73a8233-6897-47a7-ae2c-ac9fad066f74": {
+      "person_id": "885fb148-39c9-4c60-9c9d-0781fc2fe950",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ChristenUnie/SGP",
+      "votes": 44473,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:fe1f1805-40f5-4a9f-b9ed-6ce5a9f1e4d4": {
+      "person_id": "6505e50f-9da2-4c52-a33f-9a4244dbcc01",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Democraten 66 (D66)",
+      "votes": 161104,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:da1bb7a7-0571-45c7-bbd0-5b11e625f269": {
+      "person_id": "8819aee7-a73d-4553-9015-eb6b25ffb109",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 230531,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:37badce2-cb3e-408f-a363-74a04cc761b5": {
+      "person_id": "54954a9d-40ff-4481-bb15-e456669505b4",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SP (Socialistische Partij)",
+      "votes": 32187,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:bb67962f-b873-4188-be8d-26c2933c13ff": {
+      "person_id": "e52c75c9-f9e0-4c8f-90f8-7c00af0514d6",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Europa Transparant",
+      "votes": 338477,
+      "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:42f11aca-647b-4f9d-9950-bb8e3ba42472": {
+      "person_id": "6df5d5af-be9d-4aaf-9f15-be65929df7b8",
+      "election_id": "nl:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Europa Transparant",
+      "votes": 4796,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+      "elected": true,
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
     }
   }
 }

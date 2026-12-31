@@ -13,7 +13,10 @@
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31634/anakoinothhke-to-eyropshfodeltio-toy-syn/",
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
-    "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+    "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -929,6 +932,262 @@
       "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
       "elected": true,
       "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:09df441a-4ebf-410f-aedd-9494ab8368cc": {
+      "person_id": "3a83d78b-bc7c-4313-b3fd-d3baccde87a5",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:419c452c-7e35-44b6-9d85-6ccbbe90170d": {
+      "person_id": "7a80efd9-3fc7-4293-b902-2a0bdcbde84c",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:87294353-e762-4129-8d37-1071f10ffed8": {
+      "person_id": "f76e17c3-43c5-41d2-8cab-6ced698b0dfd",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:dbb4261a-f757-4b6f-a7f0-46ae7ecd9502": {
+      "person_id": "5f3af6bd-1b5e-4ead-b2ad-5f26a567a3df",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:2203760f-6b11-4281-8656-5ffe7f5b230c": {
+      "person_id": "dddeb592-3f12-46f4-9383-c641a9c65779",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "flags": [
+        {
+          "field": "person_id",
+          "checked_on": "2026-12-31",
+          "comment": "In the Greek version of Annex I the surname differs by one letter from the electoral report and the term 6 directory. The English annex and directory agree.",
+          "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+        }
+      ]
+    },
+    "gr:candidacy:c3d24c13-6748-4ffd-8326-d0ca532fe4d8": {
+      "person_id": "b4fe9ccd-81ec-4f98-b894-3ff671b4ba92",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:8a08dc56-4e3a-4d97-ae4e-a338389099fe": {
+      "person_id": "c0339c21-b45c-49ad-bb3a-ef4685ba7f60",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:8ec11840-aea3-4937-ab23-6e363bc41701": {
+      "person_id": "d3b06970-c6fc-4e16-a9b2-13376204a244",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:e9fe0098-08ae-41cf-b87e-89d20f1eac14": {
+      "person_id": "8713f55e-a5b4-4001-9e7e-3f5b3e1453a0",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:9451cb3c-70d1-42ae-9766-1d7ddffd58af": {
+      "person_id": "40337d55-deb4-4a0a-8e51-5f7d4972465b",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:4be4d9bf-1ea9-48dd-973f-39f0d5c2798a": {
+      "person_id": "4a42cd72-2d19-4e2b-917b-065c284dab88",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "N.Δ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:6831437e-5c20-4acd-875c-04b2465e3211": {
+      "person_id": "aae71de7-8b0f-4976-8729-7b9007e4197f",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:03642372-ee69-4054-a6d9-01ab86737dde": {
+      "person_id": "ec6c6a40-126d-4aed-83a0-8650fb6cd30b",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:465f208d-034d-4ce8-921a-38f28c2edc0f": {
+      "person_id": "7433a0b1-ccd7-4ea8-99b3-8dd8c80f1e19",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:779a17bb-69b1-4b0a-b201-b9558c716570": {
+      "person_id": "d78e227c-d9c1-4a20-abfb-692bb2b448f0",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:f7f48444-c668-4459-a71f-2494b8b84f1f": {
+      "person_id": "8674aa98-fa72-4ff1-98e8-96f3a938eaf7",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:70067732-cae3-4104-a051-547c1a5bb96e": {
+      "person_id": "ea8cf78b-0b1a-4055-811d-ce2133ad4e5d",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "flags": [
+        {
+          "field": "person_id",
+          "checked_on": "2026-12-31",
+          "comment": "In the English version of Annex I the given name differs by one letter from the term 6 directory. The Greek annex and directory agree.",
+          "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
+        }
+      ]
+    },
+    "gr:candidacy:6aa8b6f2-7761-42f5-8ab8-d3377562b4a4": {
+      "person_id": "ab0aff54-622b-4a41-b8a2-2203db6b2957",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:61cdc98c-7359-4d0d-bd35-50d61aadb11e": {
+      "person_id": "cdbf2f34-749d-4831-8185-f46669568e63",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "ΠA.ΣO.K",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:94720ffd-cb4a-47d7-b8b4-cfba9c4abf05": {
+      "person_id": "616e785c-439f-455f-9e4f-0860b5df84ea",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΛΑ.Ο.Σ.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:cf9f8561-7395-459a-92f4-8dd5f82c6ac6": {
+      "person_id": "aea40a02-90cf-4360-84a3-89a7b24e6d56",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "K.K.E.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:9dff6a89-7718-4563-825a-5dde52930e55": {
+      "person_id": "64f2ff5a-046b-49de-9a89-046187927e42",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "K.K.E.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:2b03f182-8f86-4fc7-b25f-9692359fc8eb": {
+      "person_id": "049d6231-3be9-45e6-b5bd-f61aa8b8178e",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "K.K.E.",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+    },
+    "gr:candidacy:d6b216eb-6de5-4056-8b15-0bed2cc67538": {
+      "person_id": "66d2dcdf-256e-403d-912c-dfd0e79b7434",
+      "election_id": "gr:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΣYN",
+      "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
     }
   }
 }

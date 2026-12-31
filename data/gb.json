@@ -43,7 +43,9 @@
     "https://wayback.archive-it.org/11112/20190805100700/http://www.eoni.org.uk/getmedia/693afda7-a19d-4ba8-95a9-d140f2a651ba/Declaration-of-Result",
     "https://wayback.archive-it.org/11112/20190805100700/http://www.eoni.org.uk/getmedia/9876ef21-8906-42d1-bc90-161fef91ca04/European-Election-2014-Result-Sheet_1",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/f89affa3-9c3b-4ae3-9613-a5108ad7d28c/european_election_2009_-_result",
+    "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
     "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+    "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
     "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
     "https://www.dover.gov.uk/Council--Democracy/Elections/Election-Results/European-Parliamentary-Election-South-East-Region-4-June-2009.pdf",
     "https://www.edinburgh.gov.uk/downloads/file/23173/scotland-region-results-2009",
@@ -2337,6 +2339,807 @@
       "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
       "elected": true,
       "elected_source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf"
+    },
+    "gb:candidacy:fa44d46b-b92f-4c39-a3b0-eb76d00028f2": {
+      "person_id": "e706e5a5-f09f-491b-a619-c3f29a0ca12a",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:66a91b71-f02a-4e50-b595-d1f7065c0b25": {
+      "person_id": "32ccb8c3-3062-4b12-9c3a-7ef79efd8070",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:af92f086-be71-4235-b484-4c0999f92e6c": {
+      "person_id": "c6416d7b-cc36-4885-bf25-785303072bb4",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NE",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:14047843-5d15-4322-a574-1bd3fff9ebdb": {
+      "person_id": "fa4d0777-88e6-4c70-97a0-766f6d833989",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:f33c47ab-3b16-4dbb-9ba0-82ccac2233df": {
+      "person_id": "f5084066-631b-419e-b4a2-3606161e2f6b",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:de27ab87-2af8-4111-bef1-9124ae5bdcf5": {
+      "person_id": "266bda9d-2e4d-4c3b-ab26-b219772ce645",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:26b53137-fb76-43b3-a0d1-eeb38e375f3c": {
+      "person_id": "df1b8485-4506-47f1-84b8-456d587506a3",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:5109da5b-2e71-4404-97a3-9f7ec6ac14d7": {
+      "person_id": "50599532-42fb-48d1-87e2-29786518745c",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:b67fbc9c-3920-4316-92b7-db50c7320c4c": {
+      "person_id": "a8b83cc6-2fe8-4d8e-bdb9-bde15a099f96",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:df685502-68ff-4012-ac46-e988da11efd4": {
+      "person_id": "83ff435d-e363-40cc-9bf5-146e37344651",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "3",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:abc79335-329e-402c-93a7-27651903366e": {
+      "person_id": "8143cbb3-4691-4e7f-8559-f75017ab1167",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:5c95d02f-69fe-4aa5-8cb1-350d7ae6286b": {
+      "person_id": "00e92364-d75a-4f50-9f59-d245ce2982de",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NW",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:f369fa74-57cc-4814-a8e4-43b13549b4cf": {
+      "person_id": "63e9e267-2df8-4a5e-997a-fb8729cbae1d",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:005578dc-50af-44b9-a2ed-5ccd5926d46c": {
+      "person_id": "daa24288-1a5d-48c0-9a80-38cb57bef5e6",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:92dd3107-afc1-4016-8425-d217a553603e": {
+      "person_id": "7e1aa900-aaaa-47d3-9887-1ebbec33f7e8",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:78439823-9ac3-4e8f-9025-136b8cf2d6cd": {
+      "person_id": "32054202-0059-4e63-b5b0-e50317515ba8",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:f8b32786-6874-40c1-b1bf-55b808d4e3d9": {
+      "person_id": "f9314aa1-f5ab-412b-aeff-8c1c345f8c7d",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:259bbd00-2d1f-4a4f-966d-f140b27677b2": {
+      "person_id": "a3c96da6-8e30-4090-b260-c610a9b253ed",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "YH",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:3f502180-3d03-4e85-b167-e4ac573dcf90": {
+      "person_id": "ed46e8ec-9658-42ae-a83d-5cee29d002e3",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:8d76947e-dd8f-425b-8840-f54ad5e9e13c": {
+      "person_id": "5089ce12-e3e6-432f-a6fa-e97298b105ee",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:28b19697-b4d6-42a7-80d1-875fa2efbf5f": {
+      "person_id": "e994ed3c-ec22-4da8-9665-0295c2faf6e9",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:94f33516-cbb6-4104-b8a2-d567756a1bb4": {
+      "person_id": "384fdd34-9adc-40af-a86b-2e1b11b97e93",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:539a4b4b-eefa-45f1-9381-9fcd486c2770": {
+      "person_id": "1be8ae8d-0652-4c9b-97e1-dadf5b7af93e",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:85e24c42-5bf3-4539-b400-9b1809274c5b": {
+      "person_id": "8bef33dc-b96c-460a-b232-b32b95842a6c",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "EM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:dd697dac-c291-4463-99e5-a10fa1e36eb1": {
+      "person_id": "ef3a7a15-67c3-4a86-bd63-1f4d9507672c",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:8f8b3690-f75a-4c97-b333-508e0e90e2f3": {
+      "person_id": "940b4943-3084-437f-b432-4eb6d7dc25e0",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:afb79cbd-f3a1-4ee2-bc9e-27b94603deec": {
+      "person_id": "3d86dade-5efb-487b-b707-d7ca99e0b9fc",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:174ecc11-3d13-4c67-98c6-f9f2138482be": {
+      "person_id": "5cc2b076-a2ce-48ef-ac64-64000dadc6fc",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:e1e5de13-62ba-4068-a060-50c59328c7ff": {
+      "person_id": "c5eb5a60-b139-47ad-8d2d-97ae52065efd",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:92bc581e-6507-4337-952d-5719b41d8655": {
+      "person_id": "8f55974e-fde4-4875-9de0-13ec49f79add",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:9ada510c-46d2-4107-8dbe-5267a26649de": {
+      "person_id": "d1c25ed1-d730-4e25-84f5-62151b99db43",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "WM",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:c1266543-3c27-4962-84b5-bcaef0ddd76e": {
+      "person_id": "8d551eb7-b409-418a-86e9-7306c7b864a7",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:a9a34ecc-d6b8-4383-8405-41274b3af9dd": {
+      "person_id": "93923cb8-7e7c-4a19-87ad-0c8d63ea32bb",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:be39f947-aeb0-442a-93d9-1832c8c77a3a": {
+      "person_id": "785615f5-c902-4ea7-b9b4-071fe1bbc880",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:ae9c6205-3855-46cf-9fd6-e1aa8a03459a": {
+      "person_id": "c35ea3a3-f13d-412e-b498-dcc845e1a90d",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:f6769caa-7c9a-4987-bd94-195d64bc1d64": {
+      "person_id": "76df53ad-cd01-4d9b-9ffa-683a26794310",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:be329ab3-81a1-42bf-96d5-754d4d5aa9ce": {
+      "person_id": "9932fbe5-379e-4e6d-ad3b-8aaa31779808",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:d98f215a-aa81-44ea-af2e-5f6c825d57d2": {
+      "person_id": "5f8de853-9025-42b2-8d56-a0a43db2ed0b",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "E",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:4ffb2017-abdf-42ad-94cb-970abf2264a9": {
+      "person_id": "8483220f-c891-42ac-bd23-6bd5266492ad",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:a6de543c-556a-40ac-9610-4b12b076fa39": {
+      "person_id": "707d0318-595e-4aeb-bd77-6a4de0c8b48f",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:6dc0e922-d752-4379-b569-068cd126f305": {
+      "person_id": "488f8527-b237-4efb-9e3b-4f0a442cb848",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:9b394996-c947-478d-b936-07d6ea76b014": {
+      "person_id": "9486b414-132c-4b5f-a189-0490d20601de",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:7a53d018-a603-4b14-99a4-a0aacc4ac75f": {
+      "person_id": "847f8ab9-7ecd-4df1-9c7b-314390b32830",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:066c425d-df21-4b84-92ab-c269a6bba251": {
+      "person_id": "52a0d534-eea8-444f-b2bc-dde0ab46cbaa",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:24385553-70f7-4f2e-b3f3-59d59cb6b953": {
+      "person_id": "dca82189-979d-4bc4-80d7-e73ebeec748a",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:5671e187-7afe-4a27-91d7-79fa805d5324": {
+      "person_id": "978b9efb-6597-481d-b0e3-4f18b5288d11",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:9066b7c3-e979-4d21-902d-53f77f169946": {
+      "person_id": "54b7d3fa-47bb-44b8-a875-c79bf90c9000",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "L",
+      "ballot_number": "3",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:e0bf2c17-aab3-4ca4-a611-925104cfcdc9": {
+      "person_id": "bd4e7f0f-ebce-4a07-bec1-02890cbba8f6",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:ada0fd66-e2f9-4f18-80b8-2eb16ea5cdc2": {
+      "person_id": "50740242-1f5f-4738-8197-3c33c04c43ff",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:472e5646-7655-492a-ab9a-b12ef9a59847": {
+      "person_id": "2a2a017f-15f6-4f6b-8f54-98263f9f377c",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:6cd2acd0-0ae3-45b1-b6ce-12a91156230a": {
+      "person_id": "2cd50374-9395-4ddd-bf8c-49afeb80f90c",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:89baccac-0b8e-4474-9e60-b18c4a6dc047": {
+      "person_id": "12480391-cbf8-4d17-bde5-a4e9b694a9a1",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:4a3391fe-44ad-4d79-944a-a0ce0152e639": {
+      "person_id": "c8278669-576d-4f3d-9b5c-438f4036b246",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:ed4eff7e-c1d0-40fe-8a3b-b7d2a9b0fcf9": {
+      "person_id": "98d2e5cb-2f0d-4558-b4b8-c9b8928d683e",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:9b7e5cb9-bcbc-4c07-9291-062c7277259c": {
+      "person_id": "fd341069-ccd9-42c9-a623-378fd82a61d7",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "4",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:98620c4b-a13e-4ecd-9989-6a161a90884c": {
+      "person_id": "e85a3dd5-e855-4f98-8990-2ee116ad6345",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:8620e901-a47b-49a4-b932-9a9aace4945d": {
+      "person_id": "28dcfd8e-d8b8-4b57-a7de-f341524fcb97",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SE",
+      "ballot_number": "2",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:fc91d991-7581-4817-9980-e9a6ba226433": {
+      "person_id": "12bb5dd4-efaf-42a5-aaf1-b20452dcaff3",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:8f3834f3-69dd-40d3-8741-14d968d36247": {
+      "person_id": "021ea324-b54c-44ef-abef-54be908365b8",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:82334030-d8b9-4574-8c2a-059c2178f3b8": {
+      "person_id": "a3d2969e-d19e-4f63-aaa2-3373f6ea178e",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:386a5b6e-1850-4878-b667-56923bdd463b": {
+      "person_id": "b0f36083-5df7-4f8d-b40c-d5f0b1cef5c3",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:9dc4b3bb-09e5-4c33-9dba-bcb2948c9074": {
+      "person_id": "0d25c4df-663e-4760-9f85-927552a627ab",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:d8fb5b1e-079b-4f4b-b9a2-0c642892dfde": {
+      "person_id": "dea13b25-38e9-4a26-bcaa-07928902f3c1",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "2",
+      "other_list_name": "UK Independence Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:4ca3744e-822d-494f-88ba-b274fd97b09c": {
+      "person_id": "309c8d36-967c-456a-9659-31b36a20e00b",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "SW",
+      "ballot_number": "3",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:0ea4275f-5849-4a43-b5db-ad74b92f989b": {
+      "person_id": "a2b4acf3-f99f-4f1d-9a34-3999fb7d973e",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:df76784e-a4e9-4fbd-bafd-b6dc63a5b824": {
+      "person_id": "195bc36d-54c9-41f4-856b-1dac540b7ca5",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:6961667d-7edf-4b6f-9b4d-7604098e2509": {
+      "person_id": "d15553c0-49d9-4721-9836-a4b2f668b701",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "W",
+      "ballot_number": "1",
+      "other_list_name": "Plaid Cymru",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:346f2b44-0def-4fc4-a168-b876df56a61a": {
+      "person_id": "5a05603b-b842-4484-b156-a52680bb5619",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "W",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:1d1d2d1c-35b9-4565-a875-167dfbe9a772": {
+      "person_id": "0501a438-10ee-4004-ba55-0f81cb865527",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:8b71f0c6-9a66-494a-9c65-07edfd036a39": {
+      "person_id": "7a2fbc2f-19c9-4c4b-a378-5cd69b2918f6",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Scottish National Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:48d99239-09d0-4d1c-ad7f-9d488fc871ea": {
+      "person_id": "048a4ada-07a7-4f12-b46e-3f34496bb5fb",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:5013ba35-44eb-4732-b00b-6025e7dae3ea": {
+      "person_id": "daea87f6-f5c0-482c-b041-e334f5b99ee9",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "2",
+      "other_list_name": "Labour Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:3dee6081-da41-408e-9ff2-453a7bd0fbe5": {
+      "person_id": "9b1bd500-01ce-4cba-848f-c70631cffc50",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "1",
+      "other_list_name": "Liberal Democrats",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:2f3d1002-6a5b-4951-818d-d966f29a30de": {
+      "person_id": "9035fc37-45f9-44f0-a064-0996bc54eab3",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "2",
+      "other_list_name": "Scottish National Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:026fc1a3-de15-4f95-a023-45dc58aac315": {
+      "person_id": "b8948dcd-e166-456d-b9ea-ef4c465dd363",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "S",
+      "ballot_number": "2",
+      "other_list_name": "Conservative Party",
+      "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf"
+    },
+    "gb:candidacy:c10dc1a6-08c7-4555-9725-7f2d5c1599f8": {
+      "person_id": "a10d8919-b30a-40ff-afb7-5492b83e0567",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NI",
+      "other_list_name": "Democratic Unionist Party",
+      "votes": 175761,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "flags": [
+        {
+          "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+          "checked_on": "2026-12-31",
+          "comment": "The ARK count identifies this winner and the first preferences. The nomination statement and ballot numbers remain unverified."
+        }
+      ]
+    },
+    "gb:candidacy:15e8c2cc-d7a9-4af2-a462-789a5ff857e0": {
+      "person_id": "f1ee9f33-3aab-44b3-a084-0ad243399efb",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NI",
+      "other_list_name": "Sinn Féin",
+      "votes": 144541,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "flags": [
+        {
+          "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+          "checked_on": "2026-12-31",
+          "comment": "The ARK count identifies this winner and the first preferences. The nomination statement and ballot numbers remain unverified. The Commons paper has one extra letter in the name. The ARK spelling agrees with the European Parliament directory and the 2009 count."
+        }
+      ]
+    },
+    "gb:candidacy:ae9fe3a1-6c33-4ebb-b9f5-62f1fdddd4d3": {
+      "person_id": "5fb79d6b-85d7-4dd8-a7ca-d2f001155c0f",
+      "election_id": "gb:election:european-parliament:2004",
+      "district_code": "NI",
+      "other_list_name": "Ulster Unionist Party",
+      "votes": 91164,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+      "flags": [
+        {
+          "source": "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
+          "checked_on": "2026-12-31",
+          "comment": "The ARK count identifies this winner and the first preferences. The nomination statement and ballot numbers remain unverified."
+        }
+      ]
     }
   }
 }

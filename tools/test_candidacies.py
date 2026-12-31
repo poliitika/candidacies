@@ -253,7 +253,7 @@ class CandidacyTest(unittest.TestCase):
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
+        contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -277,7 +277,7 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(a, preference_votes=11))
                 continue
             check(a, b)
-            if cc in ('es', 'fr', 'hu', 'pt', 'ro') or (cc == 'gr' and year == 2009):
+            if cc in ('es', 'fr', 'hu', 'pt', 'ro') or (cc == 'gr' and year in (2004, 2009)):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=0))
                 winner = dict(a, elected=True, elected_source=SOURCE)
@@ -286,11 +286,11 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(winner, ballot_number='2'))
                 with self.assertRaisesRegex(ValueError, 'closed list order'):
                     check(dict(winner, elected=False))
-                if cc == 'hu' and year == 2004:
+                if cc in ('gr', 'hu') and year == 2004:
                     election['candidate_basis'] = 'unverified'
                     del lists[0]['candidates']
                     check(winner)
-                    with self.assertRaisesRegex(ValueError, 'Hungarian winner'):
+                    with self.assertRaisesRegex(ValueError, 'closed-list winner'):
                         check(a)
                     with self.assertRaisesRegex(ValueError, 'list position'):
                         check(dict(winner, ballot_number='2'))
@@ -456,11 +456,12 @@ class CandidacyTest(unittest.TestCase):
                 check(marks, marks, dict(marks, preference_votes=1))
 
     def test_european_positions_and_types_of_personal_votes(self):
-        for cc, year, target in [('lv', 2009, 'list'), ('lv', 2014, 'list'),
+        for cc, year, target in [('lv', 2004, 'list'), ('lv', 2009, 'list'), ('lv', 2014, 'list'),
                                  ('lv', 2019, 'list'), ('lv', 2024, 'list'),
                                  ('mt', 2004, 'candidate'),
                                  ('mt', 2009, 'candidate'), ('mt', 2014, 'candidate'),
                                  ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
+                                 ('nl', 2004, 'candidate'),
                                  ('nl', 2009, 'candidate'), ('nl', 2014, 'candidate'),
                                  ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2004, 'candidate'),
@@ -557,7 +558,7 @@ class CandidacyTest(unittest.TestCase):
                         check(dict(win, ballot_number=pos))
 
     def test_uk_regional_lists_and_northern_ireland_first_preferences(self):
-        for year in (2009, 2014, 2019):
+        for year in (2004, 2009, 2014, 2019):
             with self.subTest(year=year):
                 self.check_uk_ballots(f'gb:election:european-parliament:{year}')
 
@@ -577,7 +578,7 @@ class CandidacyTest(unittest.TestCase):
                  election_id=eid, district_code='L')
         b = dict(a, other_list_name='B', person_id=str(uuid4()))
         ni = dict(a, district_code='NI', votes=10, person_id=str(uuid4()))
-        if eid.endswith(':2009'):
+        if eid.endswith((':2004', ':2009')):
             with self.assertRaisesRegex(ValueError, 'Northern Ireland'):
                 check(ni)
             del ni['ballot_number']

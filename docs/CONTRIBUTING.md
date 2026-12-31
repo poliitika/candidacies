@@ -23,13 +23,15 @@ For the [2004 European Parliament results](../README.md#european-parliament-in-2
 
 In 2004 Austrian and Slovenian voters could mark one preference. Use the original list positions. In Austria check the 7% threshold and in Slovenia test whether the preferences exceed the list vote divided by twice the number of candidates. In Spain retain numbers 1–16 and 18–32, use closed list order and exclude substitutes.
 
+In [Latvia in 2004](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2004.md#the-nine-initial-awards) match CVK Decision 37 to the original Gazette nominations. Keep the list positions even when the order in the decision differs. Leave individual scores unset. In the [Netherlands in 2004](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2004.md#individual-awards) record each candidate’s votes in `votes`. Apply the 10% preference threshold to the unrounded national quota and award any remaining seats in list order within each list.
+
 In 2004 Lithuania allowed up to five preference marks. Preserve the gaps at list 3 position 5 and list 12 position 19. Only lists with a whole seat could receive remainder seats. For Luxembourg keep personal marks separate from list credits. Use the final count for the awards and the register for the positions.
 
 In France in 2004 use the amended register for all eight constituencies, including the overseas constituency. Check each declared winner against the closed list order. In Malta use the group positions in the count workbook, record first preferences in `votes` and check all 18 counts.
 
 In Poland in 2004 preserve the gap at district 8 list 3 position 3. Identify the two lists numbered 20 by district. Exclude the 5,553 votes credited only to lists from personal totals. In Slovakia in 2004 voters could mark one candidate. Check the 10% preference threshold within each list before filling the remaining seats in ballot order.
 
-In 2004 Danish voters could mark one candidate. Record these marks in `preference_votes`. For Hungary and Portugal use the original closed list positions. In Hungary the declaration verifies only positions up to each list’s seat count. Keep the ballot draw order and total candidate count open. In Portugal count regular positions in the published register and exclude substitutes.
+In 2004 Danish voters could mark one candidate. Record these marks in `preference_votes`. For Greece, Hungary and Portugal use the original closed list positions. In Greece and Hungary only the winning positions are verified. Keep the ballot draw order and total candidate count open. In Portugal count regular positions in the published register and exclude substitutes.
 
 For the [2009 European Parliament results](../README.md#european-parliament-in-2009), check Austrian preferences against the 7% threshold and exclude the two later seats. Czech voters could mark two candidates. Keep the original positions after exclusions, even where an entire list lost eligibility. In Luxembourg use the final personal marks from 22 June for ranking and include the list-box votes only in the allocation by list.
 
@@ -51,13 +53,15 @@ For the Belgian colleges in 2014, 2019 and 2024, verify list positions and perso
 
 In Sweden in 2004 and 2009 verify the original position on the formally submitted list. A voter could mark one name. Check the 5% threshold within each list before awarding the remaining seats in printed order. For 2009 exclude both additional seats from 2011.
 
+In the United Kingdom in 2004 check the 75 closed-list positions against the [Commons regional results](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2004.md#great-britain-and-gibraltar). Count each winning position within the regional list. Keep the unclassified votes separate. For Northern Ireland check the three winners after transfers, use `votes` for first preferences and omit the unverified ballot positions.
+
 In the United Kingdom in 2009 check the 69 closed-list awards against [Research Paper 09/53](https://github.com/poliitika/elections/blob/main/docs/GB-EP-2009.md#checking-the-69-closed-list-winners), pages 8–18. Count awards within each list to obtain the one-based list position. Use the Greater London Authority’s candidate appendix in London and regional declarations in East of England, West Midlands, South East and Scotland. Check Northern Ireland first preferences in `votes` and omit `ballot_number` because the official count gives no ballot numbers.
 
 In the United Kingdom in 2014 and 2019 check the voting rule in each district. In Great Britain and Gibraltar verify the one-based list position against the regional nomination statement and compare it with that list’s regional seat count. Keep list votes out of individual results. In Northern Ireland use one ballot order across the region, record first preferences in `votes` and check the declaration after transfers.
 
 For Cyprus in 2019 use the Ministry’s candidate numbers within each list. In 2004, 2009, 2014 and 2024 omit ballot positions because the returns do not establish them. Keep individual preference marks separate from votes for independents.
 
-For Italy use the declarations published on 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2009, 2014 and 2024. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
+For Italy use the declarations published on 16 July 2004, 10 July 2009, 19 June 2014, 25 June 2019 and 6 July 2024 after district choices. Exclude the three deferred seats in 2019. Count `result_row` from one within each district list. Count the two linked lists in district II separately in 2004, 2009, 2014 and 2024. In the 15 July 2004 declaration the fifth of the six winners in that group represents SVP. Verify the list against the district return. Leave original ballot positions and preference totals absent when unverified.
 
 For [initial results](../README.md#initial-riigikogu-mandates), verify the outcome separately from identity. Reconcile winners with seats by election and electoral group, `elected_candidates` by district of candidacy and `mandates_by_type` where available. A list entry, vote rank or later service cannot establish an initial win. Never infer a loss from an omitted field.
 

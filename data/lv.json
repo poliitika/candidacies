@@ -54,7 +54,13 @@
     "https://www.vestnesis.lv/ta/id/192238",
     "https://www.vestnesis.lv/ta/id/192241",
     "https://www.vestnesis.lv/ta/id/192243",
-    "https://www.vestnesis.lv/ta/id/192249"
+    "https://www.vestnesis.lv/ta/id/192249",
+    "https://www.vestnesis.lv/ta/id/88780",
+    "https://www.vestnesis.lv/ta/id/90580",
+    "https://www.vestnesis.lv/ta/id/88787",
+    "https://www.vestnesis.lv/ta/id/88781",
+    "https://www.vestnesis.lv/ta/id/88788",
+    "https://www.vestnesis.lv/ta/id/88777"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -6387,6 +6393,96 @@
       "source": "https://www.vestnesis.lv/ta/id/192249",
       "elected": true,
       "elected_source": "https://www.vestnesis.lv/ta/id/193609"
+    },
+    "lv:candidacy:0c0d145d-2c0f-41cf-a875-e6567f6b61d1": {
+      "person_id": "3ebeb11b-8e5f-4e9f-adf3-c0f6a4fa2723",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+      "source": "https://www.vestnesis.lv/ta/id/88780",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:69c6e305-97a7-4523-be7b-0fef96bc9c27": {
+      "ballot_name": "Ģirts Valdis Kristovskis",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+      "source": "https://www.vestnesis.lv/ta/id/88780",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:6b63258e-7672-4dc9-a9fb-7132ec7a26af": {
+      "person_id": "dfc7b153-b89f-4310-ac5d-67795e08c265",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+      "source": "https://www.vestnesis.lv/ta/id/88780",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:a396d3b4-9b8d-47ea-bbe9-3dc0b9c05102": {
+      "person_id": "c357f816-ad77-406a-9a5b-332665f7056e",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+      "source": "https://www.vestnesis.lv/ta/id/88780",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:e903095e-c749-4726-b2bf-3f98a255d289": {
+      "person_id": "bd564b3c-b2a2-4b87-9687-68b27e04bca9",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "\"Jaunais laiks\"",
+      "source": "https://www.vestnesis.lv/ta/id/88787",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:c324d27a-e5c9-4d07-a9bf-b9ae978c3bbf": {
+      "person_id": "eca5eb4b-c20d-43a7-b10a-e53a65dadd43",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "\"Jaunais laiks\"",
+      "source": "https://www.vestnesis.lv/ta/id/88787",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:12d238f4-f3aa-4bb5-a6b9-9d6cae4d63f2": {
+      "person_id": "ac375bf9-3cd0-4a01-845c-ed3f7647e533",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Politisko organizāciju apvienība \"Par cilvēka tiesībām vienotā Latvijā\"",
+      "source": "https://www.vestnesis.lv/ta/id/88781",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:00819f8a-2926-4cc4-9be7-5604eb39b9ee": {
+      "person_id": "3b8d72ad-b42e-47a9-8e5b-b51255834470",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Savienība \"Latvijas ceļš\"",
+      "source": "https://www.vestnesis.lv/ta/id/88788",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
+    },
+    "lv:candidacy:bfc5c216-343e-4eaa-8416-c31d2cdcb9dd": {
+      "person_id": "49dd2b44-7798-4236-b1db-883fb8bbf92c",
+      "election_id": "lv:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tautas partija",
+      "source": "https://www.vestnesis.lv/ta/id/88777",
+      "elected": true,
+      "elected_source": "https://www.vestnesis.lv/ta/id/90580"
     }
   }
 }

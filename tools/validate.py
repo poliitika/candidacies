@@ -17,6 +17,7 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
 ITALIAN_DECLARATIONS = {
+    'it:election:european-parliament:2004': 'https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf',
     'it:election:european-parliament:2009': 'https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf',
     'it:election:european-parliament:2014': 'https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf',
     'it:election:european-parliament:2019': 'https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf',
@@ -61,6 +62,7 @@ EP_PREFERENCES = {
     'fr:election:european-parliament:2014': 0,
     'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
+    'gr:election:european-parliament:2004': 0,
     'gr:election:european-parliament:2009': 0,
     'gr:election:european-parliament:2014': 4,
     'gr:election:european-parliament:2019': 4,
@@ -113,6 +115,7 @@ EP_TARGETS = {
     'lu:election:european-parliament:2014': 'list_or_candidates',
     'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
+    'lv:election:european-parliament:2004': 'list',
     'lv:election:european-parliament:2009': 'list',
     'lv:election:european-parliament:2014': 'list',
     'lv:election:european-parliament:2019': 'list',
@@ -122,6 +125,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:2004': 'candidate',
     'nl:election:european-parliament:2009': 'candidate',
     'nl:election:european-parliament:2014': 'candidate',
     'nl:election:european-parliament:2019': 'candidate',
@@ -429,22 +433,23 @@ def validate(data, elections):
                 raise ValueError(f'Duplicate {country} proclamation row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
-        if eid in ('gb:election:european-parliament:2009', 'gb:election:european-parliament:2014',
-                   'gb:election:european-parliament:2019'):
+        if eid in ('gb:election:european-parliament:2004', 'gb:election:european-parliament:2009',
+                   'gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
             if 'list_vote_target' in election or target != ('candidate' if code == 'NI' else 'list'):
                 raise ValueError('Invalid UK regional ballot type')
             number_scope = code
             ballot = row.get('ballot_number', '0')
+            positions_only = eid.endswith((':2004', ':2009'))
             if code == 'NI':
-                if eid.endswith(':2009'):
+                if positions_only:
                     if 'ballot_number' in row or 'votes' not in row:
                         raise ValueError('Expected Northern Ireland first preferences without ballot positions')
                 elif ballot.startswith('0') or int(ballot) > district.get('candidates', 0):
                     raise ValueError('Invalid Northern Ireland ballot position')
             elif 'other_list_name' in row:
                 number_scope = (code, row['other_list_name'])
-                # Only winning positions are verified in the 2009 regional returns.
-                field = 'district_seats' if eid.endswith(':2009') else 'district_candidates'
+                # Only winning positions are verified in the 2004 and 2009 regional returns.
+                field = 'district_seats' if positions_only else 'district_candidates'
                 if ballot.startswith('0') or int(ballot) > group.get(field, {}).get(code, 0):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
@@ -486,10 +491,11 @@ def validate(data, elections):
             list_id = group.get('list_number', row['other_list_name'])
             gaps = EP_GAPS.get((eid, code, list_id), EP_GAPS.get((eid, list_id), ()))
             size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
-            if eid == 'hu:election:european-parliament:2004' and election.get('candidate_basis') == 'unverified':
-                # The declaration gives only the original positions of the winners.
+            if (eid in ('gr:election:european-parliament:2004', 'hu:election:european-parliament:2004')
+                    and election.get('candidate_basis') == 'unverified'):
+                # Only the winning positions are verified.
                 if not row.get('elected'):
-                    raise ValueError('Expected a declared Hungarian winner')
+                    raise ValueError('Expected a declared closed-list winner')
                 size = group['seats']
             ballot = row.get('ballot_number', '0')
             if not position_unknown and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
