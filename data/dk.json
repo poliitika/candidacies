@@ -10,7 +10,8 @@
     "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf",
     "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
     "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
-    "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+    "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -865,6 +866,166 @@
       "elected": true,
       "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
       "elected_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf"
+    },
+    "dk:candidacy:250113d5-b79e-4c47-819e-8d87ae7bf06f": {
+      "person_id": "c38216c0-89f5-4f7b-a740-1237f1ba0002",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 115449,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:3b5533e1-5e61-46e1-aa4d-a0ba3a8af3b4": {
+      "person_id": "4fa3247a-54ee-4495-891d-038379264dd5",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 52402,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:412f7320-cdec-46fa-a872-d2c65b4c891f": {
+      "person_id": "b48a75a3-7bb1-408d-95e8-b3e084fde707",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 13021,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:2d1468b9-625c-4e68-8c93-e0c71ccf8353": {
+      "person_id": "c7be5c94-9870-4809-ace6-0d6b66cbcb75",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Det Radikale Venstre",
+      "preference_votes": 159552,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:096b431f-2b71-4383-8c3f-a5bdc441584a": {
+      "person_id": "18a7b819-636e-483d-ad21-484b828c04f1",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 247956,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:fb26943c-7389-455c-9e86-4c2455565e61": {
+      "person_id": "66263301-5d6d-4605-8982-eccf16ddac85",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 33197,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:83f465e4-ea2f-44c7-b4af-f751ad0ad75e": {
+      "person_id": "2e52d2b6-9182-437b-b111-8cf5fb7359cb",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 26473,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:9e372e43-41c7-44de-9b07-0a45a36fad69": {
+      "person_id": "c90cd990-2eeb-4ca0-ad37-d38461b45e05",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Socialistisk Folkeparti",
+      "preference_votes": 119449,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:1d2ad6c8-5df7-4f82-8129-f1d4412c5c34": {
+      "person_id": "54439ff3-81c4-4377-a13e-3c1d5b08eb5d",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen",
+      "preference_votes": 104299,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:3e1c1aab-143c-482b-b967-9cf078bded61": {
+      "person_id": "0122ba6f-230c-4282-9a39-0fae62e0124b",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen",
+      "preference_votes": 26371,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:355001c2-2731-457a-99c4-6a644e0f035a": {
+      "person_id": "c56bc1aa-5996-4981-b408-d11609c2ae6a",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EF-Unionen",
+      "preference_votes": 90030,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:517e35a3-4863-4f76-9717-0f5491c1167f": {
+      "person_id": "46e7740e-54af-43e3-a8e1-bbd90a6253e1",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EF-Unionen",
+      "preference_votes": 13026,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:712d2c34-ce1e-4422-bef7-15b967b42937": {
+      "person_id": "6f47d310-d669-4def-a66f-658ef871926e",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 123003,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:408f1a11-94ec-480d-ac0a-abfde2867018": {
+      "person_id": "cfbf2c0c-09d7-4e8f-a47a-576b2afd3a3d",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 88093,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:d3051146-d858-4fc9-b360-8e2e558310b9": {
+      "person_id": "b9b1fb46-834c-4b82-be34-7bceb1290520",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 22138,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
+    },
+    "dk:candidacy:08305ce2-8af9-4caf-9fb8-24c2ca0a0210": {
+      "person_id": "cd69745c-2ca4-42f5-bf0b-c0d738c90f6f",
+      "election_id": "dk:election:european-parliament:1994",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 19772,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+      "elected_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf"
     }
   }
 }

@@ -260,6 +260,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'fr', 'se'))
+        contests.extend((cc, 1994) for cc in ('dk', 'es'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -274,7 +275,7 @@ class CandidacyTest(unittest.TestCase):
 
             a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
                          election_id=eid, district_code='1') for name in ('A', 'B')]
-            if cc == 'dk' and year in (1999, 2004, 2009):
+            if cc == 'dk' and year in (1994, 1999, 2004, 2009):
                 with self.assertRaisesRegex(ValueError, 'ballot positions'):
                     check(a)
                 del a['ballot_number']
@@ -526,7 +527,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_college_preferences_constituency_order_and_independent_options(self):
         for cc, year in [('be', 2004), ('be', 2009), ('be', 2014), ('be', 2019), ('be', 2024),
-                         ('ie', 1999), ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
+                         ('ie', 1994), ('ie', 1999), ('ie', 2004), ('ie', 2009), ('ie', 2014), ('ie', 2019), ('ie', 2024), ('ro', 2024)]:
             eid = f'{cc}:election:european-parliament:{year}'
             group = dict(name='A', candidates=5, votes=30, district_candidates={'1': 2, '2': 3},
                          district_votes={'1': 10, '2': 20})

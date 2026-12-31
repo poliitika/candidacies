@@ -28,6 +28,7 @@ DISTRICT_DECLARATIONS = {
 }
 NATIONAL_DECLARATIONS = {
     'gr:election:european-parliament:1999': 'https://ikarianews.gr/archives/47561',
+    'pt:election:european-parliament:1994': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf',
     'pt:election:european-parliament:1999': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf',
     'ro:election:european-parliament:2009': 'https://www.ilegis.ro/oficiale/index/act/106941',
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
@@ -53,12 +54,14 @@ EP_PREFERENCES = {
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:1994': 1,
     'dk:election:european-parliament:1999': 1,
     'dk:election:european-parliament:2004': 1,
     'dk:election:european-parliament:2009': 1,
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:1994': 0,
     'es:election:european-parliament:1999': 0,
     'es:election:european-parliament:2004': 0,
     'es:election:european-parliament:2009': 0,
@@ -470,7 +473,8 @@ def validate(data, elections):
                     raise ValueError('Invalid UK regional list position')
                 if 'elected' in row and row['elected'] != (int(ballot) <= group.get('district_seats', {}).get(code, 0)):
                     raise ValueError('Outcome conflicts with regional closed list order')
-        if eid in ('ie:election:european-parliament:1999', 'ie:election:european-parliament:2004',
+        if eid in ('ie:election:european-parliament:1994',
+                   'ie:election:european-parliament:1999', 'ie:election:european-parliament:2004',
                    'ie:election:european-parliament:2009', 'ie:election:european-parliament:2014',
                    'ie:election:european-parliament:2019', 'ie:election:european-parliament:2024'):
             number_scope = code
@@ -484,8 +488,8 @@ def validate(data, elections):
         section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
                         and group.get('district_votes', {}).get(code) in (70514, 103247))
         position_unknown = cyprus or section_only or eid in (
-            'dk:election:european-parliament:1999', 'dk:election:european-parliament:2004',
-            'dk:election:european-parliament:2009')
+            'dk:election:european-parliament:1994', 'dk:election:european-parliament:1999',
+            'dk:election:european-parliament:2004', 'dk:election:european-parliament:2009')
         if position_unknown and 'ballot_number' in row:
             raise ValueError('Result order does not establish ballot positions')
         if cyprus and row.get('independent'):

@@ -19,6 +19,10 @@ For a candidate list entry, verify the exact row against the dated report and li
 
 For a list ballot, omit `votes` for every candidate on the list. Never duplicate list totals or divide them among candidates. A missing `list_vote_target` leaves the ballot rules open. The 2009 Estonian European election used a closed list. The Riigikogu privacy assessment applies to its own election series.
 
+For the [1994 European Parliament results](https://github.com/poliitika/elections#european-parliament-in-1994) check the three Danish alliances before ranking candidates by personal votes within each list. In Ireland restart positions in each constituency and check first preferences against the declarations after transfers. Classify Munster position 4 as non-party.
+
+In Portugal in 1994 count `result_row` from one within each winning list in the CNE declaration. Leave the draw numbers and original positions open. In Spain retain the gaps at lists 19, 21 and 28 and the 58 regular positions on list 10. Check the original nomination spelling and position of each winner against the proclamation.
+
 For the [1999 European Parliament results](../README.md#european-parliament-in-1999) use the Finnish worksheet rows 13–152. Check personal votes and rank the candidates within each alliance or unallied list. In Ireland restart positions in each constituency and check first preferences against the outcome after transfers. Keep Munster position 3 in the non-party total.
 
 In Austria in 1999 check the 4% list and 7% preference thresholds. In Denmark check personal votes after the alliance and list allocations. In Sweden distinguish the 5% personal threshold from the 4% threshold for parties. Reconcile printed positions with the elected table.
@@ -51,7 +55,7 @@ For the [2009 European Parliament results](../README.md#european-parliament-in-2
 
 In 2009 use national ballot numbers 2–242 in Finland. Keep the two allied lists separate for nominations and combine their votes for seat allocation. In Latvia use the valid envelopes for the threshold and preserve the original list positions. In Portugal and Spain use closed list order and exclude substitutes. In Slovenia include the supplementary count and check personal preferences against the final declaration.
 
-For Denmark in 1999, 2004 and 2009 omit `ballot_number` because the detailed return does not establish printed order. Record Irish and Maltese first preferences in `votes` and verify the outcome after transfers. Use positions within each Irish constituency and within each Maltese group. Exclude Malta’s later Lisbon seat. For Poland in 2009 preserve positions within district lists, including gaps for the four documented removals. Keep votes credited only to a list out of personal totals.
+For Denmark in 1994, 1999, 2004 and 2009 omit `ballot_number` because the detailed return does not establish printed order. Record Irish and Maltese first preferences in `votes` and verify the outcome after transfers. Use positions within each Irish constituency and within each Maltese group. Exclude Malta’s later Lisbon seat. For Poland in 2009 preserve positions within district lists, including gaps for the four documented removals. Keep votes credited only to a list out of personal totals.
 
 In Belgium in 2004 and 2009 count principal candidates only. Preserve their personal marks before transfers and check the outcome after transfers within each college. For 2009 use closed list positions in Hungary. In the Netherlands keep the original position on the list and check the preference allocation before filling the remaining seats in list order.
 

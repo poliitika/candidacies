@@ -16,7 +16,9 @@
     "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
     "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/0a53bf7b-5b5c-48e6-8932-c29245bbc371/download/2004-european-parliament-election-results.pdf",
     "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
-    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+    "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+    "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -855,6 +857,171 @@
       "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
       "elected": true,
       "elected_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+    },
+    "ie:candidacy:4ab7273a-0530-48b1-a6a4-6f5bee94d847": {
+      "person_id": "519d7d69-0918-470d-87a1-66668e7cab3d",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Fianna Fáil",
+      "votes": 36877,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:de12ceda-9384-4751-b7b1-2793b4514bb6": {
+      "person_id": "c61e16f8-2ede-4582-92d5-807bf059ff23",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Fine Gael",
+      "votes": 38053,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:2c345511-cb2e-4062-8b43-354f63dc65b5": {
+      "person_id": "75b7cc47-939e-4442-9b29-ccfbd085b421",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Labour",
+      "votes": 22419,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:6d58f899-f9b6-4847-8593-1788f14cc0d7": {
+      "person_id": "701a87a2-dab1-4146-b45a-4d352056091c",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Green Party",
+      "votes": 40388,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:42d21ce3-cd56-4798-9552-35545c3e69cf": {
+      "person_id": "fa5d7790-54b7-4818-846d-009e1932ffb1",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "2",
+      "ballot_number": "1",
+      "other_list_name": "Green Party",
+      "votes": 30997,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:3aabc658-9f3b-46fb-a700-669579729414": {
+      "person_id": "763e8148-f666-4387-a702-f94d5bda3aed",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "2",
+      "ballot_number": "7",
+      "other_list_name": "Fianna Fáil",
+      "votes": 41375,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:ce1f6c79-3281-48df-a592-e228ba13a2b3": {
+      "person_id": "bab65e55-0148-45bc-bb4e-228cbb454710",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "2",
+      "ballot_number": "8",
+      "other_list_name": "Fine Gael",
+      "votes": 42826,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:f06cde02-2638-4569-a188-a656b2fad553": {
+      "person_id": "89e9f2ba-4ba2-45ca-995b-651b1ff1ec19",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "2",
+      "ballot_number": "9",
+      "other_list_name": "Fianna Fáil",
+      "votes": 46448,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:92ebc66f-08e3-4581-af96-d9e3d2b5005f": {
+      "person_id": "f9226bd1-2111-4d38-a032-34ecea1fdfe1",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "3",
+      "ballot_number": "3",
+      "other_list_name": "Fianna Fáil",
+      "votes": 49677,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:848daf13-a6fe-47cf-bc48-7bf117852b68": {
+      "person_id": "364eb7be-8ff1-4f82-8c59-f44cc1f031fe",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "3",
+      "ballot_number": "4",
+      "independent": true,
+      "votes": 27920,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:a9032a4c-4eeb-4473-b9c2-862f2023058f": {
+      "person_id": "70a8294d-06d0-4771-b921-376779763721",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "3",
+      "ballot_number": "5",
+      "other_list_name": "Fianna Fáil",
+      "votes": 84463,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:b2d0faad-36ea-4357-8ccc-c3efe0aa477a": {
+      "person_id": "02c403db-f48d-4ecd-8de0-72885fc5b3c4",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "3",
+      "ballot_number": "6",
+      "other_list_name": "Fine Gael",
+      "votes": 36906,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:e4809055-30ec-4e83-a2d7-73af30a72b51": {
+      "person_id": "359a9e10-8805-4fb5-810b-12628245fce1",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "4",
+      "ballot_number": "4",
+      "other_list_name": "Fianna Fáil",
+      "votes": 53171,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:040e5e48-6e7e-45a6-81d6-23793ed94f67": {
+      "person_id": "6dae6d78-68a3-423d-a90a-2fbbe76ff62d",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "4",
+      "ballot_number": "6",
+      "other_list_name": "Fianna Fáil",
+      "votes": 45638,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
+    },
+    "ie:candidacy:55244ce2-0235-486f-bc81-6e42298af796": {
+      "person_id": "937eb26a-fa80-43c1-8517-87cb1eadf481",
+      "election_id": "ie:election:european-parliament:1994",
+      "district_code": "4",
+      "ballot_number": "8",
+      "other_list_name": "Fine Gael",
+      "votes": 38039,
+      "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+      "elected": true,
+      "elected_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
     }
   }
 }

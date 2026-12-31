@@ -14,7 +14,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598",
+    "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+    "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -3491,6 +3493,688 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598"
+    },
+    "es:candidacy:a4d1c92a-66e1-4889-bf06-e4fe84b0f492": {
+      "person_id": "8e45b7f8-7745-47ea-a0f6-5b57550b04c9",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN NACIONALISTA (EAJ-PNV, CC, UV, PAR, CG, UM)",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:55d0d6d0-9170-4e10-b9e6-78d6801d93f6": {
+      "person_id": "ba573465-535d-4fa0-ba00-0cb3fa54e02f",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "COALICIÓN NACIONALISTA (EAJ-PNV, CC, UV, PAR, CG, UM)",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:f4fe72a3-e5d3-4db2-b2d0-e4023c835e5b": {
+      "person_id": "9802a7e1-9be8-4a28-bb61-9a05fc986390",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:219cc316-ebb9-4c71-8d16-46e91e181f21": {
+      "person_id": "d8ef5039-7f02-4c67-a159-f12300269f72",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:b0ea88e0-0e5d-44ca-b841-9dc945ac3561": {
+      "person_id": "0bdb0ff2-dbfd-4f8a-b728-f0d3ffdb7138",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:edb4eb12-92bf-4a26-b86a-adc0def4693e": {
+      "person_id": "06671c0b-7b17-4ecd-ae50-2e78bfbc070c",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:fe8cae20-870c-4a82-92df-70a6cb29de7f": {
+      "person_id": "dbfad6fc-2a93-4b2c-91f7-09c4554770da",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:920cd5bf-4f67-4149-8efc-81598a378fa1": {
+      "person_id": "fbeb4db0-da2c-48ec-bfde-c37ce32e2c23",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:13dd4acf-f578-499d-9a4e-ed61bf39ddea": {
+      "person_id": "f9c3a044-b75d-4bff-b443-43f3f9c42c7f",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:f2253880-c729-4908-972e-0eed134028b8": {
+      "person_id": "c20eca90-6951-4745-833d-0581eea9f76e",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:d6f5f396-f43c-43c5-bf48-33353957828e": {
+      "person_id": "d7572e22-3dd6-449f-a52a-069471786f97",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA (IU)",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0df8daaa-246d-4787-a17d-1ccead4567c6": {
+      "person_id": "d280473d-6b97-4996-8570-ae10526296e5",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "CONVERGENCIA I UNIO (CIU)",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:24fb9a30-13c8-4464-b84f-50e039071c05": {
+      "person_id": "3f0364ac-e53e-453d-94cd-d247c7381d74",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "CONVERGENCIA I UNIO (CIU)",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:d8f6ace0-005e-49f1-aabc-81795a2e5905": {
+      "person_id": "f93dc463-ff29-4c88-b34e-31f7eeba34d3",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "CONVERGENCIA I UNIO (CIU)",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "The proclamation spells out a given name abbreviated in the nomination. We retained the nomination form."
+        }
+      ]
+    },
+    "es:candidacy:0fc98cdd-a174-4ab5-8832-d20f19a7242a": {
+      "person_id": "2e2762e8-1448-4552-a098-3fdedc164c6b",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:ef783fb5-fe46-4895-aa89-9843d5444616": {
+      "person_id": "1ddf4963-38c9-4498-ba6c-1c9efc6397be",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:941fdb43-47d3-4ae4-9963-c0b368959c45": {
+      "person_id": "60d1e795-1148-4155-9bcd-ae352d56a405",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:c8db6908-46c5-49c7-aa57-7e61efc8bf16": {
+      "person_id": "d08a899c-e8ba-4ada-bd97-a6ab6627de59",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "The proclamation spells out a given name abbreviated in the nomination. We retained the nomination form."
+        }
+      ]
+    },
+    "es:candidacy:72c456f7-955d-4e9a-96b7-0918898eed10": {
+      "person_id": "4955177a-99ee-48ca-8b8a-2005357b64d8",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:cc9c3ec4-fd90-460c-a99d-fe2862a0cf8e": {
+      "person_id": "5b017b53-935b-4284-b6c5-06f2e4427cd1",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "The proclamation spells out a given name abbreviated in the nomination. We retained the nomination form."
+        }
+      ]
+    },
+    "es:candidacy:dbc2667d-bc51-4dce-a039-143e18ba0fd1": {
+      "person_id": "94b39450-70b3-49ec-8b15-9a5fa3532eac",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:272cc0ae-ad71-48e4-9295-2afcd1e4a124": {
+      "person_id": "ce75784c-9923-4617-a1fa-a9cf11f1957d",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "The proclamation spells out a given name abbreviated in the nomination. We retained the nomination form."
+        }
+      ]
+    },
+    "es:candidacy:234f7716-f03e-4325-bbcd-e19c9bdff20b": {
+      "person_id": "bee24f80-0d37-4f5e-83b1-fc5c9e2322d0",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:58a13e25-1800-4c78-8781-dbdc5ce7db89": {
+      "person_id": "ed375b95-fa17-4283-ae4f-b63b87ff14d9",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:74558d3e-e590-4fd1-a8c7-d553a3f0fbe9": {
+      "person_id": "13b9aa82-13d9-4901-9910-5bb9577e9c76",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:003c1201-4d52-4269-8829-044583c15466": {
+      "person_id": "ddb85afb-c389-4411-ab34-c2f1d4fb19b5",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:c558e17f-0709-4fa6-a26a-04ec7aa68db4": {
+      "person_id": "9ebb8eff-9538-4ee5-9925-ccb8746bc3fd",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0a8bc1a1-7f2b-4933-ba19-0f259dd8b8df": {
+      "person_id": "e21b6843-7e3d-4f2a-ba90-1c27a686a2e3",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:e99cd336-1bae-42fd-b0f5-acdd544150f3": {
+      "person_id": "4925c4a3-86e6-424b-a3f8-c12fd3b11f16",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:850946aa-d4c0-489c-a848-6db334bae364": {
+      "person_id": "fa6413a7-3d27-4df4-8764-f894091d5f28",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:6a55687b-908b-4edb-a636-931a3d30d3fd": {
+      "person_id": "edd8bd58-53ee-418a-bbe7-25b23372ab1a",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:a4e58e69-4ddd-4bc4-9f53-3090d47d8c22": {
+      "person_id": "09a6636a-a101-44a8-9aad-0fad035c2130",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:54d81dc0-3ce9-4670-b18c-5cde987aa217": {
+      "person_id": "90fb89c3-9037-4484-9f6f-3f2cad0fbc95",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "One letter in the proclamation differs from the nomination. The fourth European Parliament directory agrees with the nomination, which we retained."
+        }
+      ]
+    },
+    "es:candidacy:f60a1c4a-00ae-4983-90bd-23484f8d3a4e": {
+      "person_id": "38d3d712-1cf2-49d2-acd3-f9c209067b60",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:20ea124f-898f-425d-9195-65629920d1d3": {
+      "person_id": "d74ed3ac-7e42-4f40-b0b3-482463a653f2",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+          "comment": "One letter in the proclamation differs from the nomination. The fourth European Parliament directory agrees with the nomination, which we retained."
+        }
+      ]
+    },
+    "es:candidacy:bc9b3a49-02c0-481b-b398-20cb786776b3": {
+      "person_id": "af172a47-fcc3-4e3b-9be4-59cdba63ff18",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:94491273-370a-45a8-9d94-c5770d9f22d0": {
+      "person_id": "cfcdc402-0778-4ad1-9f21-18ac5c552dbe",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:ffd76bcf-acfe-4514-9e63-3be88c2da02d": {
+      "person_id": "d501db73-d0ee-4f30-bb91-d99ac348750b",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "24",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:7e23d0df-e6eb-44d8-942b-945690e9d701": {
+      "person_id": "a13e119e-5716-4384-8c88-acb6365143ad",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "25",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:21dd4f8c-2e97-408b-b18e-760f8a12927b": {
+      "person_id": "8fa501a2-feda-4f65-815c-80660eeec0d3",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "26",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:d9027d33-907a-4b38-bb86-af300c15bfc7": {
+      "person_id": "c958f248-5537-477b-947b-7e8b9111deaf",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "27",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:a84038d7-9875-43d6-8241-796ea1637a3d": {
+      "person_id": "f9296c2d-43d7-41de-9008-f603ce654a4e",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR (PP)",
+      "ballot_number": "28",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:2dea9cb0-dd4c-44e4-bc8c-fd91ebcb5783": {
+      "person_id": "77e41968-3863-4ef9-853c-6529e04f8805",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:5f28d53a-fc96-4925-b937-0e8ad70664bf": {
+      "person_id": "f2be452d-53c8-42fa-bfe1-95222691adc9",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0429b4fd-e115-4e91-99ed-0e8b5d013d05": {
+      "person_id": "b096b728-8776-491a-bbd4-4538f028b15e",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:e248947b-9d86-45b5-96e4-41d5428c6e0b": {
+      "person_id": "72c4de85-0354-4639-81fd-44b0220802ad",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:cda71a83-dca5-4b0a-a0b8-73695f5879e3": {
+      "person_id": "668a58d5-ea94-4f05-a36d-172cfa6fac19",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:89346263-f358-4a49-847f-66388f3c16c2": {
+      "person_id": "b73f96a5-f1df-4a50-b9b5-91fffd80b060",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0337957f-7144-4d3c-b4ed-8abd42c3de85": {
+      "person_id": "a0830b7a-547b-4379-8d64-d0595c52c5ff",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:23ae1402-e762-485d-8d52-bd35c69978e1": {
+      "person_id": "a98da0bf-0c1d-4123-9ea1-b98b56df6630",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:6b9b5409-fbc7-49c0-946b-17e41ecbd11d": {
+      "person_id": "651eec14-1e68-469f-9794-6c333f04c7d0",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:fd7bc048-1b2f-4f93-a5e1-bbbb548e3e46": {
+      "person_id": "29e286fd-cd37-4a62-a306-6b7d70f8bc1f",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:69cba40d-b034-4ec3-84d8-9fe91d507fb5": {
+      "person_id": "e96e6198-b7bf-4b9c-b63d-db9392ed96a4",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:e02f5d28-fd39-4e5b-b6f3-53c8df24494e": {
+      "person_id": "cb33e0bc-5b9b-4ee0-aba7-aacbc1605664",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:bb57b772-4108-4949-a80b-4c5df9e1aa85": {
+      "person_id": "bf16a5dd-01f1-47b9-b3d8-d081978da2d7",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:5313fb28-a526-4cd2-a855-6e83cd88c73c": {
+      "person_id": "d1e7e155-5cc3-496e-98c9-1f14731ed570",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:926643c1-92d3-49ca-8858-66e9c983ea21": {
+      "person_id": "ec55c0da-618d-43cd-b929-e5040913c141",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0a11e8e3-71bc-459a-b29a-cb573c697413": {
+      "person_id": "eda96164-a632-4fd9-92d3-987e8e9379e8",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:0d0a0d51-7b0d-4623-82c8-fbd35f10bce0": {
+      "person_id": "0d0dd11f-fcba-4700-a9b0-0b767194859a",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:2a6ad91e-86ba-4811-9288-28ff36a5cbc5": {
+      "person_id": "94a6ffec-773d-47d1-9f92-ec26fa4f34a2",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:feea8ba3-3400-4e4e-8d18-ab003d86a78a": {
+      "person_id": "52a73671-a0b7-4127-883e-5e6c10f9fc86",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:c988d08a-2405-4c3d-84fa-3217e1f9dfa6": {
+      "person_id": "9602a4d2-a78f-4f39-87b1-cbe32b37fc01",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:a527d0ec-e64a-4ce5-a5e6-c61dbcfa0626": {
+      "person_id": "460a8352-0056-403f-a21c-d987977a536a",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
+    },
+    "es:candidacy:fe9a65c4-0421-4f39-bb1e-17bf0aa002e8": {
+      "person_id": "51e76bc8-fd71-4ed4-af6f-865117c00fbe",
+      "election_id": "es:election:european-parliament:1994",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+      "elected_source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf"
     }
   }
 }

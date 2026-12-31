@@ -13,7 +13,8 @@
     "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
     "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf",
     "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
-    "https://www.cne.pt/sites/default/files/dl/ce_pe1999.pdf"
+    "https://www.cne.pt/sites/default/files/dl/ce_pe1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
   ],
   "candidacies": {
     "pt:candidacy:f806c348-a351-4644-be5f-ccd2d79fae55": {
@@ -1363,6 +1364,256 @@
       "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
       "elected": true,
       "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "pt:candidacy:28c488fb-b4f7-4623-9677-6a11ed19c7ac": {
+      "person_id": "4640882e-f1cf-4c72-9d30-b00fb1ff770c",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:55599936-f2e8-4030-80a5-e364d1b1c26e": {
+      "person_id": "67c01025-2e3f-4f6b-89d4-9b2cae2af8de",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:f5118916-e4f4-4ad4-8f32-d7fdef8b16e7": {
+      "person_id": "a600e886-161d-4e78-82b4-57f622b48c87",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:6408ec26-39e9-47be-bca0-36d088f22c66": {
+      "person_id": "8a77b1f2-c489-4f2f-8b7d-9bc54c8b4930",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:62745473-367e-42a0-b1a9-c55b585567dc": {
+      "person_id": "d87240a2-f7f5-4d8c-bcbb-effb198ce490",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:28e4d12d-90e8-4d10-bb5f-7da2234ab7bc": {
+      "person_id": "377002a2-b513-4ff2-bd6d-8df59cea89f2",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:65b6b977-a245-4a1e-be21-4a4d4b87a1fe": {
+      "person_id": "3352bdf4-4e24-417a-ae6d-0470df8fc819",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:30d48d73-8846-4252-98b1-28540a416313": {
+      "person_id": "57868d8c-4080-4a76-97ab-015389507eb0",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:f3d039c9-6650-49d1-803d-838ebdfcec51": {
+      "person_id": "2e7bb374-f9a4-4578-bc38-fb4b324212fc",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:b11bd5fc-85a2-4002-bd62-410ad4c3145b": {
+      "person_id": "3148953a-6eb6-418d-836e-7fcbd732af83",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:b80951d0-b4dc-4079-8748-36e9772c265b": {
+      "person_id": "7484237c-f1ec-462d-840a-1c299640a770",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:63508d74-9431-4b87-8c51-3f47e11a6ed2": {
+      "person_id": "d205b5f9-c359-4708-9cba-e1a59d413de5",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:c9d6e37b-32d1-4fd9-afce-2ddc717a9d3a": {
+      "person_id": "dab3d45c-7874-4700-a8be-7abc0a0f6163",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:ef9bb5bd-8dab-490c-a511-20e58c6e1f53": {
+      "person_id": "5a13b260-8b2a-4343-b54d-f7bbe947714f",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:e8838bb9-5d29-4570-b5fb-269987b36bc6": {
+      "person_id": "6e222f08-eaab-46c6-92db-a4f61f9064a6",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:1ec0f463-8d27-4ace-b5a2-14faabbe59ed": {
+      "person_id": "dca88ef4-1c81-4527-9818-76aa069b2730",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:9466d18a-fcf0-46ff-9436-8bc4ef84286a": {
+      "person_id": "559356f3-9eb4-47f0-a72c-920a3e5ea4fa",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:395dc21b-2d16-4242-b7f0-579bfe3f3687": {
+      "person_id": "a556c462-a185-455b-91f8-8f587fe875eb",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:0a617432-4687-477f-9e85-b0248b930aa5": {
+      "person_id": "69e60c80-f335-46fd-a8b4-3918403365cf",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "Partido Social-Democrata",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:dde48345-6974-44eb-a196-5ab96cf17cf8": {
+      "person_id": "c3267d0d-49f5-4e46-b920-94754c236519",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "Partido do Centro Democrático Social-Partido Popular",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:137793d8-7a4d-4733-8e3e-ee928b16700f": {
+      "person_id": "900a56c3-8024-4d63-95ad-c4ebfe57acf8",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "Partido do Centro Democrático Social-Partido Popular",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:ea3b90d6-fb90-4b0a-be0e-51ee566a60f2": {
+      "person_id": "e5316bdb-ed42-4dd1-bdbf-6794151ab539",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "Partido do Centro Democrático Social-Partido Popular",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:9b6364d9-e750-4acc-9968-27f5bf12e7b4": {
+      "person_id": "e489f92d-9acf-4956-81b2-2924a19a9235",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:3b5a6e22-75d4-42be-8cc2-77c1f9d0e79e": {
+      "person_id": "e2cacf2e-caf8-4b1c-86b2-7dfe14ef815f",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+    },
+    "pt:candidacy:5bdf75dc-3f51-4d3a-b567-7a634a545d80": {
+      "person_id": "15000e67-bc80-4776-8430-7ec45e4c36e8",
+      "election_id": "pt:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
     }
   }
 }
