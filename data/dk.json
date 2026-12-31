@@ -8,7 +8,8 @@
     "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
     "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
     "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf",
-    "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+    "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
   ],
   "candidacies": {
     "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": {
@@ -563,6 +564,146 @@
       "elected": true,
       "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
       "elected_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf"
+    },
+    "dk:candidacy:acf3df5f-1010-4d32-8e4a-2b759427f414": {
+      "person_id": "05865fa1-3600-4a0b-a5dd-d5e2a8f0a1e8",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 407966,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:6f49f6bd-ac48-440b-bf3f-89f6f33ef65e": {
+      "person_id": "253eb1f1-aa82-407b-bfd3-77d91cba6091",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 91232,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:3d6263ae-21f7-4bb8-b6c7-2456b9e0a83e": {
+      "person_id": "6be2b322-f6aa-451d-bb99-8f09430e54de",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 12756,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:f751808c-8cff-4ad0-a5bc-7219012efc3f": {
+      "person_id": "0f1a9363-eea6-4657-a653-141874c084bf",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 10350,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:41f718ad-a255-4a70-bc64-e8d1fbbb362b": {
+      "person_id": "5e765428-61aa-411d-a755-f40a49e9354c",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Socialdemokratiet",
+      "preference_votes": 10534,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:c4bc24df-1963-4f7a-b79d-343a4e012fb6": {
+      "person_id": "1cbacea7-d02f-4aec-9a37-05645b13254b",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Det Radikale Venstre",
+      "preference_votes": 60458,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:1d2c7b0d-0f36-4ba8-b312-48cf7ac93005": {
+      "person_id": "dcbc3fb3-47eb-45d2-84f7-cd67353383a4",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Det Konservative Folkeparti",
+      "preference_votes": 125460,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:cee11b78-2568-4c5f-97ac-32d6a2a2a1e1": {
+      "person_id": "0e089551-2db3-4e82-97dc-4cd5203be3fc",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "SF - Socialistisk Folkeparti",
+      "preference_votes": 73747,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162": {
+      "person_id": "54439ff3-81c4-4377-a13e-3c1d5b08eb5d",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "JuniBevægelsen - Mod Union",
+      "preference_votes": 75363,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78": {
+      "person_id": "c56bc1aa-5996-4981-b408-d11609c2ae6a",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Folkebevægelsen mod EU",
+      "preference_votes": 34743,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:8b05a38d-cfae-4ee2-971c-e89bf584ce49": {
+      "person_id": "4e0e2720-588d-4ba7-8380-eb01abd815e7",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Dansk Folkeparti",
+      "preference_votes": 53766,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e": {
+      "person_id": "cd69745c-2ca4-42f5-bf0b-c0d738c90f6f",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 91348,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:bb6356c7-5c83-4601-82a1-40675860b0d3": {
+      "person_id": "1a7310ef-78cf-4d16-8ffc-329450746aca",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 42914,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
+    },
+    "dk:candidacy:98a2b39b-14a2-40f0-ac28-35184b65e6a5": {
+      "person_id": "e2280447-d0ed-4aae-a3a6-4169a465d08d",
+      "election_id": "dk:election:european-parliament:2004",
+      "district_code": "DK",
+      "other_list_name": "Venstre, Danmarks Liberale Parti",
+      "preference_votes": 44575,
+      "elected": true,
+      "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+      "elected_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf"
     }
   }
 }

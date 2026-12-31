@@ -44,6 +44,7 @@ EP_PREFERENCES = {
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
+    'dk:election:european-parliament:2004': 1,
     'dk:election:european-parliament:2009': 1,
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
@@ -63,6 +64,7 @@ EP_PREFERENCES = {
     'hr:election:european-parliament:2014': 1,
     'hr:election:european-parliament:2019': 1,
     'hr:election:european-parliament:2024': 1,
+    'hu:election:european-parliament:2004': 0,
     'hu:election:european-parliament:2009': 0,
     'hu:election:european-parliament:2014': 0,
     'hu:election:european-parliament:2019': 0,
@@ -71,6 +73,7 @@ EP_PREFERENCES = {
     'lt:election:european-parliament:2014': 5,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
+    'pt:election:european-parliament:2004': 0,
     'pt:election:european-parliament:2009': 0,
     'pt:election:european-parliament:2014': 0,
     'pt:election:european-parliament:2019': 0,
@@ -444,7 +447,8 @@ def validate(data, elections):
         # In 2009 two overseas section winners were not the heads of their French lists.
         section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
                         and group.get('district_votes', {}).get(code) in (70514, 103247))
-        position_unknown = cyprus or eid == 'dk:election:european-parliament:2009' or section_only
+        position_unknown = cyprus or section_only or eid in (
+            'dk:election:european-parliament:2004', 'dk:election:european-parliament:2009')
         if position_unknown and 'ballot_number' in row:
             raise ValueError('Result order does not establish ballot positions')
         if cyprus and row.get('independent'):
@@ -467,6 +471,11 @@ def validate(data, elections):
             list_id = group.get('list_number', row['other_list_name'])
             gaps = EP_GAPS.get((eid, code, list_id), EP_GAPS.get((eid, list_id), ()))
             size = group['district_candidates'].get(code, 0) if 'district_candidates' in group else group.get('candidates', 0)
+            if eid == 'hu:election:european-parliament:2004' and election.get('candidate_basis') == 'unverified':
+                # The declaration gives only the original positions of the winners.
+                if not row.get('elected'):
+                    raise ValueError('Expected a declared Hungarian winner')
+                size = group['seats']
             ballot = row.get('ballot_number', '0')
             if not position_unknown and (ballot.startswith('0') or int(ballot) in gaps or int(ballot) > size + len(gaps)):
                 raise ValueError('Invalid European Parliament list position')

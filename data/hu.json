@@ -17,7 +17,8 @@
     "https://static.valasztas.hu/ep09vt/l2-tl2.html",
     "https://static.valasztas.hu/ep09vt/l2-tl1.html",
     "https://static.valasztas.hu/ep09vt/l2-tl4.html",
-    "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
   ],
   "candidacies": {
     "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": {
@@ -869,6 +870,246 @@
       "source": "https://static.valasztas.hu/ep09vt/l2-tl4.html",
       "elected": true,
       "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+    },
+    "hu:candidacy:9b331e6b-6cc8-4b65-9640-bb12d84cc949": {
+      "person_id": "5e0a65c2-4113-4b06-8d5c-478b29c508c5",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MDF",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:0b2da85c-71af-4f4d-9bc8-ad93455e0b6d": {
+      "person_id": "2acdb696-adc3-420b-a502-2dd492adc8c7",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SZABAD DEMOKRATÁK SZÖVETSÉGE",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:1ae90824-174f-4f62-9b34-eb28f0c70a9d": {
+      "person_id": "0e1ce0e7-c7a2-457a-9852-eabcfc39df71",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SZABAD DEMOKRATÁK SZÖVETSÉGE",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:31ba96f5-758a-45cb-9922-363dbd17f730": {
+      "person_id": "8ba802d7-509a-4aa1-a589-cd9c39d21e23",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:fcbede57-e755-4e2d-bf9a-9d4ce27c8a4b": {
+      "person_id": "4fb51070-ab9b-488d-b019-92e5aee6501e",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:23e978b1-3267-47f0-9253-7f1abb7fdb2b": {
+      "person_id": "a9994d8c-d193-47e9-830f-8f07cba2288d",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:a91ba6c9-f830-4e8b-86d3-b741029de7ec": {
+      "person_id": "dbc1e1c4-2706-4b93-8137-752f131d1e68",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:ddf40dc9-d1a2-42b4-8704-a2d819e8f390": {
+      "person_id": "5440ce29-dcc1-40c5-b9e3-f7563aea75da",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:ce870c5d-592d-4ca0-a6fc-71d1ac50f6d8": {
+      "person_id": "e57e8193-c3b8-48ab-95a7-10f3cba58ea3",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:09325063-604f-4a9a-a644-8a3f4542a973": {
+      "person_id": "5acc42b7-6789-4fbc-839b-feb7144117a1",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:42edde74-fb19-4e6a-a87c-90ae89ab07e1": {
+      "person_id": "48ee49db-6518-4615-b1e2-e902ce566032",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:12025b0a-0b10-4287-85f8-b2e53a8c485a": {
+      "person_id": "c3d72f30-989a-48a9-9045-105c23b8f13e",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "MAGYAR SZOCIALISTA PÁRT",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:06100b0c-7911-41b4-9878-565676e95124": {
+      "person_id": "a7cdaccd-718d-40b4-8e2d-e3593b5206e9",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:5f07e587-2e1b-47cd-b955-e45f3b91d88d": {
+      "person_id": "821f5163-78a2-4d06-81a2-78834799e205",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:641c90b4-7478-4605-ae15-739e1efac9e8": {
+      "person_id": "091e9ffd-7842-4591-bfc9-1046b5437592",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:730bd57d-1e34-443f-a0b1-dbf9d2711c45": {
+      "person_id": "f8bd9404-5303-48fa-b665-bfc00dd7bbfd",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:8207ab7e-52b7-4314-8325-d54109583f80": {
+      "person_id": "083e7b28-52a2-4c96-b544-072f1c1bd057",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:76ada6f9-5608-4c6b-abca-a7c26d12912c": {
+      "person_id": "a2ee19c5-bb84-41ce-9c4b-f883731e6e78",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:236e77dc-4689-48ba-b011-573e598ae200": {
+      "person_id": "c77bc7ce-1b24-411b-8853-99709c3f0d14",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:fed0f697-972d-40b0-8f40-2545a1f159b5": {
+      "person_id": "12c945c2-ef90-4e82-a7b3-13cffc09f6dc",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:b9927df3-ef79-4e95-b9f5-1a7340f24986": {
+      "person_id": "b4cea6e8-89ff-4caf-877c-8cb60580a609",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:b28344ca-7114-4f51-bfda-6e07d2b678d4": {
+      "person_id": "0a13ad6b-6c57-4030-b77f-de339c85b9ce",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:928562e9-c6dd-4c8b-932a-84865a704ba6": {
+      "person_id": "da508cea-6d4f-44d2-809b-61b6362fa8d5",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+    },
+    "hu:candidacy:25850847-57d9-4252-aab6-a0008c4af980": {
+      "person_id": "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6",
+      "election_id": "hu:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "FIDESZ",
+      "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+      "elected": true,
+      "elected_source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
     }
   }
 }

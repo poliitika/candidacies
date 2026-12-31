@@ -253,7 +253,8 @@ class CandidacyTest(unittest.TestCase):
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.extend([('cz', 2004), ('cy', 2019)])
+        contests.extend((cc, 2004) for cc in ('cz', 'dk', 'hu', 'pt'))
+        contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, candidates=3, votes=10, seats=1) for name in ('A', 'B')]
@@ -267,7 +268,7 @@ class CandidacyTest(unittest.TestCase):
 
             a, b = [dict(candidate(other_list_name=name, ballot_number='1'),
                          election_id=eid, district_code='1') for name in ('A', 'B')]
-            if cc == 'dk' and year == 2009:
+            if cc == 'dk' and year in (2004, 2009):
                 with self.assertRaisesRegex(ValueError, 'ballot positions'):
                     check(a)
                 del a['ballot_number']
@@ -285,6 +286,14 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(winner, ballot_number='2'))
                 with self.assertRaisesRegex(ValueError, 'closed list order'):
                     check(dict(winner, elected=False))
+                if cc == 'hu' and year == 2004:
+                    election['candidate_basis'] = 'unverified'
+                    del lists[0]['candidates']
+                    check(winner)
+                    with self.assertRaisesRegex(ValueError, 'Hungarian winner'):
+                        check(a)
+                    with self.assertRaisesRegex(ValueError, 'list position'):
+                        check(dict(winner, ballot_number='2'))
                 continue
             a['preference_votes'] = b['preference_votes'] = 10
             check(a, b)

@@ -9,7 +9,9 @@
     "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html",
     "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_dr_0.pdf",
     "https://www.eleicoes.mai.gov.pt/europeias2009/candidatos.html",
-    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf"
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf",
+    "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
   ],
   "candidacies": {
     "pt:candidacy:f806c348-a351-4644-be5f-ccd2d79fae55": {
@@ -861,6 +863,246 @@
       "source": "https://www.eleicoes.mai.gov.pt/europeias2009/candidatos.html",
       "elected": true,
       "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf"
+    },
+    "pt:candidacy:c3e7bfd9-cce8-4402-ab8b-cd3de3082b18": {
+      "person_id": "0961f140-e7c2-480f-865c-417d2a2c993d",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:c003b9f5-4ef7-4ab8-93ea-a2acd9c80c5f": {
+      "person_id": "48a78704-0526-4860-9d04-693bc9b851e3",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:b2449e40-b86c-44d5-83a3-fe04da4cb427": {
+      "person_id": "348fbf52-d4e3-4a39-9f2a-ef55fbdc06f3",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:84783fcf-990b-431c-90ab-cf1131de6b35": {
+      "person_id": "556230e6-8d29-424f-aece-8f3d667f82e3",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:467d065e-5ad5-43ef-8d5c-8d364bc46adb": {
+      "person_id": "4424b42c-951a-44bb-8039-107a3b7cbb02",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:f7663250-3436-4460-9180-695fb98e8646": {
+      "person_id": "2bf72eff-c41b-4669-9c13-e18c2e7bcd11",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:b1adb4c1-f032-46a3-b5d9-3cde8b58ea0e": {
+      "person_id": "96afb1fa-bc1b-4c37-a11b-575b3d031fa6",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:415ebd70-49fa-4d8d-8ea5-03a5ecec9adb": {
+      "person_id": "d5ce587c-e0ba-4d70-919b-c8627ea8d15c",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:658f9d7d-4ba5-440a-97e8-db848bea89a4": {
+      "person_id": "f823ee37-3ea1-45c2-b844-99e4bf85e073",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Força Portugal",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:933737c8-edf5-468a-bf73-93f6009612d6": {
+      "person_id": "bb089ef2-45a6-422b-805b-ef0583cf3c52",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Bloco de Esquerda",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:99271136-4117-402e-a9e9-ccf6b8553a81": {
+      "person_id": "8a0e6284-63d6-485a-be15-2c187fc71248",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:f833cb81-5e5c-496f-b1cd-fbaf4c4694ba": {
+      "person_id": "15000e67-bc80-4776-8430-7ec45e4c36e8",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDU — Coligação Democrática Unitária",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:a4bbc57d-9c95-40dc-ab96-3a5cd8670035": {
+      "person_id": "8da61736-9e5d-41f7-b61a-96aaec767b5f",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:6a5b6875-ccea-4068-a2a3-3a1163aa1303": {
+      "person_id": "60cf172d-500f-4ee6-8700-0e1fa85ba511",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:eb7ce3a4-f110-4aad-95a9-2203fa97e857": {
+      "person_id": "29b50038-b5aa-47ec-8afb-ec6bb9ad05a6",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:3b854411-15a8-47f2-bfd3-17b8158e5019": {
+      "person_id": "790f636c-4e61-4642-8714-9eb1bf850ebb",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:fa8c2861-42bd-435d-9eea-e29629dd8e69": {
+      "person_id": "14ae7283-1cf4-4c2a-884f-1ce7aacc228c",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:d26bfe2a-427d-4955-84d9-edaba960e3eb": {
+      "person_id": "8b97ec4a-0622-4195-800a-ce9ca1f7fb86",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:00a3fabf-9626-44e5-85c6-0a4f61820cc9": {
+      "person_id": "3de1a7fc-2caa-48b7-b7cb-112e19e6da3b",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:c01dc268-c463-45ed-b9ef-402e18037a5d": {
+      "person_id": "ffdfc5ff-20a2-4377-b2ea-4169503e1327",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:ca06f2d8-23ac-4bfe-a7b4-9e7a49c6bcd6": {
+      "person_id": "24a73fb7-cc72-4861-bfda-f5dd331e856e",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:9c52f975-5515-4524-96cb-1759ebeb0e8c": {
+      "person_id": "3e9a4a72-7586-43c1-8fc1-56741f349eaa",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:40feac34-7428-4282-8655-9909be116425": {
+      "person_id": "09ff7587-3fce-4d79-a2cf-9cb090d3fa21",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "11",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+    },
+    "pt:candidacy:58b059da-7b82-4396-a384-3cad50b8f353": {
+      "person_id": "36cb554e-8270-45ec-ba31-da20befbe4d1",
+      "election_id": "pt:election:european-parliament:2004",
+      "district_code": "1",
+      "ballot_number": "12",
+      "other_list_name": "Partido Socialista",
+      "source": "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+      "elected": true,
+      "elected_source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
     }
   }
 }
