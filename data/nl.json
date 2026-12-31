@@ -10,7 +10,11 @@
     "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
     "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
     "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
-    "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+    "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255",
+    "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1514,6 +1518,332 @@
       "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
       "elected": true,
       "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989"
+    },
+    "nl:candidacy:a53f790a-a33b-4c67-ad48-1506062ecc7e": {
+      "person_id": "3542f7bd-307c-4ff7-90c6-2060b6e52c3f",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:fe955b56-d97b-412f-83ac-3c4e555d648d": {
+      "person_id": "e4954b3f-5cbd-41b9-9759-5206227e1cfa",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:fc057dc1-9d2b-4bfd-ac7f-3f5d52757539": {
+      "person_id": "e33116a8-28eb-4c0d-9f90-72a6c02e62ab",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:2528f185-094e-419d-a7cf-68522432f9df": {
+      "person_id": "a08971ab-31c9-4d7f-8a3a-2e0643211ab0",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:c1b3dc1d-b9b1-4571-9bcc-66a4e030010a": {
+      "person_id": "0e54affb-f3ac-45a7-bdee-b7bcc9946de8",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:2ca380e2-0a0d-4f71-a9a3-b6d99d37c1c0": {
+      "person_id": "9a1ff467-82d4-44a1-aefe-10ae0d241370",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:f069b921-af39-43be-87ed-090d128480a3": {
+      "person_id": "335b7199-7d3c-48b2-8bee-022c4cb4ab7f",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:1bc4ddd1-469b-4844-bdab-de20d046e04a": {
+      "person_id": "2efd0d7c-de9d-4052-9c29-d441e41bb83d",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:9d43480f-0156-499a-941f-8383771365ce": {
+      "person_id": "c0328acb-d74c-424a-b1de-5e071d107d57",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "10",
+      "other_list_name": "CDA - Europese Volkspartij",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
+      "flags": [
+        {
+          "field": "elected",
+          "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+          "checked_on": "2026-12-31",
+          "comment": "The reported preference change agrees with the official register and the credential decision. The individual vote count and original declaration remain unverified."
+        }
+      ]
+    },
+    "nl:candidacy:e6a7f9d6-fb7f-4a0f-bef7-80cb5aa939a0": {
+      "person_id": "9c126d74-82d1-4b51-8f10-b0025979dc6c",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:ffdcedcb-d5d4-4e50-8f1a-2a4d78b5754a": {
+      "person_id": "7bd4a103-80a9-4031-b5ce-37dc56fb2310",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:eec47c4b-8bcd-4396-b666-a3f278c10b0c": {
+      "person_id": "6d1b94e6-cd93-44bd-bded-f8818c12e387",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:db2fa6ae-5233-49a2-a81e-2271133a6acb": {
+      "person_id": "2e06b9b1-8074-4df8-8505-4c7ed4ddb28d",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:b1361df7-3509-4cac-9159-6336928adcbd": {
+      "person_id": "cb4e2f25-9d3f-4ff8-87ca-317cfa964af1",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:02017932-925b-4b4b-81e4-6c226cbae072": {
+      "person_id": "47a29cd4-4fca-460e-a77d-484572ff1d5a",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "P.v.d.A./Europese Sociaaldemocraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:b9d8d222-122e-4b2f-a5ec-0e57d9c06b9a": {
+      "person_id": "8102729d-0a5c-4f11-9611-df07506563cb",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:8a74a34e-44d0-439d-8bdc-8978cd473dc8": {
+      "person_id": "d86ffe27-7a23-45b9-9bf2-77f510230977",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:bf7b453b-3e6a-4af9-acae-916a73b45b6d": {
+      "person_id": "ef573eba-e119-4075-a152-9bbb85f9fd12",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:381add81-8b49-48ef-a67b-b4d444282131": {
+      "person_id": "c1b5d687-614a-4e23-add5-00869cf2cf23",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:dec5946a-1e9f-4106-b248-549ec8d72feb": {
+      "person_id": "2fd98ff1-2bd9-4694-9953-0246e2c0fdf5",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:a4b2eb33-3d38-47ed-a1f5-3747a2a22ba4": {
+      "person_id": "292115f9-bb04-498e-a484-4db98dc038c8",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "21",
+      "other_list_name": "VVD - Europese Liberaal-Democraten",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
+      "flags": [
+        {
+          "field": "elected",
+          "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+          "checked_on": "2026-12-31",
+          "comment": "The reported preference change agrees with the official register and the credential decision. The individual vote count and original declaration remain unverified."
+        }
+      ]
+    },
+    "nl:candidacy:f6c86b7b-080c-4304-bec9-ef21b8f2147a": {
+      "person_id": "ba509e14-bcc1-4cef-85a9-135e89b9da20",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "D66",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:37b16c3f-e5a8-4c54-9624-a61d4d84be1a": {
+      "person_id": "50d4162b-eb72-4004-a1a0-2f9b642e268f",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "D66",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:2a1bf3dd-0e2f-4ff1-8203-3c5717ff23de": {
+      "person_id": "2a8eca91-6fd5-441b-a392-63ee508949fc",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SGP, GPV en RPF",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:ed428a4a-3d71-4a4b-ab00-3fd03b487ecc": {
+      "person_id": "8537bce4-0112-4478-a5be-fdce85dd5b0a",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SGP, GPV en RPF",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:cefa73b9-f47d-4cdb-8961-9c684ceb29da": {
+      "person_id": "885fb148-39c9-4c60-9c9d-0781fc2fe950",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SGP, GPV en RPF",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:a24a8f16-2a7e-4c3c-a99e-450620528be7": {
+      "person_id": "e5aac8be-c3b5-49ab-9bf4-302dc06545e1",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "GROENLINKS",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:38a4f930-f0ee-4b20-b98c-d361cff21c4a": {
+      "person_id": "8207d844-9b1a-4ed0-8a26-e2c8e88eddb4",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "GROENLINKS",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:b0541657-7ca8-4451-8310-e62b431851dc": {
+      "person_id": "05e1fbdb-ec2b-48a8-886a-3e84abc43693",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "GROENLINKS",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:47e2d603-cc30-4503-89ab-4d46ebb15306": {
+      "person_id": "f154df8d-e50c-44d5-b998-fffa5fd76164",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "GROENLINKS",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
+    },
+    "nl:candidacy:f6179f94-cd7a-46bb-9b85-30c8a29e549e": {
+      "person_id": "8819aee7-a73d-4553-9015-eb6b25ffb109",
+      "election_id": "nl:election:european-parliament:1999",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SP (Socialistische Partij)",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+      "elected": true,
+      "elected_source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255"
     }
   }
 }

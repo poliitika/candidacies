@@ -10,7 +10,17 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
-    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990"
   ],
   "candidacies": {
     "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c": {
@@ -3800,6 +3810,883 @@
       "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
       "elected": true,
       "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771"
+    },
+    "fr:candidacy:e2c16009-2690-48b6-a5d3-c58b0e331eb3": {
+      "person_id": "325755e7-9874-4344-9548-41c2c991b922",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:3ece2c04-729d-4ee1-b2f8-f31f2cd01e41": {
+      "person_id": "1fde8798-e1e0-4cb6-ac94-d190001a630c",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:11915ef0-334e-4f90-80d6-01651662cd22": {
+      "person_id": "b06f4fe3-e85e-4b20-852e-35f873910eff",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:a3798d31-331d-4cdd-8ae6-ebff997e283d": {
+      "person_id": "84537b16-9cf1-4187-8ec5-94f5d91d42aa",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:1c46b347-5bb4-4b4a-880f-9696c41d8967": {
+      "person_id": "f2ccc1e3-258a-48e4-a504-6ffcfcbc84a4",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:fe3aa8f4-c34e-4250-82cc-104339358da1": {
+      "person_id": "36f1fc8c-1cd8-4e6f-82fb-eaa02b059a70",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:5655d46c-b842-4ee7-87af-8d37c0438f51": {
+      "person_id": "028ca725-059c-4cc6-9ab2-13fec031e9e7",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:61f546a8-d713-46b0-87c2-0597e700ea07": {
+      "person_id": "03368865-c6c7-4c1b-a227-c45d798d1da3",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:9b68659f-46f2-4c8b-9e25-38c6df7ef2b8": {
+      "person_id": "c2fb31df-10bb-4c03-91fc-4e44d00f8803",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:34c44818-88e5-46b0-8046-88104e214db0": {
+      "person_id": "c6a0b720-ba73-4ce2-bc25-80bcf0151602",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:c8fb8ff9-ba7e-4703-94fb-8154543e9a13": {
+      "person_id": "07a50b10-1c90-42b0-bc66-9b2766075956",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:33fbacc8-b261-4227-9747-4953a6e05447": {
+      "person_id": "c6adc7f3-4fca-4c47-939c-4acdf4099dea",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:851f967c-8696-4732-b160-5200c7b651d5": {
+      "person_id": "d13ffd33-1382-4006-9187-7844b61abf6a",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+          "comment": "The proclamation prints one extra letter in the family name. The nomination at position 8 and the fifth-term directory agree. We retained the registered spelling."
+        }
+      ]
+    },
+    "fr:candidacy:f191401e-c2b5-414e-9002-d26d24da419f": {
+      "person_id": "70ea1e08-a540-4fb8-8abe-15984591fdb1",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:732a9e75-503d-407a-b95c-8ec349c27a91": {
+      "person_id": "dd2c55f1-5a67-4fbd-bb01-9ee4ebe6452a",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:e5edbbaf-e955-47e0-96e0-cf322fd99b68": {
+      "person_id": "8ecf6f44-0e1c-461d-8d1a-262612b617a5",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:45fc152e-7a3f-464d-b7c5-bee9133c31c3": {
+      "person_id": "83fe5782-545a-4771-b455-586a16059355",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:3558f965-1aad-47cd-ae0c-1bdc8e6bfff6": {
+      "person_id": "ce3026e2-b05b-4fa5-8e49-8fe549373de9",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:9cfcb1f6-e182-4b07-908b-b106691779a1": {
+      "person_id": "f31a158a-0d3f-4fbd-8ef3-304e52b123c4",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:33971b25-25e6-490e-8e55-ca71e9f2650e": {
+      "person_id": "6a7fd5c7-6a7f-48eb-85f1-f97e94c03dad",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:b9f78607-6d17-4c47-b429-c5572770c8b0": {
+      "person_id": "63fb52a5-8dc0-4a2f-b78b-077ee2b79c2c",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:76a3f168-7e94-46f2-b342-90fb9cad36d0": {
+      "person_id": "baa09494-d8d1-4782-a855-23114a118914",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:7e944648-1c76-4506-914d-7fa74aacdb1b": {
+      "person_id": "5d4e7dee-db53-484b-9c88-6251c99d06c3",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:e79e4fb0-6197-4700-af19-ac30b1d8e28d": {
+      "person_id": "88a1cca2-ad0f-4979-818b-86523668fcec",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:6fe7c79d-8ee2-4974-bed9-a76b65df4c3d": {
+      "person_id": "6585022f-dc89-4dcd-ba32-9304968b9143",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:671b0bc6-19e5-4157-a692-d0e8b2a4b46f": {
+      "person_id": "acd985c0-d3c3-4781-a431-1cd2a47ed37a",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:8db0b2c9-173b-4509-904f-20af5e279f83": {
+      "person_id": "56117c98-500b-4253-91ad-c667e663cef4",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:c7e55a1f-763d-4451-803a-97347ccb931f": {
+      "person_id": "03a32702-8975-4715-950d-b6522eabd823",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "14",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:8ad755d1-3181-428c-8228-c8c9f779fb0b": {
+      "person_id": "c044c7f7-9635-4f6a-aa75-58cc3cb84038",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "15",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:5a83281c-534c-4c08-b3c1-d02a024d283a": {
+      "person_id": "7332d51d-7fe9-4b0a-a121-4e7a44251a67",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "16",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:aa88351f-b387-4a1d-abd6-86652259e299": {
+      "person_id": "3e2ce4bd-06c7-4b1d-96aa-94bba7b5eb64",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "17",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:0a2e6a37-fe3d-416d-9515-927663f10c6a": {
+      "person_id": "beaf3761-4ce5-47f8-9d0f-003eb6e348f6",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "18",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:6ca13914-231b-4a1c-add1-dc3db77959f9": {
+      "person_id": "51927f62-e3f3-49b5-ae8f-becd6876c0e5",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "19",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:a444d2a9-67ad-4fbf-82b0-d1bb0166653b": {
+      "person_id": "ed2ebb5a-2512-4b44-b552-86359c37d065",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "20",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:6e3e6d61-b5c0-49fe-84dc-800f7511ff0e": {
+      "person_id": "9df482ac-b19c-4611-93d2-1dda8267a15e",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "21",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:b5931be7-370f-4556-b207-bc73c7c3e9ec": {
+      "person_id": "92982d70-8fae-4671-8da7-33db4ec53059",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "22",
+      "other_list_name": "Construisons notre Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:79b1f40d-8155-4848-b8a2-37ee3d38d8d9": {
+      "person_id": "90c05119-d220-481f-bff6-80b19d2123a8",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:98e3a22e-0124-47e4-acb2-77ca11ad555d": {
+      "person_id": "4f4c370d-1390-495e-b1d3-b06fb3c458cf",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:a1afb75f-ee29-4661-86b0-c6ae96dffaf3": {
+      "person_id": "462bbde0-1d56-4238-8023-ca65d5a058d7",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:5bd56c3e-c9f5-4a74-9338-a645769a3a44": {
+      "person_id": "54e51756-b1b5-4bf8-9125-89c9cdc128a4",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:8f8b8f53-5a87-4fb6-af5c-1b9458ca0c3d": {
+      "person_id": "1ae7e621-4c4c-4805-9758-3660d8e0b58a",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:98761ea5-ce9b-470b-a97c-44580f21d2b3": {
+      "person_id": "596c4dda-db37-4fbc-b5cf-037c46ab3810",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f4005613-0f78-4281-bf39-d5c3b49b94e9": {
+      "person_id": "cff79925-c8b8-43da-895e-fccc6185596f",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:3f769932-332a-40f8-a374-1c7fb6c347f3": {
+      "person_id": "6145698c-86ec-4f9a-9fe3-b982d1622ce3",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f5a121d9-2f76-44ea-a9e2-221da1ab2c2a": {
+      "person_id": "a563cb89-f8d8-4721-be77-c412a1122127",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:fe62d8c2-b21c-4d5d-a2cf-2391d8fd01ef": {
+      "person_id": "e43bd343-2021-4d47-a560-b61a7f8a1e01",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:28f40078-797c-4672-89e2-d09a7585c107": {
+      "person_id": "185c76e2-88d0-4494-9a13-8e0f92e95283",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:bd9bdc4f-9dfc-41a8-b9e1-677492cebdeb": {
+      "person_id": "9cb438fe-acdd-405b-ace6-d39b47653c1e",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:cb481ffb-5386-47b7-aeb4-bf7b53f03c10": {
+      "person_id": "231bfeb4-3162-4e68-a046-876f62cfcb13",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:23b85904-0187-499b-8a1f-f7d09f9dd13a": {
+      "person_id": "fbb8600b-56da-4a54-9eb8-fc724fb70ed2",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:276e2182-9297-40df-be32-f0e7e5318fa5": {
+      "person_id": "ad479876-e2b7-4e49-a220-7865b2cf85ab",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "Avec l'Europe, prenons une France d'avance",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f223560a-8f10-4321-80a8-7734e8620467": {
+      "person_id": "a1f5cd7b-d18b-4925-ba57-423737ddaa52",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:adb35775-2305-450b-bca4-222f8466a437": {
+      "person_id": "e440f5dc-1e1d-4b60-88df-0a3a8acfa87c",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:3784f1d4-9f42-4562-8ec6-ed5946a47200": {
+      "person_id": "bed50ac1-0863-49a6-8ffd-0a08fbf99aae",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f8aa1a8f-520c-4e1a-b6cd-7c60f27a7437": {
+      "person_id": "b0d1cd06-e2fc-4c2f-bc23-ae73bd1ec1b7",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:ec63eb1f-c9e6-40d5-87a2-6f122c54a2f1": {
+      "person_id": "cba86ef0-a459-473c-9322-dba5de50df66",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:bca4cff3-07d5-4bef-b897-bc5731be43c1": {
+      "person_id": "bdf8f4b4-3200-433a-900a-df67511ec64b",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f36fd995-4359-4055-bba9-0600b2935acf": {
+      "person_id": "fc46c7ab-8afa-4f17-bb43-e48ee990b722",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:efebe3ac-8b81-4a95-96a9-18ccd5dcb699": {
+      "person_id": "e9d1df4a-9748-4c37-8957-6070726feffe",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:e2f6a5bc-b3d8-42c4-bb8e-71b581ee25c1": {
+      "person_id": "42b3bdad-3c24-4d81-84f3-0f304e632d96",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:9d6602ce-7f2d-42e1-8ef4-9ac24321f301": {
+      "person_id": "815cdc18-9cad-4bd9-89cc-c3783ab8ab79",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:820fc9a6-dded-4dda-ace7-e771829c3348": {
+      "person_id": "981d87f0-0a7f-479e-bcaf-a233b8c4edbf",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:ea36edb7-4085-427d-9cd3-628bea2401a9": {
+      "person_id": "55a76253-b7d9-4a44-a218-29c5242d6990",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:a53df0b0-ccaf-45ea-9424-25101f2cd0c9": {
+      "person_id": "6ed96c68-03e9-4889-bb6f-9cd512a5dc3a",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:79ba01d2-19f1-4acb-91fe-b750c610dec7": {
+      "person_id": "c53c92c2-a10e-4d7b-af79-7ac10e3f2535",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:9c1e916f-fc43-4330-933e-cea334936fe2": {
+      "person_id": "e1d7792a-dd15-4cc7-b873-fcd556133fce",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:098955c5-20ee-4beb-99a6-1d0b7b662f16": {
+      "person_id": "c523619a-c2dd-476b-a665-261c78acef75",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:d26d8936-1399-497f-969b-ed0e963c5ba3": {
+      "person_id": "d197e54e-5ca5-4189-93d0-7059ce970851",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:04f86b6f-0add-4726-9a27-ec304bb59bfa": {
+      "person_id": "9cb6d6a5-0507-480c-9c6f-551dea5a75ee",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:fe96237a-2cc7-47e1-93d5-29a0229d28b0": {
+      "person_id": "54208d4d-f5b4-457b-851b-583422383776",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:6939abeb-0328-4775-9850-0efb2b302b4b": {
+      "person_id": "dc3f003d-6d24-4017-a970-fcc0a64baea5",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:4362bf14-af37-4975-972f-2dffaa2627b9": {
+      "person_id": "14618526-2754-4cbb-8a5e-e4be81ef6ed1",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:65b8a55e-1ba7-4493-b1a2-009595b5a73a": {
+      "person_id": "d5db72c4-1bf3-4866-bdca-9649a4d5a919",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:d9f6719c-09c8-472f-8023-dcef03c1a674": {
+      "person_id": "813f6ae4-0928-4fd9-bf78-046be056c12d",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f060d3d6-7e4c-496b-a1fd-25e806e89a66": {
+      "person_id": "4af83f7a-34b4-4e76-bc68-a8f040724715",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "1",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:aa683d65-3ad3-4d0d-ba11-40e1e909de3b": {
+      "person_id": "fab457aa-e562-4512-8215-275c4a78ce1e",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "2",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:afabaa86-ef1d-48ab-88a9-5e8f07e8c3a7": {
+      "person_id": "3737dacb-9314-4160-a3bd-048b33377329",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "3",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:94351745-5b17-4c75-bfea-e5901bae43da": {
+      "person_id": "3adf145f-9d4c-4d7d-a969-cb115036731c",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "4",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:da8e2400-9354-450d-872d-60e2927c9950": {
+      "person_id": "041273a6-cf0e-4329-8859-e567a5beba45",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "5",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:056aa282-6bcf-4e03-a2e5-0b3d7ef28a8e": {
+      "person_id": "ea04ecaa-8198-4049-abe7-bc73de2390a1",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "6",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:2abb009e-291f-49ae-a472-26913ce1c887": {
+      "person_id": "294d01a9-d4d2-410a-9ef8-923df25e5759",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "7",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:f690eae4-66e1-4284-a9ef-598f6e44a9b1": {
+      "person_id": "ec216d1e-4c6d-4247-b10b-cf98afcdaa93",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "8",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:0d855737-9104-4078-ba16-7a538af2e30e": {
+      "person_id": "1f6c1aae-0b3d-4d6d-84ac-43371e0e9f47",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "9",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:4cb74a0d-b2ef-45cd-af0e-2da45b501fdc": {
+      "person_id": "2e908395-b87c-4b73-9e14-768ef12d1146",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "10",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:5ca43515-d565-4e0d-a8fc-750d25d2ad41": {
+      "person_id": "4382d46f-372d-4699-a03a-70c716f01d03",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "11",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:09c7f3b0-e3b2-4759-9a24-ff1606a2a5b3": {
+      "person_id": "c78b0cd4-2ab2-4ac1-bbca-e097c1c281c7",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "12",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
+    },
+    "fr:candidacy:3c413d9f-03d9-4303-a19b-2869a4f00bb1": {
+      "person_id": "ee47bd38-7b8c-4568-b5e2-5c39d72903c8",
+      "election_id": "fr:election:european-parliament:1999",
+      "district_code": "FE",
+      "ballot_number": "13",
+      "other_list_name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+      "elected": true,
+      "elected_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867"
     }
   }
 }

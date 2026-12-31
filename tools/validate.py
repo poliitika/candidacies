@@ -17,7 +17,8 @@ FI_WORKBOOKS = {
     'fi:election:parliament:1995': ('https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls', 15, 2825),
     'fi:election:parliament:1999': ('https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls', 16, 3086),
 }
-ITALIAN_DECLARATIONS = {
+DISTRICT_DECLARATIONS = {
+    'be:election:european-parliament:1999': 'https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf',
     'it:election:european-parliament:2004': 'https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf',
     'it:election:european-parliament:2009': 'https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf',
     'it:election:european-parliament:2014': 'https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf',
@@ -62,6 +63,7 @@ EP_PREFERENCES = {
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
     'es:election:european-parliament:2024': 0,
+    'fr:election:european-parliament:1999': 0,
     'fr:election:european-parliament:2004': 0,
     'fr:election:european-parliament:2009': 0,
     'fr:election:european-parliament:2014': 0,
@@ -132,6 +134,7 @@ EP_TARGETS = {
     'mt:election:european-parliament:2014': 'candidate',
     'mt:election:european-parliament:2019': 'candidate',
     'mt:election:european-parliament:2024': 'candidate',
+    'nl:election:european-parliament:1999': 'candidate',
     'nl:election:european-parliament:2004': 'candidate',
     'nl:election:european-parliament:2009': 'candidate',
     'nl:election:european-parliament:2014': 'candidate',
@@ -424,9 +427,10 @@ def validate(data, elections):
             group = results.get('independents')
         if group is None:
             raise ValueError('Unknown or ambiguous electoral list')
-        if eid in ITALIAN_DECLARATIONS or (eid in NATIONAL_DECLARATIONS and not row.get('independent')):
-            if eid in ITALIAN_DECLARATIONS:
-                country, declaration = 'Italian', ITALIAN_DECLARATIONS[eid]
+        if eid in DISTRICT_DECLARATIONS or (eid in NATIONAL_DECLARATIONS and not row.get('independent')):
+            if eid in DISTRICT_DECLARATIONS:
+                country = 'Belgian' if eid.startswith('be:') else 'Italian'
+                declaration = DISTRICT_DECLARATIONS[eid]
                 seats = group.get('district_seats', {}).get(code, 0)
             else:
                 country = 'Portuguese' if eid.startswith('pt:') else 'Romanian'
@@ -441,13 +445,14 @@ def validate(data, elections):
                 raise ValueError(f'Duplicate {country} proclamation row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
-        if eid in ('gb:election:european-parliament:2004', 'gb:election:european-parliament:2009',
+        if eid in ('gb:election:european-parliament:1999',
+                   'gb:election:european-parliament:2004', 'gb:election:european-parliament:2009',
                    'gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
             if 'list_vote_target' in election or target != ('candidate' if code == 'NI' else 'list'):
                 raise ValueError('Invalid UK regional ballot type')
             number_scope = code
             ballot = row.get('ballot_number', '0')
-            positions_only = eid.endswith((':2004', ':2009'))
+            positions_only = eid.endswith((':1999', ':2004', ':2009'))
             if code == 'NI':
                 if positions_only:
                     if 'ballot_number' in row or 'votes' not in row:
@@ -456,7 +461,7 @@ def validate(data, elections):
                     raise ValueError('Invalid Northern Ireland ballot position')
             elif 'other_list_name' in row:
                 number_scope = (code, row['other_list_name'])
-                # Only winning positions are verified in the 2004 and 2009 regional returns.
+                # Only winning positions are verified in the 1999, 2004 and 2009 regional returns.
                 field = 'district_seats' if positions_only else 'district_candidates'
                 if ballot.startswith('0') or int(ballot) > group.get(field, {}).get(code, 0):
                     raise ValueError('Invalid UK regional list position')

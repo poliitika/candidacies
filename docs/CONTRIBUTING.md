@@ -23,6 +23,10 @@ For the [1999 European Parliament results](../README.md#european-parliament-in-1
 
 In Austria in 1999 check the 4% list and 7% preference thresholds. In Denmark check personal votes after the alliance and list allocations. In Sweden distinguish the 5% personal threshold from the 4% threshold for parties. Reconcile printed positions with the elected table.
 
+In Belgium in 1999 number the proclaimed winners from one within each college list in the 1 July table. Use `result_row` and exclude substitutes and later replacements. In France check positions against the national register and apply the 5% threshold to the national commission’s valid total.
+
+In the Netherlands in 1999 use the positions in the official register, including the preference winners at list 1 position 10 and list 3 position 21. Leave personal votes open. In Great Britain check winning positions within each regional list. For Northern Ireland record first preferences, omit unverified ballot positions and check all three awards after transfers.
+
 In Luxembourg use the registered order. Voters had six votes, with at most one per candidate in 1999 and 2004 and two from 2009. In 1999 flag the winners marked in the provisional return. Keep final preference counts open until the electoral bureau’s signed result is available.
 
 In Portugal in 1999 preserve the gap at draw number 2. Count `result_row` from one within each winning list in the official map. Leave the original candidate positions open. In Spain use the 64 regular positions per national list and exclude substitutes and territorial versions. Check the names and within-list order against the declaration.

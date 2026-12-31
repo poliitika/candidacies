@@ -50,7 +50,19 @@
     "https://www.dover.gov.uk/Council--Democracy/Elections/Election-Results/European-Parliamentary-Election-South-East-Region-4-June-2009.pdf",
     "https://www.edinburgh.gov.uk/downloads/file/23173/scotland-region-results-2009",
     "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results",
-    "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
+    "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+    "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -3140,6 +3152,876 @@
           "comment": "The ARK count identifies this winner and the first preferences. The nomination statement and ballot numbers remain unverified."
         }
       ]
+    },
+    "gb:candidacy:1ffc9674-63e5-48ee-8906-3998be094b22": {
+      "person_id": "d9ebfb44-99f1-4052-b6a5-3bce63e90512",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NE",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716"
+    },
+    "gb:candidacy:50281d06-d889-46f4-bdef-6413a5f1ee57": {
+      "person_id": "e706e5a5-f09f-491b-a619-c3f29a0ca12a",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NE",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716"
+    },
+    "gb:candidacy:4a9e9e28-1eb4-43ec-987a-4444fce700f0": {
+      "person_id": "d0b349dc-451b-4244-8c28-6495f49cd44b",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NE",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716"
+    },
+    "gb:candidacy:ddfa42d4-4ee8-4217-a1dd-87b04831bcba": {
+      "person_id": "32ccb8c3-3062-4b12-9c3a-7ef79efd8070",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494716"
+    },
+    "gb:candidacy:b228969d-ecfd-402c-aa87-33385d1d8c3f": {
+      "person_id": "fda99e30-97c5-4f26-85cf-45675ea75072",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:2911f7e5-819d-49ab-87c2-64f9b01dadbc": {
+      "person_id": "8143cbb3-4691-4e7f-8559-f75017ab1167",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:1bf9e181-cbd2-4ccc-98e4-a677fe23222f": {
+      "person_id": "50599532-42fb-48d1-87e2-29786518745c",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:de8eae66-14f3-4155-88a9-1d02d3d5a335": {
+      "person_id": "f5084066-631b-419e-b4a2-3606161e2f6b",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:3c453cc1-1c40-4e7b-a736-819da5027864": {
+      "person_id": "7e6f6c9e-5b9f-4e01-9d92-24b6ae773b42",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:6b23b184-b475-46f5-9ca5-30f45515718d": {
+      "person_id": "df1b8485-4506-47f1-84b8-456d587506a3",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:6f70e322-6315-4149-9b5e-9243a4278db2": {
+      "person_id": "fa4d0777-88e6-4c70-97a0-766f6d833989",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:7a5b6635-5d59-4d34-9abf-2b3cba25b9eb": {
+      "person_id": "83ff435d-e363-40cc-9bf5-146e37344651",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:b0a37591-01f8-41cc-b3e7-b60764a03585": {
+      "person_id": "0c7a277b-5d23-423e-89e1-c703a5959588",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Labour Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:2102c1d9-79fe-488a-8641-733966a6e314": {
+      "person_id": "266bda9d-2e4d-4c3b-ab26-b219772ce645",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NW",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494967"
+    },
+    "gb:candidacy:156c59c3-a0ce-4492-ad4d-ffa7c5adb4a2": {
+      "person_id": "a3c96da6-8e30-4090-b260-c610a9b253ed",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:3209c1ed-d6ac-41e6-a9b4-23845bddc24b": {
+      "person_id": "daa24288-1a5d-48c0-9a80-38cb57bef5e6",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:439400c1-895b-4f7e-a617-37f67214b982": {
+      "person_id": "e2629929-a300-4ab1-b859-4dde7cf982bd",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:8cb920bd-66a4-4148-8722-31634e5e6b70": {
+      "person_id": "63e9e267-2df8-4a5e-997a-fb8729cbae1d",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:f9d8ec92-08c3-42f7-96cf-122ba4d0aa4b": {
+      "person_id": "98a1f1e0-2755-4b1c-a592-a7cc3700e0b1",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:1d413a53-f817-4977-ac9a-e05785b2d054": {
+      "person_id": "f9314aa1-f5ab-412b-aeff-8c1c345f8c7d",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:1757ad3c-d37f-479b-a679-525471d8247d": {
+      "person_id": "7e1aa900-aaaa-47d3-9887-1ebbec33f7e8",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "YH",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391026277"
+    },
+    "gb:candidacy:cdc20687-11d2-4f3d-bdfe-be9b6224893b": {
+      "person_id": "ed46e8ec-9658-42ae-a83d-5cee29d002e3",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:553bb414-473a-44d7-881a-aef5c92540a7": {
+      "person_id": "8bef33dc-b96c-460a-b232-b32b95842a6c",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:2ea00693-7560-4be3-90fb-7b41fdba850e": {
+      "person_id": "384fdd34-9adc-40af-a86b-2e1b11b97e93",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:3634afe6-7778-4f8f-a7e8-9a20ebc8c9a0": {
+      "person_id": "2e9dfe53-b153-4064-a630-5b4df902a1b8",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:02fcfa27-c5fb-4d68-822d-b26f11f1550d": {
+      "person_id": "e994ed3c-ec22-4da8-9665-0295c2faf6e9",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:734118aa-cc43-4f74-abb6-5cb5b7532760": {
+      "person_id": "d165be2a-170b-41c9-a990-98d24e9ceb62",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "EM",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494448"
+    },
+    "gb:candidacy:a8d27c7b-f1d0-44cc-bbd7-48dc51948700": {
+      "person_id": "0e1b9414-aca7-4158-afea-45637c655995",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:dde89fa8-20dc-45ce-84cd-6b49478a717a": {
+      "person_id": "ef3a7a15-67c3-4a86-bd63-1f4d9507672c",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:702d1155-eaf5-42f2-a57c-aa681480f888": {
+      "person_id": "d1c25ed1-d730-4e25-84f5-62151b99db43",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:c231a72a-0e76-4e7d-8d60-669b705b8a9d": {
+      "person_id": "c5eb5a60-b139-47ad-8d2d-97ae52065efd",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:335729c6-a569-45b0-b70c-fb6be8e999b5": {
+      "person_id": "c9465950-d0a7-4cf2-8475-510adb26fc4f",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:647b31af-02e5-4165-bb86-2b42e0acd9dd": {
+      "person_id": "940b4943-3084-437f-b432-4eb6d7dc25e0",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:12c16e80-83cf-4442-b350-218b3b3e9a94": {
+      "person_id": "8f55974e-fde4-4875-9de0-13ec49f79add",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:1cac4983-9833-4e4c-ac40-43dd35fbd545": {
+      "person_id": "5cc2b076-a2ce-48ef-ac64-64000dadc6fc",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "WM",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495532"
+    },
+    "gb:candidacy:8b4406b0-e1da-4127-a6e6-ba62f22c4334": {
+      "person_id": "c35ea3a3-f13d-412e-b498-dcc845e1a90d",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:c21e0b65-83bc-45f7-bd8f-6df300777f9b": {
+      "person_id": "9932fbe5-379e-4e6d-ad3b-8aaa31779808",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:2f7975de-3e5a-4fa4-81aa-08ea2e711586": {
+      "person_id": "a52314dd-d954-48b6-95a5-ecf02c494471",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:a391d828-edfc-40f9-8a97-ae072a21eb84": {
+      "person_id": "8d551eb7-b409-418a-86e9-7306c7b864a7",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:81ed0fb1-4dbe-4f3b-addc-c8f16b8ef6c1": {
+      "person_id": "48227066-97a8-4f2a-b10f-a92bc21905fb",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:e918dcad-4a25-4838-b140-95b7e5148dcf": {
+      "person_id": "785615f5-c902-4ea7-b9b4-071fe1bbc880",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:cdf54b59-9a36-45f1-b5df-e64f08e593be": {
+      "person_id": "76df53ad-cd01-4d9b-9ffa-683a26794310",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:411d3da4-7a40-4b32-9111-eb509e31f6f0": {
+      "person_id": "93923cb8-7e7c-4a19-87ad-0c8d63ea32bb",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "E",
+      "other_list_name": "UK Independence Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494605"
+    },
+    "gb:candidacy:d98e8c1d-7920-4837-a03e-fb5bbb906d82": {
+      "person_id": "2c5b9fb7-e9dc-49cd-b20b-f972bf3a141a",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:1cd5fffc-674f-48bb-b807-a9d2a327701a": {
+      "person_id": "707d0318-595e-4aeb-bd77-6a4de0c8b48f",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:060e03db-efe2-4af6-a8e6-fb4c35228fdd": {
+      "person_id": "54b7d3fa-47bb-44b8-a875-c79bf90c9000",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:003923b3-76d9-425f-850f-8cb1881417a9": {
+      "person_id": "2abd4f5e-2c66-4eb9-b6d4-2ddaa2b2c199",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Labour Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:16b02a02-5810-46ee-84e3-1bcb22277841": {
+      "person_id": "8483220f-c891-42ac-bd23-6bd5266492ad",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:daa42bac-1cbe-426c-9957-9167f5d3e81f": {
+      "person_id": "dca82189-979d-4bc4-80d7-e73ebeec748a",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:1dbe612f-b2e3-4a48-bc4c-45a61128c324": {
+      "person_id": "6eb25853-89b8-4cbc-9e8e-5880cff3f650",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:7225ce21-1e77-4d27-a43f-8e9f4547e90a": {
+      "person_id": "9486b414-132c-4b5f-a189-0490d20601de",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:4ec44186-bd04-43e0-9710-9c47bebe4e07": {
+      "person_id": "488f8527-b237-4efb-9e3b-4f0a442cb848",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:5526897c-6a71-4a12-9467-b0258c1a8b59": {
+      "person_id": "978b9efb-6597-481d-b0e3-4f18b5288d11",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "L",
+      "other_list_name": "Green Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389494840"
+    },
+    "gb:candidacy:899b2fea-2a27-4d60-93e4-0e7f1123f385": {
+      "person_id": "2505663d-81c0-491a-ad1d-9aa0377ab28e",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:4df7604e-bede-46f3-818c-7bf777e807b5": {
+      "person_id": "5be555ea-dfaa-4046-98a8-947c648d751e",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:81413f90-4f0f-4132-96e8-425aad467472": {
+      "person_id": "bd4e7f0f-ebce-4a07-bec1-02890cbba8f6",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:4422f74a-a45d-4944-9293-ac27ff517f17": {
+      "person_id": "c8278669-576d-4f3d-9b5c-438f4036b246",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:3c9ef931-9b7c-4ba1-89d2-9b7b956368fc": {
+      "person_id": "2a2a017f-15f6-4f6b-8f54-98263f9f377c",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:22e3c6c1-a60f-428c-86e7-5e715e2411bc": {
+      "person_id": "12480391-cbf8-4d17-bde5-a4e9b694a9a1",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:058d585e-6aaf-4724-ad4f-d89d2d60eb3a": {
+      "person_id": "9940af00-9332-4453-afdf-9ad7e08539ca",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:e1dbbd61-1f43-4179-acee-7585de5535b2": {
+      "person_id": "8538111b-5378-4100-be46-82b460e65b30",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:3d945d4e-ace9-4e86-a8f3-5155dd15ce72": {
+      "person_id": "28dcfd8e-d8b8-4b57-a7de-f341524fcb97",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:a0fa8b2f-4723-4d7c-861c-234694187087": {
+      "person_id": "50740242-1f5f-4738-8197-3c33c04c43ff",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "UK Independence Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:699f025a-f5ae-4a0e-abe8-535c16adcd07": {
+      "person_id": "e85a3dd5-e855-4f98-8990-2ee116ad6345",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SE",
+      "other_list_name": "Green Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495061"
+    },
+    "gb:candidacy:14b89396-08ea-4b07-9979-8d90ee5f2149": {
+      "person_id": "b0f36083-5df7-4f8d-b40c-d5f0b1cef5c3",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:9a7dbd43-a560-437f-9fdb-e24caf1e3706": {
+      "person_id": "309c8d36-967c-456a-9659-31b36a20e00b",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:b59db955-b505-42ac-9b74-0bd1fa468c6a": {
+      "person_id": "0f9b659c-c41e-4a6f-a984-1457d24dbbe3",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:0dbeb67d-8b66-41cd-8da9-90d2824040de": {
+      "person_id": "12bb5dd4-efaf-42a5-aaf1-b20452dcaff3",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:c1125ce9-0f8c-40c3-9160-f4369e818c08": {
+      "person_id": "0d25c4df-663e-4760-9f85-927552a627ab",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:7675f3ca-fc89-4646-af13-575c2c0c1285": {
+      "person_id": "a3d2969e-d19e-4f63-aaa2-3373f6ea178e",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:89abc681-ae6e-4f56-84a7-bbf00c9f65e5": {
+      "person_id": "bdcb39db-5e69-4a6c-a11f-f1f18ddf6644",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "SW",
+      "other_list_name": "UK Independence Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389495438"
+    },
+    "gb:candidacy:d4849131-4f41-4924-8504-4ae66e254ebb": {
+      "person_id": "a2b4acf3-f99f-4f1d-9a34-3999fb7d973e",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "W",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467"
+    },
+    "gb:candidacy:50fced1a-ad42-4299-ba90-ba82162db8e2": {
+      "person_id": "5a05603b-b842-4484-b156-a52680bb5619",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "W",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467"
+    },
+    "gb:candidacy:b706f44e-5217-4ccc-a68a-34086f48af41": {
+      "person_id": "d15553c0-49d9-4721-9836-a4b2f668b701",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "W",
+      "other_list_name": "Plaid Cymru",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467"
+    },
+    "gb:candidacy:10c4dfb2-1b81-4c9e-9691-63093cf59800": {
+      "person_id": "4ac1f914-601e-4386-a134-6e3aa890ce8d",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "W",
+      "other_list_name": "Plaid Cymru",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467"
+    },
+    "gb:candidacy:cbfaa11b-cfb3-4809-bb88-749ad4ff90f3": {
+      "person_id": "195bc36d-54c9-41f4-856b-1dac540b7ca5",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "W",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1377386467"
+    },
+    "gb:candidacy:fcd4e2e2-0f62-4d36-b60b-4d722a63e68b": {
+      "person_id": "0501a438-10ee-4004-ba55-0f81cb865527",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Labour Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:c3840f2c-2054-4b7f-a96d-50419ad5bb7c": {
+      "person_id": "f7a30fcc-8ca7-42c6-9a65-8b9aea16226f",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Labour Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:739615a9-3c86-4be9-9bb2-ada393406952": {
+      "person_id": "daea87f6-f5c0-482c-b041-e334f5b99ee9",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Labour Party",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:463eb366-aae0-46dc-b372-20d7d8c5cbcd": {
+      "person_id": "7a2fbc2f-19c9-4c4b-a378-5cd69b2918f6",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Scottish National Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:cb414fd7-62ef-4c6c-9545-3a9a7b14c2e3": {
+      "person_id": "f5991a4c-9513-45b6-a725-a924ca5bd25a",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Scottish National Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:3e3fbaa9-acc3-45a5-9c7e-d781bfb44c4b": {
+      "person_id": "048a4ada-07a7-4f12-b46e-3f34496bb5fb",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:63d2a334-fdad-4583-bbe2-632ceb8beeae": {
+      "person_id": "b8948dcd-e166-456d-b9ea-ef4c465dd363",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Conservative Party",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:9994c09c-3481-4f35-bf73-dfbfdf6acdc9": {
+      "person_id": "9b1bd500-01ce-4cba-848f-c70631cffc50",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "S",
+      "other_list_name": "Liberal Democrats",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556",
+      "elected_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383881556"
+    },
+    "gb:candidacy:6fc813f9-b168-4f43-b0ae-903edf585fbe": {
+      "person_id": "c06e2cdf-5666-46bd-ba95-8ed737fcb284",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NI",
+      "other_list_name": "Democratic Unionist Party",
+      "votes": 192762,
+      "elected": true,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls",
+      "elected_source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls"
+    },
+    "gb:candidacy:ca52c060-1936-47a0-b76b-30e3f613083f": {
+      "person_id": "3937d863-90ea-426a-8ce1-bba9ab957f89",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NI",
+      "other_list_name": "SDLP (Social Democratic & Labour Party)",
+      "votes": 190731,
+      "elected": true,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls",
+      "elected_source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls"
+    },
+    "gb:candidacy:002ce216-4be2-4dab-991e-ac2999eb4931": {
+      "person_id": "33e8a5fa-154b-4a6e-b7db-9ed7bedc1acf",
+      "election_id": "gb:election:european-parliament:1999",
+      "district_code": "NI",
+      "other_list_name": "Ulster Unionist Party",
+      "votes": 119507,
+      "elected": true,
+      "source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls",
+      "elected_source": "https://www.ark.ac.uk/elections/xls/euro/eu99-Northern-Ireland.xls"
     }
   }
 }

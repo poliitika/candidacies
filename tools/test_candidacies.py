@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
-from validate import FI_WORKBOOKS, ITALIAN_DECLARATIONS, NATIONAL_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
+from validate import FI_WORKBOOKS, DISTRICT_DECLARATIONS, NATIONAL_DECLARATIONS, ROOT, SCHEMA, Draft202012Validator, load, validate
 
 
 ELECTIONS = ROOT.parent / 'elections/data/ee.json'
@@ -259,7 +259,7 @@ class CandidacyTest(unittest.TestCase):
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
         contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'se'))
+        contests.extend((cc, 1999) for cc in ('at', 'dk', 'es', 'fr', 'se'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -467,7 +467,7 @@ class CandidacyTest(unittest.TestCase):
                                  ('mt', 2004, 'candidate'),
                                  ('mt', 2009, 'candidate'), ('mt', 2014, 'candidate'),
                                  ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
-                                 ('nl', 2004, 'candidate'),
+                                 ('nl', 1999, 'candidate'), ('nl', 2004, 'candidate'),
                                  ('nl', 2009, 'candidate'), ('nl', 2014, 'candidate'),
                                  ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2004, 'candidate'),
@@ -566,7 +566,7 @@ class CandidacyTest(unittest.TestCase):
                         check(dict(win, ballot_number=pos))
 
     def test_uk_regional_lists_and_northern_ireland_first_preferences(self):
-        for year in (2004, 2009, 2014, 2019):
+        for year in (1999, 2004, 2009, 2014, 2019):
             with self.subTest(year=year):
                 self.check_uk_ballots(f'gb:election:european-parliament:{year}')
 
@@ -586,7 +586,7 @@ class CandidacyTest(unittest.TestCase):
                  election_id=eid, district_code='L')
         b = dict(a, other_list_name='B', person_id=str(uuid4()))
         ni = dict(a, district_code='NI', votes=10, person_id=str(uuid4()))
-        if eid.endswith((':2004', ':2009')):
+        if eid.endswith((':1999', ':2004', ':2009')):
             with self.assertRaisesRegex(ValueError, 'Northern Ireland'):
                 check(ni)
             del ni['ballot_number']
@@ -632,16 +632,17 @@ class CandidacyTest(unittest.TestCase):
                     validate(dict(data, candidacies={f'{cc}:candidacy:{uuid4()}': r for r in (row, dict(b, **change))}),
                              elections)
 
-    def test_italian_winners_use_proclamation_rows_within_district_lists(self):
-        for eid, declaration in ITALIAN_DECLARATIONS.items():
+    def test_district_declaration_rows_are_per_list(self):
+        for eid, declaration in DISTRICT_DECLARATIONS.items():
+            cc = eid[:2]
             groups = [dict(name=name, seats=3, district_seats={'I': 2, 'II': 1}) for name in ('A', 'B')]
             election = dict(districts={'I': {}, 'II': {}}, list_vote_target='list', seats=6,
                             results={'other_lists': groups})
-            elections = dict(country_code='it', elections={eid: election})
+            elections = dict(country_code=cc, elections={eid: election})
 
             def check(*rows):
-                data = dict(snapshot(), country_code='it', sources=[SOURCE, *ITALIAN_DECLARATIONS.values()],
-                            candidacies={f'it:candidacy:{uuid4()}': row for row in rows})
+                data = dict(snapshot(), country_code=cc, sources=[SOURCE, *DISTRICT_DECLARATIONS.values()],
+                            candidacies={f'{cc}:candidacy:{uuid4()}': row for row in rows})
                 validate(data, elections)
 
             a = dict(candidate(other_list_name='A', result_row=1, elected=True), election_id=eid,
@@ -650,10 +651,10 @@ class CandidacyTest(unittest.TestCase):
             check(a, dict(b, district_code='II'))
             check(a, dict(b, other_list_name='B'))
             check(a, dict(b, result_row=2))
-            with self.assertRaisesRegex(ValueError, 'Duplicate Italian'):
+            with self.assertRaisesRegex(ValueError, 'Duplicate .* proclamation row'):
                 check(a, b)
-            other = next(url for key, url in ITALIAN_DECLARATIONS.items() if key != eid)
-            with self.assertRaisesRegex(ValueError, 'Invalid Italian'):
+            other = next(url for key, url in DISTRICT_DECLARATIONS.items() if key != eid)
+            with self.assertRaisesRegex(ValueError, 'Invalid .* proclamation row'):
                 check(dict(a, source=other, elected_source=other))
             for change in (dict(source=SOURCE), dict(elected_source=SOURCE), dict(elected=False),
                            dict(result_row=2, district_code='II'), dict(votes=1), dict(ballot_number='1')):

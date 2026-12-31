@@ -36,7 +36,8 @@
     "https://api.electionresults.belgium.be/candidate?ListId=1218884&PageSize=50",
     "https://api.electionresults.belgium.be/candidate?ListId=1218885&PageSize=50",
     "https://api.electionresults.belgium.be/candidate?ListId=1218886&PageSize=50",
-    "https://api.electionresults.belgium.be/candidate?ListId=1218877&PageSize=50"
+    "https://api.electionresults.belgium.be/candidate?ListId=1218877&PageSize=50",
+    "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1249,6 +1250,256 @@
       "elected": true,
       "source": "https://api.electionresults.belgium.be/candidate?ListId=1218877&PageSize=50",
       "elected_source": "https://resultatselection.belgium.be/xml/2004_ParlementEurope.xml"
+    },
+    "be:candidacy:f51a401b-5b78-4be4-ba3d-826b10be60ee": {
+      "ballot_name": "Neyts-Uyttebroeck Anne-Marie",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:f0083888-f6b2-4c9f-bb52-b8b6049ad42a": {
+      "person_id": "48966391-b8ab-44da-9060-2380c55a9dcc",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:d81f2bca-a39b-41ce-9779-795cedd5e977": {
+      "person_id": "97a241db-af84-4c25-a4ed-c0cf524b9125",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VLD",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:bb6b3d3c-7967-4836-ae75-3e113b3468ff": {
+      "person_id": "abe7d475-343a-4fdb-803c-33cfc8a56b71",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28": {
+      "person_id": "b40954ad-4e4f-47a9-a4dd-db425e21e07a",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:874038a1-9ced-4881-abda-84b964da6816": {
+      "person_id": "722ad071-6e99-4b54-82a1-a9749a89f221",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "CVP",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95": {
+      "person_id": "b00abc8a-ed27-417a-a39d-c8a7d1ec8ad2",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BLOK",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:959e32bc-7a09-4747-9528-db0da481aad0": {
+      "person_id": "19f56356-0a37-49dc-9d85-c7872ccfe2a9",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VLAAMS BLOK",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:d67cb925-b0a0-417a-a880-743da90ee84f": {
+      "person_id": "37684775-a0eb-43c4-8697-1ced1e8a1ef2",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "SP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb": {
+      "person_id": "3c76843c-3b02-477b-8854-bf30b3194188",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "SP",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:170f38de-8a4e-40db-b00f-5e3e1048b81f": {
+      "person_id": "5e49add5-433f-4061-bcdf-afc3533efb69",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VU-ID",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:afde037f-f51e-4887-b412-3a7891330ba2": {
+      "person_id": "241ed292-52c9-4353-9bb1-feb0c44028b3",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "VU-ID",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:f8c3ed14-e70c-4e7b-aa00-9dd29a7e8043": {
+      "person_id": "d00378e0-d423-4bb1-a677-39d73211bef6",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "AGA-GRO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:16a81122-6b28-4f53-be35-55b915c51f8b": {
+      "person_id": "b9e1da6c-13c0-4594-ac9f-b9c572806c3d",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L12025",
+      "other_list_name": "AGA-GRO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:f81e968b-d47b-4d96-98ba-31a77b0e8ed6": {
+      "person_id": "2460275b-f39a-4485-b4b6-63fece08224c",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:cc8a70fc-91e0-4a1d-a775-1e873cd4e7ba": {
+      "person_id": "85892fb8-7b0c-4789-811c-9a5ce27302aa",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309": {
+      "person_id": "2f90693b-bb47-40c8-b25e-4f68380ac94c",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PRL-FDF",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:47af8499-a470-4280-8ea9-5eefa97a8aac": {
+      "person_id": "2781d28f-133c-4479-b369-9e0597536080",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:33b3d6c9-bc06-4701-a925-f260dd8a2f96": {
+      "person_id": "2052461c-a0ce-48ac-bc62-f9c61e492b1e",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:1feb6d2f-a5bf-4c74-bde1-1833282751ed": {
+      "person_id": "739ec79e-b485-487b-92ef-94039f087ad2",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PS",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:90171243-71db-4fff-b7c3-71abf1b06fa0": {
+      "person_id": "d833bb89-86c9-44fe-b9f5-36ba8543b73d",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:84dc0bee-2b42-4e9a-9458-f45ea0dd9a36": {
+      "person_id": "bb7b3094-227b-4a73-b0ec-0151481b87f0",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:694895b6-d4c3-4e0b-937a-84b89a9409c7": {
+      "person_id": "d2bb08a1-a384-4f62-ab41-dd9a79ea5b19",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "ECOLO",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:27a2d331-f41d-437c-9e8c-f198957aafd9": {
+      "person_id": "84d455ac-7f6a-4b37-9159-8d0dd3aa6900",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L92094",
+      "other_list_name": "PSC",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
+    },
+    "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f": {
+      "person_id": "bbe62785-eaa2-4749-8dd1-a3f711be4c23",
+      "election_id": "be:election:european-parliament:1999",
+      "district_code": "L63023",
+      "other_list_name": "CSP-EVP",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+      "elected_source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf"
     }
   }
 }
