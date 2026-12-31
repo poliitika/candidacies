@@ -20,6 +20,7 @@ FI_WORKBOOKS = {
 DISTRICT_DECLARATIONS = {
     'be:election:european-parliament:1994': 'https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892',
     'be:election:european-parliament:1999': 'https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf',
+    'it:election:european-parliament:1994': 'https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg',
     'it:election:european-parliament:1999': 'https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf',
     'it:election:european-parliament:2004': 'https://www.gazzettaufficiale.it/eli/gu/2004/07/16/165/sg/pdf',
     'it:election:european-parliament:2009': 'https://www.gazzettaufficiale.it/eli/gu/2009/07/10/158/sg/pdf',
@@ -28,6 +29,7 @@ DISTRICT_DECLARATIONS = {
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
 NATIONAL_DECLARATIONS = {
+    'gr:election:european-parliament:1994': 'https://ikarianews.gr/archives/47573',
     'gr:election:european-parliament:1999': 'https://ikarianews.gr/archives/47561',
     'pt:election:european-parliament:1994': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf',
     'pt:election:european-parliament:1999': 'https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf',
@@ -101,6 +103,7 @@ EP_PREFERENCES = {
     'pt:election:european-parliament:2024': 0,
     'ro:election:european-parliament:2019': 0,
     'ro:election:european-parliament:2024': 0,
+    'se:election:european-parliament:1995': 1,
     'se:election:european-parliament:1999': 1,
     'se:election:european-parliament:2004': 1,
     'se:election:european-parliament:2009': 1,
@@ -439,6 +442,10 @@ def validate(data, elections):
             if eid in DISTRICT_DECLARATIONS:
                 country = 'Belgian' if eid.startswith('be:') else 'Italian'
                 declaration = DISTRICT_DECLARATIONS[eid]
+                # After the district choice, a second notice filled two vacancies.
+                if (eid == 'it:election:european-parliament:1994' and code in ('I', 'III')
+                        and row['other_list_name'] == 'Partito Democratico della Sinistra' and row['result_row'] == 1):
+                    declaration = 'https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg'
                 seats = group.get('district_seats', {}).get(code, 0)
             else:
                 country = {'gr': 'Greek', 'pt': 'Portuguese', 'ro': 'Romanian'}[eid[:2]]
@@ -454,6 +461,9 @@ def validate(data, elections):
                 raise ValueError(f'Duplicate {country} {label} row')
             list_rows.add(entry)
         target = district.get('list_vote_target', election.get('list_vote_target'))
+        if eid == 'gb:election:european-parliament:1994':
+            if target != 'candidate' or 'votes' not in row or 'ballot_number' in row:
+                raise ValueError('Expected UK candidate votes without ballot positions')
         if eid in ('gb:election:european-parliament:1999',
                    'gb:election:european-parliament:2004', 'gb:election:european-parliament:2009',
                    'gb:election:european-parliament:2014', 'gb:election:european-parliament:2019'):
@@ -490,7 +500,10 @@ def validate(data, elections):
         # In 2009 two overseas section winners were not the heads of their French lists.
         section_only = (eid == 'fr:election:european-parliament:2009' and code == '8'
                         and group.get('district_votes', {}).get(code) in (70514, 103247))
-        position_unknown = cyprus or section_only or eid in (
+        # These Swedish lists had different positions or shared numbers across ballot versions.
+        multiple_ballots = (eid == 'se:election:european-parliament:1995'
+                            and row.get('other_list_name') in ('Centerpartiet', 'Folkpartiet', 'Socialdemokraterna'))
+        position_unknown = cyprus or section_only or multiple_ballots or eid in (
             'dk:election:european-parliament:1994', 'dk:election:european-parliament:1999',
             'dk:election:european-parliament:2004', 'dk:election:european-parliament:2009')
         if position_unknown and 'ballot_number' in row:

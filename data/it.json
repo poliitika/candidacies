@@ -13,7 +13,13 @@
     "https://it.wikipedia.org/wiki/Speciale:Permalink/153323411",
     "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
-    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405"
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405",
+    "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+    "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+    "https://www.gazzettaufficiale.it/eli/gu/1994/07/18/166/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/1994/07/21/169/sg/pdf",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323400",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1#page=39"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -4691,6 +4697,897 @@
       "elected": true,
       "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
       "elected_source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf"
+    },
+    "it:candidacy:ace222ad-f8e5-4221-80ca-2bf3da50342a": {
+      "person_id": "9f04dacd-00b7-4498-a072-0514b49a1b60",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:564a812c-a352-4f08-8be8-56e9c7690477": {
+      "person_id": "a0cc726e-1b82-4061-b81b-53a3e2efe8d7",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:bfb2c57b-4a98-47f2-bd33-2d1eb834d751": {
+      "person_id": "cebedb80-5649-4498-a0f5-104e8a6e6d32",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:8a278f94-6f6d-4efe-a515-994128681e35": {
+      "person_id": "14881dc1-80d5-4130-952a-aec9ae2c273c",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:a0604cee-085e-4ffc-abe2-4a503b1f8bd7": {
+      "person_id": "698e65a7-98ec-495c-8f63-540d1966be78",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:289e3d28-ec97-4ef5-9c2c-b90861ea5661": {
+      "person_id": "f614d8c5-1d57-4864-9668-c0aba506a5c8",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 6,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:64905611-1808-4d85-b5ea-d660a2310028": {
+      "person_id": "4170d722-fb1e-4e08-835f-4f3aab3903af",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 7,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:17e70012-1a4f-48c4-bf73-19540f4cf380": {
+      "person_id": "d217362d-5464-424b-856a-b829423f43e6",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 8,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:80891346-bbde-4ace-a984-6e1088868b5d": {
+      "person_id": "12a1ff97-e749-46ab-8f3e-17d76fcd6065",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Forza Italia",
+      "result_row": 9,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c57a2ca3-66e8-42db-8050-72b1709ad7c9": {
+      "person_id": "3ebbdbfa-09e7-470f-a6ff-e0dd25e0aa26",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+          "comment": "The first winner chose district IV. This winner takes the vacated first row under the second declaration."
+        }
+      ]
+    },
+    "it:candidacy:f07d7a47-b790-443a-a952-9a31dd71bd9b": {
+      "person_id": "c419c159-d346-4fcf-af0e-c7e4038b665f",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:81a06d18-cad1-4336-8ea2-b189867da755": {
+      "person_id": "a500e1a3-2deb-40cb-9a24-64a18ef938dc",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:1c11cd78-6196-4e8c-80ef-794fe9758306": {
+      "person_id": "aac9253b-af5e-4990-a711-2d151e1d1dad",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:708328b7-ade1-4f22-8e22-26779f7e54f1": {
+      "person_id": "9055a2e0-0dc7-4c81-b3ac-9a461a0e613f",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:322c21c1-36e8-4509-84b2-c409cb972a8b": {
+      "person_id": "94e99420-0ae4-4c13-a6af-0d90e33ce96f",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:16aa14e0-59a2-408b-a4b7-1d655500327a": {
+      "person_id": "6d9e00b1-351f-42e9-98d6-6baf96105696",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:58ce4291-2e0f-4bed-8dde-c24dd5c4eebc": {
+      "person_id": "8a7b6c32-f5d9-47c0-bdd6-8d5fbd6832d2",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:97139f28-ed50-4d62-8892-d7ff837a6326": {
+      "person_id": "ab57da09-4c29-479d-baf5-44e244372e33",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c4d71a36-48eb-44ff-a580-6461f4ecc2c7": {
+      "person_id": "70604c47-319d-4bc8-8088-2583c177a3e5",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:03e9ff50-269a-47cd-8899-235c8c486512": {
+      "person_id": "2af311c0-b0ab-4cdd-881f-cc59381c26cd",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Lega Nord",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:9786ae42-bb86-4e3a-b0f8-b895d794db3a": {
+      "person_id": "1643cb19-1516-4602-ba9f-831fd226a78a",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:3549b552-a6a2-4269-a6a6-319ac8e4501d": {
+      "person_id": "eaa7b161-edf8-413b-a05b-f1831a407194",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:0b5997c2-9c97-425d-a56f-bd5c77494d7b": {
+      "person_id": "331c13e7-bdda-4a3a-ae27-1b748e19a21b",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:0a4f8afc-617a-45d0-8f35-a97cb5378722": {
+      "person_id": "c52b129d-1799-4751-b5be-00976569cf75",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Federazione dei Verdi",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:6b8c4903-e80d-4f92-bcf7-05221fa38a81": {
+      "person_id": "4865b32d-2130-4fbe-88c6-58680ed88d3d",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "I",
+      "other_list_name": "Lista Pannella - Riformatori",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:e5bc23bb-3e7e-456f-90ac-351e1cb8465b": {
+      "person_id": "4bd0eb81-df32-4ea7-ad23-45fa6700299d",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:3b10bb69-0460-48ff-81d7-2558a84149bc": {
+      "person_id": "a8d9458e-97f8-4f84-9aa4-e2bfdb623ccb",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:9cfff461-f316-495e-989e-f2648e28f17b": {
+      "person_id": "6c18e5a0-73cf-4312-b37e-bee829b8eb96",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:15b53be3-3a10-4647-81e0-c5be005152d0": {
+      "person_id": "68730361-8cd4-46a8-88f0-33eed7079ad3",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:6412cb12-92e5-43d5-9c21-20fec951bf16": {
+      "person_id": "5fbb4913-7522-4d9b-9333-15cb96334895",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:9777324d-8138-42fe-bffc-0936829fd8c1": {
+      "person_id": "d5fea0a1-1abe-4526-bdb5-f91314e75d10",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:291ac0d5-2550-411c-abb9-cef0dcab6464": {
+      "person_id": "dc924bf8-d994-4861-bbf7-78b888933438",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:91824afa-46bf-4116-ae65-3cc20478ac05": {
+      "person_id": "bbdb1b94-1983-4ccc-9ec3-294ecead4811",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:80c5a8cc-e41d-4b86-8aeb-a46ce1d5394b": {
+      "person_id": "04320903-7393-4995-9fe4-4db70d3f838c",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:6e758fc4-5a24-43b8-889e-b8b23b5d5fcc": {
+      "person_id": "3fc693c7-dd27-44fb-8195-353ddc69219b",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:fc758028-ab77-4b46-8922-4612d45a6d51": {
+      "person_id": "da4dea5d-cbb8-44ff-94cd-af14eb6b8299",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:4ddb45f0-dd51-4f9d-bf75-be4b6bf3931f": {
+      "person_id": "4664ff7a-0e0f-4d57-903b-995b6e907f02",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Südtiroler Volkspartei",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:53fa8a27-f9fc-4ac7-9a02-443c7c27c68f": {
+      "person_id": "5cb6ea18-9546-4ea4-9ffd-b5c22b269886",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:3bb3e9ab-d144-4d43-9aa9-da71d3a6617f": {
+      "person_id": "88ba797e-fd17-4653-a198-d1199b36185b",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Lega Nord",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:050a93f5-225a-460f-973f-696b510b9db2": {
+      "person_id": "915cb125-bbee-4a9c-a1fa-a8f3a9cf59e0",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Lega Nord",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:b7f7050c-d303-4297-b965-fdcdb933e1e8": {
+      "person_id": "0bf21df8-a2bd-469f-9f25-52ab20b84372",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:dd184deb-9a37-4204-ad2c-a9cff11be391": {
+      "person_id": "ec1f00e1-1f4b-4835-82f7-fdd276d03243",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:62092cbb-7186-44ab-af01-7ff663bab9bd": {
+      "person_id": "b6544daa-f5aa-4f7c-8876-8a2b99c0a808",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "II",
+      "other_list_name": "Federazione dei Verdi",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:37634d5f-701f-4637-892b-077840bfe831": {
+      "person_id": "47c13b86-baf8-401d-80ae-d4dc08e70bfc",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:cb35dd55-84fe-4824-bac1-ffc90613d0cb": {
+      "person_id": "da30f572-42ca-414d-8920-2ea0330d6564",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:5617b626-5901-4540-868e-b6b2125fa727": {
+      "person_id": "2c482b1f-5096-427c-8bde-667806bf6de2",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:f338dfa7-e4e4-4122-a8bb-b49470a1d037": {
+      "person_id": "62065703-fe3b-431d-aaa6-41648982eaf2",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c85dcda4-25b0-4f8d-83a8-217e283fe1b4": {
+      "person_id": "f7d6b0d6-1913-4d76-bbba-df79fd5106d7",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:09f48f50-798d-4cee-81f0-f86817191149": {
+      "person_id": "332b1b72-b512-4ca9-8a56-03c1a1cf6f93",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+          "comment": "The first winner chose district IV. This winner takes the vacated first row under the second declaration."
+        }
+      ]
+    },
+    "it:candidacy:6f8ae628-343c-43e0-af8b-80c30939f296": {
+      "person_id": "63068a8e-d78c-4275-a888-2bcf77eea2b1",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:d17c3dba-c3e1-4766-a862-514a460a9c74": {
+      "person_id": "6829b4de-207d-4cbf-bb3b-77be79aa98a7",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1#page=39",
+          "comment": "The Italian declaration and printed gazette agree. The European Parliament’s credentials table and fourth-term directory differ by two letters in the given name. We kept the Italian spelling."
+        }
+      ]
+    },
+    "it:candidacy:f8201901-e57e-4ddd-bae4-1439371d173f": {
+      "person_id": "0e26d406-8b89-4b5e-8934-1532d5ef969f",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:bf59bec2-55d5-4116-8df6-19e4ec1927e5": {
+      "person_id": "ac3c3e2f-bbb3-488a-8b5e-573b29a8d8de",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:7694dc87-a94d-47b9-9085-bd007e9ed58a": {
+      "person_id": "15e6c963-9c8b-4482-9945-cec03374f3af",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:8295f81d-fad1-4440-b290-24265ce3f7be": {
+      "person_id": "1a3564eb-c3d5-4cc2-b509-4431968ac793",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c82f83ef-986d-4937-a4fc-f62dce8c5cbf": {
+      "person_id": "e0151a83-31ba-486a-9a51-93f7ff2715ff",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:7860d6f8-21e9-4bc8-9e0c-3d2f055a5d00": {
+      "person_id": "24ee88c4-8180-4a1a-9d93-ff3e9b0f28d0",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c9370182-55c8-4d23-a828-a9915b3af307": {
+      "person_id": "ee4e5cfc-3ae5-4fdd-820e-f9180c8435ed",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:56af1ff6-efde-4517-bd04-c334e895fcab": {
+      "person_id": "a2bff810-0f35-4e37-a689-8ee4f441dccb",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:2022c687-8aa8-4c1b-8dec-76b5060f3619": {
+      "person_id": "4cf6de03-cd19-49b4-bc95-fc84f0f5a153",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Federazione dei Verdi",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:9ebde160-4eff-4ad8-a384-c4d28ddc3d45": {
+      "person_id": "e518b76a-2ea7-45c4-81c5-478bd01c9aae",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Lista Pannella - Riformatori",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:0142c4ab-7fa5-47a4-af6b-c4620bc8cab8": {
+      "person_id": "fdb5dca8-3586-451a-805c-1ba7272613a5",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "PSI - AD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c8961160-bc5a-42d7-bda6-1e87ddc68c64": {
+      "person_id": "65d0029d-5acb-415d-a0e3-93468df7a355",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "III",
+      "other_list_name": "Partito Repubblicano Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:60d96b48-51ca-4663-91de-fb31434eb445": {
+      "person_id": "27fdb35d-f187-420a-a5f1-068bd16d9795",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:a63b8327-cb05-4ea7-b5f0-23389bfd919c": {
+      "person_id": "fc552d08-2329-4c06-9975-d424fe8d16d5",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:df9cadc8-2e75-495f-9c62-501613b845eb": {
+      "person_id": "c07a08af-b6ff-4c4f-ac8f-6c61564411d2",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:30bf49e0-bc95-4bdf-8e5e-9a95b71b78b9": {
+      "person_id": "d853e49d-6287-439e-aeca-42f9680d3b28",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 4,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:1d34c580-05d7-43c9-a624-bd7f3e764871": {
+      "person_id": "204b45b6-7071-4aec-9715-ab0f663b0bb5",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Forza Italia",
+      "result_row": 5,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:d08dccac-1697-4094-a64d-1cb720c0bad5": {
+      "person_id": "a3d3cd92-ce91-4842-b7d9-baff3b1504ca",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:f4222088-d6db-4127-89d5-882d9a415a50": {
+      "person_id": "5b972c89-f325-4a2a-a6c6-2644f1e8ab3a",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:8f68849e-2579-47dd-9fd0-05a3d25389ff": {
+      "person_id": "ef3f087d-661e-4e40-af0d-93e1a886b44f",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:163371e7-77a9-4b7a-ba7c-dba55fa535e6": {
+      "person_id": "356b61c2-9449-4dc8-bc52-09f3725c01b8",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:a0623d3a-085d-44b2-8631-eb84e09aecd1": {
+      "person_id": "f8504abc-8f17-4ebc-95fe-397fc9527755",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:c9bb1f82-ca64-455b-863a-bc2d7986be29": {
+      "person_id": "c0a57378-2b40-44bc-92a9-20f30c05c651",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:2c3dc65b-6817-4dbb-aad9-bfb7e58dd66a": {
+      "person_id": "6ea615d5-88e5-48ab-b4f5-27b205d296de",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:01c950d2-0f76-4b09-90ae-924eada2ad38": {
+      "person_id": "28b99331-8849-43e2-8096-9bd855f1fcd0",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:a53371f1-e1c5-48ca-8337-80a8956e1469": {
+      "person_id": "6458ace7-04fc-46f9-8827-2e04ddfa5ebe",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito della Rifondazione Comunista",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:a921f8e5-77c0-438f-bd9a-35da26d5f769": {
+      "person_id": "7c2da982-0217-4c4b-85a5-f6070a341b64",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "PSI - AD",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:f38f5196-3c8b-4644-9c3c-64d4c053c055": {
+      "person_id": "5e8bab0d-aae8-4cce-8daf-67a034147eb1",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "IV",
+      "other_list_name": "Partito Socialista Democratico Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:f5c510de-39a6-4b5c-a5e0-e8ff18779054": {
+      "person_id": "d16db927-1229-41d4-9149-a810290b1e03",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Forza Italia",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:beffd260-3506-4db6-90d1-01b166cfbcd6": {
+      "person_id": "77a339c1-a282-4308-a208-d6694c72f4bb",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Forza Italia",
+      "result_row": 2,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:554af996-3aba-482f-a0ce-235efc55ee7f": {
+      "person_id": "5615ce2d-5654-4486-a487-033cc32d8de0",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Forza Italia",
+      "result_row": 3,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:2489a96d-8e0a-4ce2-9e60-36ce1e1dc0e2": {
+      "person_id": "569e970d-e653-4961-a0fd-b5836af8e851",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Partito Democratico della Sinistra",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:e1165d60-da97-4e48-a28f-241064bc9a3b": {
+      "person_id": "9920f1e0-f0fe-42b0-adcf-99765090ec96",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Alleanza Nazionale",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:fba493e6-3f69-40c9-a04c-d7ffc6b77be2": {
+      "person_id": "39a36f96-bed5-487b-8f76-0da16cf817e2",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Partito Popolare Italiano",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:300a7392-f055-47da-b5a2-1608b78e3d03": {
+      "person_id": "5404f1e9-a360-40c5-acb2-59d0c7ee7674",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "Patto Segni",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
+    },
+    "it:candidacy:e960f1c8-3b4b-48fc-ab54-72e98ab2fae3": {
+      "person_id": "875539b2-bc16-419f-9b44-94c7b50bd373",
+      "election_id": "it:election:european-parliament:1994",
+      "district_code": "V",
+      "other_list_name": "La Rete",
+      "result_row": 1,
+      "elected": true,
+      "source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+      "elected_source": "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg"
     }
   }
 }

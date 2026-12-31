@@ -11,7 +11,8 @@
     "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
     "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
     "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
-    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
   ],
   "candidacies": {
     "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014": {
@@ -1375,6 +1376,318 @@
       "elected": true,
       "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
       "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf"
+    },
+    "se:candidacy:8a55a118-cd0c-4e18-aa04-87caf276e427": {
+      "person_id": "92f41b32-9b1f-4e1a-b7da-9e655f63038e",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "1",
+      "preference_votes": 114762,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:45de41f7-75d5-45d4-890a-eb9e38d28964": {
+      "person_id": "f680c266-9b34-4a21-9ddc-def4a479a44e",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "2",
+      "preference_votes": 45937,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:8b100b97-8afb-44ae-8aa2-5395995d868b": {
+      "person_id": "da4d5669-5e8a-4e73-b084-d90a5e95a78c",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "3",
+      "preference_votes": 20312,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:1ea8e699-1410-4c1d-b32a-1ca7fc15b789": {
+      "person_id": "b906611f-a4f1-439e-a85c-3284504697ce",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "4",
+      "preference_votes": 14765,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:436e9d97-1519-4aef-b4d7-3afef652bf98": {
+      "person_id": "82439271-a3f9-4ffb-8c20-16fea1ebc06b",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Moderaterna",
+      "ballot_number": "5",
+      "preference_votes": 14850,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:bd8e91d7-b54e-459d-828d-f9557069c6d3": {
+      "person_id": "441ced34-5550-40b6-8ea5-d79c55cf6f97",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "preference_votes": 27490,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:ffbb6335-44ef-43e2-9bf8-b7bbcb1863c4": {
+      "person_id": "a1064c42-ef25-4c46-b954-3ed64197e2ee",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Centerpartiet",
+      "preference_votes": 25992,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:2e7e9e3c-520c-4882-bd9d-678e9e3b97b9": {
+      "person_id": "d33cb248-1875-4002-bdee-55ab66783de7",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Folkpartiet",
+      "preference_votes": 21309,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:d7acb264-1385-4246-aedc-885d140eb3c6": {
+      "person_id": "1c6aaf80-2bcd-48fc-8f22-6d0cfb125272",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "1",
+      "preference_votes": 156672,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:bd50afee-90d5-4567-9480-32cf6485be61": {
+      "person_id": "b8074498-80b6-4a90-8994-ecb20e6e3daa",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "2",
+      "preference_votes": 14533,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:486feefe-4c41-43db-91e2-18151ebf090f": {
+      "person_id": "eef7fb7a-c8d6-4490-a035-7d3f1bede571",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "3",
+      "preference_votes": 3121,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:5d2de37c-df1f-4f53-bcb6-24567d8405c5": {
+      "person_id": "ecce57d0-8174-4535-972e-9003cda190d4",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Miljöpartiet",
+      "ballot_number": "4",
+      "preference_votes": 3953,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:98f81348-0e49-4fc6-affb-44787a365d03": {
+      "person_id": "a4294ce4-8231-4ab8-bace-c8193ec277a8",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 129400,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:e5bbc756-0325-4368-9e3f-175ceb1e4251": {
+      "person_id": "6b204fea-9fcb-46e9-afa5-3b3b4e1c997e",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 12664,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:3c1abf6d-c1e5-4723-8da3-3260d3d694d0": {
+      "person_id": "6e647bf0-6549-4316-8e49-e776712f56cb",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 13595,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:0561afa4-e56b-4557-add2-86ed13048aef": {
+      "person_id": "666571a9-9ed7-43dc-82f5-b56dd35d076d",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 40451,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:1b07dd56-c18b-49e1-a1ae-ff1724104f30": {
+      "person_id": "ff0092a7-f69e-4354-a0c1-aeefd5b173bc",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 40091,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:d5a3a363-ea98-437f-9b99-f4641ea235e1": {
+      "person_id": "49815b1a-a3fa-4449-8c4a-fca5b2bb62c0",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 29527,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:434b34c0-e7ac-46cf-8ba7-190271fa18a3": {
+      "person_id": "f10c521f-e858-429b-ab15-0e4c06d8c7b7",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Socialdemokraterna",
+      "preference_votes": 7602,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "flags": [
+        {
+          "field": "other_list_name",
+          "checked_on": "2026-12-31",
+          "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+          "comment": "Table 6 records multiple ballot versions for this party. A single position would be ambiguous."
+        }
+      ]
+    },
+    "se:candidacy:3f7075ba-1440-4971-a158-98f3754d051e": {
+      "person_id": "edf8342c-3923-4844-842c-e2cf0aa1e0e2",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "1",
+      "preference_votes": 54826,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:094f6e4f-928c-4c2a-afd5-1ed29ba972e7": {
+      "person_id": "2334991e-bd63-47f2-a4b4-d25292fa85f5",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "3",
+      "preference_votes": 39882,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
+    },
+    "se:candidacy:40f7c84e-b6dd-41ae-bf9d-fbcb6f4706bf": {
+      "person_id": "e6d150e4-7e90-4de8-86cf-db7007d1d722",
+      "election_id": "se:election:european-parliament:1995",
+      "district_code": "00",
+      "other_list_name": "Vänsterpartiet",
+      "ballot_number": "2",
+      "preference_votes": 9882,
+      "elected": true,
+      "source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+      "elected_source": "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf"
     }
   }
 }

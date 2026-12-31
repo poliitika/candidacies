@@ -107,7 +107,7 @@
         "mandate_type": {"required": ["elected"], "properties": {"elected": {"const": true}}},
         "preference_votes": {
           "required": ["other_list_name"],
-          "if": {"properties": {"election_id": {"enum": ["cy:election:european-parliament:2004", "cy:election:european-parliament:2009", "cy:election:european-parliament:2014", "cy:election:european-parliament:2024", "dk:election:european-parliament:1994", "dk:election:european-parliament:1999", "dk:election:european-parliament:2004", "dk:election:european-parliament:2009"]}}},
+          "if": {"properties": {"election_id": {"enum": ["cy:election:european-parliament:2004", "cy:election:european-parliament:2009", "cy:election:european-parliament:2014", "cy:election:european-parliament:2024", "dk:election:european-parliament:1994", "dk:election:european-parliament:1999", "dk:election:european-parliament:2004", "dk:election:european-parliament:2009", "se:election:european-parliament:1995"]}}},
           "else": {"required": ["ballot_number"]},
           "properties": {"election_id": {"pattern": "^[a-z]{2}:election:european-parliament:"}, "votes": false}
         }
@@ -127,7 +127,7 @@
         },
         "else": {
           "if": {"anyOf": [
-            {"properties": {"election_id": {"enum": ["be:election:european-parliament:1994", "be:election:european-parliament:1999", "gr:election:european-parliament:1999", "it:election:european-parliament:1999", "it:election:european-parliament:2004", "it:election:european-parliament:2009", "it:election:european-parliament:2014", "it:election:european-parliament:2019", "it:election:european-parliament:2024", "pt:election:european-parliament:1994", "pt:election:european-parliament:1999"]}}},
+            {"properties": {"election_id": {"enum": ["be:election:european-parliament:1994", "be:election:european-parliament:1999", "gr:election:european-parliament:1994", "gr:election:european-parliament:1999", "it:election:european-parliament:1994", "it:election:european-parliament:1999", "it:election:european-parliament:2004", "it:election:european-parliament:2009", "it:election:european-parliament:2014", "it:election:european-parliament:2019", "it:election:european-parliament:2024", "pt:election:european-parliament:1994", "pt:election:european-parliament:1999"]}}},
             {"required": ["other_list_name"], "properties": {"election_id": {"enum": ["ro:election:european-parliament:2009", "ro:election:european-parliament:2014"]}}}
           ]},
           "then": {
@@ -151,7 +151,7 @@
         "council_code": {"type": "string", "pattern": "^[0-9]{4}$", "description": "Election-time municipal council code including leading zeros."},
         "ballot_name": {"type": "string", "pattern": "\\S"},
         "ballot_number": {"type": "string", "pattern": "^[0-9]{1,6}$", "description": "Election-time candidate number or original position on a list. Check whether numbering restarts by council, constituency or list. Never a person ID."},
-        "result_row": {"type": "integer", "minimum": 1, "description": "One-based source position. Finnish workbooks include headings and blanks. Belgium in 1994 and 1999 counts reported winners within each college list. Italy from 1999 to 2024 counts proclaimed winners within each district list after district choices. Greece in 1999, Portugal in 1994 and 1999 and Romania in 2009 and 2014 count reported winners within each national list."},
+        "result_row": {"type": "integer", "minimum": 1, "description": "One-based source position. Finnish workbooks include headings and blanks. Belgium in 1994 and 1999 counts reported winners within each college list. Italy from 1994 to 2024 counts proclaimed winners within each district list after district choices. Greece and Portugal in 1994 and 1999 and Romania in 2009 and 2014 count reported winners within each national list."},
         "combined_nominations": {"const": true, "description": "Only the combined constituency association category is verified."},
         "source": {"$ref": "#/$defs/source"},
         "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},

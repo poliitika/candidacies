@@ -17,7 +17,8 @@
     "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
     "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
     "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
-    "https://ikarianews.gr/archives/47561"
+    "https://ikarianews.gr/archives/47561",
+    "https://ikarianews.gr/archives/47573"
   ],
   "retrieved_on": "2026-12-31",
   "candidacies": {
@@ -1439,6 +1440,256 @@
       "source": "https://ikarianews.gr/archives/47561",
       "elected": true,
       "elected_source": "https://ikarianews.gr/archives/47561"
+    },
+    "gr:candidacy:95c4ec9b-f466-47e5-80df-3928fe8f04c2": {
+      "person_id": "161a674c-a2ff-4f7c-8baa-5ef35c0b3d37",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:297fa6e5-ad3d-42a3-b7bd-1e3249c5d18b": {
+      "person_id": "70a08030-41ce-4fdb-b5db-6798e416acdb",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:bc4aa36e-ae58-43f7-9e3b-9a826f20cfdd": {
+      "person_id": "23b182e9-05d7-43a3-8aa3-bbf22e2d3219",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:0674f0cb-0040-4f49-affe-ba329166348d": {
+      "person_id": "df690828-ee38-4231-95ca-a0879131bf90",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:41a5b5b8-f581-47c4-9e88-9fbdbe1ae4a4": {
+      "person_id": "fa665d54-062e-4484-8256-41b2a599ef05",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:8e0a1c47-847f-4740-bc49-dacfd6f94c99": {
+      "person_id": "9e174643-c17d-430e-a887-ddd605797556",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:4fa0a10e-8e60-4483-b3e2-c8ef753bbd86": {
+      "person_id": "0411f301-ba5c-4e46-8b0d-38730e68e684",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:573976a4-3536-47e1-8040-eba01ee3e7fe": {
+      "person_id": "1d4c318f-464e-4267-8ba8-0c8b021614a0",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:09ebfe04-ec0d-4feb-a93f-da3d13d02f2b": {
+      "person_id": "75e52b2c-5155-44c5-8bf3-cb1a30e4420a",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:1b52785d-e440-4f63-b370-174471df9426": {
+      "person_id": "51f6b5df-6051-499e-849d-b6ee2674d49e",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 10,
+      "other_list_name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:5b687ff8-d3c6-4712-8b4c-7b90d2f49d15": {
+      "person_id": "f5908305-8400-4a36-a53e-f9aa38418da0",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:b6f22bd4-aee2-4dec-bff7-9bee773b47b8": {
+      "person_id": "f76e17c3-43c5-41d2-8cab-6ced698b0dfd",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:f054859f-1c2d-4df8-aa76-d8d978b8c37d": {
+      "person_id": "26d19cbf-7326-4984-9b61-164cc9e6c651",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 3,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:de11a87f-d17e-4f03-9154-d01a95d86581": {
+      "person_id": "65348e9b-b782-4315-a111-e101f4b88404",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 4,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:8e2a805d-3a63-413f-bfc4-51958ef2118b": {
+      "person_id": "5f3af6bd-1b5e-4ead-b2ad-5f26a567a3df",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 5,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:cf5fb73a-64b1-4a8c-9512-2de8910a34d1": {
+      "person_id": "beab8e85-8900-4298-9d43-ada77bf00c28",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 6,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:0717d159-f61f-452e-806a-9b0dac5abef9": {
+      "person_id": "b32640be-bf01-48a8-9717-73f00a10229b",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 7,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:948be2e4-9e99-4775-b1cb-43c0850a5397": {
+      "person_id": "fc5b2a8c-e86e-498c-a0bb-535bc154b710",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 8,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:f3e20181-a6b3-4b5c-b9b7-24ebec2884f3": {
+      "person_id": "dddeb592-3f12-46f4-9383-c641a9c65779",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 9,
+      "other_list_name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:f0ce4a90-5bf3-47af-8c2d-56a2b890ff48": {
+      "person_id": "cb4497f7-35bf-4787-8d8b-de881808ce6b",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΠΟΛΙΤΙΚΗ ΑΝΟΙΞΗ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:60b58478-a159-4627-828e-b2ab6ed2b719": {
+      "person_id": "7bd87edb-2a56-4e0b-8c79-444f1d9c7cf1",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΠΟΛΙΤΙΚΗ ΑΝΟΙΞΗ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:c73c16f3-2346-48dc-af18-96abdbc8c8ed": {
+      "person_id": "75d68cea-d891-4946-bcbb-70314959a8cd",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΟΣ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:a88b7613-9738-4f97-bdc0-f37f2081d0fc": {
+      "person_id": "6e68e0fb-4372-43bc-a212-9bab72031c68",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΟΣ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:27d5bbf9-ce01-49fa-b2da-08cccdf6c521": {
+      "person_id": "07222868-e9f9-47ce-8a79-cd510df9f175",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 1,
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
+    },
+    "gr:candidacy:1363c090-dd67-49c1-af12-9f5a82f17c6c": {
+      "person_id": "a795643f-764b-4338-936c-61d0f4b58789",
+      "election_id": "gr:election:european-parliament:1994",
+      "district_code": "1",
+      "result_row": 2,
+      "other_list_name": "ΣΥΝΑΣΠΙΣΜΟΣ",
+      "source": "https://ikarianews.gr/archives/47573",
+      "elected": true,
+      "elected_source": "https://ikarianews.gr/archives/47573"
     }
   }
 }
