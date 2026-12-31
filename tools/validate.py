@@ -29,6 +29,7 @@ EP_PREFERENCES = {
     'bg:election:european-parliament:2014': 1,
     'bg:election:european-parliament:2019': 1,
     'bg:election:european-parliament:2024': 1,
+    'cy:election:european-parliament:2009': 2,
     'cy:election:european-parliament:2014': 2,
     'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
@@ -47,6 +48,7 @@ EP_PREFERENCES = {
     'fr:election:european-parliament:2014': 0,
     'fr:election:european-parliament:2019': 0,
     'fr:election:european-parliament:2024': 0,
+    'gr:election:european-parliament:2009': 0,
     'gr:election:european-parliament:2014': 4,
     'gr:election:european-parliament:2019': 4,
     'gr:election:european-parliament:2024': 4,
@@ -57,6 +59,7 @@ EP_PREFERENCES = {
     'hu:election:european-parliament:2014': 0,
     'hu:election:european-parliament:2019': 0,
     'hu:election:european-parliament:2024': 0,
+    'lt:election:european-parliament:2009': 5,
     'lt:election:european-parliament:2014': 5,
     'lt:election:european-parliament:2019': 5,
     'lt:election:european-parliament:2024': 5,
@@ -73,6 +76,7 @@ EP_PREFERENCES = {
     'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,
     'si:election:european-parliament:2024': 1,
+    'sk:election:european-parliament:2009': 2,
     'sk:election:european-parliament:2014': 2,
     'sk:election:european-parliament:2019': 2,
     'sk:election:european-parliament:2024': 2,
@@ -126,6 +130,8 @@ EP_GAPS = {
     ('cz:election:european-parliament:2019', 13): {3, 8},
     ('cz:election:european-parliament:2019', 18): {2},
     ('cz:election:european-parliament:2024', 10): {6},
+    ('lt:election:european-parliament:2009', 2): {8, 12},
+    ('lt:election:european-parliament:2009', 5): {8},
     ('lt:election:european-parliament:2019', 14): {9},
     ('lt:election:european-parliament:2024', 11): {15},
     ('pl:election:european-parliament:2009', '4', 3): {4, 10},
@@ -410,7 +416,8 @@ def validate(data, elections):
             if (election.get('list_vote_target') != 'candidate' or ballot.startswith('0')
                     or int(ballot) > district['candidates']):
                 raise ValueError('Invalid Irish constituency ballot position')
-        cyprus = eid in ('cy:election:european-parliament:2014', 'cy:election:european-parliament:2024')
+        cyprus = eid in ('cy:election:european-parliament:2009', 'cy:election:european-parliament:2014',
+                         'cy:election:european-parliament:2024')
         position_unknown = cyprus or eid == 'dk:election:european-parliament:2009'
         if position_unknown and 'ballot_number' in row:
             raise ValueError('Result order does not establish ballot positions')

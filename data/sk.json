@@ -1,6 +1,6 @@
 {
   "country_code": "sk",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf",
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK11.pdf",
@@ -11,7 +11,10 @@
     "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
     "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv",
     "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
-    "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
+    "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+    "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
+    "https://web.archive.org/web/20150317021044id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab608c7.html?lang=sk"
   ],
   "candidacies": {
     "sk:candidacy:859bdbe4-aa68-4aa8-b94a-77f257c7759f": {
@@ -472,6 +475,149 @@
       "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
       "elected": true,
       "elected_source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv"
+    },
+    "sk:candidacy:3f634417-2a25-4f95-8df4-b820edee2b32": {
+      "person_id": "ef4a67e1-86cf-4ed5-b5ab-8f102e298772",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Ľudová strana - Hnutie za demokratické Slovensko",
+      "preference_votes": 41990,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:360d7ef0-7a09-4a3d-910f-85ba198e289e": {
+      "person_id": "a9038b75-0e84-4e11-a3a9-431052cfab03",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 102940,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:9f3fbe78-ced7-4e77-a069-823847b2f0b7": {
+      "person_id": "44d7feec-b826-4ab3-ac50-ea93b1b0a0dc",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 42885,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:d2707087-a4c4-4bdd-87d4-14ad52cf2fd2": {
+      "person_id": "94df24ca-6a56-4ece-adad-31df8fcbf66a",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 107097,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:3bf0f853-dde5-478b-a750-cef6560ebe8a": {
+      "person_id": "2450f111-9a77-44c3-b9ae-1712955fe8e6",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 15830,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:156272aa-4506-4482-b820-3934f400fae6": {
+      "person_id": "83289ad0-463d-4c77-9910-e31d203d8d7c",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "SMER - sociálna demokracia",
+      "preference_votes": 4378,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:703f089c-7004-4d96-adb5-39c822839ad3": {
+      "person_id": "0cf84918-2e59-41c7-a60f-36f5a849e63b",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "preference_votes": 80244,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:a939bcab-a653-4aa1-a5db-405fd6a0c776": {
+      "person_id": "37491b8e-e1ae-4f30-b52b-13d5c9af1f24",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "preference_votes": 41847,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:8c7b38a0-d6ea-4ea1-991b-e475696e11b1": {
+      "person_id": "ba8e649f-92d9-4cae-a9b9-b42f60a5ed0c",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Strana maďarskej koalície - Magyar Koalíció Pártja",
+      "preference_votes": 39721,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:8d594348-7686-4102-9c2d-1888f8d1b6f7": {
+      "person_id": "d7515f71-0c8a-423c-9642-6bf654561a9f",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Strana maďarskej koalície - Magyar Koalíció Pártja",
+      "preference_votes": 20652,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:d07a27f3-3d44-4698-9fd7-264d064f022f": {
+      "person_id": "b3621a28-7b85-49c9-8944-9c201c585460",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Slovenská národná strana",
+      "preference_votes": 12981,
+      "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html"
+    },
+    "sk:candidacy:9f62221e-a627-4a2a-8aef-e1ffdfa0d279": {
+      "person_id": "88bef921-fc16-44e5-ab85-c0420ba114cf",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Kresťanskodemokratické hnutie",
+      "preference_votes": 43356,
+      "source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021044id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab608c7.html?lang=sk"
+    },
+    "sk:candidacy:901524d9-93cf-40ea-8845-35f885bf4fe6": {
+      "person_id": "50bb9020-ac2b-47fa-a879-c431f2dd47db",
+      "election_id": "sk:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Kresťanskodemokratické hnutie",
+      "preference_votes": 29764,
+      "source": "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
+      "elected": true,
+      "elected_source": "https://web.archive.org/web/20150317021044id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab608c7.html?lang=sk"
     }
   }
 }

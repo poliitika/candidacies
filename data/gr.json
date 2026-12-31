@@ -6,9 +6,16 @@
     "https://ekloges.ypes.gr/current/dyn/e/21.js",
     "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
     "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
-    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/30916/kke-o-th-pafilhs-epikefalhs-toy-eyropshfodeltioy/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31634/anakoinothhke-to-eyropshfodeltio-toy-syn/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
+    "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "gr:candidacy:115d9d38-3fbe-4ac5-a2bd-6eeda8db6936": {
       "person_id": "f6ec88f1-ae5c-40f3-a6a8-7150d2094377",
@@ -702,6 +709,226 @@
       "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
       "elected": true,
       "elected_source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js"
+    },
+    "gr:candidacy:aa607892-fe48-477f-aea5-58af57cf7d6f": {
+      "person_id": "cd149327-cd03-47e7-9c9f-884b50613244",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:cc73e49b-a1d7-4ef6-88f7-4d35e445911f": {
+      "person_id": "852820b3-c3ac-4b24-9b9b-24aee84c0801",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:0d14276b-9099-4500-aa40-44f395b6ea0e": {
+      "person_id": "ec6c6a40-126d-4aed-83a0-8650fb6cd30b",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:1feb456d-4280-4fdc-918b-d99a9c6a698f": {
+      "person_id": "93fd6f22-e7fa-4eb0-8b65-4635fea4cd79",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:e3bca7f4-5ded-4fb7-83ea-9ed0ceb23a50": {
+      "person_id": "8666a128-d73d-4c9e-a8b6-24a2cdb22d31",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:6c546b08-aaa2-4d16-a2e4-71d0ac482a35": {
+      "person_id": "1e72bbc0-51d3-4a7f-8aa4-da901e8e642a",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:cc96eb1d-dd75-4450-8375-7fd99b303d6a": {
+      "person_id": "84cfbf02-955c-4848-a10e-a974953ec095",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:973b3dc5-6ad6-4328-bdbb-10c3e0b8b7c7": {
+      "person_id": "dcc8533f-a2bf-460e-a397-6c0dbfaf7066",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "ΠΑ.ΣΟ.Κ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:f73a4b38-e884-4dc1-b019-fd79ef82e727": {
+      "person_id": "404ebc7f-3316-48d8-b981-c3b77950261d",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:d3af801f-2f1c-4e7c-9a61-f98a28efc9df": {
+      "person_id": "b4fe9ccd-81ec-4f98-b894-3ff671b4ba92",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:10cca9fc-747f-4d48-bcc6-e16a04962b32": {
+      "person_id": "8713f55e-a5b4-4001-9e7e-3f5b3e1453a0",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:b8652c05-e679-43ce-848d-805c67247708": {
+      "person_id": "79ede9a6-e59c-49a3-8d17-c2c522d62de2",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:0d7dcae2-f13a-40d6-bc1c-230051f553ea": {
+      "person_id": "9380879a-17dd-4683-b07d-ac85b895023c",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:73bb14ec-3df3-4976-9c29-29a4f57c85bb": {
+      "person_id": "8fbbb138-8875-4581-b088-77920a8aeedf",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:c975eda6-bfed-4395-a5ba-7b596f4e6e09": {
+      "person_id": "58597e72-179b-4499-b123-69cca844e4eb",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:96df58c3-6f0c-4c8d-b794-0476362f2b19": {
+      "person_id": "e29b25f6-8263-4dfd-a511-3b18fe701e45",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Νέα Δημοκρατία",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:1d3ff09c-ea94-4d00-9a3a-344e6f1ba051": {
+      "person_id": "aea40a02-90cf-4360-84a3-89a7b24e6d56",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Κ.Κ.Ε.",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/30916/kke-o-th-pafilhs-epikefalhs-toy-eyropshfodeltioy/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:6c4219f8-6a6d-4c52-93c6-6abc001c1859": {
+      "person_id": "64f2ff5a-046b-49de-9a89-046187927e42",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Κ.Κ.Ε.",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/30916/kke-o-th-pafilhs-epikefalhs-toy-eyropshfodeltioy/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:344b55d2-9fa6-477d-9f77-6a3ec1a85c75": {
+      "person_id": "11a9085e-532d-4915-abce-1d5ff2ca51c7",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΛΑ.Ο.Σ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:b01a5465-d297-4ab5-a63b-971c07a9d815": {
+      "person_id": "89f0a251-7232-41c5-8b34-33a37252eabc",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "ΛΑ.Ο.Σ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:0a83de9d-fb96-4a6f-a838-938f6f0f386d": {
+      "person_id": "56aa918f-14e1-4683-8868-d4742a410e60",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΣΥ.ΡΙΖ.Α",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31634/anakoinothhke-to-eyropshfodeltio-toy-syn/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "gr:candidacy:0af6084c-b941-403b-9263-490c17cfa247": {
+      "person_id": "d193ad08-587f-421f-8c70-4e7d4fc8c213",
+      "election_id": "gr:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "ΟΙΚΟΛΟΓΟΙ ΠΡΑΣΙΝΟΙ",
+      "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
+      "elected": true,
+      "elected_source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
     }
   }
 }

@@ -8,9 +8,11 @@
     "https://www.data.gov.cy/sites/default/files/Book2.csv",
     "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
     "https://www.sigmalive.com/news/local/129553/euroekloges-oi-6-eklelegmenoi-eurovouleftes-tis-kyprou",
-    "https://www.sigmalive.com/news/politics/122882/syndyasmoi-kai-onomata-ypopsifion-gia-tis-euroekloges"
+    "https://www.sigmalive.com/news/politics/122882/syndyasmoi-kai-onomata-ypopsifion-gia-tis-euroekloges",
+    "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+    "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f": {
       "person_id": "2644d526-0993-4858-ad0f-e7567dff4672",
@@ -211,6 +213,63 @@
       "elected": true,
       "source": "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
       "elected_source": "https://www.sigmalive.com/news/local/129553/euroekloges-oi-6-eklelegmenoi-eurovouleftes-tis-kyprou"
+    },
+    "cy:candidacy:23b1aa43-e9ce-4ca9-9b8d-c08ce918b394": {
+      "person_id": "0be938c2-a556-46cb-a534-0afefd12c4d2",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΑΚΕΛ-ΑΡΙΣΤΕΡΑ-ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+    },
+    "cy:candidacy:70e9c56e-9fc0-47a7-90fb-ab4e87e7b86f": {
+      "person_id": "d56d1105-2fe6-4730-b3ad-86dae19abda8",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΑΚΕΛ-ΑΡΙΣΤΕΡΑ-ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+      "preference_votes": 55941,
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+    },
+    "cy:candidacy:002bfdbe-b2fe-4544-9290-b90916fa62d8": {
+      "person_id": "53b53889-9151-4677-8d90-5be9e210e878",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)",
+      "preference_votes": 69576,
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+    },
+    "cy:candidacy:e6576bc9-fe95-4787-89cd-59c9c455ebb1": {
+      "person_id": "e1599076-7bbc-4202-975f-01212c708ca7",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)",
+      "preference_votes": 58596,
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+    },
+    "cy:candidacy:39af5215-71a3-47fa-8073-5081c9c76d4e": {
+      "person_id": "c3efdb39-69f3-410e-ae1b-d8d7ff9a8032",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ (ΔΗ.ΚΟ)",
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+    },
+    "cy:candidacy:ddd9140b-4c1b-4abc-8412-55d0eb9637c7": {
+      "person_id": "eb47479e-3c1d-4099-b654-1b338456a1d7",
+      "election_id": "cy:election:european-parliament:2009",
+      "district_code": "0",
+      "other_list_name": "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ",
+      "elected": true,
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "elected_source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
     }
   }
 }

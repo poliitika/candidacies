@@ -252,7 +252,7 @@ class CandidacyTest(unittest.TestCase):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
-        contests.extend((cc, 2009) for cc in ('at', 'cz', 'dk', 'es', 'hu', 'pt', 'si'))
+        contests.extend((cc, 2009) for cc in ('at', 'cz', 'dk', 'es', 'gr', 'hu', 'lt', 'pt', 'si', 'sk'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -276,7 +276,7 @@ class CandidacyTest(unittest.TestCase):
                     check(dict(a, preference_votes=11))
                 continue
             check(a, b)
-            if cc in ('es', 'fr', 'hu', 'pt', 'ro'):
+            if cc in ('es', 'fr', 'hu', 'pt', 'ro') or (cc == 'gr' and year == 2009):
                 with self.assertRaisesRegex(ValueError, 'preference votes'):
                     check(dict(a, preference_votes=0))
                 winner = dict(a, elected=True, elected_source=SOURCE)
@@ -355,6 +355,7 @@ class CandidacyTest(unittest.TestCase):
 
     def test_european_list_gaps_apply_only_to_their_list_and_election(self):
         for cc, year, number, gaps, valid in [
+                ('lt', 2009, 2, [8, 12], 11), ('lt', 2009, 5, [8], 7),
                 ('lt', 2019, 14, [9], 11), ('lt', 2024, 11, [15], 14),
                 ('cz', 2009, 13, [9, 12, 19], 16), ('cz', 2009, 33, [18], 16),
                 ('cz', 2014, 21, [1, 3], 16), ('cz', 2014, 35, [8, 12, 19], 16),
@@ -413,7 +414,7 @@ class CandidacyTest(unittest.TestCase):
 
         marks = dict(other_list_name='A', preference_votes=10)
         independent = dict(independent=True, votes=5)
-        for year in (2014, 2024):
+        for year in (2009, 2014, 2024):
             eid = f'cy:election:european-parliament:{year}'
             check(marks, marks, independent)
             for row in (dict(marks, preference_votes=11), dict(marks, ballot_number='1'),

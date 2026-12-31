@@ -1629,9 +1629,16 @@
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5055.html",
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4947.html",
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5087.html",
-    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html"
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3574.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3572.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3585.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "lt:candidacy:4563e8c4-df0f-4d87-98c7-e1d908cc10d9": {
       "person_id": "3d2ae94c-0b5b-4464-b39c-d0853045dec4",
@@ -26429,6 +26436,138 @@
       "source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html",
       "elected": true,
       "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai/rezultatai.html"
+    },
+    "lt:candidacy:24c44ca9-16d4-4a1a-9df2-094865e44f81": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Rolandas PAKSAS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Partija Tvarka ir teisingumas",
+      "preference_votes": 43207,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3574.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:315f5361-e964-48aa-8116-6ecba18e0ae0": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Juozas IMBRASAS",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Partija Tvarka ir teisingumas",
+      "preference_votes": 23392,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3574.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:f8db777a-ac54-425d-9869-ce23c655b71b": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Vilija BLINKEVIČIŪTĖ",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 65817,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:f9988aa3-0841-4e57-b359-1f013b756089": {
+      "person_id": "98afbad4-353a-4c45-8694-3f6bad246ed7",
+      "election_id": "lt:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 43425,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:7f2fefb5-3299-4946-81af-63ffdbd3fea3": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Zigmantas BALČYTIS",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Lietuvos socialdemokratų partija",
+      "preference_votes": 36156,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:8a9955a1-8957-48c0-8467-9a3981f53702": {
+      "person_id": "e1408eb0-a584-43ab-8798-42727cb3d543",
+      "election_id": "lt:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos Respublikos liberalų sąjūdis",
+      "preference_votes": 30304,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3572.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:86f92bf3-a147-4c6d-9716-730820c94cec": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Valdemar TOMAŠEVSKI",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Lietuvos lenkų rinkimų akcija",
+      "preference_votes": 26418,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3585.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:869bf43e-71aa-435c-a610-cccd5d64c8f3": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Vytautas LANDSBERGIS",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 103830,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:75b82501-02c7-4f92-a8ab-a6e18686343e": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Laima Liucija ANDRIKIENĖ",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 88840,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:148b2136-cdf0-4c89-9fbe-f289dfcf3dc2": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Algirdas SAUDARGAS",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 85783,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:a108be15-92c3-4948-91e8-a18bec348ac3": {
+      "person_id": "cdd17b50-730a-41d9-92df-057135603809",
+      "election_id": "lt:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+      "preference_votes": 41929,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "lt:candidacy:2a1b3abd-dacc-4cac-8cde-9e2b8aa132cd": {
+      "election_id": "lt:election:european-parliament:2009",
+      "ballot_name": "Viktor USPASKICH",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Darbo partija",
+      "preference_votes": 28204,
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html",
+      "elected": true,
+      "elected_source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
     }
   }
 }
