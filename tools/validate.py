@@ -22,6 +22,7 @@ ITALIAN_DECLARATIONS = {
     'it:election:european-parliament:2024': 'https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf',
 }
 EP_PREFERENCES = {
+    'at:election:european-parliament:2009': 1,
     'at:election:european-parliament:2014': 1,
     'at:election:european-parliament:2019': 1,
     'at:election:european-parliament:2024': 1,
@@ -31,6 +32,7 @@ EP_PREFERENCES = {
     'cy:election:european-parliament:2014': 2,
     'cy:election:european-parliament:2019': 2,
     'cy:election:european-parliament:2024': 2,
+    'cz:election:european-parliament:2009': 2,
     'cz:election:european-parliament:2014': 2,
     'cz:election:european-parliament:2019': 2,
     'cz:election:european-parliament:2024': 2,
@@ -75,6 +77,7 @@ EP_TARGETS = {
     'be:election:european-parliament:2014': 'list',
     'be:election:european-parliament:2019': 'list',
     'be:election:european-parliament:2024': 'list',
+    'lu:election:european-parliament:2009': 'list_or_candidates',
     'lu:election:european-parliament:2014': 'list_or_candidates',
     'lu:election:european-parliament:2019': 'list_or_candidates',
     'lu:election:european-parliament:2024': 'list_or_candidates',
@@ -94,6 +97,15 @@ EP_TARGETS = {
 # Original positions survive withdrawals and ineligible entries.
 EP_GAPS = {
     ('bg:election:european-parliament:2024', 29): {12},
+    ('cz:election:european-parliament:2009', 3): {1},
+    ('cz:election:european-parliament:2009', 7): {20, 21},
+    ('cz:election:european-parliament:2009', 8): {7},
+    ('cz:election:european-parliament:2009', 13): {9, 12, 19},
+    ('cz:election:european-parliament:2009', 15): {14, 24},
+    ('cz:election:european-parliament:2009', 17): set(range(1, 19)),
+    ('cz:election:european-parliament:2009', 18): {2, 9},
+    ('cz:election:european-parliament:2009', 23): {4, 25},
+    ('cz:election:european-parliament:2009', 33): {18},
     ('cz:election:european-parliament:2014', 2): {6},
     ('cz:election:european-parliament:2014', 16): {26},
     ('cz:election:european-parliament:2014', 21): {1, 3},

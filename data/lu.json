@@ -5,9 +5,11 @@
     "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
     "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
-    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "candidacies": {
     "lu:candidacy:9cccd850-c529-42ee-8e08-2d5d6defc184": {
       "person_id": "606350c2-5c02-40fb-9710-c02c83995b66",
@@ -206,6 +208,72 @@
       "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
       "elected": true,
       "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf"
+    },
+    "lu:candidacy:553ab962-fc38-461e-a851-a2096b5ec4b9": {
+      "person_id": "e2bc1e2c-2500-4e97-bade-9a7632426367",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "déi gréng",
+      "preference_votes": 60645,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:005377ab-db87-4126-9273-2004fdd10caa": {
+      "person_id": "f9eb6a1a-6886-4060-b9fe-be31393cb426",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "LSAP D'SOZIALISTEN",
+      "preference_votes": 54608,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:c418df8b-0e42-4365-b536-cd7cf049226b": {
+      "person_id": "a1ba4f9f-5926-4703-8766-1d7da1bdbdf5",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "DP",
+      "preference_votes": 99081,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:10a269ca-7453-4056-81c5-6f4678698bb9": {
+      "person_id": "7cf5eae0-ef68-4a9d-b325-468f32326c97",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "CSV Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 71410,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:0f824ac7-f0b2-4cce-a827-405b532f057d": {
+      "person_id": "94446539-9edc-4e2a-b333-2c73b57e2ed8",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "CSV Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 12996,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+    },
+    "lu:candidacy:1a2be36f-5c11-4a57-96e5-f35ea95f094e": {
+      "person_id": "5d803c83-c6b5-4e38-bc66-bc96dde5a8dd",
+      "election_id": "lu:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "CSV Chrëschtlech Sozial Vollekspartei",
+      "preference_votes": 28970,
+      "source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+      "elected": true,
+      "elected_source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
     }
   }
 }

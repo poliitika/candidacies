@@ -1,6 +1,6 @@
 {
   "country_code": "cz",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.volby.cz/pls/ep2019/ep1511?xjazyk=CZ&xstrana=26",
     "https://www.volby.cz/pls/ep2019/ep1511?xjazyk=CZ&xstrana=27",
@@ -25,7 +25,9 @@
     "https://www.volby.cz/pls/ep2014/ep1511?xjazyk=CZ&xstrana=16",
     "https://www.volby.cz/pls/ep2014/ep1511?xjazyk=CZ&xstrana=20",
     "https://www.volby.cz/pls/ep2014/ep1511?xjazyk=CZ&xstrana=24",
-    "https://www.volby.cz/pls/ep2014/vysledky"
+    "https://www.volby.cz/pls/ep2014/vysledky",
+    "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+    "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
   ],
   "candidacies": {
     "cz:candidacy:ff423e8e-8aea-4e46-8ef8-24e5e6a3b02a": {
@@ -720,6 +722,248 @@
       "preference_votes": 13211,
       "elected": true,
       "elected_source": "https://www.volby.cz/pls/ep2014/ep1511?xjazyk=CZ&xstrana=24"
+    },
+    "cz:candidacy:0180fb46-ee65-4fef-844d-4b92eb553f76": {
+      "person_id": "07fd653d-76af-4fa1-bdf3-a5c876d2fdbb",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Křesť.demokr.unie-Čs.str.lid.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 52503,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:d62c489b-4db0-4b2a-8b76-24426cc79c71": {
+      "person_id": "89e3fe83-db9a-408e-9223-8d82a2d83043",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Křesť.demokr.unie-Čs.str.lid.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 23154,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0": {
+      "person_id": "1853b8f1-4cec-482a-a8f3-bc614a51e556",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 65731,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:c39d93a4-4c8c-4fb4-b3bc-f7b9b698cc43": {
+      "person_id": "10906d1b-1cf0-4c26-86f3-65ea8583df75",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 104737,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:3629d83d-a66a-4562-99fe-9ef35f10bd31": {
+      "person_id": "0c917eb4-7efd-457a-a6fa-1ee59bc3ffb6",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 11744,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:3195180e-e200-4bac-b7b1-09e070f12d6d": {
+      "person_id": "36ad982a-9aa6-4b91-9ac9-4127205574fe",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 7143,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:2ee4805d-b090-4406-8120-8a8e9b522917": {
+      "person_id": "549e711f-5490-4d62-b015-a78e034ac222",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 6071,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:e5cd28a4-bf33-48c8-b440-d6ee03f55f18": {
+      "person_id": "fb9b17f0-3553-4104-88ad-448424f4ef64",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 9869,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:c5fdcc36-544c-4080-98a6-06f6bf079fa5": {
+      "person_id": "b361af50-0ba8-4100-8f4b-418aa6bdb8ce",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 11567,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:b473d050-38a1-4340-af77-725a7845197b": {
+      "person_id": "399b236c-974e-47f7-b0d1-682476a48995",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "8",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 16041,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:50c8a402-6085-4408-b0e2-fa7715b2aeb7": {
+      "person_id": "dc884626-24eb-4164-a07e-4b22f72078c6",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "9",
+      "other_list_name": "Občanská demokratická strana",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 14477,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e": {
+      "person_id": "9df14930-537e-425f-8f68-8e8d284db937",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 61453,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:faa561c1-d56d-459e-b4b2-e31c21427ca7": {
+      "person_id": "024e3c55-e211-45f3-886a-66785d1efce3",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 40650,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e": {
+      "person_id": "a44daddc-503c-4e3c-80f4-c79710008e01",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 8181,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:db878880-ee74-4a78-bd6f-43bc081f7e8c": {
+      "person_id": "4559b10b-ee65-44d0-81c0-3065c2a17cfa",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Komunistická str.Čech a Moravy",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 5719,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:af0690cb-156a-41cf-acf6-b17115a576ee": {
+      "person_id": "dbed865f-6059-4ca1-9e87-e446f0eabb83",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "1",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 59818,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:d28460a2-8686-4cf1-8f2b-df571bee908c": {
+      "person_id": "e2abd810-7ddf-456e-925e-d4e753006720",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "2",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 44703,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:600c6f8e-d736-4e1b-9a94-983f1e5c5aa3": {
+      "person_id": "d06b0099-ccff-40f7-a1b2-ae723b7b8c74",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "3",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 19771,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:8ba4c24e-079f-4f1a-b331-99f16bcbbff6": {
+      "person_id": "61ad337a-2560-45db-95a6-1e62f1ed9e11",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "4",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 4814,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:f1927aa3-2fcc-4aa5-be05-a485072678a5": {
+      "person_id": "ebbaa050-62a0-41e5-a6b9-b56a2e4e948d",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "5",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 7736,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:2346c447-bcdc-4b1e-b563-902524de2e5d": {
+      "person_id": "f8b28fe0-2b46-4ff6-b167-09ba8e860c5b",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "6",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 4042,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
+    },
+    "cz:candidacy:07ca5076-25cc-4227-b7af-734bcbce76be": {
+      "person_id": "3028fca9-4e88-41eb-b8c8-3189982508e9",
+      "election_id": "cz:election:european-parliament:2009",
+      "district_code": "1",
+      "ballot_number": "7",
+      "other_list_name": "Česká str.sociálně demokrat.",
+      "source": "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+      "preference_votes": 9386,
+      "elected": true,
+      "elected_source": "https://csu.gov.cz/docs/107508/cb63ae5a-1531-5867-4a8c-5f1a9b83ecae/42120913.pdf?version=1.0"
     }
   }
 }

@@ -1,13 +1,33 @@
 {
   "country_code": "at",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
-    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_05",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_08",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/martin.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/gruene.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/fpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/kpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/julis.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/bzoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vorzugsstimmene.zip",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_spoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_oevp.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_martin.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_gruene.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_fpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_kpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_julis.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_bzoe.pdf"
   ],
   "candidacies": {
     "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
@@ -625,6 +645,193 @@
       "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
       "elected": true,
       "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf"
+    },
+    "at:candidacy:c0033807-7522-4ff8-a181-ef38860a5a53": {
+      "person_id": "b8a805c7-7a69-4d9c-be4a-c12d59ac24ff",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 21883,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:b258a0f3-f4d9-40de-8149-1628b28bc4b0": {
+      "person_id": "1a267f8a-4047-408b-91c5-0429bd068169",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 2499,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:51ba1597-bbd2-40dd-b06a-c8899dd0671f": {
+      "person_id": "754cb224-ff41-448c-b214-d6ca39daaebf",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 2716,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:85ea7e5a-c972-4e21-96cf-4cead4b23c24": {
+      "person_id": "2ab7b456-2e0a-4ac1-8691-903228ab90a6",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 2719,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:b6743c97-cc4b-4c70-a445-abd03065e5e2": {
+      "person_id": "933a35c7-5c06-445b-9fbc-fd9ab617f22a",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 112954,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:a5ff502e-0b1b-45d8-8c0c-2dc5df6474eb": {
+      "person_id": "259db91e-4674-474a-8b11-462e26c4fd48",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 38326,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:25f49bbe-681b-4bc7-af1f-1a9346e336eb": {
+      "person_id": "0e484e41-bc5d-4b1c-8146-a90bb31222cd",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 2117,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:712e6fa5-711e-4195-955c-f6447b99f77e": {
+      "person_id": "a8064936-61eb-4623-8612-04b4a97c9dab",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 9543,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:a28244f0-397a-41b4-a207-d955cfd40752": {
+      "person_id": "0bf8fd24-e481-41c1-8f02-f48579d30f79",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 13861,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:a7641c93-8003-4943-af57-6116a2f6d9a1": {
+      "person_id": "167d047f-79d9-42e6-9b0b-9353627d4272",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Österreichische Volkspartei",
+      "preference_votes": 44238,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:d7d8dc0f-81eb-4f11-b2c9-2a8a4eaf4483": {
+      "person_id": "8d4b0e70-53f3-4644-844c-667ff842dd46",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Liste \"Dr. Martin - für Demokratie, Kontrolle, Gerechtigkeit\"",
+      "preference_votes": 23736,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/martin.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:e2d0ac16-3832-4a0e-a1fd-202a646c0691": {
+      "person_id": "ab89f430-4e3c-4e87-9441-6ceb02f791f8",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Liste \"Dr. Martin - für Demokratie, Kontrolle, Gerechtigkeit\"",
+      "preference_votes": 443,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/martin.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:05e712af-034b-410f-be8d-10cec8463a5e": {
+      "person_id": "2fa3db10-83bd-40e7-be8a-14c8d0806e7e",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Liste \"Dr. Martin - für Demokratie, Kontrolle, Gerechtigkeit\"",
+      "preference_votes": 513,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/martin.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:dc3ba84a-d31c-498f-b0fd-850772c34765": {
+      "person_id": "5c781600-8594-4f63-a8d1-163e1d10faa8",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 19006,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/gruene.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:d3ba82be-1f74-49c5-affe-e315379fc0d8": {
+      "person_id": "cf546e1d-64a6-4d97-826a-ab338adf0bd8",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 13603,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/gruene.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:a36ddbfa-2709-4928-95d9-ce91502c2ebb": {
+      "person_id": "ada26619-79a7-4c29-80c2-60050331b3e4",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 14357,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/fpoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:9d91ea4e-a6be-4da9-8dda-97d551ab0bfe": {
+      "person_id": "c6496819-3a34-4d6f-abe4-dabd761f6cb9",
+      "election_id": "at:election:european-parliament:2009",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 1010,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/fpoe.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
     }
   }
 }

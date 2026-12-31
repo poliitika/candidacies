@@ -252,6 +252,7 @@ class CandidacyTest(unittest.TestCase):
         countries = ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hr', 'hu', 'lt', 'pt', 'ro', 'se', 'si', 'sk')
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
+        contests.extend([('at', 2009), ('cz', 2009)])
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'
@@ -344,6 +345,7 @@ class CandidacyTest(unittest.TestCase):
     def test_european_list_gaps_apply_only_to_their_list_and_election(self):
         for cc, year, number, gaps, valid in [
                 ('lt', 2019, 14, [9], 11), ('lt', 2024, 11, [15], 14),
+                ('cz', 2009, 13, [9, 12, 19], 16), ('cz', 2009, 33, [18], 16),
                 ('cz', 2014, 21, [1, 3], 16), ('cz', 2014, 35, [8, 12, 19], 16),
                 ('cz', 2019, 13, [3, 8], 18), ('cz', 2019, 18, [2], 13),
                 ('cz', 2024, 10, [6], 13), ('sk', 2014, 11, [6], 4), ('sk', 2019, 3, [13], 4),
@@ -416,7 +418,7 @@ class CandidacyTest(unittest.TestCase):
                                  ('mt', 2014, 'candidate'), ('mt', 2019, 'candidate'), ('mt', 2024, 'candidate'),
                                  ('nl', 2014, 'candidate'), ('nl', 2019, 'candidate'), ('nl', 2024, 'candidate'),
                                  ('pl', 2014, 'candidate'), ('pl', 2019, 'candidate'), ('pl', 2024, 'candidate'),
-                                 ('lu', 2014, 'list_or_candidates'),
+                                 ('lu', 2009, 'list_or_candidates'), ('lu', 2014, 'list_or_candidates'),
                                  ('lu', 2019, 'list_or_candidates'), ('lu', 2024, 'list_or_candidates')]:
             eid = f'{cc}:election:european-parliament:{year}'
             lists = [dict(name=name, list_number=n, candidates=10, votes=10)
