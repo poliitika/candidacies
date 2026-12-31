@@ -181,7 +181,7 @@ We verified [120 initial wins](https://github.com/poliitika/elections#european-p
 * [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-1999.md) elected 16 members with 834,286 personal votes. In the [national workbook](https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls), column A marks winners, B gives the nomination, C the votes and D the comparison figure. The winning rows are 13–23 and 25–29. The original candidate numbers remain unknown.
 * [Ireland](https://github.com/poliitika/elections/blob/main/docs/IE-EP-1999.md) elected 15 members. We checked 23 counts and recorded 925,596 first preferences for the winners. Positions restart at one in each constituency.
 * [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-1999.md) elected 25 members from four lists. We recorded the order of winners within each list in the national declaration. The original candidate positions remain unknown.
-* [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-1999.md) elected 64 members from eight lists. We kept each candidate’s position on the national list. The order across lists in the proclamation differs from quotient order. Both checks give the same winners.
+* [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-1999.md) elected 64 members from eight lists. We kept each candidate’s position on the national list. The order across lists in the proclamation differs from quotient order. Both checks give the same winners. The [236-vote difference in Barcelona](https://github.com/poliitika/elections/blob/main/docs/ES-EP-1999.md#votes-and-allocation) falls below the gap of 4,505 between the final winning quotient and the first losing one.
 
 ## Finland and Latvia
 
@@ -259,7 +259,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/422a0e2ded5a79516540bf80dffd03fdc6d16481). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/0e7b944f166d0e75ef524cc61c4582df71368cd6). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
