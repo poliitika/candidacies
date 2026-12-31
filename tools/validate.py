@@ -27,6 +27,7 @@ ROMANIAN_DECLARATIONS = {
     'ro:election:european-parliament:2014': 'https://www.ilegis.ro/oficiale/index/act/158680',
 }
 EP_PREFERENCES = {
+    'at:election:european-parliament:2004': 1,
     'at:election:european-parliament:2009': 1,
     'at:election:european-parliament:2014': 1,
     'at:election:european-parliament:2019': 1,
@@ -49,6 +50,7 @@ EP_PREFERENCES = {
     'dk:election:european-parliament:2014': 1,
     'dk:election:european-parliament:2019': 1,
     'dk:election:european-parliament:2024': 1,
+    'es:election:european-parliament:2004': 0,
     'es:election:european-parliament:2009': 0,
     'es:election:european-parliament:2014': 0,
     'es:election:european-parliament:2019': 0,
@@ -84,6 +86,7 @@ EP_PREFERENCES = {
     'se:election:european-parliament:2014': 1,
     'se:election:european-parliament:2019': 1,
     'se:election:european-parliament:2024': 1,
+    'si:election:european-parliament:2004': 1,
     'si:election:european-parliament:2009': 1,
     'si:election:european-parliament:2014': 1,
     'si:election:european-parliament:2019': 1,

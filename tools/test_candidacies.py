@@ -253,7 +253,7 @@ class CandidacyTest(unittest.TestCase):
         contests = [(cc, year) for cc in countries for year in (2019, 2024)]
         contests.extend((cc, 2014) for cc in countries if cc != 'ro')
         contests.extend((cc, 2009) for cc in ('at', 'bg', 'cz', 'dk', 'es', 'fr', 'gr', 'hu', 'lt', 'pt', 'se', 'si', 'sk'))
-        contests.extend((cc, 2004) for cc in ('cz', 'dk', 'hu', 'pt'))
+        contests.extend((cc, 2004) for cc in ('at', 'cz', 'dk', 'es', 'hu', 'pt', 'si'))
         contests.append(('cy', 2019))
         for cc, year in contests:
             eid = f'{cc}:election:european-parliament:{year}'

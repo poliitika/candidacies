@@ -27,7 +27,9 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_fpoe.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_kpoe.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_julis.pdf",
-    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_bzoe.pdf"
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_bzoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_vorzugsstimmen_listene.pdf"
   ],
   "candidacies": {
     "at:candidacy:04ae3609-7a16-4fdb-b831-773404182a19": {
@@ -832,6 +834,204 @@
       "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/fpoe.pdf",
       "elected": true,
       "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09"
+    },
+    "at:candidacy:4a6a7f40-55ea-4c49-8c01-d5f634add06d": {
+      "person_id": "b8a805c7-7a69-4d9c-be4a-c12d59ac24ff",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 20521,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:07fd6f5e-b568-4ff2-9438-2231e47ed671": {
+      "person_id": "7afa4061-5b4f-49aa-a66c-bf70b983c448",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 4251,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:9c2da818-5f4e-484e-a9d7-0b1082c0d443": {
+      "person_id": "1bd74355-6f77-4969-b550-ac96895bea02",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 1692,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:8343b02f-0020-4601-ad88-3570a82fa36e": {
+      "person_id": "19d622c7-81c5-43e2-b5d3-5c35592943c7",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 4689,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:e1763076-8d12-4adc-92bc-07d2848d1611": {
+      "person_id": "974c946f-24ba-426d-908c-c91660a31e55",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 794,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:54a98f56-bde4-4401-917b-f900762c9ea7": {
+      "person_id": "681fc902-61b0-482a-93a0-4d1eefff1353",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 18610,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:d5881d1e-1212-42ec-b982-72e8675341a9": {
+      "person_id": "754cb224-ff41-448c-b214-d6ca39daaebf",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "7",
+      "other_list_name": "Sozialdemokratische Partei Österreichs",
+      "preference_votes": 1365,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:ca4e891c-5955-4304-91c8-5115a7926d59": {
+      "person_id": "730f92a3-fdaa-47dc-8e0a-3c7a88d70f01",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 23502,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:7dc4ceb9-865c-4d7e-b8e4-b1bd027b5cce": {
+      "person_id": "933a35c7-5c06-445b-9fbc-fd9ab617f22a",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 9801,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:3f9a54fc-361f-4382-be2c-d176b2b36886": {
+      "person_id": "911bc55f-3d97-428a-a308-25c7b1f9d69e",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 3304,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:3690f157-4e70-446e-92d6-2355eb540367": {
+      "person_id": "030495a1-9753-4864-9fca-41ff955ac125",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "4",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 20465,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:2ba608ac-ee89-4616-b9c0-c6ffbd60196d": {
+      "person_id": "0bf8fd24-e481-41c1-8f02-f48579d30f79",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "5",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 8584,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:8644877e-ffde-4fcc-8cfa-25c480df5306": {
+      "person_id": "a8064936-61eb-4623-8612-04b4a97c9dab",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "6",
+      "other_list_name": "Österreichische Volkspartei - Liste Ursula Stenzel",
+      "preference_votes": 11473,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:851266a2-9f56-4257-85d2-0f9e9a7f1c7c": {
+      "person_id": "ada26619-79a7-4c29-80c2-60050331b3e4",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "3",
+      "other_list_name": "Freiheitliche Partei Österreichs",
+      "preference_votes": 21980,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:c85c18fe-e810-4822-8351-259e2327c088": {
+      "person_id": "98106444-b64b-4cce-a873-090cca8f6522",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 30459,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:c650ce6e-ba09-4f3c-b063-c3800313792d": {
+      "person_id": "cf546e1d-64a6-4d97-826a-ab338adf0bd8",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Die Grünen - Die Grüne Alternative",
+      "preference_votes": 14059,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:88a82867-85af-44b1-8ddc-1daa7143bafa": {
+      "person_id": "8d4b0e70-53f3-4644-844c-667ff842dd46",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "1",
+      "other_list_name": "Liste Dr. Hans-Peter Martin - Für echte Kontrolle in Brüssel",
+      "preference_votes": 10224,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
+    },
+    "at:candidacy:1c9a6981-09c3-43ff-abe4-6b9d7d5b4ed8": {
+      "person_id": "b2ec0f77-fbc4-452b-96b4-44fd8aad5765",
+      "election_id": "at:election:european-parliament:2004",
+      "district_code": "G00000",
+      "ballot_number": "2",
+      "other_list_name": "Liste Dr. Hans-Peter Martin - Für echte Kontrolle in Brüssel",
+      "preference_votes": 3855,
+      "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
+      "elected": true,
+      "elected_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf"
     }
   }
 }

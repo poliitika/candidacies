@@ -21,6 +21,8 @@ For a list ballot, omit `votes` for every candidate on the list. Never duplicate
 
 For the [2004 European Parliament results](../README.md#european-parliament-in-2004), keep Czech list positions after three exclusions. A voter could mark two preferences. In Finland use numbers 2–228 nationwide and combine the two allied lists only when computing the quotients. In Ireland restart numbering in each constituency and check the outcome after transfers. Use `votes` for Finnish personal votes and Irish first preferences.
 
+In 2004 Austrian and Slovenian voters could mark one preference. Use the original list positions. In Austria check the 7% threshold and in Slovenia test whether the preferences exceed the list vote divided by twice the number of candidates. In Spain retain numbers 1–16 and 18–32, use closed list order and exclude substitutes.
+
 In 2004 Danish voters could mark one candidate. Record these marks in `preference_votes`. For Hungary and Portugal use the original closed list positions. In Hungary the declaration verifies only positions up to each list’s seat count. Keep the ballot draw order and total candidate count open. In Portugal count regular positions in the published register and exclude substitutes.
 
 For the [2009 European Parliament results](../README.md#european-parliament-in-2009), check Austrian preferences against the 7% threshold and exclude the two later seats. Czech voters could mark two candidates. Keep the original positions after exclusions, even where an entire list lost eligibility. In Luxembourg use the final personal marks from 22 June for ranking and include the list-box votes only in the allocation by list.

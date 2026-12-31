@@ -9,7 +9,8 @@
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
     "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
     "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
-    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf",
+    "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
   ],
   "candidacies": {
     "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00": {
@@ -363,6 +364,83 @@
       "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
       "elected": true,
       "elected_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+    },
+    "si:candidacy:a3165c55-a6ec-40dc-8e82-f1c7794ed2c3": {
+      "person_id": "eace4d7d-adb2-4869-9e43-7d0890c8a8c7",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "N.Si",
+      "ballot_number": "1",
+      "preference_votes": 79472,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:3330b0c2-3f93-4e8f-a652-ec1853a79673": {
+      "person_id": "5edec982-4536-410f-aee8-b025b9994237",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "LDS in DeSUS",
+      "ballot_number": "1",
+      "preference_votes": 55798,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:2c743a23-3129-41b7-bde4-100fcb8235b5": {
+      "person_id": "bceb4d11-9841-4e4c-8e26-f62832ee8c44",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "SDS",
+      "ballot_number": "1",
+      "preference_votes": 45992,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:a45b7c99-7f6d-473c-88c9-b29a297f122a": {
+      "person_id": "ce30fe98-2e9d-4ee3-b8a8-39b14d1cb4fd",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "ZLSD",
+      "ballot_number": "7",
+      "preference_votes": 27385,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:6b833949-0388-44c4-a263-5ef6d8e3d40f": {
+      "person_id": "dd64b56e-78e7-4dae-9cc4-353566e08c0e",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "N.Si",
+      "ballot_number": "2",
+      "preference_votes": 1017,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:381392aa-4819-4383-8867-3244e474b798": {
+      "person_id": "c0a09507-f8c4-4b83-a614-35de0de50b12",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "LDS in DeSUS",
+      "ballot_number": "2",
+      "preference_votes": 5696,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "si:candidacy:7ed8f888-100a-480a-812e-bd4a1a05a8d6": {
+      "person_id": "2d2fb4fb-eee5-475b-bd16-7aa10b27dd1a",
+      "election_id": "si:election:european-parliament:2004",
+      "district_code": "1",
+      "other_list_name": "SDS",
+      "ballot_number": "2",
+      "preference_votes": 2135,
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+      "elected": true,
+      "elected_source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
     }
   }
 }

@@ -10,7 +10,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
   ],
   "candidacies": {
     "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171": {
@@ -2293,6 +2295,560 @@
       "elected": true,
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7933",
       "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477"
+    },
+    "es:candidacy:2f58471e-1d2f-4b5e-967c-561ad52cf992": {
+      "person_id": "bad7e898-34a7-4480-b197-7332138654f7",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "GALEUSCA-PUEBLOS DE EUROPA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:15fcdc73-7b51-4cc6-8d2b-8811b365b6af": {
+      "person_id": "23415872-55df-4c7c-b7e2-ae610a945bf6",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "GALEUSCA-PUEBLOS DE EUROPA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:ab3f83f2-015c-4147-88c5-9ba1b60e0236": {
+      "ballot_name": "Josep Borrell Fontelles",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:79fcd9e6-efbb-4b1a-a1ca-070f8f9373da": {
+      "person_id": "0832a3a0-0f04-4007-b3ec-da2b570b6782",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:bc3fbbd7-6422-4741-a3f4-320506d14bdb": {
+      "person_id": "b096b728-8776-491a-bbd4-4538f028b15e",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:7e9465e9-1150-4b80-9d5b-72547ed2b0cd": {
+      "ballot_name": "Raimon Obiols i Germá",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:ee9171cb-78ee-48c0-89f8-4c8f366909ee": {
+      "person_id": "f1ecb908-cefd-4ea1-96e2-7b563c6f815f",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:b37307d4-d8b8-479f-b2df-26dd29ca50b0": {
+      "person_id": "f26c380f-8324-40c2-b612-8660e466719a",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:7d69bbac-415c-444f-a53d-c92125268b82": {
+      "person_id": "0d0dd11f-fcba-4700-a9b0-0b767194859a",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:e8901c4e-feb8-4b38-866a-77ae22517899": {
+      "person_id": "f9c3a044-b75d-4bff-b443-43f3f9c42c7f",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:6f06b426-5eaf-4129-8c6e-cc7b5154857e": {
+      "person_id": "651eec14-1e68-469f-9794-6c333f04c7d0",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:0143fa74-070a-494a-8086-96dd5947ae1c": {
+      "person_id": "f9f6bcb4-4aa2-480e-85d2-7aa43d9afb8e",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:4a66f4f1-7bb9-4de4-993b-8008a7d6a7e3": {
+      "person_id": "355c24bb-90a4-491c-9348-5961ede2530f",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:ea393b42-b338-4550-a2af-c42fd284762f": {
+      "person_id": "f7e6cc05-5ac2-48b6-a388-dbfc085aa68b",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:2510b55e-0768-4e5b-9990-7202a2677ca0": {
+      "person_id": "4546e21d-ec81-4377-8738-30860e350178",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:20d8647e-bd09-48e3-885f-8146cda6cb2a": {
+      "person_id": "7219566e-57b2-497a-9973-44613d80702f",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:47c0e843-df16-4dcc-a9ef-d363100805f1": {
+      "person_id": "e9035af0-e08b-42f5-bf2e-ad55092fb7f0",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:fed9fd33-b0e5-4c04-8b89-091d92d90cfc": {
+      "person_id": "63265f40-5962-4dea-b5d1-934d049ea057",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:c74ace10-040b-4a8e-a3c2-2e4bf2296032": {
+      "person_id": "e50790fd-ef40-4d7b-bec4-b644fc8a14be",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:deaea19a-527f-4ec2-8e05-25831143154c": {
+      "person_id": "d6a81026-eb71-4970-802f-a66401e4cc38",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:dbb4807e-f151-483a-8860-df45238e0ecd": {
+      "person_id": "bae61a57-a8a2-41ff-9746-f19a31c0a53b",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:88b9c121-4149-4921-85c5-f1ceea9bd9f1": {
+      "person_id": "ccfb2348-db51-4e7f-a626-a69d4b87b0ec",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:d65003d8-6678-42fc-bc11-ef6a96af758c": {
+      "person_id": "e7d6b501-5a87-4b90-9e13-bf3df92b073c",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:c1b8bb04-f581-4ee2-b3f6-fb37748ae83c": {
+      "person_id": "932b600c-6c97-42e5-8343-6371205abe46",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:daaada3d-8010-4279-8911-2dfc4ff38ef0": {
+      "person_id": "802231a8-5b5d-4f38-a70e-f8f99e9ec838",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:f9e03ab6-c88a-459a-bf9d-25eb62750537": {
+      "person_id": "6cc4e456-2cda-4a29-9159-b9c509329463",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "24",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:1c2ec5ec-c352-4705-b9d1-3a80b7e5f187": {
+      "person_id": "06671c0b-7b17-4ecd-ae50-2e78bfbc070c",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "ballot_number": "25",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:5ccf29c5-347c-47ef-9b23-1bd5b55c2efd": {
+      "person_id": "71091985-e096-4090-b1b4-e132e53f85af",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:3d76ccb9-a4b9-45a9-91aa-508299e3282a": {
+      "person_id": "f1dc33a6-0844-48cc-ba12-a9108d56b485",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:d88bb0d8-4b35-4d5e-a3aa-5fecce31b7d9": {
+      "person_id": "af172a47-fcc3-4e3b-9be4-59cdba63ff18",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "3",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:edf933a4-e696-4ac7-8812-42c8e6c13f21": {
+      "person_id": "2743b3d8-d8fa-4eab-80ac-41c0f6c5b509",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "4",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:957e4743-0cce-4e87-b005-88b26115a2b8": {
+      "person_id": "3ef6efad-79e1-4a82-93a7-f4316b64be87",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "5",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:d15e1277-101e-44f9-99eb-7a4b8145765f": {
+      "person_id": "4c899c61-446a-42b3-8410-89bc96736b68",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "6",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "comment": "The proclamation differs from the nomination by one letter in the first given name. List, position and all other components agree. We kept the nomination spelling.",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+        }
+      ]
+    },
+    "es:candidacy:f7cd568c-c208-4485-8f25-1c2054b582c1": {
+      "person_id": "94b39450-70b3-49ec-8b15-9a5fa3532eac",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "7",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:41bba1ae-01f8-47c5-aeff-548a87b4cd71": {
+      "person_id": "ce75784c-9923-4617-a1fa-a9cf11f1957d",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "8",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:002cd967-b992-4937-b834-a9d1c691d0ae": {
+      "person_id": "0ac92102-fa79-4911-a259-8e63fecc0274",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "9",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:db816d99-7930-49d9-8450-ac7956e33319": {
+      "person_id": "e5962c53-beee-4065-aaf9-027da62f2cb0",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "10",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:ff90a88b-9078-442c-98e8-22146cc9e5c0": {
+      "person_id": "73c8ec8f-ef57-4b13-b288-daaf81501334",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "11",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:43179252-cd5b-4f60-9697-4ab9308d6508": {
+      "person_id": "51c8b1a2-33ea-4ec7-8aa5-c28f10833602",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "12",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:9e6f7880-c87f-4fe7-9dbc-75abf0e07756": {
+      "person_id": "f645bc44-82ef-4323-bf6b-120b598b4437",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "13",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:78bba34d-a0ac-45c6-b14b-bd288186440f": {
+      "person_id": "e21b6843-7e3d-4f2a-ba90-1c27a686a2e3",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "14",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:510ad0e2-4b37-4966-a301-a045e3c213b9": {
+      "person_id": "099271ef-809c-427d-8134-eb821aec8381",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "15",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:bda8b318-8446-494d-b1cd-29742e7b7ecc": {
+      "person_id": "caa9cf50-649f-4fb5-b5f2-531f6da784be",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "16",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:2bb15aaf-9938-4a73-91fe-9ba324aec1de": {
+      "person_id": "c6bf62ce-700b-4db5-ac66-eca97039c1f1",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "17",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:4a6f1f0c-2798-4d94-9a21-bf57229b8191": {
+      "person_id": "edd8bd58-53ee-418a-bbe7-25b23372ab1a",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "18",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:dd954898-4178-42c3-8c24-39893e8895f6": {
+      "person_id": "a6a09a30-527e-4d4a-8dbc-ad94e78898e1",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "19",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:879ef5a6-502f-41f2-83d2-a40345192a54": {
+      "person_id": "cfcdc402-0778-4ad1-9f21-18ac5c552dbe",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "20",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:9041e97d-6638-47a8-8605-22ca6686b7d0": {
+      "person_id": "e63d91cd-3ce7-40d3-aa9e-5d295c38eb8c",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "21",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:a76a0512-6f6e-4cbd-a5ce-897bdfbba8d4": {
+      "person_id": "c958f248-5537-477b-947b-7e8b9111deaf",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "22",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:1f16b11f-cadf-4549-91ed-d334df231e91": {
+      "person_id": "d74ed3ac-7e42-4f40-b0b3-482463a653f2",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "23",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "comment": "The proclamation differs from the nomination by one letter in the first surname. List, position and all other components agree. We kept the nomination spelling.",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+        }
+      ]
+    },
+    "es:candidacy:6c02097a-00e4-4d52-8579-e5fb12c94502": {
+      "person_id": "9ac22ece-cb07-4caa-974e-5d95d1865ef3",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "PARTIDO POPULAR",
+      "ballot_number": "24",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:fca84b3e-aab4-40d6-9340-46a5fc4ac597": {
+      "person_id": "b2170cf4-7495-4fe9-9a69-567eae4d3246",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "EUROPA DE LOS PUEBLOS",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:a451d9b9-4443-4fb9-977c-1ff3e920df1f": {
+      "person_id": "e93f53d0-19fe-4ed2-94a3-da7bc923eb98",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA - INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "1",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
+    },
+    "es:candidacy:5a3ddb5c-5a0f-4541-b7da-a7e9bce0eb97": {
+      "person_id": "3935057d-f996-4a01-873f-4de8131e7df9",
+      "election_id": "es:election:european-parliament:2004",
+      "district_code": "ES",
+      "other_list_name": "IZQUIERDA UNIDA - INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA",
+      "ballot_number": "2",
+      "elected": true,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+      "elected_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376"
     }
   }
 }
