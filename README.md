@@ -160,6 +160,8 @@ We verified [198 initial wins](https://github.com/poliitika/elections#european-p
 * [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2004.md) awarded four of seven seats by preference and three in list order. Position 7 took the only seat of list 12. The winners received 217,495 preferences.
 * [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2004.md) elected 54 members from five closed lists. We excluded substitutes and preserved the gap at list 17. Two winning positions still need independent identity evidence.
 
+[Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2004.md) awarded nine seats to five lists. We excluded them from the individual count pending verification of the initial winners.
+
 ## Finland and Latvia
 
 These files cover all initial parliamentary winners in the fourteen elections below. We matched the results to the seat allocation for every constituency and list. The [identity checks](https://github.com/poliitika/people/blob/main/docs/ROADMAP.md#priority-contests) are separate. A person can win more than once.
@@ -236,7 +238,7 @@ The nine elections account for **909 mandates**, 101 per election. A person can 
 
 For 1992–2019 we matched each published mandate to one result in the same election by registration number, ballot name ignoring case, votes and district where shown. Earlier compensation tables omit the district. We used the district of candidacy in the returns. The [2019 result XML](https://www.valimised.ee/sites/default/files/2022-02/RK2019_election_result_data.zip) confirms all 101 winners. The 2023 XML gives an explicit result for all 968 candidates, including 867 who did not win. For earlier years we recorded the winners only.
 
-We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/5a4f875e04e8f38f739a6fbd6497e14292698fdd). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
+We reconciled all nine allocations by type, electoral group and district with the [elections snapshot](https://github.com/poliitika/elections/tree/e5be87d31de11c4ce78700cb76661e903c3f863e). See the [district discrepancies in 1995 and 1999](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#electoral-districts) and the [independent identity checks](https://github.com/poliitika/people/blob/main/docs/COVERAGE.md#cross-election-evidence).
 
 ## European Parliament 2004–2019
 
